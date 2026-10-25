@@ -1,0 +1,35 @@
+# Chinese mathematical classics: the received texts with an English translation
+
+Four classics of Chinese mathematics, each as a bilingual reader: the Chinese text with modern punctuation, the
+commentary in small type, and a complete English translation, unit by unit (a problem with its answer, a method, a
+passage of commentary).
+
+| Work | Base text | Reader |
+|---|---|---|
+| 九章算術 *The Nine Chapters on the Mathematical Art*, with the commentary of Liu Hui and the annotations of Li Chunfeng and others | Sibu congkan photo-reprint of the Weiboxie edition | [jiuzhang-suanshu-zh-en.pdf](jiuzhang-suanshu-zh-en.pdf), 152 pages |
+| 測圓海鏡 *Sea Mirror of Circle Measurements*, Li Ye (1248) | Siku quanshu | [ceyuan-haijing-zh-en.pdf](ceyuan-haijing-zh-en.pdf), 173 pages |
+| 數書九章 *Mathematical Treatise in Nine Sections*, Qin Jiushao (1247) | Siku quanshu (titled 數學九章 there) | [shushu-jiuzhang-zh-en.pdf](shushu-jiuzhang-zh-en.pdf), 255 pages |
+| 孫子算經 *The Mathematical Classic of Master Sun* | Chinese Wikisource text, with the Siku quanshu abstract | [sunzi-suanjing-zh-en.pdf](sunzi-suanjing-zh-en.pdf), 28 pages |
+
+Each work's folder holds the XeLaTeX source of the reader, `units.jsonl` (one unit per line: identifier, section,
+Wikisource page and revision, punctuated Chinese, English) and `SOURCES.md` (the Wikisource pages and revisions used).
+The readers use Noto Serif, Noto Serif CJK SC and, for rare characters, SimSun-ExtB.
+
+## How the editions were made
+
+The Chinese text is the transcription on Chinese Wikisource of the editions named above; `SOURCES.md` lists every page
+and revision. Punctuation, division into units and the English translation are AI-produced by Claude Opus 5.5
+(Anthropic), October 2026. A program checked every unit: the punctuated Chinese reproduces each character of the
+Wikisource text in the same order, and small print stays small print. In the English, commentary is given in square
+brackets with its author (Liu Hui; Li Chunfeng and others; the Siku editors), and the few translator's notes are marked
+as such. The translation has not been reviewed by a human reader.
+
+## Rights
+
+The works are in the public domain. The Wikisource transcription is credited above, page by page; Wikisource offers
+its texts under CC BY-SA 4.0 where any rights exist in them. The punctuation, the division into units and the English
+translation are dedicated to the public domain under [CC0 1.0](LICENSE).
+
+---
+
+[Sponsor this work](https://github.com/sponsors/KokunoYumeto)
