@@ -9,7 +9,7 @@ passage of commentary).
 | 九章算術 *The Nine Chapters on the Mathematical Art*, with the commentary of Liu Hui and the annotations of Li Chunfeng and others | Sibu congkan photo-reprint of the Weiboxie edition | [jiuzhang-suanshu-zh-en.pdf](jiuzhang-suanshu-zh-en.pdf), 152 pages |
 | 測圓海鏡 *Sea Mirror of Circle Measurements*, Li Ye (1248) | Siku quanshu | [ceyuan-haijing-zh-en.pdf](ceyuan-haijing-zh-en.pdf), 173 pages |
 | 數書九章 *Mathematical Treatise in Nine Sections*, Qin Jiushao (1247) | Siku quanshu (titled 數學九章 there) | [shushu-jiuzhang-zh-en.pdf](shushu-jiuzhang-zh-en.pdf), 255 pages |
-| 孫子算經 *The Mathematical Classic of Master Sun* | Chinese Wikisource text, with the Siku quanshu abstract | [sunzi-suanjing-zh-en.pdf](sunzi-suanjing-zh-en.pdf), 28 pages |
+| 孫子算經 *The Mathematical Classic of Master Sun* | Chinese Wikisource text, with the Siku quanshu abstract | [sunzi-suanjing-zh-en.pdf](sunzi-suanjing-zh-en.pdf), 29 pages; the English read against the Chinese a second time (29 November 2026) |
 
 Each work's folder holds the XeLaTeX source of the reader, `units.jsonl` (one unit per line: identifier, section,
 Wikisource page and revision, punctuated Chinese, English) and `SOURCES.md` (the Wikisource pages and revisions used).
@@ -22,7 +22,7 @@ and revision. Punctuation, division into units and the English translation are A
 (Anthropic), October 2026. A program checked every unit: the punctuated Chinese reproduces each character of the
 Wikisource text in the same order, and small print stays small print. In the English, commentary is given in square
 brackets with its author (Liu Hui; Li Chunfeng and others; the Siku editors), and the few translator's notes are marked
-as such. The translation has not been reviewed by a human reader.
+as such. The translation has not been reviewed by a human reader. On 29 November 2026 the English of *The Mathematical Classic of Master Sun* was read against the Chinese a second time, unit by unit, with every number and computation worked out, by GPT-6 Astra (OpenAI, ChatGPT Pro mode): 91 of its 166 units were corrected (the meaning of operations, the rod-numeral rules, the layers of commentary and the Siku editors' notes); where a figure of the received text does not add up, it is kept and a note says what the arithmetic gives. The records are in [sunzi-suanjing/second-pass-20261129](sunzi-suanjing/second-pass-20261129/). Claude Opus 5.5 rebuilt and checked the reader before publication.
 
 ## Rights
 

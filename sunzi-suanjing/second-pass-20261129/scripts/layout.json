@@ -1,0 +1,20 @@
+{
+  "note_units": [
+    "sunzi-001.15",
+    "sunzi-001.17",
+    "sunzi-001.21",
+    "sunzi-001.23",
+    "sunzi-003.33",
+    "sunzi-004.4",
+    "sunzi-004.5",
+    "sunzi-004.6",
+    "sunzi-004.11",
+    "sunzi-006.32"
+  ],
+  "keep_with_next_units": [
+    "sunzi-001.8",
+    "sunzi-002.11",
+    "sunzi-005.7",
+    "sunzi-007.15"
+  ]
+}

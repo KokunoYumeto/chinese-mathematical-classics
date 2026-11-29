@@ -1,0 +1,1424 @@
+[
+  {
+    "category": "Text, structure, works and people",
+    "zh": "孫子算經",
+    "rendering": "The Mathematical Classic of Master Sun (Sunzi suanjing)",
+    "reason": "Preserve the edition’s established title."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "孫子算術",
+    "rendering": "Sunzi suanshu",
+    "reason": "Preserve the distinct title quoted in the abstract; do not normalize it to 算經."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "孫子",
+    "rendering": "Master Sun; Sunzi in bibliographical discussion",
+    "reason": "Master Sun is the speaking author in the preface; Sunzi is the title/name under discussion in the abstract."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "四庫總目提要",
+    "rendering": "Abstract from the General Catalogue of the Siku quanshu (Siku zongmu tiyao)",
+    "reason": "An editorial prefatory layer, not a chapter of the classic."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "案",
+    "rendering": "Siku editors:",
+    "reason": "Attribute the editorial notes; the source’s anonymous parenthesis without 案 remains Note:."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "原序",
+    "rendering": "Original Preface",
+    "reason": "Retain the original heading and unit boundary."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "卷上",
+    "rendering": "Upper Juan",
+    "reason": "Use Juan for all three division headings."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "卷中",
+    "rendering": "Middle Juan",
+    "reason": "Use Juan for all three division headings."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "卷下",
+    "rendering": "Lower Juan",
+    "reason": "Use Juan for all three division headings."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "卷",
+    "rendering": "juan",
+    "reason": "Retain the edition’s bibliographical division rather than equate it with a modern physical volume."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "今有",
+    "rendering": "Suppose there is / are",
+    "reason": "Grammatical number may vary; the problem-opening function is fixed."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "問",
+    "rendering": "Question:",
+    "reason": "Preserve the question boundary and identify the requested quantity from its context."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "答曰",
+    "rendering": "Answer:",
+    "reason": "Preserve the explicit answer boundary."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "術曰",
+    "rendering": "Method:",
+    "reason": "Preserve the method boundary; 又術曰 is Another method:."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "又術曰",
+    "rendering": "Another method:",
+    "reason": "Retain each alternative algorithm as a separate source unit."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "隋書",
+    "rendering": "Sui shu",
+    "reason": "The historical work cited by the abstract; no modern edition is substituted."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "經籍志",
+    "rendering": "Treatise on Classics and Books (Jingji zhi)",
+    "reason": "The cited bibliographical treatise title."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "唐書",
+    "rendering": "Tang shu",
+    "reason": "Do not silently specify a different Tang history from the received title."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "藝文志",
+    "rendering": "Treatise on Arts and Letters (Yiwen zhi)",
+    "reason": "The cited bibliographical treatise title."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "周髀算經",
+    "rendering": "Zhoubi suanjing",
+    "reason": "Retain the cited work’s romanized title."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "夏侯陽",
+    "rendering": "Xiahou Yang",
+    "reason": "Name retained in the cited mathematical classic and editorial source claim."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "田曹",
+    "rendering": "Tiancao",
+    "reason": "Retain the source’s named bureau/text designation without inventing a complete title."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "倉曹",
+    "rendering": "Cangcao",
+    "reason": "Retain the source’s named bureau/text designation without inventing a complete title."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "五曹",
+    "rendering": "Wucao",
+    "reason": "The cited work in the Tang curriculum; the longer title is Wucao suanjing where supplied."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "曝書亭集",
+    "rendering": "Pushuting ji",
+    "reason": "The cited collection title is retained."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "五曹算經跋",
+    "rendering": "Colophon to the Wucao suanjing",
+    "reason": "跋 is a colophon, distinguished from the work it discusses."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "兵法",
+    "rendering": "Art of War",
+    "reason": "The title used in the abstract’s quoted argument; the quotation’s claims remain attributed."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "九章",
+    "rendering": "Nine Chapters",
+    "reason": "Established short title; chapter names below remain recognizable as titles."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "方田",
+    "rendering": "Rectangular Fields",
+    "reason": "Established chapter title in this edition; do not confuse it with 方 as the side of a particular square."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "粟米",
+    "rendering": "Millet and Rice",
+    "reason": "Established chapter title; generic 米 in numerical problems is hulled grain."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "差分",
+    "rendering": "Distribution by Proportion",
+    "reason": "Preserve the received character 差 rather than silently replace it with 衰; the chapter title has this function in the quotation."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "商功",
+    "rendering": "Assessing Works",
+    "reason": "Established chapter title."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "均輸",
+    "rendering": "Fair Transport",
+    "reason": "Established chapter title."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "盈不足",
+    "rendering": "Excess and Deficit; excess and deficit (ying buzu)",
+    "reason": "Capitalization distinguishes the title from the procedure, not a change of mathematical meaning."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "永樂大典",
+    "rendering": "Yongle dadian",
+    "reason": "The compilation from which the Siku editors say they recovered the text."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "李淳風",
+    "rendering": "Li Chunfeng",
+    "reason": "The later shortened Chunfeng follows the source’s 淳風."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "甄鸞",
+    "rendering": "Zhen Luan",
+    "reason": "The later shortened Luan follows the source’s 鸞; not asserted to be the author of this received classic."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "朱彝尊",
+    "rendering": "Zhu Yizun",
+    "reason": "The shortened Yizun follows the source’s 彝尊."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "孫武",
+    "rendering": "Sun Wu",
+    "reason": "Keep distinct from Master Sun; the abstract disputes the attribution."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "後漢明帝",
+    "rendering": "Emperor Ming of the Later Han",
+    "reason": "Preserve the dynastic designation in the dating argument."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "姚廣孝",
+    "rendering": "Yao Guangxiao",
+    "reason": "The Siku editors’ criticism is reported, not independently established."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "算學",
+    "rendering": "School of Mathematics (suanxue)",
+    "reason": "The institutional sense in the Tang curriculum."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "津吏",
+    "rendering": "ferry official",
+    "reason": "The official in the cup-sharing dialogue."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "五等諸侯",
+    "rendering": "feudal lords of the five ranks",
+    "reason": "A source rank classification; the English equivalents do not identify European institutions."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "公",
+    "rendering": "duke",
+    "reason": "Conventional rank equivalent in the five-lord problem."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "侯",
+    "rendering": "marquis",
+    "reason": "Conventional rank equivalent in the five-lord problem."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "伯",
+    "rendering": "earl",
+    "reason": "Preserve the edition’s conventional rank equivalent."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "子",
+    "rendering": "viscount; numerator (zi) in fractions",
+    "reason": "Distinct lexical senses; numerical 子 is never read as a noble rank."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "男",
+    "rendering": "baron; boy in the final prediction",
+    "reason": "Distinct contexts; the shared character is not a reason to conflate rank and sex."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "甲、乙、丙、丁、戊、己、庚、辛、壬、癸",
+    "rendering": "A, B, C, D, E, F, G, H, I, J",
+    "reason": "Ordered participant labels, not personal names. All ten labels remain where the source inconsistently says nine households."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "長安",
+    "rendering": "Chang'an",
+    "reason": "Preserve the edition’s apostrophe and the stated direction of travel."
+  },
+  {
+    "category": "Text, structure, works and people",
+    "zh": "洛陽",
+    "rendering": "Luoyang",
+    "reason": "Preserve the source’s place name and given distance."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "度",
+    "rendering": "length measure (du); measure as a verb",
+    "reason": "The metrological noun is distinguished from an ordinary measuring action."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "稱",
+    "rendering": "weighing (cheng)",
+    "reason": "The heading of the weight table."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "量",
+    "rendering": "capacity measure (liang)",
+    "reason": "The metrological heading; not the weight unit 兩."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "審度",
+    "rendering": "regulation of length (shen du)",
+    "reason": "The abstract’s cited discussion of length standards."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "嘉量",
+    "rendering": "standard capacity measure (jia liang)",
+    "reason": "The abstract’s cited capacity standard."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "忽",
+    "rendering": "hu",
+    "reason": "Small length unit; distinguish from capacity hu 斛."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "絲",
+    "rendering": "si as a length unit; silk as a material",
+    "reason": "10 hu make 1 si in this witness; material uses are translated silk."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "毫",
+    "rendering": "hao",
+    "reason": "10 si make 1 hao in the work’s table; retain the abstract’s differing chain as quoted."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "氂",
+    "rendering": "li",
+    "reason": "Fine length unit, 10 hao; distinguish from distance li 里."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "釐",
+    "rendering": "li",
+    "reason": "The variant used in the abstract and preface; not silently substituted for 氂 in Chinese."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "分",
+    "rendering": "fen; tenth, fractional part, or share by context",
+    "reason": "Fine length: 10 fen = 1 cun. 五分 after bu or a person count means five tenths of that current unit. Allocation 分 means share. These senses are explicitly distinguished."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "寸",
+    "rendering": "cun",
+    "reason": "10 cun = 1 chi for lengths. In decimal area/volume working, the name may mark a tenth of the current dimensional unit; do not independently cube it."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "尺",
+    "rendering": "chi",
+    "reason": "10 chi = 1 zhang; 6 chi = 1 bu here. Square/cubic dimension is supplied by the area or volume context."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "丈",
+    "rendering": "zhang",
+    "reason": "10 chi; no metric conversion is inserted."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "引",
+    "rendering": "yin",
+    "reason": "10 zhang in the opening table."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "端",
+    "rendering": "duan",
+    "reason": "The received table explicitly gives 50 yin per duan; this unusual factor is retained."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "匹",
+    "rendering": "pi",
+    "reason": "40 chi, or 4 zhang, as used in the textile computations."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "步",
+    "rendering": "bu",
+    "reason": "6 chi in length; square bu in area; also the verb step in rod-place movement."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "里",
+    "rendering": "li",
+    "reason": "300 bu in this work. Do not import the 360-bu convention found in some other supplied works."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "畝",
+    "rendering": "mu",
+    "reason": "240 square bu."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "頃",
+    "rendering": "qing",
+    "reason": "100 mu, as established by the field-answer conversions."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "黍",
+    "rendering": "millet grain (shu)",
+    "reason": "Origin of the weight scale; 10 shu = 1 lei."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "絫",
+    "rendering": "lei",
+    "reason": "10 lei = 1 zhu; preserve the character and romanization."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "泰",
+    "rendering": "tai",
+    "reason": "Unresolved preface term; the weight table does not define it. No certain emendation to 黍 is asserted."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "銖",
+    "rendering": "zhu",
+    "reason": "24 zhu = 1 liang."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "兩",
+    "rendering": "liang",
+    "reason": "16 liang = 1 jin; not the capacity-heading 量."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "觔",
+    "rendering": "jin",
+    "reason": "The source’s spelling of the weight unit; 30 jin = 1 jun."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "鈞",
+    "rendering": "jun",
+    "reason": "4 jun = 1 dan; 30 jin per jun."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "石",
+    "rendering": "dan as a weight; stone as a material",
+    "reason": "120 jin per dan in the weight scale. Capacity 石 in another work is a different contextual use."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "粟",
+    "rendering": "millet (su); grain of millet in the capacity origin",
+    "reason": "Do not conflate its capacity grain with the weight grain 黍."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "圭",
+    "rendering": "gui",
+    "reason": "6 millet grains per gui in the capacity table; not a jade-tablet field."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "撮",
+    "rendering": "cuo",
+    "reason": "10 gui per cuo in the work’s table; retain the abstract’s different quoted order."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "抄",
+    "rendering": "chao",
+    "reason": "10 cuo per chao in the work’s table; never replace it silently with 秒."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "秒",
+    "rendering": "miao",
+    "reason": "The abstract’s received name; it differs from the main table’s 抄."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "勺",
+    "rendering": "shao",
+    "reason": "10 chao per shao in the capacity table."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "合",
+    "rendering": "ge as a capacity unit; add as an operation",
+    "reason": "10 shao per ge and 10 ge per sheng; distinguish the verb 合."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "升",
+    "rendering": "sheng",
+    "reason": "10 sheng = 1 dou."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "斗",
+    "rendering": "dou",
+    "reason": "10 dou = 1 hu."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "斛",
+    "rendering": "hu",
+    "reason": "Capacity unit, 100 sheng; the cellar conversion uses 1.62 cubic chi per hu."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "錢",
+    "rendering": "qian (cash)",
+    "reason": "Retain the denomination; do not introduce a modern monetary value."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "方",
+    "rendering": "square; side of a square; fang as a volume unit",
+    "reason": "The relevant dimension governs the rendering. Fang is explicitly 1,000 cubic chi in the embankment/ditch problems."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "方寸",
+    "rendering": "cubic cun in the weight table",
+    "reason": "重 requires a volume of material; the table gives weight per cubic cun."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "萬",
+    "rendering": "10,000",
+    "reason": "Use the numerical value in the running translation."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "億",
+    "rendering": "yi; 100,000,000 where explicitly numerical",
+    "reason": "The named-number rule defines yi as 10,000 times 10,000. Larger names elsewhere are not normalized across inconsistent scales."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "兆",
+    "rendering": "zhao",
+    "reason": "The formal rule gives 10^16; the capacity list uses it incompatibly. Retain the name and explain the discrepancy."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "京",
+    "rendering": "jing",
+    "reason": "The formal rule gives 10^24; preserve the source’s named scale."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "陔",
+    "rendering": "gai",
+    "reason": "The formal rule gives 10^32; do not replace the received character with a modern large-number spelling."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "秭",
+    "rendering": "zi",
+    "reason": "The formal rule gives 10^40."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "穰",
+    "rendering": "rang",
+    "reason": "The formal rule gives 10^48."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "溝",
+    "rendering": "gou",
+    "reason": "The formal rule gives 10^56; distinguish the ordinary word ditch."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "澗",
+    "rendering": "jian",
+    "reason": "The formal rule gives 10^64."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "正",
+    "rendering": "zheng",
+    "reason": "The formal rule gives 10^72; not the geometrical adjective upright or a positive sign in this occurrence."
+  },
+  {
+    "category": "Measures and number names",
+    "zh": "載",
+    "rendering": "zai as a large number; year in 億載",
+    "reason": "The formal rule gives 10^80; contextual year usage is not a large-number multiplier."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "算",
+    "rendering": "calculation; counting rod (suan) when a physical counter",
+    "reason": "The preface praises calculation; 借一算 and 列一算 place one physical rod."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "位",
+    "rendering": "place (wei); position in a layout",
+    "reason": "The same place-value concept may be specified by its spatial location."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "頭位",
+    "rendering": "leading place (tou wei)",
+    "reason": "Use leading place throughout, including the three-allocation calculation."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "上位",
+    "rendering": "upper place",
+    "reason": "The upper row/place of the rod layout."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "次位",
+    "rendering": "next place",
+    "reason": "The following place in the ordered rod register of the weighted-distribution method."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "中位",
+    "rendering": "middle place (zhong wei)",
+    "reason": "Products or dividends occupy the middle according to the specified operation."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "下位",
+    "rendering": "lower place",
+    "reason": "The lower factor/divisor arrangement."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "從、立",
+    "rendering": "vertical; stand",
+    "reason": "The paired rod-orientation words; not an additional digit or operation."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "橫、僵",
+    "rendering": "horizontal; lie down",
+    "reason": "The paired rod-orientation words in the tens/thousands rule."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "置",
+    "rendering": "set out",
+    "reason": "Consistent imperative for placing numerical entries; not the noun place."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "重置",
+    "rendering": "set out in two layers; set out twice",
+    "reason": "Two arrangements are required; wording follows the specified two-row or duplicate-entry context."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "副置",
+    "rendering": "set out in duplicate (fuzhi); set out as an auxiliary in root work",
+    "reason": "Duplication and auxiliary placement are distinct procedural contexts; preserve the explicit numerical values in root extraction."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "副并",
+    "rendering": "make a duplicate and add",
+    "reason": "The unsummed entries must remain available for subsequent operations."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "并",
+    "rendering": "add",
+    "reason": "Use the same operation throughout; 并者 remains the ones combined where its ambiguous referent is discussed."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "乘",
+    "rendering": "multiply",
+    "reason": "Ordinary multiplication; as a cart counter, 乘 means cart."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "因",
+    "rendering": "multiply (yin)",
+    "reason": "Same numerical operation as 乘 in the rope division."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "自相乘、自乘",
+    "rendering": "multiply by itself",
+    "reason": "Translate the stated operation, not an inserted algebraic expression."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "倍",
+    "rendering": "double",
+    "reason": "Twofold multiplication; 遞倍 means double successively."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "半",
+    "rendering": "halve; half",
+    "reason": "Use the operation or fractional value as the syntax requires."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "減",
+    "rendering": "subtract",
+    "reason": "Preserve minuend/subtrahend order; difficult received cases are explicitly annotated."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "益、加",
+    "rendering": "augment; add",
+    "reason": "益 describes increasing another allocation, while 加 supplies an explicit addition."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "除",
+    "rendering": "divide; subtract/remove in rod elimination",
+    "reason": "Division and subtractive elimination are contextually distinct. Root steps and rod cancellations are not silently treated as modern scalar division."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "實",
+    "rendering": "dividend (shi)",
+    "reason": "Retain the procedural role, including the root-extraction input and residual dividend."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "法",
+    "rendering": "divisor (fa); rule when a general procedure",
+    "reason": "A numerical denominator/divisor is distinguished from a general rule or method."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "母",
+    "rendering": "denominator (mu)",
+    "reason": "Fractional role."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "子",
+    "rendering": "numerator (zi)",
+    "reason": "Fractional role; distinct from the noble rank 子."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "命",
+    "rendering": "call out a product (ming); name a fraction by its divisor",
+    "reason": "A contextual operation: multiplication-table call or determination of the fractional denominator."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "呼",
+    "rendering": "call (hu)",
+    "reason": "Multiplication-table calls between upper and lower digits."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "收",
+    "rendering": "remove (shou)",
+    "reason": "Take away completed rod entries in this work."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "進",
+    "rendering": "advance (jin)",
+    "reason": "Move the relevant arrangement to a higher place."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "退",
+    "rendering": "move back (tui)",
+    "reason": "A one-place retreat changes scale by ten; 下法再退 in root work is two places."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "等",
+    "rendering": "rank (deng) in place shifts",
+    "reason": "One or two stated ranks, not a modern physical displacement."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "上十之",
+    "rendering": "raise tenfold (shang shi zhi)",
+    "reason": "Multiply the numerical entry by 10; inspect its dimensional purpose in each problem."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "互乘",
+    "rendering": "cross-multiply (hucheng)",
+    "reason": "Cross-products of numerators and denominators."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "維乘",
+    "rendering": "cross-multiply (weicheng)",
+    "reason": "Cross-products in allocation and excess-deficit layouts; retain its distinct romanization."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "約",
+    "rendering": "reduce (yue)",
+    "reason": "Reduce the specified numbers by the common measure."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "等數",
+    "rendering": "common measure (dengshu)",
+    "reason": "The equal terminal value in subtractive reduction functions as the common divisor."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "命分",
+    "rendering": "name the parts (mingfen)",
+    "reason": "Use the indicated divisor as denominator and reduce where instructed."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "以法命之",
+    "rendering": "name it by the divisor",
+    "reason": "Express the residual fraction with the divisor as denominator, as explicitly defined in the opening division rule."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "不盡",
+    "rendering": "not exhausted (bujin)",
+    "reason": "A residual dividend or remainder; do not discard it."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "奇",
+    "rendering": "remainder; odd in parity statements",
+    "reason": "Keep the mixed-measure remainder distinct from parity."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "賸、餘",
+    "rendering": "left over; remainder",
+    "reason": "Preserve the residue rather than silently round or complete it."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "耦",
+    "rendering": "even",
+    "reason": "Final parity rule; distinguish from 奇 as odd."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "率",
+    "rendering": "rate (lü)",
+    "reason": "Retain the edition’s umlaut and its explicit rate numbers."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "列衰",
+    "rendering": "arrayed proportions (liecui)",
+    "reason": "Laid-out numerical weights; aligns with the main terminology of the other supplied works."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "列數",
+    "rendering": "number of listed items (lieshu)",
+    "reason": "Three entries in the equalization procedure."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "平實",
+    "rendering": "levelling dividend (pingshi)",
+    "reason": "The target sum used in equalization."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "方程",
+    "rendering": "rectangular arrays (fangcheng)",
+    "reason": "Retain the edition’s established historical term instead of replacing it with modern equation notation."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "行",
+    "rendering": "column in the rectangular-array working",
+    "reason": "The entries are explicitly stacked vertically at left and right; do not force the modern horizontal sense of row."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "上商",
+    "rendering": "upper quotient (shangshang)",
+    "reason": "The emerging root digits in their stated places."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "下法",
+    "rendering": "lower divisor (xiafa)",
+    "reason": "Retain the source’s designation, including its final doubled-root number."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "方法",
+    "rendering": "square divisor (fangfa)",
+    "reason": "The technical divisor in the root procedure, not generic 方法 as method."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "廉法",
+    "rendering": "edge divisor (lianfa)",
+    "reason": "The side-strip contribution in the root procedure."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "隅法",
+    "rendering": "corner divisor (yufa)",
+    "reason": "The corner contribution in the root procedure."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "物不知數",
+    "rendering": "things whose number is not known",
+    "reason": "Retain the problem’s wording; no modern theorem name or algebra is inserted into the classic."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "中半",
+    "rendering": "middle half (zhongban), 1/2",
+    "reason": "The fraction is explicitly glossed in a translator’s note."
+  },
+  {
+    "category": "Operations, rod work and numerical roles",
+    "zh": "大半",
+    "rendering": "greater half (daban), 2/3",
+    "reason": "Preserve the source’s special fraction term and gloss."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "周",
+    "rendering": "circumference; perimeter for a square arrangement",
+    "reason": "One boundary quantity, specified by the figure."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "徑",
+    "rendering": "diameter",
+    "reason": "A linear circle measure, not radius."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "邪",
+    "rendering": "diagonal (xie)",
+    "reason": "The square’s diagonal in the received 5:7 approximation."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "積",
+    "rendering": "area, volume, product, or total count according to dimension",
+    "reason": "A single English area would be wrong for the bundle’s number of pieces; dimensional senses are kept distinct."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "廣",
+    "rendering": "width",
+    "reason": "The transverse dimension of a field, cellar, wall or canal."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "長",
+    "rendering": "length",
+    "reason": "The stated longitudinal measure; not changed to modern units."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "高",
+    "rendering": "height",
+    "reason": "The vertical measure."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "深",
+    "rendering": "depth",
+    "reason": "The downward measure in cellars and canals."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "圓田",
+    "rendering": "round field",
+    "reason": "Preserve the stated circle ratios, including their approximation."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "方田",
+    "rendering": "square field in the mulberry problem",
+    "reason": "A particular square geometry, distinct from the title Rectangular Fields."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "邱田",
+    "rendering": "hill field (qiutian)",
+    "reason": "Do not silently rename the received figure a circular field."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "圓窖",
+    "rendering": "round cellar",
+    "reason": "The method treats it by the stated circular-volume rule."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "方窖",
+    "rendering": "rectangular cellar",
+    "reason": "Unequal width and length exclude the misleading square-cellar rendering."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "畝法",
+    "rendering": "mu divisor (mufa)",
+    "reason": "240 square bu per mu."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "斛法",
+    "rendering": "hu divisor (hufa)",
+    "reason": "1.62 cubic chi per hu in these volume problems."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "方物一束",
+    "rendering": "bundle of objects arranged in a square",
+    "reason": "The square arrangement, not the individual objects’ shape, yields the count."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "市 in 一市",
+    "rendering": "circuit, contextually read as 帀",
+    "reason": "The received 市 is retained; this is an explicitly tentative contextual reading."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "表",
+    "rendering": "gnomon (biao)",
+    "reason": "The known-height upright used in the shadow proportion."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "影",
+    "rendering": "shadow",
+    "reason": "The measured shadow length."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "規",
+    "rendering": "compass",
+    "reason": "Instrument for the round figure."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "矩",
+    "rendering": "try-square",
+    "reason": "Instrument for the square/right-angle figure."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "權",
+    "rendering": "weight",
+    "reason": "The balancing weight in the preface."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "衡",
+    "rendering": "beam",
+    "reason": "The balance beam in the preface."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "秋程",
+    "rendering": "autumn norm (qiucheng)",
+    "reason": "The stated seasonal work norm; do not import a different work’s rates."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "人功",
+    "rendering": "a man’s labour (rengong)",
+    "reason": "A labour unit’s assigned output; duration is not supplied where the source does not state it."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "功",
+    "rendering": "labour unit (gong)",
+    "reason": "A countable work quantity, not the unnatural plural labours."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "丁",
+    "rendering": "adult man (ding)",
+    "reason": "The levy-assessment unit; distinguish 丁 as the fourth participant label."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "科",
+    "rendering": "assess for a levy",
+    "reason": "The assessed adult-men-to-soldier ratio."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "租",
+    "rendering": "tax; tax grain (zu)",
+    "reason": "Grain in the stated fiscal problems."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "僦運直",
+    "rendering": "cost of hired transport",
+    "reason": "The 200-hu deduction is apportioned over the stated contributions."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "直",
+    "rendering": "value; be worth",
+    "reason": "Preserve the price basis and the named measure."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "貸",
+    "rendering": "lend",
+    "reason": "The principal in the silk-interest problem."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "息",
+    "rendering": "interest",
+    "reason": "The fixed annual quantity, not a modern compounded rate."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "耗",
+    "rendering": "loss (hao)",
+    "reason": "The method uses a fixed yearly loss on the original stock."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "零步",
+    "rendering": "remaining bu (lingbu)",
+    "reason": "The subunit beyond whole li, not odd-numbered bu."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "糲米",
+    "rendering": "coarse hulled grain (li mi)",
+    "reason": "Distinguish the hulled product from millet without assigning a modern botanical species."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "粺米",
+    "rendering": "fine hulled grain (bai mi)",
+    "reason": "Preserve its own grain grade and rate 27."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "御米",
+    "rendering": "imperial hulled grain (yu mi)",
+    "reason": "Preserve its own grain grade and rate 21."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "□米",
+    "rendering": "[illegible] hulled grain",
+    "reason": "The missing/illegible character is not restored from another edition or the other works."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "米",
+    "rendering": "hulled grain",
+    "reason": "Generic grain problems do not identify a botanical species; the chapter title Millet and Rice remains the established title."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "飯",
+    "rendering": "cooked grain (fan)",
+    "reason": "The food is cooked, including the cup-sharing problem."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "糲飯",
+    "rendering": "cooked coarse grain (li fan)",
+    "reason": "Keep it distinct from uncooked 糲米."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "豆",
+    "rendering": "beans",
+    "reason": "The commodity exchanged for millet."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "絹",
+    "rendering": "silk (juan)",
+    "reason": "The textile measured in pi; distinct from silk floss."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "綿",
+    "rendering": "silk floss (mian)",
+    "reason": "Do not translate as cotton."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "錦",
+    "rendering": "brocade",
+    "reason": "The priced textile."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "黃金",
+    "rendering": "yellow gold",
+    "reason": "Preserve the source material designation."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "白銀",
+    "rendering": "white silver",
+    "reason": "Preserve the source material designation."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "玉、銅、鉛、鐵、石",
+    "rendering": "jade, copper, lead, iron, stone",
+    "reason": "The materials of the weight-per-cubic-cun table."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "棋局",
+    "rendering": "qi board (qiju)",
+    "reason": "Do not add a game identification not supplied by the wording."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "道 in 棋局",
+    "rendering": "line",
+    "reason": "The count 19 concerns grid lines and their intersections."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "桮",
+    "rendering": "cup",
+    "reason": "Preserve the received vessel name."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "羹",
+    "rendering": "broth",
+    "reason": "The second food shared by three guests per cup."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "雉",
+    "rendering": "pheasant",
+    "reason": "Do not modernize the animal to chicken."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "兔",
+    "rendering": "rabbit",
+    "reason": "The four-footed animal in the cage problem."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "鶉",
+    "rendering": "quail (chun)",
+    "reason": "Preserve the named bird."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "鷃",
+    "rendering": "yan bird",
+    "reason": "Do not speculate about a modern species identification."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "雛、母、翁 in the chicken problem",
+    "rendering": "chick, hen, cock",
+    "reason": "The three pecking rates belong to distinct birds and owners."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "匝",
+    "rendering": "revolution (za)",
+    "reason": "Wheel turns; the circumference is 18 chi in the route problem."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "行年",
+    "rendering": "current age",
+    "reason": "The stated age in the final divination."
+  },
+  {
+    "category": "Figures, quantities and applications",
+    "zh": "難、難月",
+    "rendering": "childbirth (nan); month of childbirth",
+    "reason": "Translate the contextual meaning directly; no modern obstetric claim is inferred."
+  },
+  {
+    "category": "Preface and cosmological enumerations",
+    "zh": "陰陽",
+    "rendering": "yin and yang",
+    "reason": "Preserve the conceptual pair; no physical mechanism is asserted."
+  },
+  {
+    "category": "Preface and cosmological enumerations",
+    "zh": "五常",
+    "rendering": "five constant virtues",
+    "reason": "The preface’s ethical enumeration."
+  },
+  {
+    "category": "Preface and cosmological enumerations",
+    "zh": "星辰",
+    "rendering": "stars and constellations",
+    "reason": "The preface’s astral designation."
+  },
+  {
+    "category": "Preface and cosmological enumerations",
+    "zh": "三光",
+    "rendering": "three luminaries",
+    "reason": "The source enumeration is carried as background."
+  },
+  {
+    "category": "Preface and cosmological enumerations",
+    "zh": "五行",
+    "rendering": "five phases",
+    "reason": "Keep the same term in the preface and final procedure."
+  },
+  {
+    "category": "Preface and cosmological enumerations",
+    "zh": "四時",
+    "rendering": "four seasons",
+    "reason": "Same term in the preface and final procedure."
+  },
+  {
+    "category": "Preface and cosmological enumerations",
+    "zh": "六藝",
+    "rendering": "six arts",
+    "reason": "The source’s educational enumeration."
+  },
+  {
+    "category": "Preface and cosmological enumerations",
+    "zh": "二氣",
+    "rendering": "two qi",
+    "reason": "Retain qi rather than introduce a modern physical equivalent."
+  },
+  {
+    "category": "Preface and cosmological enumerations",
+    "zh": "八極",
+    "rendering": "eight extremities",
+    "reason": "The preface’s spatial enumeration."
+  },
+  {
+    "category": "Preface and cosmological enumerations",
+    "zh": "天、地、人",
+    "rendering": "Heaven, Earth, Man",
+    "reason": "The first three associations in the final rule, with numbers 1, 2 and 3."
+  },
+  {
+    "category": "Preface and cosmological enumerations",
+    "zh": "六律",
+    "rendering": "Six Pitch-pipes",
+    "reason": "The sixfold association in the final rule."
+  },
+  {
+    "category": "Preface and cosmological enumerations",
+    "zh": "七星",
+    "rendering": "Seven Stars",
+    "reason": "The sevenfold association in the final rule."
+  },
+  {
+    "category": "Preface and cosmological enumerations",
+    "zh": "八風",
+    "rendering": "Eight Winds",
+    "reason": "The eightfold association in the final rule."
+  },
+  {
+    "category": "Preface and cosmological enumerations",
+    "zh": "九州",
+    "rendering": "Nine Provinces",
+    "reason": "The ninefold association in the final rule."
+  }
+]

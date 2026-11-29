@@ -1,0 +1,191 @@
+row	unit	date_utc	decision	confidence	assessment
+1	sunzi-001.3	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+2	sunzi-001.3	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+3	sunzi-001.4	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+4	sunzi-001.5	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+5	sunzi-001.7	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+6	sunzi-001.9	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+7	sunzi-001.11	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+8	sunzi-001.13	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+9	sunzi-001.13	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+10	sunzi-001.15	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+11	sunzi-001.15	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+12	sunzi-001.16	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+13	sunzi-001.16	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+14	sunzi-001.16	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+15	sunzi-001.17	2026-11-28T23:06:50Z	confirmed	medium	Compared again with the Chinese evidence and the unit context; retained. The phrase 十百位 is compressed; the tens/hundreds reading is supported by the preceding alternatives.
+16	sunzi-001.17	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+17	sunzi-001.17	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+18	sunzi-001.18	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+19	sunzi-001.19	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+20	sunzi-001.21	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+21	sunzi-001.21	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+22	sunzi-001.23	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+23	sunzi-001.23	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+24	sunzi-001.23	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+25	sunzi-001.23	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+26	sunzi-001.25	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+27	sunzi-002.11	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+28	sunzi-002.13	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+29	sunzi-003.5	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+30	sunzi-003.6	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+31	sunzi-003.6	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+32	sunzi-003.7	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+33	sunzi-003.8	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+34	sunzi-003.9	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+35	sunzi-003.10	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+36	sunzi-003.11	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+37	sunzi-003.12	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+38	sunzi-003.12	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+39	sunzi-003.13	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+40	sunzi-003.14	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+41	sunzi-003.18	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+42	sunzi-003.19	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+43	sunzi-003.29	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+44	sunzi-003.30	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+45	sunzi-003.32	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+46	sunzi-003.33	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+47	sunzi-004.3	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+48	sunzi-004.3	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+49	sunzi-004.4	2026-11-28T23:06:50Z	amended	high	Split the Siku gloss of 除 into its own correction row, preserving layer-specific accounting.
+50	sunzi-004.4	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+51	sunzi-004.4	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+52	sunzi-004.4	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+53	sunzi-004.4	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+54	sunzi-004.4	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+55	sunzi-004.4	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+56	sunzi-004.5	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+57	sunzi-004.5	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+58	sunzi-004.5	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+59	sunzi-004.5	2026-11-28T23:06:50Z	amended	high	Added the exact Chinese wording to the evidence field.
+60	sunzi-004.6	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+61	sunzi-004.6	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+62	sunzi-004.6	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+63	sunzi-004.6	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+64	sunzi-004.6	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+65	sunzi-004.6	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+66	sunzi-004.6	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+67	sunzi-004.8	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+68	sunzi-004.9	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+69	sunzi-004.11	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+70	sunzi-004.11	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+71	sunzi-004.12	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+72	sunzi-004.13	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+73	sunzi-004.14	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+74	sunzi-004.16	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+75	sunzi-005.2	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+76	sunzi-005.4	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+77	sunzi-005.4	2026-11-28T23:06:50Z	amended	medium	Reworded the note to distinguish an arithmetical requirement from a claim about the intended textual reading. The referent of 并者 is ambiguous; only the individual-entry calculation is certified.
+78	sunzi-005.7	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+79	sunzi-006.1	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+80	sunzi-006.6	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+81	sunzi-006.9	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+82	sunzi-006.11	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+83	sunzi-006.11	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+84	sunzi-006.13	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+85	sunzi-006.13	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+86	sunzi-006.14	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+87	sunzi-006.19	2026-11-28T23:06:50Z	confirmed	medium	Compared again with the Chinese evidence and the unit context; retained. The square-length interpretation is conditional; the source’s tenfold rule is explicit.
+88	sunzi-006.23	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+89	sunzi-006.23	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+90	sunzi-006.23	2026-11-28T23:06:50Z	confirmed	medium	Compared again with the Chinese evidence and the unit context; retained. Reading 市 as circuit is contextual, not independently collated.
+91	sunzi-006.26	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+92	sunzi-006.27	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+93	sunzi-006.28	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+94	sunzi-006.29	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+95	sunzi-006.30	2026-11-28T23:06:50Z	confirmed	medium	Compared again with the Chinese evidence and the unit context; retained. The literal 以減首 reading is chosen; the reverse subtraction is documented rather than silently adopted.
+96	sunzi-006.30	2026-11-28T23:06:50Z	amended	high	Added the exact Chinese wording to the evidence field.
+97	sunzi-006.31	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+98	sunzi-006.32	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+99	sunzi-006.32	2026-11-28T23:06:50Z	confirmed	medium	Compared again with the Chinese evidence and the unit context; retained. 再 may refer to a renewed operation or two subtractions of the original column; both coherent computations are documented.
+100	sunzi-006.32	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+101	sunzi-006.32	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+102	sunzi-007.2	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+103	sunzi-007.4	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+104	sunzi-007.13	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+105	sunzi-007.14	2026-11-28T23:06:50Z	amended	high	Retained the original nan romanization in the improved direct rendering.
+106	sunzi-007.15	2026-11-28T23:06:50Z	confirmed	high	Compared again with the Chinese evidence and the unit context; retained.
+107	sunzi-007.15	2026-11-28T23:06:50Z	confirmed	medium	Compared again with the Chinese evidence and the unit context; retained. Stopping before a negative remainder is the interpretation needed to reproduce the stated answer; it is not explicitly formulated.
+108	sunzi-004.4	2026-11-28T23:06:50Z	confirmed	high	Separated from row 49 to keep the commentary layer exact.
+109	sunzi-004.8	2026-11-28T23:20:57Z	confirmed	high	Confirmed against the displayed Chinese evidence and contextual diff; operation, numerical data and editorial layers unchanged.
+110	sunzi-001.16	2026-11-28T23:20:57Z	confirmed	high	Confirmed against the displayed Chinese evidence and contextual diff; operation, numerical data and editorial layers unchanged.
+111	sunzi-001.21	2026-11-28T23:20:57Z	confirmed	high	Confirmed against the displayed Chinese evidence and contextual diff; operation, numerical data and editorial layers unchanged.
+112	sunzi-001.23	2026-11-28T23:20:57Z	confirmed	high	Confirmed against the displayed Chinese evidence and contextual diff; operation, numerical data and editorial layers unchanged.
+113	sunzi-002.13	2026-11-28T23:20:57Z	confirmed	high	Confirmed against the displayed Chinese evidence and contextual diff; operation, numerical data and editorial layers unchanged.
+114	sunzi-003.2	2026-11-28T23:20:57Z	confirmed	high	Confirmed against the displayed Chinese evidence and contextual diff; operation, numerical data and editorial layers unchanged.
+115	sunzi-003.4	2026-11-28T23:20:57Z	confirmed	high	Confirmed against the displayed Chinese evidence and contextual diff; operation, numerical data and editorial layers unchanged.
+116	sunzi-003.6	2026-11-28T23:20:57Z	confirmed	high	Confirmed against the displayed Chinese evidence and contextual diff; operation, numerical data and editorial layers unchanged.
+117	sunzi-003.8	2026-11-28T23:20:57Z	confirmed	high	Confirmed against the displayed Chinese evidence and contextual diff; operation, numerical data and editorial layers unchanged.
+118	sunzi-003.10	2026-11-28T23:20:57Z	confirmed	high	Confirmed against the displayed Chinese evidence and contextual diff; operation, numerical data and editorial layers unchanged.
+119	sunzi-003.12	2026-11-28T23:20:57Z	confirmed	high	Confirmed against the displayed Chinese evidence and contextual diff; operation, numerical data and editorial layers unchanged.
+120	sunzi-003.14	2026-11-28T23:20:57Z	confirmed	high	Confirmed against the displayed Chinese evidence and contextual diff; operation, numerical data and editorial layers unchanged.
+121	sunzi-003.16	2026-11-28T23:20:57Z	confirmed	high	Confirmed against the displayed Chinese evidence and contextual diff; operation, numerical data and editorial layers unchanged.
+122	sunzi-003.18	2026-11-28T23:20:57Z	confirmed	high	Confirmed against the displayed Chinese evidence and contextual diff; operation, numerical data and editorial layers unchanged.
+123	sunzi-003.20	2026-11-28T23:20:57Z	confirmed	high	Confirmed against the displayed Chinese evidence and contextual diff; operation, numerical data and editorial layers unchanged.
+124	sunzi-003.22	2026-11-28T23:20:57Z	confirmed	high	Confirmed against the displayed Chinese evidence and contextual diff; operation, numerical data and editorial layers unchanged.
+125	sunzi-003.24	2026-11-28T23:20:57Z	confirmed	high	Confirmed against the displayed Chinese evidence and contextual diff; operation, numerical data and editorial layers unchanged.
+126	sunzi-003.28	2026-11-28T23:20:57Z	confirmed	high	Confirmed against the displayed Chinese evidence and contextual diff; operation, numerical data and editorial layers unchanged.
+127	sunzi-003.30	2026-11-28T23:20:57Z	confirmed	high	Confirmed against the displayed Chinese evidence and contextual diff; operation, numerical data and editorial layers unchanged.
+128	sunzi-003.33	2026-11-28T23:20:57Z	confirmed	high	Confirmed against the displayed Chinese evidence and contextual diff; operation, numerical data and editorial layers unchanged.
+129	sunzi-004.4	2026-11-28T23:20:57Z	confirmed	high	Confirmed against the displayed Chinese evidence and contextual diff; operation, numerical data and editorial layers unchanged.
+130	sunzi-004.6	2026-11-28T23:20:57Z	confirmed	high	Confirmed against the displayed Chinese evidence and contextual diff; operation, numerical data and editorial layers unchanged.
+131	sunzi-004.14	2026-11-28T23:20:57Z	confirmed	high	Confirmed against the displayed Chinese evidence and contextual diff; operation, numerical data and editorial layers unchanged.
+132	sunzi-006.34	2026-11-28T23:20:57Z	confirmed	high	Confirmed against the displayed Chinese evidence and contextual diff; operation, numerical data and editorial layers unchanged.
+133	sunzi-007.2	2026-11-28T23:20:57Z	confirmed	high	Confirmed against the displayed Chinese evidence and contextual diff; operation, numerical data and editorial layers unchanged.
+134	sunzi-007.4	2026-11-28T23:20:57Z	confirmed	high	Confirmed against the displayed Chinese evidence and contextual diff; operation, numerical data and editorial layers unchanged.
+135	sunzi-007.5	2026-11-28T23:20:57Z	confirmed	high	Confirmed against the displayed Chinese evidence and contextual diff; operation, numerical data and editorial layers unchanged.
+136	sunzi-007.7	2026-11-28T23:20:57Z	confirmed	high	Confirmed against the displayed Chinese evidence and contextual diff; operation, numerical data and editorial layers unchanged.
+137	sunzi-007.9	2026-11-28T23:20:57Z	confirmed	high	Confirmed against the displayed Chinese evidence and contextual diff; operation, numerical data and editorial layers unchanged.
+138	sunzi-007.11	2026-11-28T23:20:57Z	confirmed	high	Confirmed against the displayed Chinese evidence and contextual diff; operation, numerical data and editorial layers unchanged.
+139	sunzi-007.13	2026-11-28T23:20:57Z	confirmed	high	Confirmed against the displayed Chinese evidence and contextual diff; operation, numerical data and editorial layers unchanged.
+140	sunzi-007.15	2026-11-28T23:20:57Z	confirmed	high	Confirmed against the displayed Chinese evidence and contextual diff; operation, numerical data and editorial layers unchanged.
+141	sunzi-003.1	2026-11-28T23:20:57Z	confirmed	high	Confirmed against the displayed Chinese evidence and contextual diff; operation, numerical data and editorial layers unchanged.
+142	sunzi-003.2	2026-11-28T23:20:57Z	confirmed	high	Confirmed against the displayed Chinese evidence and contextual diff; operation, numerical data and editorial layers unchanged.
+143	sunzi-003.5	2026-11-28T23:20:57Z	confirmed	high	Confirmed against the displayed Chinese evidence and contextual diff; operation, numerical data and editorial layers unchanged.
+144	sunzi-003.6	2026-11-28T23:20:57Z	confirmed	high	Confirmed against the displayed Chinese evidence and contextual diff; operation, numerical data and editorial layers unchanged.
+145	sunzi-003.33	2026-11-28T23:20:57Z	confirmed	high	Confirmed against the displayed Chinese evidence and contextual diff; operation, numerical data and editorial layers unchanged.
+146	sunzi-005.4	2026-11-28T23:20:57Z	confirmed	high	Confirmed against the displayed Chinese evidence and contextual diff; operation, numerical data and editorial layers unchanged.
+147	sunzi-005.6	2026-11-28T23:20:57Z	confirmed	high	Confirmed against the displayed Chinese evidence and contextual diff; operation, numerical data and editorial layers unchanged.
+148	sunzi-004.14	2026-11-28T23:20:57Z	confirmed	high	Confirmed against the displayed Chinese evidence and contextual diff; operation, numerical data and editorial layers unchanged.
+149	sunzi-005.4	2026-11-28T23:20:57Z	confirmed	high	Confirmed against the displayed Chinese evidence and contextual diff; operation, numerical data and editorial layers unchanged.
+150	sunzi-001.17	2026-11-28T23:20:57Z	confirmed	high	Confirmed against the displayed Chinese evidence and contextual diff; operation, numerical data and editorial layers unchanged.
+151	sunzi-006.34	2026-11-28T23:20:57Z	confirmed	high	Confirmed against the displayed Chinese evidence and contextual diff; operation, numerical data and editorial layers unchanged.
+152	edition	2026-11-28T23:20:57Z	confirmed	high	Conditional font declaration reread; source characters, original macros, credits and rights remain unchanged; glyph coverage will be tested.
+153	sunzi-004.14	2026-11-28T23:25:17Z	confirmed	high	Reread 次位, 中位 and 下位 in the Chinese weighted-distribution algorithm; next, middle and lower place preserve the order and match the rod-register vocabulary.
+154	edition	2026-11-28T23:26:19Z	confirmed	high	Rechecked the two missing-minus warnings and font cmap; extended the existing symbol-class declaration only. Final PDF compilation and extraction test the result.
+155	edition	2026-11-28T23:28:40Z	confirmed	high	Confirmed the rendered defect and reread the layout-only change; no source text, unit identifier, original macro definition, credit or rights wording altered. Final rendering verifies the effect.
+156	edition	2026-11-28T23:28:40Z	confirmed	high	Confirmed the rendered defect and reread the layout-only change; no source text, unit identifier, original macro definition, credit or rights wording altered. Final rendering verifies the effect.
+157	sunzi-001.8	2026-11-28T23:28:40Z	confirmed	high	Confirmed the rendered defect and reread the layout-only change; no source text, unit identifier, original macro definition, credit or rights wording altered. Final rendering verifies the effect.
+158	sunzi-002.11	2026-11-28T23:28:40Z	confirmed	high	Confirmed the rendered defect and reread the layout-only change; no source text, unit identifier, original macro definition, credit or rights wording altered. Final rendering verifies the effect.
+159	sunzi-005.7	2026-11-28T23:28:40Z	confirmed	high	Confirmed the rendered defect and reread the layout-only change; no source text, unit identifier, original macro definition, credit or rights wording altered. Final rendering verifies the effect.
+160	edition	2026-11-28T23:31:06Z	confirmed	high	The page image confirms the orphan margin label. The added leavevmode affects anchoring only; the original macro name, style, IDs and all Chinese/English unit strings remain unchanged.
+161	sunzi-001.3	2026-11-28T23:37:23Z	confirmed	high	Each displayed quotation span was reread against its Chinese context. Paired opening and closing marks only; quote-neutral strings and all numerical tokens are identical. Possessive apostrophes remain unchanged. The affected quotation layers are specified separately in the correction layer field; this is not a transfer of text between layers.
+162	sunzi-001.4	2026-11-28T23:37:23Z	confirmed	high	Each displayed quotation span was reread against its Chinese context. Paired opening and closing marks only; quote-neutral strings and all numerical tokens are identical. Possessive apostrophes remain unchanged. The affected quotation layers are specified separately in the correction layer field; this is not a transfer of text between layers.
+163	sunzi-001.5	2026-11-28T23:37:23Z	confirmed	high	Each displayed quotation span was reread against its Chinese context. Paired opening and closing marks only; quote-neutral strings and all numerical tokens are identical. Possessive apostrophes remain unchanged. The affected quotation layers are specified separately in the correction layer field; this is not a transfer of text between layers.
+164	sunzi-001.15	2026-11-28T23:37:23Z	confirmed	high	Each displayed quotation span was reread against its Chinese context. Paired opening and closing marks only; quote-neutral strings and all numerical tokens are identical. Possessive apostrophes remain unchanged. The affected quotation layers are specified separately in the correction layer field; this is not a transfer of text between layers.
+165	sunzi-001.17	2026-11-28T23:37:23Z	confirmed	high	Each displayed quotation span was reread against its Chinese context. Paired opening and closing marks only; quote-neutral strings and all numerical tokens are identical. Possessive apostrophes remain unchanged. The affected quotation layers are specified separately in the correction layer field; this is not a transfer of text between layers.
+166	sunzi-001.21	2026-11-28T23:37:23Z	confirmed	high	Each displayed quotation span was reread against its Chinese context. Paired opening and closing marks only; quote-neutral strings and all numerical tokens are identical. Possessive apostrophes remain unchanged. The affected quotation layers are specified separately in the correction layer field; this is not a transfer of text between layers.
+167	sunzi-001.23	2026-11-28T23:37:23Z	confirmed	high	Each displayed quotation span was reread against its Chinese context. Paired opening and closing marks only; quote-neutral strings and all numerical tokens are identical. Possessive apostrophes remain unchanged. The affected quotation layers are specified separately in the correction layer field; this is not a transfer of text between layers.
+168	sunzi-002.1	2026-11-28T23:37:23Z	confirmed	high	Each displayed quotation span was reread against its Chinese context. Paired opening and closing marks only; quote-neutral strings and all numerical tokens are identical. Possessive apostrophes remain unchanged. The affected quotation layers are specified separately in the correction layer field; this is not a transfer of text between layers.
+169	sunzi-002.2	2026-11-28T23:37:23Z	confirmed	high	Each displayed quotation span was reread against its Chinese context. Paired opening and closing marks only; quote-neutral strings and all numerical tokens are identical. Possessive apostrophes remain unchanged. The affected quotation layers are specified separately in the correction layer field; this is not a transfer of text between layers.
+170	sunzi-002.3	2026-11-28T23:37:23Z	confirmed	high	Each displayed quotation span was reread against its Chinese context. Paired opening and closing marks only; quote-neutral strings and all numerical tokens are identical. Possessive apostrophes remain unchanged. The affected quotation layers are specified separately in the correction layer field; this is not a transfer of text between layers.
+171	sunzi-002.4	2026-11-28T23:37:23Z	confirmed	high	Each displayed quotation span was reread against its Chinese context. Paired opening and closing marks only; quote-neutral strings and all numerical tokens are identical. Possessive apostrophes remain unchanged. The affected quotation layers are specified separately in the correction layer field; this is not a transfer of text between layers.
+172	sunzi-002.5	2026-11-28T23:37:23Z	confirmed	high	Each displayed quotation span was reread against its Chinese context. Paired opening and closing marks only; quote-neutral strings and all numerical tokens are identical. Possessive apostrophes remain unchanged. The affected quotation layers are specified separately in the correction layer field; this is not a transfer of text between layers.
+173	sunzi-002.6	2026-11-28T23:37:23Z	confirmed	high	Each displayed quotation span was reread against its Chinese context. Paired opening and closing marks only; quote-neutral strings and all numerical tokens are identical. Possessive apostrophes remain unchanged. The affected quotation layers are specified separately in the correction layer field; this is not a transfer of text between layers.
+174	sunzi-002.7	2026-11-28T23:37:23Z	confirmed	high	Each displayed quotation span was reread against its Chinese context. Paired opening and closing marks only; quote-neutral strings and all numerical tokens are identical. Possessive apostrophes remain unchanged. The affected quotation layers are specified separately in the correction layer field; this is not a transfer of text between layers.
+175	sunzi-002.8	2026-11-28T23:37:23Z	confirmed	high	Each displayed quotation span was reread against its Chinese context. Paired opening and closing marks only; quote-neutral strings and all numerical tokens are identical. Possessive apostrophes remain unchanged. The affected quotation layers are specified separately in the correction layer field; this is not a transfer of text between layers.
+176	sunzi-003.2	2026-11-28T23:37:23Z	confirmed	high	Each displayed quotation span was reread against its Chinese context. Paired opening and closing marks only; quote-neutral strings and all numerical tokens are identical. Possessive apostrophes remain unchanged. The affected quotation layers are specified separately in the correction layer field; this is not a transfer of text between layers.
+177	sunzi-003.4	2026-11-28T23:37:23Z	confirmed	high	Each displayed quotation span was reread against its Chinese context. Paired opening and closing marks only; quote-neutral strings and all numerical tokens are identical. Possessive apostrophes remain unchanged. The affected quotation layers are specified separately in the correction layer field; this is not a transfer of text between layers.
+178	sunzi-003.6	2026-11-28T23:37:23Z	confirmed	high	Each displayed quotation span was reread against its Chinese context. Paired opening and closing marks only; quote-neutral strings and all numerical tokens are identical. Possessive apostrophes remain unchanged. The affected quotation layers are specified separately in the correction layer field; this is not a transfer of text between layers.
+179	sunzi-003.33	2026-11-28T23:37:23Z	confirmed	high	Each displayed quotation span was reread against its Chinese context. Paired opening and closing marks only; quote-neutral strings and all numerical tokens are identical. Possessive apostrophes remain unchanged. The affected quotation layers are specified separately in the correction layer field; this is not a transfer of text between layers.
+180	sunzi-004.4	2026-11-28T23:37:23Z	confirmed	high	Each displayed quotation span was reread against its Chinese context. Paired opening and closing marks only; quote-neutral strings and all numerical tokens are identical. Possessive apostrophes remain unchanged. The affected quotation layers are specified separately in the correction layer field; this is not a transfer of text between layers.
+181	sunzi-004.5	2026-11-28T23:37:23Z	confirmed	high	Each displayed quotation span was reread against its Chinese context. Paired opening and closing marks only; quote-neutral strings and all numerical tokens are identical. Possessive apostrophes remain unchanged. The affected quotation layers are specified separately in the correction layer field; this is not a transfer of text between layers.
+182	sunzi-004.6	2026-11-28T23:37:23Z	confirmed	high	Each displayed quotation span was reread against its Chinese context. Paired opening and closing marks only; quote-neutral strings and all numerical tokens are identical. Possessive apostrophes remain unchanged. The affected quotation layers are specified separately in the correction layer field; this is not a transfer of text between layers.
+183	sunzi-004.11	2026-11-28T23:37:23Z	confirmed	high	Each displayed quotation span was reread against its Chinese context. Paired opening and closing marks only; quote-neutral strings and all numerical tokens are identical. Possessive apostrophes remain unchanged. The affected quotation layers are specified separately in the correction layer field; this is not a transfer of text between layers.
+184	sunzi-005.1	2026-11-28T23:37:23Z	confirmed	high	Each displayed quotation span was reread against its Chinese context. Paired opening and closing marks only; quote-neutral strings and all numerical tokens are identical. Possessive apostrophes remain unchanged. The affected quotation layers are specified separately in the correction layer field; this is not a transfer of text between layers.
+185	sunzi-005.4	2026-11-28T23:37:23Z	confirmed	high	Each displayed quotation span was reread against its Chinese context. Paired opening and closing marks only; quote-neutral strings and all numerical tokens are identical. Possessive apostrophes remain unchanged. The affected quotation layers are specified separately in the correction layer field; this is not a transfer of text between layers.
+186	sunzi-005.6	2026-11-28T23:37:23Z	confirmed	high	Each displayed quotation span was reread against its Chinese context. Paired opening and closing marks only; quote-neutral strings and all numerical tokens are identical. Possessive apostrophes remain unchanged. The affected quotation layers are specified separately in the correction layer field; this is not a transfer of text between layers.
+187	sunzi-006.6	2026-11-28T23:37:23Z	confirmed	high	Each displayed quotation span was reread against its Chinese context. Paired opening and closing marks only; quote-neutral strings and all numerical tokens are identical. Possessive apostrophes remain unchanged. The affected quotation layers are specified separately in the correction layer field; this is not a transfer of text between layers.
+188	sunzi-006.9	2026-11-28T23:37:23Z	confirmed	high	Each displayed quotation span was reread against its Chinese context. Paired opening and closing marks only; quote-neutral strings and all numerical tokens are identical. Possessive apostrophes remain unchanged. The affected quotation layers are specified separately in the correction layer field; this is not a transfer of text between layers.
+189	sunzi-006.23	2026-11-28T23:37:23Z	confirmed	high	Each displayed quotation span was reread against its Chinese context. Paired opening and closing marks only; quote-neutral strings and all numerical tokens are identical. Possessive apostrophes remain unchanged. The affected quotation layers are specified separately in the correction layer field; this is not a transfer of text between layers.
+190	sunzi-007.15	2026-11-28T23:39:15Z	confirmed	high	The page pair was inspected directly. The added vertical-space protection affects only the page break, retains the unit ID and both texts, and uses the same existing needspace mechanism as the juan headings.
