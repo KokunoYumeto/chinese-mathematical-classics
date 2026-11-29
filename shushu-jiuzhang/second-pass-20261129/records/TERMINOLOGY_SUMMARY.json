@@ -1,0 +1,17 @@
+{
+  "date_utc": "2026-11-29T13:19:53Z",
+  "glossary_entries": 898,
+  "comparisons": 2694,
+  "explicit_lexical_decisions": 475,
+  "crosswork_rows": 297,
+  "statuses": {
+    "different rendering": 152,
+    "no lexical string match": 2219,
+    "same rendering": 157,
+    "substring only": 21,
+    "different sense": 145
+  },
+  "normalization_scope": "Search only; no Chinese text is changed. A normalized match is not itself proof of the same lexical sense.",
+  "variant_supplement": "records/term_variant_review.jsonl",
+  "mathematical_scope": "The companion works were used only for terminology."
+}

@@ -1,0 +1,75 @@
+{
+  "date_utc": "2026-11-29T13:10:14Z",
+  "source_name": "BabelStone Han",
+  "source_version": "16.0.3",
+  "source_sha256": "d8bb747b3fdccd84a60bd0aa56bb90937270d0bd15f1101cd8f2a5a3709dd0a3",
+  "source_bytes": 51971284,
+  "source_url": "https://www.babelstone.co.uk/Fonts/Han.html",
+  "source_citation": "West, A. (2025). BabelStone Han (Version 16.0.3) [Font]. BabelStone.",
+  "license": "Original Arphic Public License, retained unaltered in ARPHICPL.TXT and in the font.",
+  "modification": "Subset on 2026-11-29T13:10:14Z for the 15 Han characters absent from Noto Serif CJK SC in this edition. No glyph outlines or Unicode mappings changed. Derived from BabelStone Han 16.0.3; distributed under the retained Arphic Public License.",
+  "characters": [
+    {
+      "character": "𠉀",
+      "unicode": "U+20240"
+    },
+    {
+      "character": "𠕂",
+      "unicode": "U+20542"
+    },
+    {
+      "character": "𡚁",
+      "unicode": "U+21681"
+    },
+    {
+      "character": "𢃄",
+      "unicode": "U+220C4"
+    },
+    {
+      "character": "𢡖",
+      "unicode": "U+22856"
+    },
+    {
+      "character": "𣹰",
+      "unicode": "U+23E70"
+    },
+    {
+      "character": "𣺌",
+      "unicode": "U+23E8C"
+    },
+    {
+      "character": "𤣥",
+      "unicode": "U+248E5"
+    },
+    {
+      "character": "𦕈",
+      "unicode": "U+26548"
+    },
+    {
+      "character": "𨳩",
+      "unicode": "U+28CE9"
+    },
+    {
+      "character": "𫎇",
+      "unicode": "U+2B387"
+    },
+    {
+      "character": "𬋩",
+      "unicode": "U+2C2E9"
+    },
+    {
+      "character": "𭣄",
+      "unicode": "U+2D8C4"
+    },
+    {
+      "character": "𭣣",
+      "unicode": "U+2D8E3"
+    },
+    {
+      "character": "𮅕",
+      "unicode": "U+2E155"
+    }
+  ],
+  "derived_sha256": "cf62a41858beeed08f546fadaa44bc51d9097b74036bd9e44379119f2949214f",
+  "derived_bytes": 26560
+}

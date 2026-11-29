@@ -1,0 +1,10 @@
+check	result	details	date_utc
+all immutable JSON fields	PASS	1106 units; Chinese, ids, section, source metadata and work fields unchanged	2026-11-29T13:55:29Z
+unit TeX correspondence	PASS	All 1106 blocks equal the renderer output for their current units	2026-11-29T13:55:29Z
+unchanged English unit blocks	PASS	123 unit blocks remain byte-for-byte identical to the original	2026-11-29T13:55:29Z
+non-unit TeX and credits	PASS	Only four exact, documented font/margin preamble changes; all other non-unit TeX, title credits and end notices are identical	2026-11-29T13:55:29Z
+source notices	PASS	Original SOURCES.md is an exact byte prefix of the revised file; review provenance is appended	2026-11-29T13:55:29Z
+sequential audit prefix	PASS	1106 review records and progress entries match the original order	2026-11-29T13:55:29Z
+corrections and second reading	PASS	6663 changes have evidence and exactly one explicit second-reading decision each	2026-11-29T13:55:29Z
+statement/check events	PASS	7635 unique events use the prescribed categories; every refutation identifies a refinement	2026-11-29T13:55:29Z
+per-unit check record	PASS	All 1106 unit lines appear exactly once, in source order	2026-11-29T13:55:29Z

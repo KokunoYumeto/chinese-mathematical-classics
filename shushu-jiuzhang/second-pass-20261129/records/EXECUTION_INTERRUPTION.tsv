@@ -1,0 +1,2 @@
+first_observed_unavailable_utc	restored_verified_utc	state_on_restoration	checkpoint_due_utc	disposition
+2026-11-29T00:02:05Z	2026-11-29T02:15:53Z	231 completed; next shushu-011.3; working files intact	2026-11-29T00:06:58Z	Checkpoint deferred while execution was unavailable; prepare next sequential checkpoint at verified restoration, then resume the same unit.

@@ -1,0 +1,62 @@
+[
+  {
+    "pdf_page": 66,
+    "badness": 4634,
+    "tex_line": 888,
+    "unit": "shushu-013.15"
+  },
+  {
+    "pdf_page": 66,
+    "badness": 1917,
+    "tex_line": 888,
+    "unit": "shushu-013.15"
+  },
+  {
+    "pdf_page": 83,
+    "badness": 1199,
+    "tex_line": 1109,
+    "unit": "shushu-017.1"
+  },
+  {
+    "pdf_page": 187,
+    "badness": 2680,
+    "tex_line": 2408,
+    "unit": "shushu-042.14"
+  },
+  {
+    "pdf_page": 236,
+    "badness": 6252,
+    "tex_line": 2928,
+    "unit": "shushu-054.9"
+  },
+  {
+    "pdf_page": 236,
+    "badness": 7595,
+    "tex_line": 2928,
+    "unit": "shushu-054.9"
+  },
+  {
+    "pdf_page": 238,
+    "badness": 1895,
+    "tex_line": 2948,
+    "unit": "shushu-054.13"
+  },
+  {
+    "pdf_page": 238,
+    "badness": 1107,
+    "tex_line": 2948,
+    "unit": "shushu-054.13"
+  },
+  {
+    "pdf_page": 270,
+    "badness": 1077,
+    "tex_line": 3415,
+    "unit": "shushu-062.13"
+  },
+  {
+    "pdf_page": 270,
+    "badness": 1005,
+    "tex_line": 3415,
+    "unit": "shushu-062.13"
+  }
+]

@@ -1,0 +1,94 @@
+{
+  "units": "shushu-050.3 through shushu-052.2",
+  "scope": [
+    "Equal main-wall, outer-wall and moat lengths retained as stipulated.",
+    "Single-face graded brick model retained; full three-face encasement is not reconstructed.",
+    "Four earthwork categories use the same received volume and sixty-cubic-chi work rate.",
+    "Workdays are rounded per zhang before multiplication by the circumference.",
+    "A sloping rectangular window is treated as a shear of a uniform-section passage."
+  ],
+  "earth_and_moat": {
+    "main_compacted_volume_cubic_chi": "23782500",
+    "outer_compacted_volume_cubic_chi": "1132500",
+    "excavated_moat_volume_cubic_chi": "33220000",
+    "mean_plan_area_square_chi": "4152500",
+    "consistent_depth_chi": "8",
+    "received_depth_chi": 80,
+    "received_mixed_unit_divisor": "415250"
+  },
+  "masonry_geometry_per_zhang": {
+    "brick_volume_cubic_cun": "180",
+    "stone_volume_cubic_cun": "5000",
+    "full_face_count_square_cun": "210000",
+    "footing_volume_cubic_cun": "81000",
+    "footing_equivalent_face_count_square_cun": "13500",
+    "battlement_component_volumes_cubic_cun": {
+      "platform": "27000",
+      "seat": "81000",
+      "shoulder": "37800",
+      "cap": "35640"
+    },
+    "one_window_volume_cubic_cun": "1620"
+  },
+  "models": {
+    "original_material_model": {
+      "body_bricks_per_zhang": "7000",
+      "battlement_bricks_per_zhang": "999",
+      "protective_wall_bricks_per_zhang": "500",
+      "slabs_per_zhang": "10",
+      "bricks_per_zhang": "8499",
+      "lime_jin_per_zhang": "8599",
+      "stone_workdays_per_zhang": "2",
+      "brick_workdays_per_zhang": "8499/700",
+      "lime_workdays_per_zhang": "8599/1000",
+      "task_workdays_per_zhang": "9063183/7000",
+      "cook_workdays_per_zhang": "3021061/140000",
+      "officer_workdays_per_zhang": "3021061/280000",
+      "total_unrounded_workdays_per_zhang": "371590503/280000",
+      "rounded_workdays_per_zhang": 1327,
+      "total_slabs": "15100",
+      "total_bricks": "12833490",
+      "total_lime_jin": "12984490",
+      "total_rounded_workdays": 2003770,
+      "payment_guan_new_notes": "200377",
+      "rice_dan": "200377/4"
+    },
+    "siku_corrected_material_model": {
+      "body_bricks_per_zhang": "6550",
+      "battlement_bricks_per_zhang": "981",
+      "protective_wall_bricks_per_zhang": "500",
+      "slabs_per_zhang": "81/5",
+      "bricks_per_zhang": "8031",
+      "lime_jin_per_zhang": "8193",
+      "stone_workdays_per_zhang": "81/25",
+      "brick_workdays_per_zhang": "8031/700",
+      "lime_workdays_per_zhang": "8193/1000",
+      "task_workdays_per_zhang": "9064341/7000",
+      "cook_workdays_per_zhang": "3021447/140000",
+      "officer_workdays_per_zhang": "3021447/280000",
+      "total_unrounded_workdays_per_zhang": "371637981/280000",
+      "rounded_workdays_per_zhang": 1327,
+      "total_slabs": "24462",
+      "total_bricks": "12126810",
+      "total_lime_jin": "12371430",
+      "total_rounded_workdays": 2003770,
+      "payment_guan_new_notes": "200377",
+      "rice_dan": "200377/4"
+    }
+  },
+  "received_arithmetic_faults": {
+    "literal_component_sum": "9062483/7000",
+    "printed_task_total": "9059489/7000",
+    "inconsistent_mixed_number_numerator": 1295489,
+    "literal_three_fraction_sum": "923521/525000",
+    "reconstructed_three_fraction_sum": "447983/280000",
+    "reconstructed_product_denominator": 50400000000000,
+    "reconstructed_product_numerator": 80636940000000,
+    "residual_numerator": 30236940000000,
+    "greatest_common_measure_of_residual": 180000000,
+    "reconstructed_display_total": "371447983/280000",
+    "brick_excess_printed": 70668,
+    "brick_excess_correct": "706680"
+  },
+  "status": "PASS: exact arithmetic; physical model limitations stated above"
+}

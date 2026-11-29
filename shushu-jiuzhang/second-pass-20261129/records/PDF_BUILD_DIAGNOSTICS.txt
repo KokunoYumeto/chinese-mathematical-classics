@@ -1,0 +1,36 @@
+Final XeLaTeX diagnostic extract
+
+Build pass: pass06
+Started UTC: 2026-11-29T13:31:49Z
+Ended UTC: 2026-11-29T13:32:02Z
+Compiler: This is XeTeX, Version 3.141592653-2.6-0.999996 (TeX Live 2025/dev/Debian) (preloaded format=xelatex 2026.11.28)  29 NOV 2026 14:31
+The compiler banner uses its local clock; the pass timestamps above are UTC.
+Command from edition: xelatex -interaction=nonstopmode -halt-on-error shushu-jiuzhang.tex
+Exit code: 0
+PDF pages: 286
+Raw TeX log SHA-256: 5afbb86fe97fa0c31078d60aae78e8c1b5f207cbd304605f4793d06af31179c5
+This extract retains every overfull, underfull, missing-character and warning diagnostic.
+Absolute environment paths and routine package-loading lines are excluded.
+
+Overfull boxes: 0
+Overfull above 2 pt: 0
+Overfull above 10 pt: 0
+Largest overflow: 0 pt
+Missing-character warnings: 0
+Underfull boxes: 10
+Other warning diagnostics: 0
+
+Underfull \hbox (badness 4634) in paragraph at lines 888--888
+Underfull \hbox (badness 1917) in paragraph at lines 888--888
+Underfull \hbox (badness 1199) in paragraph at lines 1109--1109
+Underfull \hbox (badness 2680) in paragraph at lines 2408--2408
+Underfull \hbox (badness 6252) in paragraph at lines 2928--2929
+Underfull \hbox (badness 7595) in paragraph at lines 2928--2929
+Underfull \hbox (badness 1895) in paragraph at lines 2948--2948
+Underfull \hbox (badness 1107) in paragraph at lines 2948--2948
+Underfull \hbox (badness 1077) in paragraph at lines 3415--3415
+Underfull \hbox (badness 1005) in paragraph at lines 3415--3415
+
+All ten underfull diagnostics were located and visually inspected.
+The six affected physical PDF pages are 66, 83, 187, 236, 238 and 270.
+References settled: pass05 and pass06 have identical aux, toc and out SHA-256 values.

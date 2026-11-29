@@ -1,0 +1,7 @@
+{
+  "date_utc": "2026-11-29T13:20:17Z",
+  "units_searched": 1106,
+  "recurrent_old_new_patterns": 310,
+  "patterns_with_literal_residuals": 40,
+  "method": "Every exact old/new pair affecting more than one unit; search all 1106 current English fields, retaining historical withdrawals and later supersessions."
+}

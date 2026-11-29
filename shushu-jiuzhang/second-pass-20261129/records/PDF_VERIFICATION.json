@@ -1,0 +1,221 @@
+{
+  "date_utc": "2026-11-29T13:52:15Z",
+  "status": "PASS",
+  "pdf_sha256": "8dec804ce4f6bcc69da131e260e4bf5bda15ffd60d87e9fccd2f714c841895bd",
+  "tex_sha256": "5e497a31ac8be3ffdcf34f2e8a165dce8442f6484988a9e00d43f9b5f866fcb5",
+  "pdf_pages": 286,
+  "final_pass": "pass06",
+  "references_settled": true,
+  "overfull_boxes": 0,
+  "overfull_above_2pt": 0,
+  "overfull_above_10pt": 0,
+  "missing_character_warnings": 0,
+  "underfull_boxes": 10,
+  "underfull_pages": [
+    66,
+    83,
+    187,
+    236,
+    238,
+    270
+  ],
+  "visually_inspected_pages": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    11,
+    16,
+    21,
+    28,
+    33,
+    35,
+    51,
+    52,
+    66,
+    77,
+    78,
+    83,
+    86,
+    91,
+    95,
+    105,
+    115,
+    118,
+    119,
+    129,
+    131,
+    132,
+    142,
+    145,
+    151,
+    160,
+    168,
+    176,
+    184,
+    187,
+    193,
+    195,
+    197,
+    198,
+    199,
+    200,
+    215,
+    221,
+    232,
+    236,
+    237,
+    238,
+    248,
+    249,
+    251,
+    252,
+    254,
+    255,
+    259,
+    262,
+    263,
+    266,
+    268,
+    270,
+    271,
+    285,
+    286
+  ],
+  "visual_pairs": 32,
+  "glyph_proof_passed": true,
+  "text_spans_outside_page": 0,
+  "unit_labels_present": 1106,
+  "minimum_label_right_clearance_pt": 17.2261962890625,
+  "embedded_subset_unicode_fonts": [
+    "NotoSerifCJKjp-Regular-Identity-H",
+    "NotoSerif-Regular",
+    "NotoSerif-Bold",
+    "NotoSerifCJKjp-Bold-Identity-H",
+    "ShushuRareFallback",
+    "NotoSansMath-Regular",
+    "CMSY10"
+  ],
+  "placeholder_counts": {
+    "□": {
+      "unit_text_count": 52,
+      "pdf_count": 52
+    },
+    "○": {
+      "unit_text_count": 96,
+      "pdf_count": 96
+    },
+    "�": {
+      "unit_text_count": 0,
+      "pdf_count": 0
+    }
+  },
+  "toc_entries": [
+    [
+      1,
+      "數書九章",
+      3
+    ],
+    [
+      1,
+      "卷1上",
+      8
+    ],
+    [
+      1,
+      "卷1下",
+      35
+    ],
+    [
+      1,
+      "卷2上",
+      51
+    ],
+    [
+      1,
+      "卷2下",
+      77
+    ],
+    [
+      1,
+      "卷3上",
+      91
+    ],
+    [
+      1,
+      "卷3下",
+      105
+    ],
+    [
+      1,
+      "卷4上",
+      115
+    ],
+    [
+      1,
+      "卷4下",
+      131
+    ],
+    [
+      1,
+      "卷5上",
+      142
+    ],
+    [
+      1,
+      "卷5下",
+      160
+    ],
+    [
+      1,
+      "卷6上",
+      176
+    ],
+    [
+      1,
+      "卷6下",
+      184
+    ],
+    [
+      1,
+      "卷7上",
+      195
+    ],
+    [
+      1,
+      "卷7下",
+      215
+    ],
+    [
+      1,
+      "卷8上",
+      238
+    ],
+    [
+      1,
+      "卷8下",
+      248
+    ],
+    [
+      1,
+      "卷9上",
+      259
+    ],
+    [
+      1,
+      "卷9下",
+      268
+    ],
+    [
+      1,
+      "Sources",
+      286
+    ]
+  ],
+  "sources_uri_links": 19,
+  "personal_visual_review_completed_utc": "2026-11-29T13:43:53Z",
+  "scope": "Personal image inspection of 64 selected pages and the 18-character proof; whole-document build, text-boundary, unit-label and glyph-count checks."
+}

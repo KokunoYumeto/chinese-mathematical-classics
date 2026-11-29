@@ -1,0 +1,46 @@
+{
+  "date_utc": "2026-11-29T13:35:28Z",
+  "requested_family": "Noto Serif CJK SC",
+  "selected_family": "Noto Serif CJK SC",
+  "collection_filename": "NotoSerifCJK-Regular.ttc",
+  "selected_face_index": 2,
+  "selected_postscript_name": "NotoSerifCJKsc-Regular",
+  "selected_shared_cff_name": [
+    "NotoSerifCJKjp-Regular"
+  ],
+  "comparison_jp_postscript_name": "NotoSerifCJKjp-Regular",
+  "comparison_jp_shared_cff_name": [
+    "NotoSerifCJKjp-Regular"
+  ],
+  "finding": "Fontconfig selects the SC face (index 2). The collection shares the CFF internal font name NotoSerifCJKjp-Regular across regional faces; that shared PDF font name does not by itself indicate selection of the Japanese face.",
+  "regular_and_bold_faces": [
+    {
+      "requested_style": "Regular",
+      "selected_family": "Noto Serif CJK SC",
+      "collection_filename": "NotoSerifCJK-Regular.ttc",
+      "face_index": 2,
+      "postscript_name": "NotoSerifCJKsc-Regular",
+      "cff_name": [
+        "NotoSerifCJKjp-Regular"
+      ],
+      "jp_face_postscript_name": "NotoSerifCJKjp-Regular",
+      "jp_face_cff_name": [
+        "NotoSerifCJKjp-Regular"
+      ]
+    },
+    {
+      "requested_style": "Bold",
+      "selected_family": "Noto Serif CJK SC",
+      "collection_filename": "NotoSerifCJK-Bold.ttc",
+      "face_index": 2,
+      "postscript_name": "NotoSerifCJKsc-Bold",
+      "cff_name": [
+        "NotoSerifCJKjp-Bold"
+      ],
+      "jp_face_postscript_name": "NotoSerifCJKjp-Bold",
+      "jp_face_cff_name": [
+        "NotoSerifCJKjp-Bold"
+      ]
+    }
+  ]
+}

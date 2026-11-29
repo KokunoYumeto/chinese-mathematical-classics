@@ -21,3 +21,13 @@ Chinese text: Siku quanshu (四庫全書) edition, titled 數學九章 there, as
 - [卷8下](https://zh.wikisource.org/wiki/%E6%95%B8%E5%AD%B8%E4%B9%9D%E7%AB%A0_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B78%E4%B8%8B), revision 619695
 - [卷9上](https://zh.wikisource.org/wiki/%E6%95%B8%E5%AD%B8%E4%B9%9D%E7%AB%A0_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B79%E4%B8%8A), revision 619697
 - [卷9下](https://zh.wikisource.org/wiki/%E6%95%B8%E5%AD%B8%E4%B9%9D%E7%AB%A0_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B79%E4%B8%8B), revision 783961
+
+## Second-pass provenance
+
+The attached archive was verified against all 48 entries of its MANIFEST.tsv: both byte counts and SHA-256 values matched. The received Chinese and the listed Wikisource revisions remain the authority for this review. Corrections and calculations are documented by unit identifier in the accompanying records. The supplied source snapshots and the other three works are not redistributed.
+
+## Typesetting asset provenance
+
+West, A. (2025). *BabelStone Han* (Version 16.0.3) [Font]. BabelStone. https://www.babelstone.co.uk/Fonts/Han.html
+
+The bundled ShushuRareFallback font is a renamed 15-character subset, with glyph outlines and Unicode mappings unchanged. It is distributed under the original Arphic Public License, retained in edition/fonts/ARPHICPL.TXT and in the font. This asset license is separate from the edition’s unchanged credits and rights notices above. Source and subset hashes and the derivation record are in records/FONT_PROVENANCE.json.

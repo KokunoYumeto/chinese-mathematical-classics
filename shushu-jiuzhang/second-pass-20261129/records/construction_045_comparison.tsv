@@ -1,0 +1,49 @@
+case	quantity	exact_result	unit_or_order
+siku_received_axes_and_thickness	brick_pieces_exact	30477520/9	units stated in quantity name
+siku_received_axes_and_thickness	stone_pieces_exact	6594	units stated in quantity name
+siku_received_axes_and_thickness	body_shell_cubic_cun	343450400	units stated in quantity name
+siku_received_axes_and_thickness	paths_cubic_cun	299070000	units stated in quantity name
+siku_received_axes_and_thickness	joint_cubic_cun	642520400	units stated in quantity name
+siku_received_axes_and_thickness	footprint_ns_cun	1940	units stated in quantity name
+siku_received_axes_and_thickness	footprint_ew_cun	1800	units stated in quantity name
+siku_received_axes_and_thickness	treads_cun_outer_west_inner	81/4; 249/14; 189/10	cun; outer, west, inner
+siku_axes_question_thickness	brick_pieces_exact	90612650/27	units stated in quantity name
+siku_axes_question_thickness	stone_pieces_exact	6594	units stated in quantity name
+siku_axes_question_thickness	body_shell_cubic_cun	1013953000/3	units stated in quantity name
+siku_axes_question_thickness	paths_cubic_cun	299070000	units stated in quantity name
+siku_axes_question_thickness	joint_cubic_cun	1911163000/3	units stated in quantity name
+siku_axes_question_thickness	footprint_ns_cun	1940	units stated in quantity name
+siku_axes_question_thickness	footprint_ew_cun	1800	units stated in quantity name
+siku_axes_question_thickness	treads_cun_outer_west_inner	81/4; 249/14; 189/10	cun; outer, west, inner
+literal_question_axes_and_thickness	brick_pieces_exact	89595650/27	units stated in quantity name
+literal_question_axes_and_thickness	stone_pieces_exact	6510	units stated in quantity name
+literal_question_axes_and_thickness	body_shell_cubic_cun	1013953000/3	units stated in quantity name
+literal_question_axes_and_thickness	paths_cubic_cun	291870000	units stated in quantity name
+literal_question_axes_and_thickness	joint_cubic_cun	1889563000/3	units stated in quantity name
+literal_question_axes_and_thickness	footprint_ns_cun	1740	units stated in quantity name
+literal_question_axes_and_thickness	footprint_ew_cun	2000	units stated in quantity name
+literal_question_axes_and_thickness	treads_cun_outer_west_inner	71/4; 209/14; 149/10	cun; outer, west, inner
+received_average_one_excavation_operation	trip_bu	3605/18	units stated in quantity name
+received_average_one_excavation_operation	daily_loose_cubic_chi	101088/721	units stated in quantity name
+received_average_one_excavation_operation	ramming_days	154000/9	units stated in quantity name
+received_average_one_excavation_operation	excavation_days	30800/3	units stated in quantity name
+received_average_one_excavation_operation	carrying_days	173490625/9477	units stated in quantity name
+received_average_one_excavation_operation	total_days_exact	432949825/9477	units stated in quantity name
+received_average_one_excavation_operation	assigned_days_sum	45686	units stated in quantity name
+received_average_one_excavation_operation	county_days_ceiling_jia_yi_bing	17132; 15229; 13325	workdays; Jia, Yi, Bing
+siku_average_one_excavation_operation	trip_bu	698/3	units stated in quantity name
+siku_average_one_excavation_operation	daily_loose_cubic_chi	42120/349	units stated in quantity name
+siku_average_one_excavation_operation	ramming_days	154000/9	units stated in quantity name
+siku_average_one_excavation_operation	excavation_days	30800/3	units stated in quantity name
+siku_average_one_excavation_operation	carrying_days	67182500/3159	units stated in quantity name
+siku_average_one_excavation_operation	total_days_exact	153668900/3159	units stated in quantity name
+siku_average_one_excavation_operation	assigned_days_sum	48646	units stated in quantity name
+siku_average_one_excavation_operation	county_days_ceiling_jia_yi_bing	18242; 16215; 14189	workdays; Jia, Yi, Bing
+siku_average_both_excavation_operations	trip_bu	698/3	units stated in quantity name
+siku_average_both_excavation_operations	daily_loose_cubic_chi	42120/349	units stated in quantity name
+siku_average_both_excavation_operations	ramming_days	154000/9	units stated in quantity name
+siku_average_both_excavation_operations	excavation_days	61600/3	units stated in quantity name
+siku_average_both_excavation_operations	carrying_days	67182500/3159	units stated in quantity name
+siku_average_both_excavation_operations	total_days_exact	186101300/3159	units stated in quantity name
+siku_average_both_excavation_operations	assigned_days_sum	58913	units stated in quantity name
+siku_average_both_excavation_operations	county_days_ceiling_jia_yi_bing	22092; 19638; 17183	workdays; Jia, Yi, Bing

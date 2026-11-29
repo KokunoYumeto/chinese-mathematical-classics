@@ -1,0 +1,625 @@
+{
+  "pdf_pages": 286,
+  "pdf_sha256": "46b9a9ce8b89f09ac2c896bd87259d5a4d8ce24da22be904af03647ec390e7d5",
+  "selected_pages": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    11,
+    16,
+    21,
+    28,
+    33,
+    35,
+    52,
+    77,
+    79,
+    86,
+    91,
+    96,
+    105,
+    115,
+    118,
+    119,
+    129,
+    132,
+    142,
+    145,
+    151,
+    161,
+    168,
+    176,
+    185,
+    193,
+    196,
+    198,
+    199,
+    200,
+    215,
+    222,
+    232,
+    238,
+    249,
+    251,
+    252,
+    255,
+    256,
+    259,
+    263,
+    264,
+    266,
+    268,
+    270,
+    271,
+    285,
+    286
+  ],
+  "selection_reasons": {
+    "1": [
+      "title/contents/final pages"
+    ],
+    "2": [
+      "title/contents/final pages"
+    ],
+    "285": [
+      "title/contents/final pages",
+      "representative extended computation: shushu-065.15"
+    ],
+    "286": [
+      "title/contents/final pages",
+      "first page of Sources"
+    ],
+    "3": [
+      "first page of 數書九章"
+    ],
+    "8": [
+      "first page of 卷1上"
+    ],
+    "35": [
+      "first page of 卷1下"
+    ],
+    "52": [
+      "first page of 卷2上",
+      "rare/mathematical glyph: U+2212"
+    ],
+    "77": [
+      "first page of 卷2下"
+    ],
+    "91": [
+      "first page of 卷3上"
+    ],
+    "105": [
+      "first page of 卷3下"
+    ],
+    "115": [
+      "first page of 卷4上"
+    ],
+    "132": [
+      "first page of 卷4下",
+      "rare/mathematical glyph: U+220C4"
+    ],
+    "142": [
+      "first page of 卷5上"
+    ],
+    "161": [
+      "first page of 卷5下"
+    ],
+    "176": [
+      "first page of 卷6上"
+    ],
+    "185": [
+      "first page of 卷6下"
+    ],
+    "196": [
+      "first page of 卷7上"
+    ],
+    "215": [
+      "first page of 卷7下",
+      "rare/mathematical glyph: U+28CE9"
+    ],
+    "238": [
+      "first page of 卷8上",
+      "representative extended computation: shushu-054.13"
+    ],
+    "249": [
+      "first page of 卷8下",
+      "rare/mathematical glyph: U+2C2E9"
+    ],
+    "259": [
+      "first page of 卷9上"
+    ],
+    "268": [
+      "first page of 卷9下"
+    ],
+    "118": [
+      "long translated computation/commentary: shushu-025.21"
+    ],
+    "119": [
+      "continuation of long unit: shushu-025.21"
+    ],
+    "263": [
+      "long translated computation/commentary: shushu-060.20"
+    ],
+    "264": [
+      "continuation of long unit: shushu-060.20"
+    ],
+    "270": [
+      "long translated computation/commentary: shushu-062.13"
+    ],
+    "271": [
+      "continuation of long unit: shushu-062.13"
+    ],
+    "5": [
+      "long translated computation/commentary: shushu-001.8",
+      "rare/mathematical glyph: U+23E70",
+      "rare/mathematical glyph: U+248E5"
+    ],
+    "6": [
+      "continuation of long unit: shushu-001.8",
+      "rare/mathematical glyph: U+26548"
+    ],
+    "251": [
+      "long translated computation/commentary: shushu-057.17"
+    ],
+    "252": [
+      "continuation of long unit: shushu-057.17"
+    ],
+    "255": [
+      "long translated computation/commentary: shushu-058.6"
+    ],
+    "256": [
+      "continuation of long unit: shushu-058.6"
+    ],
+    "199": [
+      "long translated computation/commentary: shushu-045.13",
+      "continuation of long unit: shushu-045.10"
+    ],
+    "200": [
+      "continuation of long unit: shushu-045.13"
+    ],
+    "198": [
+      "long translated computation/commentary: shushu-045.10",
+      "representative extended computation: shushu-045.11"
+    ],
+    "21": [
+      "representative extended computation: shushu-003.41"
+    ],
+    "28": [
+      "representative extended computation: shushu-005.6"
+    ],
+    "86": [
+      "representative extended computation: shushu-017.12"
+    ],
+    "96": [
+      "representative extended computation: shushu-020.20"
+    ],
+    "129": [
+      "representative extended computation: shushu-027.20"
+    ],
+    "145": [
+      "representative extended computation: shushu-031.15"
+    ],
+    "222": [
+      "representative extended computation: shushu-051.11"
+    ],
+    "232": [
+      "representative extended computation: shushu-053.11"
+    ],
+    "266": [
+      "representative extended computation: shushu-061.8"
+    ],
+    "168": [
+      "rare/mathematical glyph: U+20240"
+    ],
+    "11": [
+      "rare/mathematical glyph: U+20542"
+    ],
+    "7": [
+      "rare/mathematical glyph: U+21681",
+      "rare/mathematical glyph: U+22856",
+      "rare/mathematical glyph: U+23E8C"
+    ],
+    "16": [
+      "rare/mathematical glyph: U+2B387"
+    ],
+    "33": [
+      "rare/mathematical glyph: U+2D8C4"
+    ],
+    "151": [
+      "rare/mathematical glyph: U+2D8E3"
+    ],
+    "193": [
+      "rare/mathematical glyph: U+2E155"
+    ],
+    "79": [
+      "rare/mathematical glyph: U+221A",
+      "rare/mathematical glyph: U+2248"
+    ]
+  },
+  "pairs": [
+    {
+      "image": "pages_001_002.jpg",
+      "pages": [
+        1,
+        2
+      ],
+      "status": "pass",
+      "reviewed_utc": "2026-11-29T13:28:12Z",
+      "observation": "Final render: title and original credit notice fit cleanly; contents heading, all 19 section entries, Sources entry and page-number column remain aligned and legible."
+    },
+    {
+      "image": "pages_003_005.jpg",
+      "pages": [
+        3,
+        5
+      ],
+      "status": "pass",
+      "reviewed_utc": "2026-11-29T13:28:03Z",
+      "observation": "Fresh post-fix render: abstract and preface are clear; English and Chinese layers remain distinct. All visible unit labels now sit wholly inside the right margin with room to the paper edge. No clipping or overlapping text remains."
+    },
+    {
+      "image": "pages_006_007.jpg",
+      "pages": [
+        6,
+        7
+      ],
+      "status": "pass",
+      "reviewed_utc": "2026-11-29T13:28:20Z",
+      "observation": "Final preface pages: dense bilingual paragraphs, bracketed translator notes, Chinese variants and unit labels remain legible. Page continuations are orderly; labels are inside the margin and no text overlaps or clips."
+    },
+    {
+      "image": "pages_008_011.jpg",
+      "pages": [
+        8,
+        11
+      ],
+      "status": "pass",
+      "reviewed_utc": "2026-11-29T13:28:29Z",
+      "observation": "Juan 1 part 1 opening retains its heading with following bilingual text. The dense common-measure commentary and embedded small-print Chinese gloss on page 11 are legible; paragraphs, unit labels and page numbers do not collide."
+    },
+    {
+      "image": "pages_016_021.jpg",
+      "pages": [
+        16,
+        21
+      ],
+      "status": "pass",
+      "reviewed_utc": "2026-11-29T13:28:39Z",
+      "observation": "Milfoil computations and the transition to calendar accumulation are legible. Inline small-print notes retain their smaller gray type; English attribution brackets and numerical strings wrap within the body width. No collisions or missing glyphs are visible."
+    },
+    {
+      "image": "pages_028_033.jpg",
+      "pages": [
+        28,
+        33
+      ],
+      "status": "pass",
+      "reviewed_utc": "2026-11-29T13:28:47Z",
+      "observation": "Treasury conversions and divided-grain computations fit the text area. Long answer notes and nested small-print Chinese glosses remain distinct and legible; numerical sequences wrap normally. Unit labels and footers stay clear of body text."
+    },
+    {
+      "image": "pages_035_052.jpg",
+      "pages": [
+        35,
+        52
+      ],
+      "status": "pass",
+      "reviewed_utc": "2026-11-29T13:29:03Z",
+      "observation": "Juan 1 part 2 and Juan 2 part 1 headings are clear. Long calendar decimals and the corrected minus sign are visible, and the dense question/method notes remain within the margins. Mixed-size Chinese notes and page transitions are intact."
+    },
+    {
+      "image": "pages_077_079.jpg",
+      "pages": [
+        77,
+        79
+      ],
+      "status": "pass",
+      "reviewed_utc": "2026-11-29T13:29:14Z",
+      "observation": "Juan 2 part 2 opening is clear. On the shadow-computation page the square-root, minus and approximation signs and superscript numerals are visible; long explanatory notes fit without collision or clipping. Source-angle delimiters and section headings render normally."
+    },
+    {
+      "image": "pages_086_091.jpg",
+      "pages": [
+        86,
+        91
+      ],
+      "status": "pass",
+      "reviewed_utc": "2026-11-29T13:29:25Z",
+      "observation": "Snow-depth root extraction and geometric commentary remain legible through long numeric paragraphs. The Juan 3 part 1 opening is separated clearly from preceding material. Fractions, powers, approximation signs and margin identifiers fit without visible overlap or clipping."
+    },
+    {
+      "image": "pages_096_105.jpg",
+      "pages": [
+        96,
+        105
+      ],
+      "status": "pass",
+      "reviewed_utc": "2026-11-29T13:29:35Z",
+      "observation": "Long coefficient arithmetic and received-text corrections wrap within the body. The compact small-print annotations, fractional values and labels remain legible. Juan 3 part 2 heading has following Chinese text; continuation onto the next page follows the inherited flowing layout."
+    },
+    {
+      "image": "pages_115_118.jpg",
+      "pages": [
+        115,
+        118
+      ],
+      "status": "pass",
+      "reviewed_utc": "2026-11-29T13:29:43Z",
+      "observation": "Juan 4 part 1 and the surveying problems display clear heading/question/answer/method transitions. Long Chinese methods with inline glosses and English translator notes preserve their visual hierarchy, with no text crossing the body or page margins."
+    },
+    {
+      "image": "pages_119_129.jpg",
+      "pages": [
+        119,
+        129
+      ],
+      "status": "pass",
+      "reviewed_utc": "2026-11-29T13:30:03Z",
+      "observation": "Long surveying and higher-degree extraction passages fit cleanly, including square roots, fractional notation and large coefficients. The square placeholder on page 119 is accompanied by the explicit lost-character note and reproduces the source; it is not a font failure. No unintended empty glyphs or clipping are visible."
+    },
+    {
+      "image": "pages_132_142.jpg",
+      "pages": [
+        132,
+        142
+      ],
+      "status": "needs correction",
+      "reviewed_utc": "2026-11-29T13:30:55Z",
+      "observation": "Bilingual text, section headings and inline small print are legible, but shushu-031.2 appears alone at the bottom of physical page 142 while its Chinese starts on page 143. Anchor each margin label in the first Chinese line rather than the preceding vertical list."
+    },
+    {
+      "image": "pages_145_151.jpg",
+      "pages": [
+        145,
+        151
+      ],
+      "status": "pending visual inspection"
+    },
+    {
+      "image": "pages_161_168.jpg",
+      "pages": [
+        161,
+        168
+      ],
+      "status": "pending visual inspection"
+    },
+    {
+      "image": "pages_176_185.jpg",
+      "pages": [
+        176,
+        185
+      ],
+      "status": "pending visual inspection"
+    },
+    {
+      "image": "pages_193_196.jpg",
+      "pages": [
+        193,
+        196
+      ],
+      "status": "pending visual inspection"
+    },
+    {
+      "image": "pages_198_199.jpg",
+      "pages": [
+        198,
+        199
+      ],
+      "status": "pending visual inspection"
+    },
+    {
+      "image": "pages_200_215.jpg",
+      "pages": [
+        200,
+        215
+      ],
+      "status": "pending visual inspection"
+    },
+    {
+      "image": "pages_222_232.jpg",
+      "pages": [
+        222,
+        232
+      ],
+      "status": "pending visual inspection"
+    },
+    {
+      "image": "pages_238_249.jpg",
+      "pages": [
+        238,
+        249
+      ],
+      "status": "pending visual inspection"
+    },
+    {
+      "image": "pages_251_252.jpg",
+      "pages": [
+        251,
+        252
+      ],
+      "status": "pending visual inspection"
+    },
+    {
+      "image": "pages_255_256.jpg",
+      "pages": [
+        255,
+        256
+      ],
+      "status": "pending visual inspection"
+    },
+    {
+      "image": "pages_259_263.jpg",
+      "pages": [
+        259,
+        263
+      ],
+      "status": "pending visual inspection"
+    },
+    {
+      "image": "pages_264_266.jpg",
+      "pages": [
+        264,
+        266
+      ],
+      "status": "pending visual inspection"
+    },
+    {
+      "image": "pages_268_270.jpg",
+      "pages": [
+        268,
+        270
+      ],
+      "status": "pending visual inspection"
+    },
+    {
+      "image": "pages_271_285.jpg",
+      "pages": [
+        271,
+        285
+      ],
+      "status": "pending visual inspection"
+    },
+    {
+      "image": "pages_286.jpg",
+      "pages": [
+        286
+      ],
+      "status": "pending visual inspection"
+    }
+  ],
+  "glyph_proof": [
+    {
+      "character": "𠉀",
+      "unicode": "U+20240",
+      "first_pdf_page": 168,
+      "unit_text_count": 1,
+      "pdf_count": 1
+    },
+    {
+      "character": "𠕂",
+      "unicode": "U+20542",
+      "first_pdf_page": 11,
+      "unit_text_count": 4,
+      "pdf_count": 4
+    },
+    {
+      "character": "𡚁",
+      "unicode": "U+21681",
+      "first_pdf_page": 7,
+      "unit_text_count": 1,
+      "pdf_count": 1
+    },
+    {
+      "character": "𢃄",
+      "unicode": "U+220C4",
+      "first_pdf_page": 132,
+      "unit_text_count": 3,
+      "pdf_count": 3
+    },
+    {
+      "character": "𢡖",
+      "unicode": "U+22856",
+      "first_pdf_page": 7,
+      "unit_text_count": 1,
+      "pdf_count": 1
+    },
+    {
+      "character": "𣹰",
+      "unicode": "U+23E70",
+      "first_pdf_page": 5,
+      "unit_text_count": 4,
+      "pdf_count": 4
+    },
+    {
+      "character": "𣺌",
+      "unicode": "U+23E8C",
+      "first_pdf_page": 7,
+      "unit_text_count": 5,
+      "pdf_count": 5
+    },
+    {
+      "character": "𤣥",
+      "unicode": "U+248E5",
+      "first_pdf_page": 5,
+      "unit_text_count": 1,
+      "pdf_count": 1
+    },
+    {
+      "character": "𦕈",
+      "unicode": "U+26548",
+      "first_pdf_page": 6,
+      "unit_text_count": 1,
+      "pdf_count": 1
+    },
+    {
+      "character": "𨳩",
+      "unicode": "U+28CE9",
+      "first_pdf_page": 215,
+      "unit_text_count": 9,
+      "pdf_count": 9
+    },
+    {
+      "character": "𫎇",
+      "unicode": "U+2B387",
+      "first_pdf_page": 16,
+      "unit_text_count": 2,
+      "pdf_count": 2
+    },
+    {
+      "character": "𬋩",
+      "unicode": "U+2C2E9",
+      "first_pdf_page": 249,
+      "unit_text_count": 1,
+      "pdf_count": 1
+    },
+    {
+      "character": "𭣄",
+      "unicode": "U+2D8C4",
+      "first_pdf_page": 33,
+      "unit_text_count": 1,
+      "pdf_count": 1
+    },
+    {
+      "character": "𭣣",
+      "unicode": "U+2D8E3",
+      "first_pdf_page": 151,
+      "unit_text_count": 1,
+      "pdf_count": 1
+    },
+    {
+      "character": "𮅕",
+      "unicode": "U+2E155",
+      "first_pdf_page": 193,
+      "unit_text_count": 2,
+      "pdf_count": 2
+    },
+    {
+      "character": "−",
+      "unicode": "U+2212",
+      "first_pdf_page": 52,
+      "unit_text_count": 62,
+      "pdf_count": 62
+    },
+    {
+      "character": "√",
+      "unicode": "U+221A",
+      "first_pdf_page": 79,
+      "unit_text_count": 12,
+      "pdf_count": 12
+    },
+    {
+      "character": "≈",
+      "unicode": "U+2248",
+      "first_pdf_page": 79,
+      "unit_text_count": 11,
+      "pdf_count": 11
+    }
+  ],
+  "text_spans_outside_page": [],
+  "overflow_pages_above_10pt": [],
+  "note": "The latest successful build pass had zero overfull boxes; therefore no additional overflow pages are mandatory. Page-boundary checking uses a 0.01-point numerical tolerance."
+}

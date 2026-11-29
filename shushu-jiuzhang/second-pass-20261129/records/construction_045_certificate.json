@@ -1,0 +1,240 @@
+{
+  "generated_utc": "2026-11-29T08:07:45Z",
+  "scope": "Exact evaluation of the described terrace formulas; alternative inputs are explicitly labelled, not silently substituted.",
+  "source_units": [
+    "shushu-045.5",
+    "shushu-045.6",
+    "shushu-045.9",
+    "shushu-046.8",
+    "shushu-046.13",
+    "shushu-047.1",
+    "shushu-048.2",
+    "shushu-048.3",
+    "shushu-048.4",
+    "shushu-048.5",
+    "shushu-048.6"
+  ],
+  "limitations": [
+    "The received averaging uses cumulative heights and an extra division by four; the Siku average weights the four height intervals.",
+    "No independent physical model of volume-weighted carrying effort is asserted.",
+    "Masonry follows the editors' described vertical-face decomposition; no absent diagram is reconstructed.",
+    "The question explicitly puts mao east–west and guang north–south, while the received path computations reverse them.",
+    "The body-height addition uses brick thickness six cun in the working, whereas the question and brick-volume calculation give two and a half cun.",
+    "Both mattocking and shovelling have the stated rate two hundred; the original method explicitly combines them by halving the divisor.",
+    "Exact fractional piece counts are retained; only county labour uses the explicit separate-ceiling rule."
+  ],
+  "masonry": {
+    "siku_received_axes_and_thickness": {
+      "input_ns_lower_cun": "1700",
+      "input_ns_upper_cun": "700",
+      "input_ew_lower_cun": "1500",
+      "input_ew_upper_cun": "500",
+      "body_brick_thickness_cun": "6",
+      "earth_cubic_cun": "1540000000",
+      "body_shell_cubic_cun": "343450400",
+      "bottom_rate_cun": "200",
+      "middle_rate_cun": "175",
+      "upper_rate_cun": "125",
+      "bottom_gu_cun": "1620",
+      "middle_bottom_cun": "1420",
+      "middle_gu_cun": "1245",
+      "upper_bottom_cun": "1070",
+      "upper_gu_cun": "945",
+      "step_counts_outer_west_inner": [
+        "80",
+        "70",
+        "50"
+      ],
+      "treads_cun_outer_west_inner": [
+        "81/4",
+        "249/14",
+        "189/10"
+      ],
+      "inclined_double_faces_square_cun": {
+        "east_outer_triangle": "902400",
+        "west_upper_triangle": "596400",
+        "west_lower_level": "1555200",
+        "east_inner_upper_triangle": "321000",
+        "east_inner_lower_level": "2601000"
+      },
+      "level_double_faces_square_cun": {
+        "south": "1536000",
+        "north": "2457000"
+      },
+      "paths_cubic_cun": "299070000",
+      "joint_cubic_cun": "642520400",
+      "footprint_ns_cun": "1940",
+      "footprint_ew_cun": "1800",
+      "footing_area_square_cun": "942000",
+      "stone_cubic_cun": "32970000",
+      "brick_cubic_cun": "609550400",
+      "stone_unit_cubic_cun": "5000",
+      "brick_unit_cubic_cun": "180",
+      "stone_pieces_exact": "6594",
+      "brick_pieces_exact": "30477520/9"
+    },
+    "siku_axes_question_thickness": {
+      "input_ns_lower_cun": "1700",
+      "input_ns_upper_cun": "700",
+      "input_ew_lower_cun": "1500",
+      "input_ew_upper_cun": "500",
+      "body_brick_thickness_cun": "5/2",
+      "earth_cubic_cun": "1540000000",
+      "body_shell_cubic_cun": "1013953000/3",
+      "bottom_rate_cun": "200",
+      "middle_rate_cun": "175",
+      "upper_rate_cun": "125",
+      "bottom_gu_cun": "1620",
+      "middle_bottom_cun": "1420",
+      "middle_gu_cun": "1245",
+      "upper_bottom_cun": "1070",
+      "upper_gu_cun": "945",
+      "step_counts_outer_west_inner": [
+        "80",
+        "70",
+        "50"
+      ],
+      "treads_cun_outer_west_inner": [
+        "81/4",
+        "249/14",
+        "189/10"
+      ],
+      "inclined_double_faces_square_cun": {
+        "east_outer_triangle": "902400",
+        "west_upper_triangle": "596400",
+        "west_lower_level": "1555200",
+        "east_inner_upper_triangle": "321000",
+        "east_inner_lower_level": "2601000"
+      },
+      "level_double_faces_square_cun": {
+        "south": "1536000",
+        "north": "2457000"
+      },
+      "paths_cubic_cun": "299070000",
+      "joint_cubic_cun": "1911163000/3",
+      "footprint_ns_cun": "1940",
+      "footprint_ew_cun": "1800",
+      "footing_area_square_cun": "942000",
+      "stone_cubic_cun": "32970000",
+      "brick_cubic_cun": "1812253000/3",
+      "stone_unit_cubic_cun": "5000",
+      "brick_unit_cubic_cun": "180",
+      "stone_pieces_exact": "6594",
+      "brick_pieces_exact": "90612650/27"
+    },
+    "literal_question_axes_and_thickness": {
+      "input_ns_lower_cun": "1500",
+      "input_ns_upper_cun": "500",
+      "input_ew_lower_cun": "1700",
+      "input_ew_upper_cun": "700",
+      "body_brick_thickness_cun": "5/2",
+      "earth_cubic_cun": "1540000000",
+      "body_shell_cubic_cun": "1013953000/3",
+      "bottom_rate_cun": "200",
+      "middle_rate_cun": "175",
+      "upper_rate_cun": "125",
+      "bottom_gu_cun": "1420",
+      "middle_bottom_cun": "1220",
+      "middle_gu_cun": "1045",
+      "upper_bottom_cun": "870",
+      "upper_gu_cun": "745",
+      "step_counts_outer_west_inner": [
+        "80",
+        "70",
+        "50"
+      ],
+      "treads_cun_outer_west_inner": [
+        "71/4",
+        "209/14",
+        "149/10"
+      ],
+      "inclined_double_faces_square_cun": {
+        "east_outer_triangle": "806400",
+        "west_upper_triangle": "512400",
+        "west_lower_level": "1363200",
+        "east_inner_upper_triangle": "261000",
+        "east_inner_lower_level": "2241000"
+      },
+      "level_double_faces_square_cun": {
+        "south": "1728000",
+        "north": "2817000"
+      },
+      "paths_cubic_cun": "291870000",
+      "joint_cubic_cun": "1889563000/3",
+      "footprint_ns_cun": "1740",
+      "footprint_ew_cun": "2000",
+      "footing_area_square_cun": "930000",
+      "stone_cubic_cun": "32550000",
+      "brick_cubic_cun": "1791913000/3",
+      "stone_unit_cubic_cun": "5000",
+      "brick_unit_cubic_cun": "180",
+      "stone_pieces_exact": "6510",
+      "brick_pieces_exact": "89595650/27"
+    }
+  },
+  "labour": {
+    "received_average_one_excavation_operation": {
+      "scaffold_to_level_ratio": "79/72",
+      "excavation_operations_counted": 1,
+      "trip_bu": "3605/18",
+      "daily_loose_cubic_chi": "101088/721",
+      "ramming_days": "154000/9",
+      "excavation_days": "30800/3",
+      "carrying_days": "173490625/9477",
+      "total_days_exact": "432949825/9477",
+      "county_days_exact_jia_yi_bing": [
+        "432949825/25272",
+        "432949825/28431",
+        "3030648775/227448"
+      ],
+      "county_days_ceiling_jia_yi_bing": [
+        17132,
+        15229,
+        13325
+      ],
+      "assigned_days_sum": 45686
+    },
+    "siku_average_one_excavation_operation": {
+      "scaffold_to_level_ratio": "11/6",
+      "excavation_operations_counted": 1,
+      "trip_bu": "698/3",
+      "daily_loose_cubic_chi": "42120/349",
+      "ramming_days": "154000/9",
+      "excavation_days": "30800/3",
+      "carrying_days": "67182500/3159",
+      "total_days_exact": "153668900/3159",
+      "county_days_exact_jia_yi_bing": [
+        "38417225/2106",
+        "153668900/9477",
+        "268920575/18954"
+      ],
+      "county_days_ceiling_jia_yi_bing": [
+        18242,
+        16215,
+        14189
+      ],
+      "assigned_days_sum": 48646
+    },
+    "siku_average_both_excavation_operations": {
+      "scaffold_to_level_ratio": "11/6",
+      "excavation_operations_counted": 2,
+      "trip_bu": "698/3",
+      "daily_loose_cubic_chi": "42120/349",
+      "ramming_days": "154000/9",
+      "excavation_days": "61600/3",
+      "carrying_days": "67182500/3159",
+      "total_days_exact": "186101300/3159",
+      "county_days_exact_jia_yi_bing": [
+        "46525325/2106",
+        "186101300/9477",
+        "325677275/18954"
+      ],
+      "county_days_ceiling_jia_yi_bing": [
+        22092,
+        19638,
+        17183
+      ],
+      "assigned_days_sum": 58913
+    }
+  }
+}

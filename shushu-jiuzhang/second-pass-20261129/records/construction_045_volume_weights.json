@@ -1,0 +1,53 @@
+{
+  "generated_utc": "2026-11-29T11:44:23Z",
+  "source_units": [
+    "shushu-045.5",
+    "shushu-045.9",
+    "shushu-046.9",
+    "shushu-046.10",
+    "shushu-046.11"
+  ],
+  "scope": "Conditional volume-weighted comparison with the editors' height-weighted convention; no historical diagram or independent empirical work-rate model is supplied.",
+  "assumptions": [
+    "Straight terrace faces, with horizontal breadth and length linear in height.",
+    "The four stated scaffold factors apply uniformly within the four height intervals.",
+    "Earth-state conversion and load size are constant across layers; costs add per load."
+  ],
+  "heights_chi": [
+    "0",
+    "40",
+    "60",
+    "80",
+    "120"
+  ],
+  "layer_compacted_volumes_cubic_chi": [
+    "22180000/27",
+    "7520000/27",
+    "5540000/27",
+    "6340000/27"
+  ],
+  "total_compacted_volume_cubic_chi": "1540000",
+  "height_weights": [
+    "1/3",
+    "1/6",
+    "1/6",
+    "1/3"
+  ],
+  "volume_weights": [
+    "1109/2079",
+    "376/2079",
+    "277/2079",
+    "317/2079"
+  ],
+  "scaffold_factors": [
+    "1",
+    "5/3",
+    "7/3",
+    "5/2"
+  ],
+  "siku_height_weighted_mean": "11/6",
+  "conditional_volume_weighted_mean": "907/594",
+  "conditional_mean_trip_bu": "5918/27",
+  "conditional_carrying_workdays": "569607500/28431",
+  "conclusion": "The exact height-weighted ratio 11/6 is not the volume-weighted mean of the tapering terrace under these assumptions. The historical computation is retained and identified as a height-weighted convention."
+}

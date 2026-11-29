@@ -1,0 +1,10 @@
+{
+  "date_utc": "2026-11-29T13:46:21Z",
+  "input_sha256": "193d200c73b05ff5634ef7bcd36195c4721bfda63ba84632c4c16d9cb526d143",
+  "unit_groups": 791,
+  "expressions": 5582,
+  "passed": 5582,
+  "failures": [],
+  "status": "PASS",
+  "scope": "Exact reproduction of each recorded arithmetic result under its stated inputs. Later amendments and refutations remain controlling for interpretation."
+}
