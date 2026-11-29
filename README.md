@@ -6,12 +6,14 @@ passage of commentary).
 
 | Work | Base text | Reader |
 |---|---|---|
-| 九章算術 *The Nine Chapters on the Mathematical Art*, with the commentary of Liu Hui and the annotations of Li Chunfeng and others | Sibu congkan photo-reprint of the Weiboxie edition | [jiuzhang-suanshu-zh-en.pdf](jiuzhang-suanshu-zh-en.pdf), 152 pages |
-| 測圓海鏡 *Sea Mirror of Circle Measurements*, Li Ye (1248) | Siku quanshu | [ceyuan-haijing-zh-en.pdf](ceyuan-haijing-zh-en.pdf), 173 pages |
-| 數書九章 *Mathematical Treatise in Nine Sections*, Qin Jiushao (1247) | Siku quanshu (titled 數學九章 there) | [shushu-jiuzhang-zh-en.pdf](shushu-jiuzhang-zh-en.pdf), 255 pages |
-| 孫子算經 *The Mathematical Classic of Master Sun* | Chinese Wikisource text, with the Siku quanshu abstract | [sunzi-suanjing-zh-en.pdf](sunzi-suanjing-zh-en.pdf), 29 pages; the English read against the Chinese a second time (29 November 2026) |
+| 九章算術 *The Nine Chapters on the Mathematical Art*, with the commentary of Liu Hui and the annotations of Li Chunfeng and others | Sibu congkan photo-reprint of the Weiboxie edition | [jiuzhang-suanshu-zh-en.pdf](jiuzhang-suanshu-zh-en.pdf), diplomatic, 151 pages · [with the translator's notes](jiuzhang-suanshu-zh-en-notes.pdf), 152 pages |
+| 測圓海鏡 *Sea Mirror of Circle Measurements*, Li Ye (1248) | Siku quanshu | [ceyuan-haijing-zh-en.pdf](ceyuan-haijing-zh-en.pdf), diplomatic, 172 pages · [with the translator's notes](ceyuan-haijing-zh-en-notes.pdf), 173 pages |
+| 數書九章 *Mathematical Treatise in Nine Sections*, Qin Jiushao (1247) | Siku quanshu (titled 數學九章 there) | [shushu-jiuzhang-zh-en.pdf](shushu-jiuzhang-zh-en.pdf), diplomatic, 251 pages · [with the translator's notes](shushu-jiuzhang-zh-en-notes.pdf), 255 pages |
+| 孫子算經 *The Mathematical Classic of Master Sun* | Chinese Wikisource text, with the Siku quanshu abstract | [sunzi-suanjing-zh-en.pdf](sunzi-suanjing-zh-en.pdf), diplomatic, 28 pages · [with the translator's notes](sunzi-suanjing-zh-en-notes.pdf), 29 pages; the English read against the Chinese a second time (29 November 2026) |
 
-Each work's folder holds the XeLaTeX source of the reader, `units.jsonl` (one unit per line: identifier, section,
+Each work has two readers. The diplomatic reader gives the received Chinese text and the English translation, with the commentary and the small-print notes of the source (Liu Hui; Li Chunfeng and others; Dai Zhen; the Siku editors; the edition's own notes), and nothing else: no translator's notes. The second reader is the same with the translator's notes, which are AI writing. The Chinese text is never corrected: where a figure of the received text does not add up, the diplomatic reader prints it as received.
+
+Each work's folder holds the XeLaTeX sources of both readers (`<work>-diplomatic.tex` and `<work>.tex`), `units.jsonl` and, without the translator's notes, `units-diplomatic.jsonl` (one unit per line: identifier, section,
 Wikisource page and revision, punctuated Chinese, English) and `SOURCES.md` (the Wikisource pages and revisions used).
 The readers use Noto Serif, Noto Serif CJK SC and, for rare characters, SimSun-ExtB.
 
