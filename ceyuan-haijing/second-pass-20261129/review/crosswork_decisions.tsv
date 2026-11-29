@@ -1,0 +1,98 @@
+zh	ceyuan_unit	other_unit	rendering_there	ours	reason
+弦	002.2	jiuzhang-005.13	chord	hypotenuse	Different geometric role: the companion passage concerns an arc’s chord; the named Sea Mirror triangles require hypotenuse.
+勾股	001.3	shushu-001.5	base and altitude	right triangle	The Sea Mirror’s 容圓 construction names the right triangle containing the circle; operands remain base and altitude when separately manipulated.
+半徑	002.9	jiuzhang-042.4	half-diameter	radius	Same quantity; use the canonical radius noun throughout this edition.
+半徑	007.13	sunzi-004.8	halve the diameter	radius	The Sunzi occurrence is a verb and object in a halving instruction; the Sea Mirror occurrence names the resulting length. Preserve the syntactic difference.
+冪、羃、幂	006.8	jiuzhang-039.6	areas of base and altitude; area of the hypotenuse	squares of base and altitude; square of the hypotenuse	A named length multiplied by itself is its square. This avoids confusing squared lengths with the triangular area.
+冪	016.3	shushu-016.9	summer-solstice area (mi)	square	The companion term denotes a squared shadow length; this edition makes the squaring operation explicit.
+積	002.23	jiuzhang-003.5	area (ji)	rectangular product	The Sea Mirror’s named 積 is the unhalved base–altitude product, as verified numerically. The Nine Chapters passage explicitly debates 積/羃 senses.
+積	029.25	shushu-002.5	area (ji) number	rectangular product	Use the mathematical role in the Sea Mirror’s base-times-altitude identity; do not import a generic area rendering into a triangle-area ambiguity.
+積	002.23	sunzi-005.2	product (ji)	rectangular product	The companion uses general products; the Sea Mirror qualifier identifies base times altitude without halving.
+梯	006.40	shushu-024.1	ladder (ti)	trapezoid	The Sea Mirror’s named head and bottom are the parallel sides of the trapezoid construction.
+密率	001.9	jiuzhang-005.7	precise rate	close rate	Keep one name for 密率; no unstated numerical value is supplied in the preface.
+密率	001.9	shushu-029.5	accurate rate	close rate	Same named class of circle rate, harmonized within this work; companion also uses close rate elsewhere.
+密率、宻率	001.9	shushu-023.13	precise rate	close rate	Same term, differing English adjective; retain close rate consistently here.
+角	001.9	jiuzhang-005.15	corner	angle	The preface names interior and exterior angles; the companion geometric dissection names a corner.
+實	007.12	jiuzhang-007.3	content	dividend	The Sea Mirror occurrence is an operational dividend. The annular-field content in the companion has another contextual role.
+平實	022.5	jiuzhang-004.4	equalizing dividend	dividend for square-root extraction	Distinct mathematical senses: fraction equalization in the companion, root-extraction setup here.
+平實	022.5	jiuzhang-007.7	level dividend	dividend for square-root extraction	Do not carry the literal level rendering into the Sea Mirror’s root-extraction role.
+平實	022.5	sunzi-003.6	levelling dividend	dividend for square-root extraction	The Sunzi procedure equalizes three fractions; the shared characters have a different operational sense here.
+立實	012.27	jiuzhang-018.7	standing solid	dividend for cube-root extraction	The companion concerns a solid’s volume; this edition’s term is an explicitly cubic root-extraction dividend.
+立實	012.27	jiuzhang-022.2	standing content	dividend for cube-root extraction	Different local sense; not a license to call every 立實 a volume or every 立實 a dividend.
+從	007.12	jiuzhang-003.3	length	following coefficient	The companion field’s longitudinal dimension differs from the coefficient slot in the Sea Mirror.
+從	007.12	jiuzhang-015.12	Join	following coefficient	The companion verb is an instruction; the Sea Mirror noun names an algebraic coefficient.
+從	007.12	shushu-020.25	following terms	following coefficient	Make the coefficient role explicit; retain the historical name and check signs locally.
+從方	008.9	shushu-017.9	accompanying square	following coefficient	Avoid suggesting a new geometric square where the term is a coefficient position.
+從方	008.9	shushu-020.10	following square	following coefficient	Use the coefficient role rather than a literal square noun.
+從方	008.9	shushu-021.3	joining square	following coefficient	Distinguish the coefficient slot from an instruction to join quantities.
+從方	008.9	shushu-028.1	positive square	following coefficient	Do not substitute a universal modern sign for the historical coefficient name.
+縱	030.17	shushu-054.13	length	following coefficient	The yuan term in the companion confirms an algebraic slot; the Sea Mirror uses the explicit coefficient rendering.
+縱	030.17	shushu-061.9	lengthwise [term]	following coefficient	Remove spatial ambiguity while retaining the historical slot.
+亷、廉	008.17	jiuzhang-016.12	edges; edge divisor	edge coefficient	The Sea Mirror’s degree-indexed coefficient role is made explicit; companion derivation retains geometric edge language.
+亷、廉	008.17	jiuzhang-039.6	side-strips	edge coefficient	Actual dissected strips in the companion differ from the polynomial coefficient role here.
+亷、廉	008.17	shushu-002.5	edge numbers	edge coefficient	Same historical root terminology; use a consistent explicit coefficient noun in this edition.
+廉法、亷	008.17	sunzi-004.4	edge divisor	edge coefficient	The Sunzi describes the evolving extraction divisor; the Sea Mirror specifies a coefficient in a setup. Preserve the procedural distinction.
+隅、隅法	008.14	jiuzhang-016.12	corner square; corner divisor	corner coefficient	The Sea Mirror uses the algebraic slot; the companion’s explanatory geometry and divisor remain distinct.
+隅	008.14	shushu-016.9	corner	corner coefficient	Make the leading-coefficient role explicit.
+隅法	008.17	sunzi-004.4	corner divisor	corner coefficient	Keep the Sea Mirror’s coefficient vocabulary; the companion describes an extraction-divisor position.
+益	018.7	shushu-027.17	subtractive	augmenting	The companion imposes a sign interpretation; this edition preserves the historical qualifier and verifies each signed polynomial separately.
+益方	008.26	shushu-020.7	augmenting square	augmenting coefficient	Explicit coefficient role rather than an apparent geometrical square.
+益方	008.26	shushu-028.1	negative square	augmenting coefficient	Retain the received operation-name rather than a universal sign gloss.
+益隅	017.6	shushu-020.17	augmenting corner	augmenting corner coefficient	Same historical qualifier; make the coefficient role explicit.
+帶縱平方	007.14	shushu-054.13	square root with attached length	square-root extraction with a following coefficient	The following term is an algebraic coefficient, not an attached spatial length.
+帶縱平方	007.14	shushu-061.9	square root with attached lengthwise [term]	square-root extraction with a following coefficient	Use the explicit historical coefficient role.
+三乘方、三乗方	009.18	shushu-017.8	thrice-multiplied square	third-multiplication power	Retain the historical counting convention; it is degree four, not an instruction to cube a square.
+三乘方	009.18	shushu-020.17	thrice-multiplied root	third-multiplication power	Standardize the historical power name and specify extraction as a separate operation.
+三乘方、三乗方	009.18	shushu-023.6	thrice-multiplied power	third-multiplication power	Consistent historical name throughout this edition.
+三乘方	009.18	shushu-028.1	three-multiplication power	third-multiplication power	Use ordinal multiplication order, consistently with the fifth-multiplication power.
+益積	020.7	shushu-020.7	augmenting the area	augmented dividend	The Sea Mirror occurrence is a root-extraction procedure; no unspecified geometrical area is added.
+翻法	030.24	shushu-020.17	turning-over method	root extraction with reversal	Make the operation explicit without inserting an unstated reciprocal.
+大衍	033.19	shushu-003.3	Great Expansion	Great Extension	The companion varies between Expansion and Extension; use the latter consistently here, corroborated by shushu-001.9.
+大衍術	001.3	shushu-001.5	Great Extension technique	Great Extension method	Use a consistent method name; the historical claim remains the Siku editors’ claim.
+借根方	001.5	shushu-002.5	borrowed root and powers	borrowed-root method	Retain one conventional method label in this edition; do not multiply English labels for the same received name.
+寄	015.10	shushu-014.10	lodged number	stored number	Computational storage is made explicit; retaining a denominator is separately named.
+寄	015.10	shushu-014.22	Lodge	set aside	Use the same storage verb throughout this edition.
+寄	015.10	shushu-015.1	reserved	set aside	Same storage function, canonical verb selected for this edition.
+寄母	027.4	shushu-043.18	lodged denominator	retained denominator	Express an unperformed division and the denominator carried in the numerator’s scale.
+寄母	027.4	shushu-045.10	reserve denominator	retained denominator	Consistent denominator terminology; the local operation still controls its exact role.
+通分	033.19	jiuzhang-007.4	converted into fractional parts with its numerator incorporated	working with fractions	The companion names a specific conversion; the Sea Mirror commentary discusses the broader practice. Do not force every occurrence to mean common denominator.
+通分	033.19	jiuzhang-010.5	converted into parts with the numerator added in	working with fractions	Specific whole-to-parts conversion supports the context-sensitive interpretation of 通分.
+通分	033.19	jiuzhang-027.5	dividing ... in common	working with fractions	A distribution context, distinct from the Sea Mirror’s general discussion of fractional techniques.
+通分	033.19	shushu-002.13	convert to parts	working with fractions	Specific conversion there, general practice in the commentary here.
+通分	033.19	shushu-026.7	bringing to a common denominator	working with fractions	Do not narrow the Sea Mirror’s discussion to one operation where it includes fractional relations and array methods.
+通分	033.19	shushu-043.14	making fractions common	working with fractions	Keep the scope of the Sea Mirror’s commentary broad; use same-denominator wording only in actual equalization steps.
+通分	033.19	shushu-064.17	reducing to a common denominator	working with fractions	Contextual scope differs; no global replacement of the other work is implied.
+通之	028.25	jiuzhang-010.5	convert them	multiply by the retained denominator	The Sea Mirror’s local instruction clears the specified retained denominator; name the actual multiplication.
+通之	028.25	shushu-024.2	convert them	multiply by the retained denominator	General conversion wording in the companion is not sufficient for this particular retained-denominator step.
+齊同	018.14	jiuzhang-033.5	homogenizing and equalizing	bring to the same denominator	The Sea Mirror passage explicitly equalizes denominator scales; the broader array procedure has a different local object.
+平率	024.19	jiuzhang-027.5	average rate	level rate	Different named rate roles: an average in the companion, the defined level rate here.
+次率	024.10	shushu-052.11	next rate	secondary rate	Canonical label selected for the named intermediate rate in this edition.
+行	033.3	shushu-040.7	row	column	The Sea Mirror’s rectangular-array orientation requires column; the local layout controls orientation.
+奇零、竒零	001.3	shushu-002.4	odd remainders	fractional parts	The Sea Mirror’s figures are integral rather than fractional; Qin’s modular-remainder discussion has another sense.
+甲、乙、丙、丁	006.6	jiuzhang-012.8	A, B, C	Jia, Yi, Bing	Retain the people labels in romanization throughout this edition.
+甲、乙、丙、丁	006.6	shushu-005.4	Treasury A; Treasuries D	Jia, Yi, Bing (and Ding for 丁)	The companion uses letter labels for offices; retain the received ordinal names for the Sea Mirror’s walkers.
+乾、艮、坤、巽	006.5	shushu-045.6	northwest; northeast; southwest; southeast	Qian; Gen; Kun; Xun, with directional gloss	Preserve the Sea Mirror diagram’s named corner labels as well as their directions.
+分	016.3	jiuzhang-003.12	parts	fen; fractional part	Decimal subdivisions in coefficients differ from the general fractional-part sense; translate according to the operation.
+分	016.3	sunzi-005.10	tenths	fen	Retain the named decimal subdivision and explain its value where the coefficient requires it.
+釐	016.3	shushu-044.5	hundredths	li	Retain the named decimal subdivision; twenty-five hundredths remains available as an explanatory gloss to 2 fen 5 li.
+卷	001.11	jiuzhang-032.5	Chapter	juan	Keep the edition’s book-division term rather than changing it at a boundary.
+疇人	001.4	shushu-001.8	hereditary experts	mathematical specialists	The Sea Mirror passage concerns the mathematical community; do not add hereditary status to its wording.
+欽定四庫全書	001.1	shushu-036.1	Imperially Approved Complete Library of the Four Treasuries	Imperially Commissioned Complete Library of the Four Treasuries	Use the supplied title consistently within this edition.
+欽定四庫全書	001.1	shushu-060.1	Imperially Authorized Complete Library of the Four Treasuries	Imperially Commissioned Complete Library of the Four Treasuries	Same collection title, variant English qualifier.
+子部	001.1	shushu-001.1	Masters Branch	Masters section	Use the edition’s fixed collection-classification wording.
+天文算法類	001.2	shushu-001.2	Astronomy and Mathematics Category	category of astronomy and mathematical methods	Retain the explicit methods component and the edition’s established classification.
+提要	001.2	shushu-001.2	Abstract	Summary	Use the inherited heading consistently within this work.
+太虛、太虚	002.14	shushu-001.8	Great Void	great void	The companion’s metaphysical term is not the named triangle; capitalization follows the local role.
+除	006.14	jiuzhang-026.12	remove; removing is subtracting	divide the dividend by this divisor	The companion explicitly glosses 除 as 減 in a subtraction of fractions. The Sea Mirror instruction 以法除之 divides 150000 by 625 to obtain 240; preserve the different operation.
+除	006.14	shushu-055.8	eliminate the dividend	divide the dividend by this divisor	The companion describes repeated subtraction in digit-by-digit square-root extraction. The Sea Mirror passage states the completed division; the verbal difference reflects the procedural context.
+除	006.14	sunzi-007.4	removes	divide the dividend by this divisor	The Master Sun passage cancels corresponding counting-rod digits in subtraction. This does not change the division sense of 以法除之 in the Sea Mirror.
+帶縱	007.13	shushu-020.14	with an attached extension	with a following coefficient	The Sea Mirror working explicitly relates one square plus 680 unknowns to 96000. Following coefficient identifies the polynomial role without importing a spatial extension into the instruction.
+方	008.9	jiuzhang-017.8	side	coefficient (in following coefficient)	The companion’s side is the edge of a cube in a geometric multiplication. In 從方 in the Sea Mirror rule, 方 identifies a coefficient position. Keep the contextual senses separate.
+方	008.9	shushu-017.9	square; accompanying square	coefficient (in following coefficient)	The companion names the root-extraction register a square. This edition uses coefficient for the corresponding algebraic register and reserves square for a square term or a geometric square.
+方	008.9	shushu-055.8	side	coefficient (in following coefficient)	The companion calls the evolving square-root register the side. Coefficient is the established Sea Mirror rendering for its polynomial rule, not a statement that the algorithms are identical.
+方	008.9	shushu-027.20	additive square	following coefficient	The companion’s 從方 is called additive square; this edition uses following coefficient for 從方. Signs remain controlled by each Chinese rule and its working.
+方	008.9	sunzi-001.13	square	coefficient (in following coefficient)	The Master Sun proportional rule uses 方 for the square’s side against its diagonal. The Sea Mirror coefficient sense is distinct; ordinary geometric squares retain square.
+商、次商	021.4	shushu-027.20	root	quotient; secondary quotient	The companion’s 商 is the root established above the dividend. The Sea Mirror editorial note calls the procedure 無次商, without a secondary quotient. Preserve quotient as the procedural term rather than silently replacing it by root.
+通積	031.4	shushu-013.17	total accumulated fen	through rectangular product	The companion compound 通積分 is a calendrical accumulation. 通積 here is the product of the named through base and through altitude, retained as denominator. The named geometric sense must not be flattened into total accumulation.
+虚積、虛積	002.19	shushu-051.15	empty volume	void rectangular product	The companion subtracts the empty volume of arrow-window openings. In the Sea Mirror, void names a triangle and 積 is its unhalved base-altitude product. The shared characters have distinct geometric referents.
+五乘方、五乗方	021.4	shushu-027.24	five-times-multiplied power	fifth-multiplication power	Use one literal naming system throughout the Sea Mirror. The sixth-degree interpretation is stated only in the audit and translator notes; the running historical method name is not replaced by a modern degree label.

@@ -1,0 +1,4417 @@
+{
+  "units": [
+    {
+      "id": "ceyuan-001.3",
+      "changes": [
+        {
+          "old": "great extension method",
+          "new": "Great Extension method",
+          "all": true,
+          "layer": "Siku editors",
+          "kind": "term",
+          "reason": "Consistent capitalization of the method’s name.",
+          "evidence": "大衍術"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-002.23",
+      "changes": [
+        {
+          "old": "half a portion (duan) of the diameter area (mi)",
+          "new": "half (duan) the diameter square (mi)",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Render 冪 as the square, 段 as the stated multiplicity, and named 積 as the base–altitude rectangular product.",
+          "evidence": "凡大差股小差勾相乘，為半段徑冪；大差勾小差股相乘，亦同上。虚勾乗大股，得半段徑冪；虚股乘大勾，亦同上。邊股□股相乘，得半徑冪；明勾底勾相乘，亦同上。黄廣股黄長勾相乗，得徑冪。髙股平勾相乗，得半徑冪。明弦明股併，與□弦□勾併相乘，得半徑冪；明弦明勾併，與□弦□股併相乘，亦同上。髙弦平弦相乘，為一段皇極積。明勾□股相乘，倍之，為一段太虚積；明股□勾相乘，亦同。"
+        },
+        {
+          "old": "half a portion of the diameter area",
+          "new": "half the diameter square",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Render 冪 as the square, 段 as the stated multiplicity, and named 積 as the base–altitude rectangular product.",
+          "evidence": "凡大差股小差勾相乘，為半段徑冪；大差勾小差股相乘，亦同上。虚勾乗大股，得半段徑冪；虚股乘大勾，亦同上。邊股□股相乘，得半徑冪；明勾底勾相乘，亦同上。黄廣股黄長勾相乗，得徑冪。髙股平勾相乗，得半徑冪。明弦明股併，與□弦□勾併相乘，得半徑冪；明弦明勾併，與□弦□股併相乘，亦同上。髙弦平弦相乘，為一段皇極積。明勾□股相乘，倍之，為一段太虚積；明股□勾相乘，亦同。"
+        },
+        {
+          "old": "radius area",
+          "new": "radius square",
+          "all": true,
+          "layer": "composite: classic; translator's note",
+          "kind": "term",
+          "reason": "Render 冪 as the square, 段 as the stated multiplicity, and named 積 as the base–altitude rectangular product.",
+          "evidence": "凡大差股小差勾相乘，為半段徑冪；大差勾小差股相乘，亦同上。虚勾乗大股，得半段徑冪；虚股乘大勾，亦同上。邊股□股相乘，得半徑冪；明勾底勾相乘，亦同上。黄廣股黄長勾相乗，得徑冪。髙股平勾相乗，得半徑冪。明弦明股併，與□弦□勾併相乘，得半徑冪；明弦明勾併，與□弦□股併相乘，亦同上。髙弦平弦相乘，為一段皇極積。明勾□股相乘，倍之，為一段太虚積；明股□勾相乘，亦同。"
+        },
+        {
+          "old": "diameter area",
+          "new": "diameter square",
+          "all": true,
+          "layer": "composite: classic; translator's note",
+          "kind": "term",
+          "reason": "Render 冪 as the square, 段 as the stated multiplicity, and named 積 as the base–altitude rectangular product.",
+          "evidence": "凡大差股小差勾相乘，為半段徑冪；大差勾小差股相乘，亦同上。虚勾乗大股，得半段徑冪；虚股乘大勾，亦同上。邊股□股相乘，得半徑冪；明勾底勾相乘，亦同上。黄廣股黄長勾相乗，得徑冪。髙股平勾相乗，得半徑冪。明弦明股併，與□弦□勾併相乘，得半徑冪；明弦明勾併，與□弦□股併相乘，亦同上。髙弦平弦相乘，為一段皇極積。明勾□股相乘，倍之，為一段太虚積；明股□勾相乘，亦同。"
+        },
+        {
+          "old": "one portion of the imperial-pole area",
+          "new": "one imperial-pole rectangular product",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Render 冪 as the square, 段 as the stated multiplicity, and named 積 as the base–altitude rectangular product.",
+          "evidence": "凡大差股小差勾相乘，為半段徑冪；大差勾小差股相乘，亦同上。虚勾乗大股，得半段徑冪；虚股乘大勾，亦同上。邊股□股相乘，得半徑冪；明勾底勾相乘，亦同上。黄廣股黄長勾相乗，得徑冪。髙股平勾相乗，得半徑冪。明弦明股併，與□弦□勾併相乘，得半徑冪；明弦明勾併，與□弦□股併相乘，亦同上。髙弦平弦相乘，為一段皇極積。明勾□股相乘，倍之，為一段太虚積；明股□勾相乘，亦同。"
+        },
+        {
+          "old": "one portion of the great-void area",
+          "new": "one great-void rectangular product",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Render 冪 as the square, 段 as the stated multiplicity, and named 積 as the base–altitude rectangular product.",
+          "evidence": "凡大差股小差勾相乘，為半段徑冪；大差勾小差股相乘，亦同上。虚勾乗大股，得半段徑冪；虚股乘大勾，亦同上。邊股□股相乘，得半徑冪；明勾底勾相乘，亦同上。黄廣股黄長勾相乗，得徑冪。髙股平勾相乗，得半徑冪。明弦明股併，與□弦□勾併相乘，得半徑冪；明弦明勾併，與□弦□股併相乘，亦同上。髙弦平弦相乘，為一段皇極積。明勾□股相乘，倍之，為一段太虚積；明股□勾相乘，亦同。"
+        },
+        {
+          "old": "\n\n[Translator's note: The diameter square and radius square are the squares on those lengths. The imperial-pole area and great-void area here are the products of the respective base and altitude, without halving.]",
+          "new": "",
+          "all": true,
+          "layer": "classic",
+          "kind": "addition",
+          "reason": "Render 冪 as the square, 段 as the stated multiplicity, and named 積 as the base–altitude rectangular product.",
+          "evidence": "凡大差股小差勾相乘，為半段徑冪；大差勾小差股相乘，亦同上。虚勾乗大股，得半段徑冪；虚股乘大勾，亦同上。邊股□股相乘，得半徑冪；明勾底勾相乘，亦同上。黄廣股黄長勾相乗，得徑冪。髙股平勾相乗，得半徑冪。明弦明股併，與□弦□勾併相乘，得半徑冪；明弦明勾併，與□弦□股併相乘，亦同上。髙弦平弦相乘，為一段皇極積。明勾□股相乘，倍之，為一段太虚積；明股□勾相乘，亦同。"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-002.25",
+      "changes": [
+        {
+          "old": "sum of the three things",
+          "new": "perimeter",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "三事 are the three sides: their sum is the perimeter, distinct from the two-leg sum.",
+          "evidence": "三事和"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-002.26",
+      "changes": [
+        {
+          "old": "sum of the three things",
+          "new": "perimeter",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "三事 are the three sides: their sum is the perimeter, distinct from the two-leg sum.",
+          "evidence": "三事和"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-002.27",
+      "changes": [
+        {
+          "old": "sum of the three things",
+          "new": "perimeter",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "三事 are the three sides: their sum is the perimeter, distinct from the two-leg sum.",
+          "evidence": "三事和"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-002.28",
+      "changes": [
+        {
+          "old": "sum of the three things",
+          "new": "perimeter",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "三事 are the three sides: their sum is the perimeter, distinct from the two-leg sum.",
+          "evidence": "三事和"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-002.29",
+      "changes": [
+        {
+          "old": "sum of the three things",
+          "new": "perimeter",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "三事 are the three sides: their sum is the perimeter, distinct from the two-leg sum.",
+          "evidence": "三事和"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-002.30",
+      "changes": [
+        {
+          "old": "sum of the three things",
+          "new": "perimeter",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "三事 are the three sides: their sum is the perimeter, distinct from the two-leg sum.",
+          "evidence": "三事和"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-003.1",
+      "changes": [
+        {
+          "old": "sum of the three things",
+          "new": "perimeter",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "三事 are the three sides: their sum is the perimeter, distinct from the two-leg sum.",
+          "evidence": "三事和"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-003.2",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "Siku editors",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        },
+        {
+          "old": "sum of the three things",
+          "new": "perimeter",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "三事 are the three sides: their sum is the perimeter, distinct from the two-leg sum.",
+          "evidence": "三事和"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-003.3",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "Siku editors",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        },
+        {
+          "old": "sum of the three things",
+          "new": "perimeter",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "三事 are the three sides: their sum is the perimeter, distinct from the two-leg sum.",
+          "evidence": "三事和"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-003.4",
+      "changes": [
+        {
+          "old": "sum of the three things",
+          "new": "perimeter",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "三事 are the three sides: their sum is the perimeter, distinct from the two-leg sum.",
+          "evidence": "三事和"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-003.5",
+      "changes": [
+        {
+          "old": "sum of the three things",
+          "new": "perimeter",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "三事 are the three sides: their sum is the perimeter, distinct from the two-leg sum.",
+          "evidence": "三事和"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-003.6",
+      "changes": [
+        {
+          "old": "sum of the three things",
+          "new": "perimeter",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "三事 are the three sides: their sum is the perimeter, distinct from the two-leg sum.",
+          "evidence": "三事和"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-003.7",
+      "changes": [
+        {
+          "old": "sum of the three things",
+          "new": "perimeter",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "三事 are the three sides: their sum is the perimeter, distinct from the two-leg sum.",
+          "evidence": "三事和"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-003.15",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-003.19",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-003.22",
+      "changes": [
+        {
+          "old": "sum of the three things",
+          "new": "perimeter",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "三事 are the three sides: their sum is the perimeter, distinct from the two-leg sum.",
+          "evidence": "三事和"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-004.1",
+      "changes": [
+        {
+          "old": "hypotenuse-difference sum",
+          "new": "sum of the hypotenuse and leg difference",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Make both operands explicit; 較 here is the altitude–base difference.",
+          "evidence": "弦較和"
+        },
+        {
+          "old": "hypotenuse-difference difference",
+          "new": "difference between the hypotenuse and leg difference",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Make both operands explicit; subtract the leg difference from the hypotenuse.",
+          "evidence": "弦較較"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-004.2",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-004.3",
+      "changes": [
+        {
+          "old": "sum of the three things",
+          "new": "perimeter",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "三事 are the three sides: their sum is the perimeter, distinct from the two-leg sum.",
+          "evidence": "三事和"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-004.15",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-004.16",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-004.18",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "composite: classic; translator's note",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-004.28",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-004.32",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-004.33",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-004.34",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-005.3",
+      "changes": [
+        {
+          "old": "sum of the three things",
+          "new": "perimeter",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "三事 are the three sides: their sum is the perimeter, distinct from the two-leg sum.",
+          "evidence": "三事和"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-005.5",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-005.6",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-005.8",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-005.9",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-005.10",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-006.8",
+      "changes": [
+        {
+          "old": "on the ground",
+          "new": "for calculation",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Computational placement, consistently rendered as setting out for calculation.",
+          "evidence": "在地"
+        },
+        {
+          "old": "square dividend of the hypotenuse",
+          "new": "dividend for square-root extraction of the hypotenuse",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Distinguish the root-extraction dividend from a geometric square.",
+          "evidence": "弦方實"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-006.11",
+      "changes": [
+        {
+          "old": "on the ground",
+          "new": "for calculation",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Computational placement, consistently rendered as setting out for calculation.",
+          "evidence": "在地"
+        },
+        {
+          "old": "square dividend of the hypotenuse",
+          "new": "dividend for square-root extraction of the hypotenuse",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Distinguish the root-extraction dividend from a geometric square.",
+          "evidence": "弦方實"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-006.14",
+      "changes": [
+        {
+          "old": "square dividend of the hypotenuse",
+          "new": "dividend for square-root extraction of the hypotenuse",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Distinguish the root-extraction dividend from a geometric square.",
+          "evidence": "弦方實"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-006.17",
+      "changes": [
+        {
+          "old": "square dividend of the hypotenuse",
+          "new": "dividend for square-root extraction of the hypotenuse",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Distinguish the root-extraction dividend from a geometric square.",
+          "evidence": "弦方實"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-006.23",
+      "changes": [
+        {
+          "old": "square dividend of the hypotenuse",
+          "new": "dividend for square-root extraction of the hypotenuse",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Distinguish the root-extraction dividend from a geometric square.",
+          "evidence": "弦方實"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-006.27",
+      "changes": [
+        {
+          "old": "square dividend of the hypotenuse",
+          "new": "dividend for square-root extraction of the hypotenuse",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Distinguish the root-extraction dividend from a geometric square.",
+          "evidence": "弦方實"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-006.31",
+      "changes": [
+        {
+          "old": "square dividend of the hypotenuse",
+          "new": "dividend for square-root extraction of the hypotenuse",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Distinguish the root-extraction dividend from a geometric square.",
+          "evidence": "弦方實"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-006.35",
+      "changes": [
+        {
+          "old": "square dividend of the hypotenuse",
+          "new": "dividend for square-root extraction of the hypotenuse",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Distinguish the root-extraction dividend from a geometric square.",
+          "evidence": "弦方實"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-006.38",
+      "changes": [
+        {
+          "old": "square dividend of the hypotenuse",
+          "new": "dividend for square-root extraction of the hypotenuse",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Distinguish the root-extraction dividend from a geometric square.",
+          "evidence": "弦方實"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-007.9",
+      "changes": [
+        {
+          "old": "on the ground",
+          "new": "for calculation",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Computational placement, consistently rendered as setting out for calculation.",
+          "evidence": "在地"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-007.13",
+      "changes": [
+        {
+          "old": "on the ground",
+          "new": "for calculation",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Computational placement, consistently rendered as setting out for calculation.",
+          "evidence": "在地"
+        },
+        {
+          "old": "a half-portion of the area",
+          "new": "half the area",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Render 冪 as the square, 段 as the stated multiplicity, and named 積 as the base–altitude rectangular product.",
+          "evidence": "草曰：立天元一為半徑，置南行步在地，内減天元半徑，得□□為股圓差。〈按：斜畫者，少之記也。□□是為四百八十步少一元也。下倣此。〉又置乙東行步在地，内減天元，得下式□□為勾圓差。以勾圓差乘股圓差，得丨□□〈按：丨□□為一平方少六百八十元多九萬六千步。〉為半段黄方冪，即城冪之半也。〈寄左。〉又置天元冪，以倍之，得□□，亦為半段黄方冪。與左相消，得丨□□，如帶縱法之，得半徑。合問。〈按：相消者，取上兩相等之數，同加減相等之數，使一為步數，一為方元數，仍相等也。如寄數内減一平方，加六百八十元，則得九萬六千步；又數内亦減一平方，加六百八十元，則得一平方六百八十元。是為一平方六百八十元與九萬六千步等，故其式為丨□□。舊稿方元數皆作斜畫以别之，然遇方元數有多少異號者，殊混人目，今不用。〉"
+        },
+        {
+          "old": "[Translator's note: each □ stands for a counting-rod figure not reproduced in the transcription.]",
+          "new": "[Translator's note: □ marks material not reproduced in the supplied transcription; the surviving array signs are retained without reconstruction.]",
+          "all": true,
+          "layer": "classic",
+          "kind": "meaning",
+          "reason": "A blank does not establish a recoverable coefficient, number of entries, or complete rod figure.",
+          "evidence": "□; surviving signs such as 丨 and ○"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-007.14",
+      "changes": [
+        {
+          "old": "sum of the three things",
+          "new": "perimeter",
+          "all": true,
+          "layer": "composite: classic; unattributed small-print note",
+          "kind": "term",
+          "reason": "三事 are the three sides: their sum is the perimeter, distinct from the two-leg sum.",
+          "evidence": "三事和"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-008.10",
+      "changes": [
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        },
+        {
+          "old": "[Translator's note: here and below, □ marks array content not reproduced in the transcription; 丨 and ○ are the rod numerals 1 and 0.]",
+          "new": "[Translator's note: □ marks material not reproduced in the supplied transcription; the surviving array signs are retained without reconstruction.]",
+          "all": true,
+          "layer": "classic",
+          "kind": "meaning",
+          "reason": "A blank does not establish a recoverable coefficient, number of entries, or complete rod figure.",
+          "evidence": "□; surviving signs such as 丨 and ○"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-008.11",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-008.12",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        },
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-008.14",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-008.15",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        },
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-008.18",
+      "changes": [
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        },
+        {
+          "old": "one piece of the square",
+          "new": "one full square",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Render 冪 as the square, 段 as the stated multiplicity, and named 積 as the base–altitude rectangular product.",
+          "evidence": "草曰：立天元一為圓徑，加乙東行步，得□□，為中勾；其甲南行即中股也。置東行步為小勾，以中股乘之，得□，合以中勾除；今不受除，便以為小股也〈内寄中勾分母〉。乃復以中股乗之，得三百六十八萬六千四百；又四之，得一千四百七十四萬五千六百，為一段圓徑冪〈寄中勾分母，寄左〉。然後以天元徑自之，又以中勾乘之，得□□，為同數，與左相消，得丨□□□，以𢃄縱立方開之，得二百四十步，為城徑也。合問。"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-008.21",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-008.22",
+      "changes": [
+        {
+          "old": "on the ground",
+          "new": "for calculation",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Computational placement, consistently rendered as setting out for calculation.",
+          "evidence": "在地"
+        },
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "composite: classic; translator's note",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        },
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-008.23",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-008.24",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        },
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        },
+        {
+          "old": "great-difference area",
+          "new": "great-difference rectangular product",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Render 冪 as the square, 段 as the stated multiplicity, and named 積 as the base–altitude rectangular product.",
+          "evidence": "草曰：别得二數相併為大股内少一虚勾，其二數相減為大差弦也。立天元一為半徑，副置之：上位減於四百八十，得□□，為股圓差〈即大差股也〉；下位加七十二，得□□，與股圓差相乘，得下式□□□，為一大差積〈寄左〉。再以大差勾減於大差股，餘□□，為較；又加入大差弦四百單八，共得□□，為弦較共也。以天元乘之，得□□，為同數，與左相消，得□□□，以平方開之，得一百二十步，即半徑。合問。前法太煩，故又立此法以就簡也。"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-008.26",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-008.27",
+      "changes": [
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-008.29",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "composite: classic; translator's note",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-008.30",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        },
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-008.34",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-008.35",
+      "changes": [
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-008.37",
+      "changes": [
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-008.39",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-009.1",
+      "changes": [
+        {
+          "old": "Eliminate",
+          "new": "Cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        },
+        {
+          "old": "[Translator's note: here and below, □ stands for a counting-rod array, or part of one, not reproduced in the transcription; 丨 is the rod numeral 1 and ○ is 0.]",
+          "new": "[Translator's note: □ marks material not reproduced in the supplied transcription; the surviving array signs are retained without reconstruction.]",
+          "all": true,
+          "layer": "classic",
+          "kind": "meaning",
+          "reason": "A blank does not establish a recoverable coefficient, number of entries, or complete rod figure.",
+          "evidence": "□; surviving signs such as 丨 and ○"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-009.5",
+      "changes": [
+        {
+          "old": "Eliminate",
+          "new": "Cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-009.6",
+      "changes": [
+        {
+          "old": ", the fourth power",
+          "new": "",
+          "all": true,
+          "layer": "Siku editors",
+          "kind": "addition",
+          "reason": "Keep the historical power name in running translation; its degree is explained in the glossary.",
+          "evidence": "三乘方"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-009.9",
+      "changes": [
+        {
+          "old": "Eliminate",
+          "new": "Cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-009.10",
+      "changes": [
+        {
+          "old": "elimination",
+          "new": "cancellation",
+          "all": true,
+          "layer": "Siku editors",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-009.12",
+      "changes": [
+        {
+          "old": "Eliminate",
+          "new": "Cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-009.15",
+      "changes": [
+        {
+          "old": "Eliminate",
+          "new": "Cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-009.18",
+      "changes": [
+        {
+          "old": ", the fourth power",
+          "new": "",
+          "all": true,
+          "layer": "classic",
+          "kind": "addition",
+          "reason": "Keep the historical power name in running translation; its degree is explained in the glossary.",
+          "evidence": "三乘方"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-009.19",
+      "changes": [
+        {
+          "old": ", the fourth power",
+          "new": "",
+          "all": true,
+          "layer": "classic",
+          "kind": "addition",
+          "reason": "Keep the historical power name in running translation; its degree is explained in the glossary.",
+          "evidence": "三乘方"
+        },
+        {
+          "old": "Eliminate",
+          "new": "Cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-009.20",
+      "changes": [
+        {
+          "old": ", the fourth power",
+          "new": "",
+          "all": true,
+          "layer": "classic",
+          "kind": "addition",
+          "reason": "Keep the historical power name in running translation; its degree is explained in the glossary.",
+          "evidence": "三乘方"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-009.21",
+      "changes": [
+        {
+          "old": "Eliminate",
+          "new": "Cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-009.24",
+      "changes": [
+        {
+          "old": "Eliminate",
+          "new": "Cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-009.27",
+      "changes": [
+        {
+          "old": "Eliminate",
+          "new": "Cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-009.30",
+      "changes": [
+        {
+          "old": "Eliminate",
+          "new": "Cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-010.1",
+      "changes": [
+        {
+          "old": "floating rate",
+          "new": "provisional rate",
+          "all": true,
+          "layer": "composite: classic; translator's note",
+          "kind": "term",
+          "reason": "The rate is provisionally introduced for the calculation.",
+          "evidence": "汎 / 泛率"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-010.2",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        },
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-010.3",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "Siku editors",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-010.5",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "Siku editors",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        },
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "Siku editors",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-011.10",
+      "changes": [
+        {
+          "old": "[Translator's note: here and below, each □ stands for an entry of a counting-rod array not reproduced in the transcription; 丨 is the rod numeral 1.]",
+          "new": "[Translator's note: □ marks material not reproduced in the supplied transcription; the surviving array signs are retained without reconstruction.]",
+          "all": true,
+          "layer": "classic",
+          "kind": "meaning",
+          "reason": "A blank does not establish a recoverable coefficient, number of entries, or complete rod figure.",
+          "evidence": "□; surviving signs such as 丨 and ○"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-011.11",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-011.12",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-011.14",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-011.15",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-011.21",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-011.22",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-011.24",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-011.25",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-011.26",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-011.27",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        },
+        {
+          "old": "hypotenuse–difference difference",
+          "new": "difference between the hypotenuse and leg difference",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Make both operands explicit; subtract the leg difference from the hypotenuse.",
+          "evidence": "弦較較"
+        },
+        {
+          "old": "small-difference area",
+          "new": "small-difference rectangular product",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Render 冪 as the square, 段 as the stated multiplicity, and named 積 as the base–altitude rectangular product.",
+          "evidence": "草曰：别得二數相併，為大勾内少一虚股；其二數相減，為小差弦也。立天元一為半徑，副置之：上位減於二百步，得□□，為勾圓差；〈即小差勾也〉下位加三十步，得□□，為小差股。勾股相乘，得□□□，為一段小差積。〈寄左〉再以小差勾減小差股，餘□□，為一較也。又以此較減於小差弦，得下式□□，為一个弦較較。以天元一乘之，得下式□□，為同數，與左相消，得□□□。開平方，得一百二十步，即半城徑也。合問。〈翻法在記〉再立此法者，蓋從簡也。"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-011.28",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "Siku editors",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        },
+        {
+          "old": "hypotenuse–difference difference",
+          "new": "difference between the hypotenuse and leg difference",
+          "all": true,
+          "layer": "Siku editors",
+          "kind": "term",
+          "reason": "Make both operands explicit; subtract the leg difference from the hypotenuse.",
+          "evidence": "弦較較"
+        },
+        {
+          "old": "small-difference area",
+          "new": "small-difference rectangular product",
+          "all": true,
+          "layer": "Siku editors",
+          "kind": "term",
+          "reason": "Render 冪 as the square, 段 as the stated multiplicity, and named 積 as the base–altitude rectangular product.",
+          "evidence": "按：此乃以小差勾為平弦上弦較較，半徑為平股，故以小差弦上弦較較與半徑相乘，等於平弦上弦較較與小差股相乘，為一段小差積也。"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-011.30",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-011.31",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "composite: classic; translator's note",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-011.33",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "composite: classic; translator's note",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-011.34",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-011.37",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-011.38",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-012.1",
+      "changes": [
+        {
+          "old": "[Translator's note: here and below, □ stands for entries of the counting-rod diagrams that the transcription does not reproduce; they are given as the text lists them.]",
+          "new": "[Translator's note: □ marks material not reproduced in the supplied transcription; the surviving array signs are retained without reconstruction.]",
+          "all": true,
+          "layer": "classic",
+          "kind": "meaning",
+          "reason": "A blank does not establish a recoverable coefficient, number of entries, or complete rod figure.",
+          "evidence": "□; surviving signs such as 丨 and ○"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-012.18",
+      "changes": [
+        {
+          "old": ", the fourth power",
+          "new": "",
+          "all": true,
+          "layer": "classic",
+          "kind": "addition",
+          "reason": "Keep the historical power name in running translation; its degree is explained in the glossary.",
+          "evidence": "三乘方"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-012.19",
+      "changes": [
+        {
+          "old": ", the fourth power",
+          "new": "",
+          "all": true,
+          "layer": "classic",
+          "kind": "addition",
+          "reason": "Keep the historical power name in running translation; its degree is explained in the glossary.",
+          "evidence": "三乘方"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-012.20",
+      "changes": [
+        {
+          "old": ", the fourth power",
+          "new": "",
+          "all": true,
+          "layer": "classic",
+          "kind": "addition",
+          "reason": "Keep the historical power name in running translation; its degree is explained in the glossary.",
+          "evidence": "三乘方"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-013.4",
+      "changes": [
+        {
+          "old": "lodged denominator",
+          "new": "retained denominator",
+          "all": true,
+          "layer": "Siku editors",
+          "kind": "term",
+          "reason": "Distinguish retaining a denominator from setting aside a quantity.",
+          "evidence": "寄 / 分母 / 寄左"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-014.6",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-014.7",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        },
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        },
+        {
+          "old": "elimination",
+          "new": "cancellation",
+          "all": true,
+          "layer": "translator's note",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-014.9",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-014.10",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "composite: classic; translator's note",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        },
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-014.12",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-014.13",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        },
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-014.15",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-014.16",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        },
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-014.18",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-014.19",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        },
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-014.22",
+      "changes": [
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-014.25",
+      "changes": [
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-014.27",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-014.28",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        },
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-014.31",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "composite: classic; translator's note",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        },
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-014.33",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-014.34",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "composite: classic; unattributed small-print note",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        },
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        },
+        {
+          "old": "elimination",
+          "new": "cancellation",
+          "all": true,
+          "layer": "translator's note",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-015.2",
+      "changes": [
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        },
+        {
+          "old": "[Translator's note: □ marks counting-rod notation not reproduced in the transcription]",
+          "new": "[Translator's note: □ marks material not reproduced in the supplied transcription; the surviving array signs are retained without reconstruction.]",
+          "all": true,
+          "layer": "classic",
+          "kind": "meaning",
+          "reason": "A blank does not establish a recoverable coefficient, number of entries, or complete rod figure.",
+          "evidence": "□; surviving signs such as 丨 and ○"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-015.5",
+      "changes": [
+        {
+          "old": "on the ground",
+          "new": "for calculation",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Computational placement, consistently rendered as setting out for calculation.",
+          "evidence": "在地"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-015.6",
+      "changes": [
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-015.10",
+      "changes": [
+        {
+          "old": ", the fourth power",
+          "new": "",
+          "all": true,
+          "layer": "classic",
+          "kind": "addition",
+          "reason": "Keep the historical power name in running translation; its degree is explained in the glossary.",
+          "evidence": "三乘方"
+        },
+        {
+          "old": "lodged great-hypotenuse denominator",
+          "new": "retained great-hypotenuse denominator",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Distinguish retaining a denominator from setting aside a quantity.",
+          "evidence": "寄 / 分母 / 寄左"
+        },
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-015.13",
+      "changes": [
+        {
+          "old": ", the fourth power",
+          "new": "",
+          "all": true,
+          "layer": "classic",
+          "kind": "addition",
+          "reason": "Keep the historical power name in running translation; its degree is explained in the glossary.",
+          "evidence": "三乘方"
+        },
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-015.17",
+      "changes": [
+        {
+          "old": "on the ground",
+          "new": "for calculation",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Computational placement, consistently rendered as setting out for calculation.",
+          "evidence": "在地"
+        },
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-015.21",
+      "changes": [
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-015.24",
+      "changes": [
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-016.1",
+      "changes": [
+        {
+          "old": "Eliminate",
+          "new": "Cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-016.3",
+      "changes": [
+        {
+          "old": "the half portion of the square",
+          "new": "half the square",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Render 冪 as the square, 段 as the stated multiplicity, and named 積 as the base–altitude rectangular product.",
+          "evidence": "法曰：甲南行為冪，折半，又以自之，為實；倍共步，加甲南行，以乘半段甲行冪，為從方；甲行乘共數，為從亷；一个半甲南行，為第二益亷；二分五釐，為三乘方隅。"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-016.5",
+      "changes": [
+        {
+          "old": "Eliminate",
+          "new": "Cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-016.8",
+      "changes": [
+        {
+          "old": "Eliminate",
+          "new": "Cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-016.12",
+      "changes": [
+        {
+          "old": "Eliminate",
+          "new": "Cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-017.22",
+      "changes": [
+        {
+          "old": "sum of the three things",
+          "new": "perimeter",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "三事 are the three sides: their sum is the perimeter, distinct from the two-leg sum.",
+          "evidence": "三事和"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-018.1",
+      "changes": [
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        },
+        {
+          "old": "[Translator's note: □ marks blanks in the transcription, standing for counting-rod numerals or characters; 丨 is the rod numeral 1, ○ is zero.]",
+          "new": "[Translator's note: □ marks material not reproduced in the supplied transcription; the surviving array signs are retained without reconstruction.]",
+          "all": true,
+          "layer": "classic",
+          "kind": "meaning",
+          "reason": "A blank does not establish a recoverable coefficient, number of entries, or complete rod figure.",
+          "evidence": "□; surviving signs such as 丨 and ○"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-018.5",
+      "changes": [
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-018.8",
+      "changes": [
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-018.11",
+      "changes": [
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-018.14",
+      "changes": [
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-018.17",
+      "changes": [
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-018.20",
+      "changes": [
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-019.1",
+      "changes": [
+        {
+          "old": "Eliminate",
+          "new": "Cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-019.4",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        },
+        {
+          "old": "Eliminate",
+          "new": "Cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-019.7",
+      "changes": [
+        {
+          "old": "Eliminate",
+          "new": "Cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-020.7",
+      "changes": [
+        {
+          "old": "sum of the three things",
+          "new": "perimeter",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "三事 are the three sides: their sum is the perimeter, distinct from the two-leg sum.",
+          "evidence": "三事和"
+        },
+        {
+          "old": "Eliminate",
+          "new": "Cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-020.8",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-020.9",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        },
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-020.10",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-020.11",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        },
+        {
+          "old": "Eliminate",
+          "new": "Cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-020.13",
+      "changes": [
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-020.15",
+      "changes": [
+        {
+          "old": "sum of the three things",
+          "new": "perimeter",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "三事 are the three sides: their sum is the perimeter, distinct from the two-leg sum.",
+          "evidence": "三事和"
+        },
+        {
+          "old": "Eliminate",
+          "new": "Cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-020.21",
+      "changes": [
+        {
+          "old": "Eliminate",
+          "new": "Cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-020.23",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-020.24",
+      "changes": [
+        {
+          "old": "Eliminate",
+          "new": "Cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-020.26",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        },
+        {
+          "old": "Eliminate",
+          "new": "Cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-020.28",
+      "changes": [
+        {
+          "old": "Eliminate",
+          "new": "Cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-020.29",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "composite: classic; translator's note",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        },
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-021.2",
+      "changes": [
+        {
+          "old": "Eliminate",
+          "new": "Cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-021.7",
+      "changes": [
+        {
+          "old": "Eliminate",
+          "new": "Cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-021.10",
+      "changes": [
+        {
+          "old": "Eliminate",
+          "new": "Cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-021.13",
+      "changes": [
+        {
+          "old": "Eliminate",
+          "new": "Cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-021.16",
+      "changes": [
+        {
+          "old": "Eliminate",
+          "new": "Cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-021.25",
+      "changes": [
+        {
+          "old": "Eliminate",
+          "new": "Cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-022.2",
+      "changes": [
+        {
+          "old": "half diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-022.3",
+      "changes": [
+        {
+          "old": "[Translator's note: here and below, □ marks an array or a character not reproduced in the transcription]",
+          "new": "[Translator's note: □ marks material not reproduced in the supplied transcription; the surviving array signs are retained without reconstruction.]",
+          "all": true,
+          "layer": "classic",
+          "kind": "meaning",
+          "reason": "A blank does not establish a recoverable coefficient, number of entries, or complete rod figure.",
+          "evidence": "□; surviving signs such as 丨 and ○"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-022.25",
+      "changes": [
+        {
+          "old": "half diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-022.27",
+      "changes": [
+        {
+          "old": "third-multiplication-power extraction",
+          "new": "extraction for the third-multiplication power",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Use the same historical power-order term throughout.",
+          "evidence": "三乘方"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-022.28",
+      "changes": [
+        {
+          "old": "third-multiplication-power extraction",
+          "new": "extraction for the third-multiplication power",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Use the same historical power-order term throughout.",
+          "evidence": "三乘方"
+        },
+        {
+          "old": "half diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-023.5",
+      "changes": [
+        {
+          "old": "[Translator's note: □ marks counting-rod entries or characters not transcribed in the source.]",
+          "new": "[Translator's note: □ marks material not reproduced in the supplied transcription; the surviving array signs are retained without reconstruction.]",
+          "all": true,
+          "layer": "classic",
+          "kind": "meaning",
+          "reason": "A blank does not establish a recoverable coefficient, number of entries, or complete rod figure.",
+          "evidence": "□; surviving signs such as 丨 and ○"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-023.10",
+      "changes": [
+        {
+          "old": "lodged as denominator",
+          "new": "retained as denominator",
+          "all": true,
+          "layer": "unattributed small-print note",
+          "kind": "term",
+          "reason": "Distinguish retaining a denominator from setting aside a quantity.",
+          "evidence": "寄 / 分母 / 寄左"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-023.15",
+      "changes": [
+        {
+          "old": "lodged on the left",
+          "new": "set aside on the left",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Distinguish retaining a denominator from setting aside a quantity.",
+          "evidence": "寄 / 分母 / 寄左"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-024.1",
+      "changes": [
+        {
+          "old": "[Translator's note: □ marks a counting-rod figure not reproduced in the transcription.]",
+          "new": "[Translator's note: □ marks material not reproduced in the supplied transcription; the surviving array signs are retained without reconstruction.]",
+          "all": true,
+          "layer": "classic",
+          "kind": "meaning",
+          "reason": "A blank does not establish a recoverable coefficient, number of entries, or complete rod figure.",
+          "evidence": "□; surviving signs such as 丨 and ○"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-024.11",
+      "changes": [
+        {
+          "old": "lodged as denominator",
+          "new": "retained as denominator",
+          "all": true,
+          "layer": "unattributed small-print note",
+          "kind": "term",
+          "reason": "Distinguish retaining a denominator from setting aside a quantity.",
+          "evidence": "寄 / 分母 / 寄左"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-024.27",
+      "changes": [
+        {
+          "old": "lodged position",
+          "new": "stored position",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Distinguish retaining a denominator from setting aside a quantity.",
+          "evidence": "寄 / 分母 / 寄左"
+        },
+        {
+          "old": "provisionally lodged",
+          "new": "provisionally set aside",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Distinguish retaining a denominator from setting aside a quantity.",
+          "evidence": "寄 / 分母 / 寄左"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-025.7",
+      "changes": [
+        {
+          "old": "sum of the three sides",
+          "new": "perimeter",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "三事 are the three sides: their sum is the perimeter, distinct from the two-leg sum.",
+          "evidence": "三事和"
+        },
+        {
+          "old": "2 portions (duan) of the great-void greater and lesser hypotenuse–leg differences added together",
+          "new": "twice (duan) the sum of the great-void greater and lesser hypotenuse–leg differences",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Render 冪 as the square, 段 as the stated multiplicity, and named 積 as the base–altitude rectangular product.",
+          "evidence": "草曰：以二和相約，命得叀率一、明率四步半，其兩數大小差率並同。又别得明小差、叀大差俱為半虚黄也。立天元為叀小差，以四歩半乘之，得□元，為□大差也，又為明小差，又為半虚黄。置此□大差，又以四步半乘之，得□，為明大差也。其四差相併，得□，減於二和併，得□□，即兩段太虚大小差併也。内加三段虚黄方□，得□□，合成一个太虚三事和，即圓城徑也。以自增乘，得□□□，為徑冪〈寄左〉。乃置叀和，加半虚黄，得□□，為平勾；又置明和，内加半虚黄，得□□，為髙股。勾相乘，得下式□□□；又四之，得□□□，為同數，與左相消，得下式□□□。開平方，得四步，即叀小差也。合問。"
+        },
+        {
+          "old": "3 portions of the void yellow-square side",
+          "new": "three times the void yellow-square side",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Render 冪 as the square, 段 as the stated multiplicity, and named 積 as the base–altitude rectangular product.",
+          "evidence": "草曰：以二和相約，命得叀率一、明率四步半，其兩數大小差率並同。又别得明小差、叀大差俱為半虚黄也。立天元為叀小差，以四歩半乘之，得□元，為□大差也，又為明小差，又為半虚黄。置此□大差，又以四步半乘之，得□，為明大差也。其四差相併，得□，減於二和併，得□□，即兩段太虚大小差併也。内加三段虚黄方□，得□□，合成一个太虚三事和，即圓城徑也。以自增乘，得□□□，為徑冪〈寄左〉。乃置叀和，加半虚黄，得□□，為平勾；又置明和，内加半虚黄，得□□，為髙股。勾相乘，得下式□□□；又四之，得□□□，為同數，與左相消，得下式□□□。開平方，得四步，即叀小差也。合問。"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-025.11",
+      "changes": [
+        {
+          "old": "sum of the three sides",
+          "new": "perimeter",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "三事 are the three sides: their sum is the perimeter, distinct from the two-leg sum.",
+          "evidence": "三事和"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-026.3",
+      "changes": [
+        {
+          "old": ", not knowing the number of bu",
+          "new": " an unknown number of bu",
+          "all": true,
+          "layer": "classic",
+          "kind": "meaning",
+          "reason": "The distance is unknown in the problem, not a claim about the walker’s knowledge.",
+          "evidence": "不知步數"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-026.5",
+      "changes": [
+        {
+          "old": "sum of the three sides",
+          "new": "perimeter",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "三事 are the three sides: their sum is the perimeter, distinct from the two-leg sum.",
+          "evidence": "三事和"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-026.8",
+      "changes": [
+        {
+          "old": ", not knowing the number of bu",
+          "new": " an unknown number of bu",
+          "all": true,
+          "layer": "classic",
+          "kind": "meaning",
+          "reason": "The distance is unknown in the problem, not a claim about the walker’s knowledge.",
+          "evidence": "不知步數"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-026.18",
+      "changes": [
+        {
+          "old": "each not knowing the number of bu",
+          "new": "each an unknown number of bu",
+          "all": true,
+          "layer": "classic",
+          "kind": "meaning",
+          "reason": "The two walking distances are unknown quantities.",
+          "evidence": "各不知步數"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-026.23",
+      "changes": [
+        {
+          "old": "sum of the three sides",
+          "new": "perimeter",
+          "all": true,
+          "layer": "unattributed small-print note",
+          "kind": "term",
+          "reason": "三事 are the three sides: their sum is the perimeter, distinct from the two-leg sum.",
+          "evidence": "三事和"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-027.16",
+      "changes": [
+        {
+          "old": "half-diameter",
+          "new": "radius",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of the radius; distinguish 圓半, a half-circle construction.",
+          "evidence": "半徑 / 半城徑 / 半圓徑"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-028.4",
+      "changes": [
+        {
+          "old": "sum of the three sides",
+          "new": "perimeter",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "三事 are the three sides: their sum is the perimeter, distinct from the two-leg sum.",
+          "evidence": "三事和"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-028.7",
+      "changes": [
+        {
+          "old": "sum of the three sides",
+          "new": "perimeter",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "三事 are the three sides: their sum is the perimeter, distinct from the two-leg sum.",
+          "evidence": "三事和"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-028.8",
+      "changes": [
+        {
+          "old": "sum of the three sides",
+          "new": "perimeter",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "三事 are the three sides: their sum is the perimeter, distinct from the two-leg sum.",
+          "evidence": "三事和"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-028.9",
+      "changes": [
+        {
+          "old": "sum of the three sides",
+          "new": "perimeter",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "三事 are the three sides: their sum is the perimeter, distinct from the two-leg sum.",
+          "evidence": "三事和"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-028.10",
+      "changes": [
+        {
+          "old": "sum of the three sides",
+          "new": "perimeter",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "三事 are the three sides: their sum is the perimeter, distinct from the two-leg sum.",
+          "evidence": "三事和"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-028.11",
+      "changes": [
+        {
+          "old": "sum of the three sides",
+          "new": "perimeter",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "三事 are the three sides: their sum is the perimeter, distinct from the two-leg sum.",
+          "evidence": "三事和"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-028.13",
+      "changes": [
+        {
+          "old": "sum of the three sides",
+          "new": "perimeter",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "三事 are the three sides: their sum is the perimeter, distinct from the two-leg sum.",
+          "evidence": "三事和"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-028.14",
+      "changes": [
+        {
+          "old": "sum of the three sides",
+          "new": "perimeter",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "三事 are the three sides: their sum is the perimeter, distinct from the two-leg sum.",
+          "evidence": "三事和"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-028.16",
+      "changes": [
+        {
+          "old": "sum of the three sides",
+          "new": "perimeter",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "三事 are the three sides: their sum is the perimeter, distinct from the two-leg sum.",
+          "evidence": "三事和"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-028.17",
+      "changes": [
+        {
+          "old": "sum of the three sides",
+          "new": "perimeter",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "三事 are the three sides: their sum is the perimeter, distinct from the two-leg sum.",
+          "evidence": "三事和"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-028.19",
+      "changes": [
+        {
+          "old": "Eliminate",
+          "new": "Cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-028.22",
+      "changes": [
+        {
+          "old": "Eliminate",
+          "new": "Cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-028.25",
+      "changes": [
+        {
+          "old": "Eliminate",
+          "new": "Cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-028.28",
+      "changes": [
+        {
+          "old": "Eliminate",
+          "new": "Cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-029.13",
+      "changes": [
+        {
+          "old": "lodged on the left",
+          "new": "set aside on the left",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Distinguish retaining a denominator from setting aside a quantity.",
+          "evidence": "寄 / 分母 / 寄左"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-029.25",
+      "changes": [
+        {
+          "old": "one piece (duan) of the square",
+          "new": "one full square (duan)",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Render 冪 as the square, 段 as the stated multiplicity, and named 積 as the base–altitude rectangular product.",
+          "evidence": "草曰：别得二百二十五步為髙股，此乃半徑為勾之股也；其六十四步為平勾，此乃半徑為股之勾也。二數相併，即太極弦也；二數相減，即中差内去皇極差也。又别得二行相乘，恰是半徑冪一段，此與半梯頭相乘，其意正同。今且以弦上容圓取之：立天元一為半徑，副之；上加南行，得□□，為股也；下加東行步，得□□，為勾也。勾股相乘，得丨□□，為大直積；以天元半徑除之，得□□□，為勾股和〈寄左〉。然後併勾股，得□□，與左相消，得丨○□。開平方，得一百二十步，即半徑也。合問。"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-029.31",
+      "changes": [
+        {
+          "old": "hypotenuse–difference sum",
+          "new": "sum of the hypotenuse and leg difference",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Make both operands explicit; 較 here is the altitude–base difference.",
+          "evidence": "弦較和"
+        },
+        {
+          "old": "hypotenuse–difference difference",
+          "new": "difference between the hypotenuse and leg difference",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Make both operands explicit; subtract the leg difference from the hypotenuse.",
+          "evidence": "弦較較"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-029.34",
+      "changes": [
+        {
+          "old": "lodged on the left",
+          "new": "set aside on the left",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Distinguish retaining a denominator from setting aside a quantity.",
+          "evidence": "寄 / 分母 / 寄左"
+        },
+        {
+          "old": "half a piece of the area",
+          "new": "half the area",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Render 冪 as the square, 段 as the stated multiplicity, and named 積 as the base–altitude rectangular product.",
+          "evidence": "草曰：别得一百二步即虚弦，四十二步即虚較也。又斜行得虚股為乙東行，此便為大差勾也；斜行步得虚勾為丙東行，此便是小差股也。立天元一為虚勾，加斜行步，得□□，為小差股也。以不及步加于小差股，得下式□□，為大差勾也。勾股相乘，得丨□□，為半段黄方冪〈寄左〉。然後再置虚勾，加不及步，得□□，為虚股；又加入天元，得□□，為虚和；又加入虚弦，得□□，為圓徑。以自之，得□□□；又半之，得□□□，與寄左相消，得丨□□。平方開，得四十八步，即虚勾也。合問。"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-030.1",
+      "changes": [
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        },
+        {
+          "old": "elimination",
+          "new": "cancellation",
+          "all": true,
+          "layer": "Siku editors",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-030.4",
+      "changes": [
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-030.7",
+      "changes": [
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-030.8",
+      "changes": [
+        {
+          "old": "hypotenuse–difference sum",
+          "new": "sum of the hypotenuse and leg difference",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Make both operands explicit; 較 here is the altitude–base difference.",
+          "evidence": "弦較和"
+        },
+        {
+          "old": "hypotenuse–difference difference",
+          "new": "difference between the hypotenuse and leg difference",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Make both operands explicit; subtract the leg difference from the hypotenuse.",
+          "evidence": "弦較較"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-030.10",
+      "changes": [
+        {
+          "old": "hypotenuse–difference sum",
+          "new": "sum of the hypotenuse and leg difference",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Make both operands explicit; 較 here is the altitude–base difference.",
+          "evidence": "弦較和"
+        },
+        {
+          "old": "hypotenuse–difference difference",
+          "new": "difference between the hypotenuse and leg difference",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Make both operands explicit; subtract the leg difference from the hypotenuse.",
+          "evidence": "弦較較"
+        },
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-030.13",
+      "changes": [
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-030.15",
+      "changes": [
+        {
+          "old": "Eliminate",
+          "new": "Cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-030.18",
+      "changes": [
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-030.21",
+      "changes": [
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-030.23",
+      "changes": [
+        {
+          "old": ", the fourth power",
+          "new": "",
+          "all": true,
+          "layer": "classic",
+          "kind": "addition",
+          "reason": "Keep the historical power name in running translation; its degree is explained in the glossary.",
+          "evidence": "三乘方"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-030.24",
+      "changes": [
+        {
+          "old": ", the fourth power",
+          "new": "",
+          "all": true,
+          "layer": "classic",
+          "kind": "addition",
+          "reason": "Keep the historical power name in running translation; its degree is explained in the glossary.",
+          "evidence": "三乘方"
+        },
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-030.26",
+      "changes": [
+        {
+          "old": ", the fourth power",
+          "new": "",
+          "all": true,
+          "layer": "classic",
+          "kind": "addition",
+          "reason": "Keep the historical power name in running translation; its degree is explained in the glossary.",
+          "evidence": "三乘方"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-031.1",
+      "changes": [
+        {
+          "old": "large base",
+          "new": "larger triangle’s base",
+          "all": true,
+          "layer": "composite: classic; unattributed small-print note",
+          "kind": "term",
+          "reason": "This is the local larger triangle, not the named great-difference triangle.",
+          "evidence": "大勾"
+        },
+        {
+          "old": "large altitude",
+          "new": "larger triangle’s altitude",
+          "all": true,
+          "layer": "composite: classic; unattributed small-print note",
+          "kind": "term",
+          "reason": "This is the local larger triangle, not the named great-difference triangle.",
+          "evidence": "大股"
+        },
+        {
+          "old": "hypotenuse–difference sum",
+          "new": "sum of the hypotenuse and leg difference",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Make both operands explicit; 較 here is the altitude–base difference.",
+          "evidence": "弦較和"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-031.2",
+      "changes": [
+        {
+          "old": ", the fourth power",
+          "new": "",
+          "all": true,
+          "layer": "classic",
+          "kind": "addition",
+          "reason": "Keep the historical power name in running translation; its degree is explained in the glossary.",
+          "evidence": "三乘方"
+        },
+        {
+          "old": "lodged on the left",
+          "new": "set aside on the left",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Distinguish retaining a denominator from setting aside a quantity.",
+          "evidence": "寄 / 分母 / 寄左"
+        },
+        {
+          "old": "large base",
+          "new": "larger triangle’s base",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "This is the local larger triangle, not the named great-difference triangle.",
+          "evidence": "大勾"
+        },
+        {
+          "old": "large altitude",
+          "new": "larger triangle’s altitude",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "This is the local larger triangle, not the named great-difference triangle.",
+          "evidence": "大股"
+        },
+        {
+          "old": "hypotenuse–difference sum",
+          "new": "sum of the hypotenuse and leg difference",
+          "all": true,
+          "layer": "composite: unattributed small-print note; classic",
+          "kind": "term",
+          "reason": "Make both operands explicit; 較 here is the altitude–base difference.",
+          "evidence": "弦較和"
+        },
+        {
+          "old": "hypotenuse–difference difference",
+          "new": "difference between the hypotenuse and leg difference",
+          "all": true,
+          "layer": "composite: classic; unattributed small-print note",
+          "kind": "term",
+          "reason": "Make both operands explicit; subtract the leg difference from the hypotenuse.",
+          "evidence": "弦較較"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-031.3",
+      "changes": [
+        {
+          "old": "hypotenuse–difference sum",
+          "new": "sum of the hypotenuse and leg difference",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Make both operands explicit; 較 here is the altitude–base difference.",
+          "evidence": "弦較和"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-031.4",
+      "changes": [
+        {
+          "old": "half portion of the square",
+          "new": "half the square",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Render 冪 as the square, 段 as the stated multiplicity, and named 積 as the base–altitude rectangular product.",
+          "evidence": "立天元一為半徑，副之：上併加東西行，得□□，為通勾率；下併加南北行，得□□，為通股率。乃置西行八步，以通股乘之，得下□□，合通勾除，不除，寄為母，便以此為南小股也。又置南行四百九十五步，内減天元，得□□，用通勾乘之，得□□□，内減了南小股，下式卜□□為股圓差也，内帶通勾分母。又置北行一十五步，以通勾乘之，得□□，合通股除，不除，寄為母，便以此為北小勾也。又置東行二百八步，内減天元，得□□，用通股乘之，得□□□，内減了北小勾，餘□□□，為勾圓差也。〈内帶通股分母。〉乃以二差相乘，得下式丨□〈□□〉□〈□□〉，為半段圓徑冪也，内帶通積為母。〈寄左。〉然後以通勾、通股相乘，得丨□□，以天元冪乘之，得丨□□□，又倍之，得下式□□□□，為同數，與左相消，得亷從一與前同。合問。"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-032.3",
+      "changes": [
+        {
+          "old": "paces (bu 步)",
+          "new": "bu (步)",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Retain the edition’s unit bu consistently.",
+          "evidence": "步"
+        },
+        {
+          "old": "paces",
+          "new": "bu",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Retain the edition’s unit bu consistently.",
+          "evidence": "步"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-032.4",
+      "changes": [
+        {
+          "old": "paces",
+          "new": "bu",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Retain the edition’s unit bu consistently.",
+          "evidence": "步"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-032.5",
+      "changes": [
+        {
+          "old": "paces",
+          "new": "bu",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Retain the edition’s unit bu consistently.",
+          "evidence": "步"
+        },
+        {
+          "old": "Eliminate",
+          "new": "Cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        },
+        {
+          "old": "225 pieces (duan) of the base square",
+          "new": "225 times (duan) the base square",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Render 冪 as the square, 段 as the stated multiplicity, and named 積 as the base–altitude rectangular product.",
+          "evidence": "草曰：别得共步即股弦共也。立天元一為小差，以乘共步，得□，為勾冪；就分以二百二十五通之，得□，為二百二十五段勾冪〈寄左〉。然後再置共步，内減小差，得□□，為二股；就分四之，得□□，為一十五勾；以自之，得□□□，為同數。與左相消，得□□□，平方開之，得八十步，即小差也。既得小差，加共步而半之，得六百八十步，即弦也；若以減共步而半之，得六百步，即股也。以股冪減弦冪，餘一十萬二千四百步，開平方，得三百二十步，即勾也。勾股相乘，倍之，得三十八萬四千步，為實；以弦和和一千六百步為法；實如法而一，得二百四十步，即城徑也。合問。"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-032.6",
+      "changes": [
+        {
+          "old": "paces",
+          "new": "bu",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Retain the edition’s unit bu consistently.",
+          "evidence": "步"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-032.7",
+      "changes": [
+        {
+          "old": "paces",
+          "new": "bu",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Retain the edition’s unit bu consistently.",
+          "evidence": "步"
+        },
+        {
+          "old": "225 pieces of the square",
+          "new": "225 times the square",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Render 冪 as the square, 段 as the stated multiplicity, and named 積 as the base–altitude rectangular product.",
+          "evidence": "法曰：二百二十五段共步冪為實，七百六之共步為益從，二百二十五步常法，得股圓差。"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-032.8",
+      "changes": [
+        {
+          "old": "paces",
+          "new": "bu",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Retain the edition’s unit bu consistently.",
+          "evidence": "步"
+        },
+        {
+          "old": "Eliminate",
+          "new": "Cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-032.9",
+      "changes": [
+        {
+          "old": "paces",
+          "new": "bu",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Retain the edition’s unit bu consistently.",
+          "evidence": "步"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-032.10",
+      "changes": [
+        {
+          "old": "paces",
+          "new": "bu",
+          "all": true,
+          "layer": "Siku editors",
+          "kind": "term",
+          "reason": "Retain the edition’s unit bu consistently.",
+          "evidence": "步"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-032.11",
+      "changes": [
+        {
+          "old": "paces",
+          "new": "bu",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Retain the edition’s unit bu consistently.",
+          "evidence": "步"
+        },
+        {
+          "old": "Eliminate",
+          "new": "Cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        },
+        {
+          "old": "one piece of the square",
+          "new": "one full square",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Render 冪 as the square, 段 as the stated multiplicity, and named 積 as the base–altitude rectangular product.",
+          "evidence": "草曰：立天元一為一分之數，以三之，得□，為徑；以四之，得□，為勾。以徑減勾，餘□，為小差〈只天元便是小差〉。再置小差，加入甲多步，得□□，為大差。倍大差，以天元乘之，得□□，為一段圓徑冪〈寄左〉。再置城徑，以自之，得下式□□，為同數。與左相消，得□□，上法下實，得八十步，即一分之數也。以三之，得二百四十步，即城徑也。合問。"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-032.12",
+      "changes": [
+        {
+          "old": "paces",
+          "new": "bu",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Retain the edition’s unit bu consistently.",
+          "evidence": "步"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-032.13",
+      "changes": [
+        {
+          "old": "paces",
+          "new": "bu",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Retain the edition’s unit bu consistently.",
+          "evidence": "步"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-032.14",
+      "changes": [
+        {
+          "old": "paces",
+          "new": "bu",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Retain the edition’s unit bu consistently.",
+          "evidence": "步"
+        },
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-032.15",
+      "changes": [
+        {
+          "old": "paces",
+          "new": "bu",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Retain the edition’s unit bu consistently.",
+          "evidence": "步"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-032.16",
+      "changes": [
+        {
+          "old": "paces",
+          "new": "bu",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Retain the edition’s unit bu consistently.",
+          "evidence": "步"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-032.17",
+      "changes": [
+        {
+          "old": "paces",
+          "new": "bu",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Retain the edition’s unit bu consistently.",
+          "evidence": "步"
+        },
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-032.18",
+      "changes": [
+        {
+          "old": "paces",
+          "new": "bu",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Retain the edition’s unit bu consistently.",
+          "evidence": "步"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-032.19",
+      "changes": [
+        {
+          "old": "paces",
+          "new": "bu",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Retain the edition’s unit bu consistently.",
+          "evidence": "步"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-032.20",
+      "changes": [
+        {
+          "old": "paces",
+          "new": "bu",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Retain the edition’s unit bu consistently.",
+          "evidence": "步"
+        },
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-032.22",
+      "changes": [
+        {
+          "old": "paces",
+          "new": "bu",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Retain the edition’s unit bu consistently.",
+          "evidence": "步"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-032.23",
+      "changes": [
+        {
+          "old": "paces",
+          "new": "bu",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Retain the edition’s unit bu consistently.",
+          "evidence": "步"
+        },
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-032.24",
+      "changes": [
+        {
+          "old": "paces",
+          "new": "bu",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Retain the edition’s unit bu consistently.",
+          "evidence": "步"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-032.25",
+      "changes": [
+        {
+          "old": "paces",
+          "new": "bu",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Retain the edition’s unit bu consistently.",
+          "evidence": "步"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-033.3",
+      "changes": [
+        {
+          "old": "Eliminate",
+          "new": "Cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-033.9",
+      "changes": [
+        {
+          "old": "eliminate",
+          "new": "cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-033.12",
+      "changes": [
+        {
+          "old": "Eliminate",
+          "new": "Cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-033.15",
+      "changes": [
+        {
+          "old": "Eliminate",
+          "new": "Cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    },
+    {
+      "id": "ceyuan-033.18",
+      "changes": [
+        {
+          "old": "Eliminate",
+          "new": "Cancel",
+          "all": true,
+          "layer": "classic",
+          "kind": "term",
+          "reason": "Canonical rendering of cancellation of equal expressions; distinct from 方程.",
+          "evidence": "相消"
+        }
+      ],
+      "review": "Book-wide terminology sweep: exact source phrases, mathematical roles and affected layers checked; individual changes await a separate rereading."
+    }
+  ]
+}

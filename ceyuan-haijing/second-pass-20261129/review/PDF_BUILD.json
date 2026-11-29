@@ -1,0 +1,36 @@
+{
+  "date_utc": "2026-11-29T06:33:25Z",
+  "engine_banner": "This is XeTeX, Version 3.141592653-2.6-0.999996 (TeX Live 2025/dev/Debian) (preloaded format=xelatex 2026.11.29)  29 NOV 2026 07:33",
+  "passes": [
+    {
+      "pass_number": 1,
+      "references": {
+        "aux": "94d70bd0dad84bd873fca0c8871c22cd0eba46eba4d47aa1bd6205297031010c",
+        "toc": "b34f432ba53d3c8c8a44270e6acd1986be1decde80a908565bacf03a13449fef",
+        "out": "1af0505a4e2f3ec012cef2e19abdf58327065386a94e26b73aa9bcc46edddaf6"
+      },
+      "stable": false,
+      "overfull_boxes": 0,
+      "maximum_overfull_pt": 0,
+      "missing_characters": 0
+    },
+    {
+      "pass_number": 2,
+      "references": {
+        "aux": "94d70bd0dad84bd873fca0c8871c22cd0eba46eba4d47aa1bd6205297031010c",
+        "toc": "b34f432ba53d3c8c8a44270e6acd1986be1decde80a908565bacf03a13449fef",
+        "out": "1af0505a4e2f3ec012cef2e19abdf58327065386a94e26b73aa9bcc46edddaf6"
+      },
+      "stable": true,
+      "overfull_boxes": 0,
+      "maximum_overfull_pt": 0,
+      "missing_characters": 0
+    }
+  ],
+  "final_pdf_sha256": "27864bddfe97a59ddca0e7336ea5b0bfbe54823c37ed84906a587ad8a84d0788",
+  "tex_sha256": "56cfdc43870f51ecbbe93c3e1a55cf72ddff6ae1993201c98b4dd7e29e2da004",
+  "units_sha256": "6efc6c33cc01d5eabbdf94ccebd96aed32a12abf73606904cadae295d0194630",
+  "warnings": [
+    "LaTeX Warning: You have requested package `xeCJK',"
+  ]
+}

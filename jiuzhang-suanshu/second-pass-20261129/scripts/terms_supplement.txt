@@ -1,0 +1,214 @@
+# Further operational and descriptive terminology
+歷紀|li ji|calendar and its periods|Calendar system in the attributed preface account.
+積步|jibu|area in bu; accumulated bu in transport|Square-bu content in mensuration; in the load-distance discussion the same expression denotes accumulated travel and must not be called area.
+里田|litian|fields in li|Area problem whose two dimensions are stated in li.
+觽|xi|knot-opening awl|Analogy for the orderly resolution of fractional calculations.
+内|na|put in; incorporate|Add the numerator or designated component into the converted total.
+散|san|disperse|Expansion by multiplication in the fraction commentary.
+大廣田|daguangtian|great broad fields|Received heading for the wide-field area procedure.
+直田|zhitian|rectangular field|Result of rearranging a nonrectangular field.
+畝法|mufa|mu divisor|240 square bu per mu in the area conversion.
+圓田|yuantian|circular field|Circle area with the received circumference/diameter data.
+餘徑|yu jing|remaining radius|Residual radial height in the polygon subdivision, rather than the full diameter.
+至然之數|zhi ran zhi shu|numbers that are exactly so|Liu’s ideal exact quantities, distinguished from rounded computational rates.
+圓規|yuangui; yuan gui|circle|The circle described by the compass, not always the physical instrument.
+撿括|jian kuo|summary|Explicitly condensed demonstration, not an omitted mathematical claim supplied by this review.
+小句|xiao gou|small base|Base of the subsidiary right triangle; undefined instances are flagged locally.
+小股|xiao gu|small altitude|Altitude of the subsidiary triangle.
+小弦|xiao xian|small hypotenuse|Hypotenuse of the subsidiary triangle.
+億|yi|hundred million|Value in the circle-area numeration; malformed received strings are not silently regularized.
+萬|wan|ten thousand|Myriad unit in integer notation.
+周數|zhou shu|circumference number|Numerical boundary length in the circle argument.
+相折|xiang zhe|reduce against one another|Paired reduction or offset; exact operation follows the stated quantities.
+相約|xiang yue|reduce together|Common reduction of two proportional terms.
+通相約|tong xiang yue|make common and reduce together|Convert fractional terms before common reduction.
+股率|gu lü|altitude rate|Rate corresponding to the altitude leg.
+句率|gou lü|base rate|Rate corresponding to the base leg.
+弦率|xian lü|hypotenuse rate|Rate corresponding to the slant leg.
+朱實／朱幂／朱羃|zhu shi; zhu mi|vermilion area|Coloured area in the decomposition; 實 is geometrical content here.
+靑幂／青羃／靑羃|qing mi|blue-green area|Diagram colour and area, not a commodity grade.
+黃幂／黄羃|huang mi|yellow area|Remaining square or piece in the coloured construction.
+朱方|zhu fang|vermilion square|Square represented by the vermilion area.
+靑方|qing fang|blue-green square|Square represented by the blue-green area.
+徽術|Hui shu|Hui’s method|Identifies Liu Hui’s rate or procedure, distinct from the old and precise rates.
+中平|zhongping|mean|Mid-value of paired dimensions or capacities; grammatical mean-level retains the same concept.
+六角形|liujiao xing|six-angled figure|Hexagonal construction in Dai’s circle discussion.
+弧背|hubei|arc-back|Curved boundary or arc side in the lexical discussion.
+都術|dushu|general method|General proportional rule, distinct from ordinary 度數 measures and numbers.
+反求|fanqiu|reverse seeking|Find the starting quantity from the result under the reciprocal conversion.
+經率|jinglü|direct rate|Unit-price/quantity conversion heading in the grain chapter.
+所買率|suomai lü|rate of what is bought|Commodity rate paired with the money quantity.
+其率|qilü|its rate|Named calculation heading; retain the referential sense.
+差分|chafen|differentiated division|Division reflecting differences between rates or grades.
+積銖|jizhu|accumulated zhu|Total weight converted to the smallest stated unit.
+所率|suolü|what is rated|The commodity amount attached to the stated price rate.
+反其率|fan qilü|inverting its rate|Inverse unit-price operation.
+侍御|shiyu|for imperial attendance|Grain-quality description in the quoted lexical account.
+重疊|chongdie|reduplicated|Common multiplicity in rates; permits reduction.
+鄉|xiang|township|Fiscal administrative grouping in the allocation problem.
+傜|yao|corvée|Assessed labour service.
+甲／乙／丙／丁／戊／己|jia; yi; bing; ding; wu; ji|A, B, C, D, E, F|Ordinal person/county labels; literal quoted graph errors remain noted.
+展|zhan|expand|Convert a larger unit into its smaller-unit count.
+麤／麄／粗|cu|coarse|Quality or numerical coarseness, distinct from a specific grain grade.
+細|xi|fine|Fineness of fractional subdivision or material grade.
+比|bi|ratio|Comparison of the corresponding stated quantities.
+相通|xiangtong|mutually convertible|Compatible quantities after unit/rate conversion.
+取保|qubao|hiring a labourer|Received labour-contract expression in the pay problem; no modern employment-law sense imposed.
+本|ben|principal; base|Loan principal in interest; root/base or starting quantity in geometric and progression contexts.
+積羃／積幂|jimi|areas|Measured plane contents in the chapter description.
+全步|quanbu|whole bu|Integral portion of a mixed length.
+分母子|fen mu zi|fraction denominators and numerators|Both components of the mixed fractional breadth.
+合分術|hefen shu|method for combining fractions|Explicit method name, not a new operation distinct from 合分.
+全法|quanfa|whole divisor|Integral part before fractional additions.
+黃甲|huang jia|yellow A|Named coloured piece in the square-root dissection.
+黃乙|huang yi|yellow B|Second named coloured piece in the same dissection.
+相命|xiangming; xiang ming|name each other|The numerical naming relation of upper/lower rod entries.
+定袤|ding mao|fixed length|Length already determined in the root construction.
+折|zhe|shift back|Place-value adjustment in root extraction; elsewhere paired quantities can offset.
+復議|fu yi|renewed estimate|The next trial root digit/value.
+退|tui|step back|Positional retreat in the numerical extraction.
+并通／竝通|bing tong|convert together|Joint denominator conversion in root treatment of fractions; preserve both received graph forms.
+假借|jia jie|borrow provisionally|The auxiliary unit rod does not initially have a measured length.
+列位|lie wei|position in the array|Designated location for the provisional rod.
+長邪|changxie|long diagonal|Space diagonal of the cube in the metal-volume problem.
+方周|fangzhou|perimeter of the square|Four-side boundary, distinguished from a circle circumference.
+平圖|pingtu|plane figure|Planar counterpart mentioned by the editorial note.
+功程|gongcheng|labour standards|Quantitative work assessment, not modern civil engineering as a discipline.
+積實|jishi|volumes|Solid contents in the chapter description.
+穿地|chuandi|excavated ground|Full form of the earth-volume category 穿.
+城|cheng|city wall|Solid wall volume; distinguish 程 assessment/quota.
+垣|yuan|wall|Wall in the construction-method list.
+隄／堤|di|dike|Embankment in the same list.
+溝|gou|ditch|Excavated channel; not the triangle base 句.
+壍／塹|qian|moat|Excavation; not qian 錢 currency.
+渠|qu|canal|Water channel or excavation of the stated section.
+立實|lishi; li shi|vertical-section quantity; solid volume|The text uses the term in sectional calculation and for completed solid content; keep the dimension required by each construction.
+徒|tu|labourer|Number of workers obtained from volume and per-person work.
+堢城|baocheng|fortress wall|Lexical explanation of 堢.
+凖折|zhunzhe|offset|Cancellation of matching denominator factors.
+圓殺|yuansha|round off|Remove the square corners to make the corresponding circular form.
+邪解|xiejie|cut obliquely|Diagonal dissection of a cube or oblong block.
+橢方|tuofang|oblong rectangular block|Unequal three-dimensional dimensions; not an ellipse.
+籌算|chousuan|calculate with counting rods|Numerical rod computation contrasted with a reasoned limiting argument.
+𡨋谷|minggu|dark valley|Named excavation type governed by the varying-section volume rule.
+棚除|pengchu|scaffold steps|Vertical/stepped carrying route with the stated work conversion.
+棚閣|pengge|scaffold-gallery|Structure supporting the stepped carrying route.
+所有|suoyou|what one has|Given side of the proportional rule; expanded compound rates specify what is given.
+所求|suoqiu|what one seeks|Sought side of the proportional rule.
+程行|chengxing|standard travel|Daily travel standard used for both pedestrians and carts.
+所有行率|suoyou xinglü|given travel rate|Distance/time rate already supplied to the proportional calculation.
+所求到土率|suoqiu daotu lü|sought delivered-earth rate|Output rate for transported earth.
+返數|fanshu|number of round trips|Trip count, not an inverted numerical rate.
+會通|huitong|grasp the connections|General coordination of rates in the commentary.
+委粟|weisu|heaped millet|A conical or piled volume, distinct from a filled cylindrical granary.
+槩|gai|measuring standard|Levelling/standardizing measure in the capacity discussion.
+坑|keng|pit|Excavation breadth recovered from its volume and other dimensions.
+倉|cang|granary|Storage vessel/building with the stated cross-section.
+廩|lin|granary|Lexical synonym used to explain 囷.
+圓囤|yuan dun|round bin|Alternative granary name in Liu’s gloss.
+見羃|jian mi|given area; visible area of a solid|Given cross-sectional area in the circumference calculation; the visible-area expression in the cone discussion has its own geometrical referent.
+穿渠|chuanqu|canal being dug|Excavation problem designation.
+均運|junyun|equitable conveyance|Commentary’s explanation of 均輸.
+均平|junping|equalization|Equal burden per household after travel is accounted for.
+旬|xun|ten-day period|Explicit ten-day grouping, not a month.
+配|pei|pair|Lexical explanation of 軰 in the levy computation.
+軰|bei|match|Pair the upper and lower rate entries; distinguish 倍 double.
+卒|zu|soldier|Personnel levied for service.
+居所|juso|place of stay|The edition’s romanization is retained; stationary service is counted with travel days.
+僦|jiu|hire|Transport hire rather than a generic purchase price.
+僦價|jiujia|hire price|Rate paid for the hired transport.
+僦直|jiuzhi|hire charge|Assessed transport cost.
+戸算／戶算|husuan|household assessment|Fiscal count used as an allocation weight.
+通功共率|tonggong gonglü|pool work and share rates|Combined conversion of effort and proportional allocation.
+課|ke|assessment|Assigned work amount; not a generic classroom lesson.
+里法|lifa|li standard|Bu-per-li divisor for distance conversion.
+傳委輸|zhuan weishu|relay transport|Transfer through successive carriers in the grain problem.
+太倉|Taicang|Great Granary|Named state granary, not merely a large granary.
+并除|bing chu|divide in one go|Combine factors before the division.
+先行率|xianxing lü|rate of walking ahead|Advance-distance rate in the pursuit calculation.
+追及率|zhuiji lü|rate of catching up|Relative pursuit rate.
+箠|chui|rod|The golden rod whose sections form a weight progression.
+錐行|zhuixing|awl-shaped|Progression weights arranged 1,2,3,...; does not by itself specify a conical volume.
+鴈|yan|wild goose|Bird in the reciprocal-travel problem.
+假田|jia tian|leased field|The stated rental/farming arrangement.
+重今有術|chong jinyou shu|repeated “Suppose there is” method|Full compound name for chained proportional conversions.
+錢率|qianlü|cash rate|Rate of money per commodity quantity in the levy calculation.
+所出率|suochu lü|rates paid|Trial per-person contributions in false position.
+適足|shizu|exactly sufficient|Zero residual under one of the trial settings.
+蒲|pu|cattail|Plant in the doubling/halving growth problem.
+莞|guan|rush|The other plant in that problem.
+日分子|ri fenzi|numerator of the day-fraction|Numerator of the partial day.
+日分母|ri fenmu|denominator of the day-fraction|Denominator of the partial day.
+積重|jizhong|total weight|Volume multiplied by per-unit weight in the jade/stone calculation.
+通法|tongfa|convert the divisor|Expand the divisor under the stated common fractional unit.
+半法|banfa|half-divisor|Half-unit adjustment in the daily-travel false position.
+凡行|fanxing|total travel|Accumulated travel over the stated whole days.
+錯糅|cuorou|intermingled|Positive and negative entries mixed in the array chapter’s description.
+上禾|shang he|top-grade grain|First class of harvested stalks in the assessment arrays.
+中禾|zhong he|middle-grade grain|Second class of stalks.
+下禾|xia he|low-grade grain|Third class of stalks.
+消奪|xiaoduo|cancel and take away|Signed elimination language, kept distinct from a claim of equal magnitudes.
+品|pin|kind|Commodity/sign category according to the passage.
+類|lei|category|Matching kind against which an operation is performed.
+列行|lie hang|arrayed columns|Set of vertical assessment columns.
+物程|wu cheng|assessments of things|Commodity assessments in the signed array discussion.
+入|ru|enter|Apply the signed procedure to the array; distinguish 人 misprints, which remain in Chinese.
+差實|chashi; cha shi|difference dividend|Total difference between assessments; yield where grain is the content.
+實物|shi wu|actual things|Physical commodity quantities associated with the dividend.
+衡|heng|balance|Weighing instrument.
+質|zhi|weigh|Weighing operation; the edition’s local romanization is retained as printed.
+再程|zai cheng|twofold assessments|Two compared quantified relations.
+全|quan|integer part|Whole part of a mixed number.
+相除|xiangchu|subtract from one another|Signed-array cancellation context; ordinary division remains division elsewhere.
+令|ling|magistrate|Official in the grain-ration array, not the verb let.
+吏|li|clerk|Subordinate official, distinct from length li.
+從者|congzhe|attendant|Third ration category.
+設通|shetong|set up general procedures|Design a procedure that can handle a class of problems.
+空|kong|empty|Received empty result in the defective five-commodity directions, not silently supplied as a price.
+右方|youfang|right side|Location of the first assessment column.
+物品|wupin|kinds of things|Commodity categories in Dai’s sign-rule explanation.
+逮|dai|reach|Rope reaching the well’s depth; no absolute scale inferred from homogeneous ratios.
+大事|dashi|major tasks|Large computational tasks discussed by Liu Hui.
+精理|jingli|refined principles|Mathematical understanding contrasted with merely following a rule.
+要約|yaoyue|concise|Economy in the method; rod-resource counts are separately assessed.
+綴|zhui|arrange|Join or arrange positive/negative rod entries; 綴術 as a title is separately listed.
+價直|jiazhi|price value|Total price at the bottom of an assessment.
+上一位|shang yi wei|top position|Entry used as the cross-multiplication coefficient.
+當|dang|equivalent|Equality of represented commodity values or alignment as the passage specifies.
+相當|xiangdang|mutual equivalence|Pairwise commodity-rate equivalence.
+邪／衺|xie|diagonal; slanting|Oblique dimension or orientation; source variants retained.
+邪行|xie xing|oblique travel|Hypotenuse path in the walkers’ problem.
+異乘同除|yi cheng tong chu|multiply by the different, divide by the same|Traditional verbal rule for applying the sought and given rates.
+# Colophon names and title places
+葉祖洽|Ye Zuqia|Ye Zuqia|Name of the presenting collator as printed.
+王仲脩|Wang Zhongxiu|Wang Zhongxiu|Name of the collator as printed.
+錢長卿|Qian Changqing|Qian Changqing|Name of the collator as printed.
+韓宗古|Han Zonggu|Han Zonggu|Name attached to the library assistant office.
+趙彦若|Zhao Yanruo|Zhao Yanruo|Name of the library vice director as printed.
+韓治|Han Zhi|Han Zhi|Name in the presentation colophon.
+顧臨|Gu Lin|Gu Lin|Name in the presentation colophon.
+劉攽|Liu Ban|Liu Ban|Name in the presentation colophon.
+呂大防|Lü Dafang|Lü Dafang|Name with nominal fief of 2300 households.
+李淸臣|Li Qingchen|Li Qingchen|Name with nominal/actual fiefs of 2800/500 households.
+張璪|Zhang Zao|Zhang Zao|Name with nominal/actual fiefs of 2300/500 households.
+韓維|Han Wei|Han Wei|Name with nominal/actual fiefs of 2100/1000 households.
+呂公著|Lü Gongzhu|Lü Gongzhu|Name with nominal/actual fiefs of 6200/1900 households.
+司馬光|Sima Guang|Sima Guang|Name with nominal/actual fiefs of 4100/1500 households.
+張衡|Zhang Heng|Zhang Heng|Mathematician named in Zu Gengzhi’s critique.
+東平|Dongping|Dongping|Commandery title, not a residence inferred for the holder.
+平原|Pingyuan|Pingyuan|Commandery title.
+南陽|Nanyang|Nanyang|Commandery title.
+河内|Henei|Henei|Commandery title.
+休寧|Xiuning|Xiuning|Place attached to Dai Zhen’s name.
+闕里|Queli|Queli|Place designation attached to Kong Jihan’s signature.
+壽雲簃|Shouyun yi|Shouyun Annex|Named location of the postface signature.
+敏事齋|Minshi zhai|Minshi Studio|Named studio in the postface signature.
+
+# Further contextual senses and attested graph forms
+平|ping|equal|Equal value after redistribution; ordinary level/even meanings remain contextual.
+律嘉量斛|lü jia liang hu|Standard excellent-measure hu|The full inscription name; the final hu is a capacity vessel, not an additional adjective.
+羃勢|mi shi|areas along the heights|Cross-sectional area configuration in the volume comparison; distinguish 體勢, bodies and their configurations.
+質|zhi|zhi (“solid”)|Zhang Heng’s technical name for the cube in Liu Hui’s quotation, distinct from 質 meaning weigh in the birds problem.
+渾|hun|hun (“globe”)|Zhang Heng’s technical name for the sphere, retained in the criticism of his ratios.
+稱|cheng|weigh|The verb for weighing on a balance; not the homophonous/graphically different term 質 zhi.
+課程|kecheng|assessing|Liu Hui’s explanation of 程 in 方程.

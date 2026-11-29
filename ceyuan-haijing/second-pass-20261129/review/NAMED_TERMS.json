@@ -1,0 +1,2332 @@
+{
+  "units": [
+    {
+      "id": "ceyuan-002.19",
+      "changes": [
+        {
+          "old": "void area",
+          "new": "void rectangular product",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "虚積; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-002.21",
+      "changes": [
+        {
+          "old": "pole difference",
+          "new": "pole leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "極差 / 極較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "bright sum",
+          "new": "bright leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "明和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "void difference",
+          "new": "void leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "虚差 / 虚較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "through difference",
+          "new": "through leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "通差 / 通較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-002.22",
+      "changes": [
+        {
+          "old": "great-difference difference",
+          "new": "great-difference leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "大差差 / 大差較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "small-difference difference",
+          "new": "small-difference leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "小差差 / 小差較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "pole sum",
+          "new": "pole leg sum",
+          "all": true,
+          "layer": "composite: classic; translator's note",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "極和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "pole difference",
+          "new": "pole leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "極差 / 極較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "void sum",
+          "new": "void leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "虚和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "void difference",
+          "new": "void leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "虚差 / 虚較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "level difference",
+          "new": "level leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "平差 / 平較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-002.28",
+      "changes": [
+        {
+          "old": "height difference",
+          "new": "height leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "髙差 / 髙較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-002.29",
+      "changes": [
+        {
+          "old": "level difference",
+          "new": "level leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "平差 / 平較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "through sum",
+          "new": "through leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "通和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-003.5",
+      "changes": [
+        {
+          "old": "void sum",
+          "new": "void leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "虚和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-003.8",
+      "changes": [
+        {
+          "old": "small difference difference",
+          "new": "small-difference leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "小差較 / 小差差; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-003.11",
+      "changes": [
+        {
+          "old": "height difference",
+          "new": "height leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "髙差 / 髙較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-003.13",
+      "changes": [
+        {
+          "old": "pole difference",
+          "new": "pole leg difference",
+          "all": true,
+          "layer": "Siku editors",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "極差 / 極較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "void sum",
+          "new": "void leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "虚和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "great sum",
+          "new": "great leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "大和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-003.14",
+      "changes": [
+        {
+          "old": "imperial-pole difference",
+          "new": "imperial-pole leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "皇極差 / 皇極較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "void difference",
+          "new": "void leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "虚差 / 虚較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "great sum",
+          "new": "great leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "大和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-003.18",
+      "changes": [
+        {
+          "old": "imperial-pole difference",
+          "new": "imperial-pole leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "皇極差 / 皇極較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "great sum",
+          "new": "great leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "大和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-003.20",
+      "changes": [
+        {
+          "old": "pole sum",
+          "new": "pole leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "極和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "pole difference",
+          "new": "pole leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "極差 / 極較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "bright sum",
+          "new": "bright leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "明和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-003.21",
+      "changes": [
+        {
+          "old": "pole sum",
+          "new": "pole leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "極和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "bright sum",
+          "new": "bright leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "明和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "bright difference",
+          "new": "bright leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "明差 / 明較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "height difference",
+          "new": "height leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "髙差 / 髙較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-003.22",
+      "changes": [
+        {
+          "old": "pole sum",
+          "new": "pole leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "極和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "pole difference",
+          "new": "pole leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "極差 / 極較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "void sum",
+          "new": "void leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "虚和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "void difference",
+          "new": "void leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "虚差 / 虚較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "level difference",
+          "new": "level leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "平差 / 平較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-003.24",
+      "changes": [
+        {
+          "old": "great difference difference",
+          "new": "great-difference leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "大差較 / 大差差; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "small difference difference",
+          "new": "small-difference leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "小差較 / 小差差; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "pole sum",
+          "new": "pole leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "極和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "pole difference",
+          "new": "pole leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "極差 / 極較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "bright difference",
+          "new": "bright leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "明差 / 明較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "void difference",
+          "new": "void leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "虚差 / 虚較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "height difference",
+          "new": "height leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "髙差 / 髙較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "level difference",
+          "new": "level leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "平差 / 平較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-004.2",
+      "changes": [
+        {
+          "old": "great-difference sum",
+          "new": "great-difference leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "大差和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "great-difference difference",
+          "new": "great-difference leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "大差差 / 大差較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "small-difference sum",
+          "new": "small-difference leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "小差和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "small-difference difference",
+          "new": "small-difference leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "小差差 / 小差較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "bright difference",
+          "new": "bright leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "明差 / 明較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "void difference",
+          "new": "void leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "虚差 / 虚較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-004.4",
+      "changes": [
+        {
+          "old": "void difference",
+          "new": "void leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "虚差 / 虚較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-004.5",
+      "changes": [
+        {
+          "old": "great-difference sum",
+          "new": "great-difference leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "大差和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "small-difference sum",
+          "new": "small-difference leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "小差和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "void difference",
+          "new": "void leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "虚差 / 虚較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-004.6",
+      "changes": [
+        {
+          "old": "great-difference difference",
+          "new": "great-difference leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "大差差 / 大差較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "small-difference difference",
+          "new": "small-difference leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "小差差 / 小差較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "imperial-pole difference",
+          "new": "imperial-pole leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "皇極差 / 皇極較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-004.8",
+      "changes": [
+        {
+          "old": "great-difference difference",
+          "new": "great-difference leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "大差差 / 大差較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "small-difference difference",
+          "new": "small-difference leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "小差差 / 小差較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "pole difference",
+          "new": "pole leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "極差 / 極較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "void difference",
+          "new": "void leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "虚差 / 虚較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "through difference",
+          "new": "through leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "通差 / 通較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-004.9",
+      "changes": [
+        {
+          "old": "void difference",
+          "new": "void leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "虚差 / 虚較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-004.10",
+      "changes": [
+        {
+          "old": "great-difference difference",
+          "new": "great-difference leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "大差差 / 大差較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "small-difference difference",
+          "new": "small-difference leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "小差差 / 小差較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "bright difference",
+          "new": "bright leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "明差 / 明較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "height difference",
+          "new": "height leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "髙差 / 髙較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "level difference",
+          "new": "level leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "平差 / 平較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "side difference",
+          "new": "side leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "邊差 / 邊較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "bottom difference",
+          "new": "bottom leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "底差 / 底較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-004.11",
+      "changes": [
+        {
+          "old": "void sum",
+          "new": "void leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "虚和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "void difference",
+          "new": "void leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "虚差 / 虚較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-004.12",
+      "changes": [
+        {
+          "old": "great-difference difference",
+          "new": "great-difference leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "大差差 / 大差較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "small-difference difference",
+          "new": "small-difference leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "小差差 / 小差較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "pole difference",
+          "new": "pole leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "極差 / 極較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "bright difference",
+          "new": "bright leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "明差 / 明較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "void difference",
+          "new": "void leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "虚差 / 虚較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "height difference",
+          "new": "height leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "髙差 / 髙較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "level difference",
+          "new": "level leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "平差 / 平較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-004.13",
+      "changes": [
+        {
+          "old": "pole difference",
+          "new": "pole leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "極差 / 極較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "void difference",
+          "new": "void leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "虚差 / 虚較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "height difference",
+          "new": "height leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "髙差 / 髙較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "level difference",
+          "new": "level leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "平差 / 平較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "through difference",
+          "new": "through leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "通差 / 通較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-004.14",
+      "changes": [
+        {
+          "old": "bright sum",
+          "new": "bright leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "明和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "void difference",
+          "new": "void leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "虚差 / 虚較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "height difference",
+          "new": "height leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "髙差 / 髙較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "level difference",
+          "new": "level leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "平差 / 平較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-004.15",
+      "changes": [
+        {
+          "old": "great-difference difference",
+          "new": "great-difference leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "大差差 / 大差較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "small-difference difference",
+          "new": "small-difference leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "小差差 / 小差較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "bright sum",
+          "new": "bright leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "明和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "bright difference",
+          "new": "bright leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "明差 / 明較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "void difference",
+          "new": "void leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "虚差 / 虚較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "height difference",
+          "new": "height leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "髙差 / 髙較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "level difference",
+          "new": "level leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "平差 / 平較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-004.17",
+      "changes": [
+        {
+          "old": "imperial-pole difference",
+          "new": "imperial-pole leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "皇極差 / 皇極較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "height difference",
+          "new": "height leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "髙差 / 髙較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "level difference",
+          "new": "level leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "平差 / 平較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-004.19",
+      "changes": [
+        {
+          "old": "void difference",
+          "new": "void leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "虚差 / 虚較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-004.20",
+      "changes": [
+        {
+          "old": "bright sum",
+          "new": "bright leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "明和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "bright difference",
+          "new": "bright leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "明差 / 明較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-004.21",
+      "changes": [
+        {
+          "old": "height difference",
+          "new": "height leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "髙差 / 髙較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "level difference",
+          "new": "level leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "平差 / 平較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-004.23",
+      "changes": [
+        {
+          "old": "pole difference",
+          "new": "pole leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "極差 / 極較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "bright sum",
+          "new": "bright leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "明和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "void difference",
+          "new": "void leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "虚差 / 虚較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "height difference",
+          "new": "height leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "髙差 / 髙較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "level difference",
+          "new": "level leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "平差 / 平較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-004.24",
+      "changes": [
+        {
+          "old": "bright difference",
+          "new": "bright leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "明差 / 明較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-004.26",
+      "changes": [
+        {
+          "old": "pole difference",
+          "new": "pole leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "極差 / 極較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "bright sum",
+          "new": "bright leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "明和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-004.28",
+      "changes": [
+        {
+          "old": "imperial-pole difference",
+          "new": "imperial-pole leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "皇極差 / 皇極較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "height difference",
+          "new": "height leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "髙差 / 髙較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-004.29",
+      "changes": [
+        {
+          "old": "imperial-pole difference",
+          "new": "imperial-pole leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "皇極差 / 皇極較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "level difference",
+          "new": "level leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "平差 / 平較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-004.34",
+      "changes": [
+        {
+          "old": "bright difference",
+          "new": "bright leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "明差 / 明較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-004.35",
+      "changes": [
+        {
+          "old": "void sum",
+          "new": "void leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "虚和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-005.2",
+      "changes": [
+        {
+          "old": "pole difference",
+          "new": "pole leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "極差 / 極較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "bright sum",
+          "new": "bright leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "明和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-005.3",
+      "changes": [
+        {
+          "old": "bright sum",
+          "new": "bright leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "明和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "void sum",
+          "new": "void leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "虚和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-005.5",
+      "changes": [
+        {
+          "old": "pole sum",
+          "new": "pole leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "極和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "pole difference",
+          "new": "pole leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "極差 / 極較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "void difference",
+          "new": "void leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "虚差 / 虚較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "height sum",
+          "new": "height leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "髙和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "height difference",
+          "new": "height leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "髙差 / 髙較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-005.6",
+      "changes": [
+        {
+          "old": "pole sum",
+          "new": "pole leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "極和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "pole difference",
+          "new": "pole leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "極差 / 極較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "void difference",
+          "new": "void leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "虚差 / 虚較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "level sum",
+          "new": "level leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "平和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "level difference",
+          "new": "level leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "平差 / 平較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-005.8",
+      "changes": [
+        {
+          "old": "pole difference",
+          "new": "pole leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "極差 / 極較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "level difference",
+          "new": "level leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "平差 / 平較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "side difference",
+          "new": "side leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "邊差 / 邊較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-005.9",
+      "changes": [
+        {
+          "old": "pole difference",
+          "new": "pole leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "極差 / 極較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "height difference",
+          "new": "height leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "髙差 / 髙較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "bottom difference",
+          "new": "bottom leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "底差 / 底較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-005.10",
+      "changes": [
+        {
+          "old": "pole difference",
+          "new": "pole leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "極差 / 極較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "bright difference",
+          "new": "bright leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "明差 / 明較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "height difference",
+          "new": "height leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "髙差 / 髙較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "level difference",
+          "new": "level leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "平差 / 平較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-005.11",
+      "changes": [
+        {
+          "old": "great-difference difference",
+          "new": "great-difference leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "大差差 / 大差較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "small-difference difference",
+          "new": "small-difference leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "小差差 / 小差較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "pole difference",
+          "new": "pole leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "極差 / 極較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "bright difference",
+          "new": "bright leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "明差 / 明較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "height difference",
+          "new": "height leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "髙差 / 髙較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "level difference",
+          "new": "level leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "平差 / 平較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-005.12",
+      "changes": [
+        {
+          "old": "bright sum",
+          "new": "bright leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "明和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "height difference",
+          "new": "height leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "髙差 / 髙較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "level difference",
+          "new": "level leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "平差 / 平較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-005.13",
+      "changes": [
+        {
+          "old": "void difference",
+          "new": "void leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "虚差 / 虚較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-005.14",
+      "changes": [
+        {
+          "old": "height difference",
+          "new": "height leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "髙差 / 髙較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "level difference",
+          "new": "level leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "平差 / 平較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "through difference",
+          "new": "through leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "通差 / 通較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "side difference",
+          "new": "side leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "邊差 / 邊較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "bottom difference",
+          "new": "bottom leg difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "底差 / 底較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-007.14",
+      "changes": [
+        {
+          "old": "rectangular area",
+          "new": "rectangular product",
+          "all": true,
+          "layer": "composite: classic; unattributed small-print note",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "直積; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-009.21",
+      "changes": [
+        {
+          "old": "bright sum",
+          "new": "bright leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "明和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-014.31",
+      "changes": [
+        {
+          "old": "void area",
+          "new": "void rectangular product",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "虚積; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-015.20",
+      "changes": [
+        {
+          "old": "small sum",
+          "new": "small leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "小和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-016.4",
+      "changes": [
+        {
+          "old": "imperial-pole sum",
+          "new": "imperial-pole leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "皇極和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "great sum",
+          "new": "great leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "大和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "small sum",
+          "new": "small leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "小和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-016.5",
+      "changes": [
+        {
+          "old": "great sum",
+          "new": "great leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "大和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "small sum",
+          "new": "small leg sum",
+          "all": true,
+          "layer": "composite: classic; unattributed small-print note",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "小和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-016.8",
+      "changes": [
+        {
+          "old": "great sum",
+          "new": "great leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "大和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "small sum",
+          "new": "small leg sum",
+          "all": true,
+          "layer": "composite: classic; translator's note",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "小和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-016.11",
+      "changes": [
+        {
+          "old": "small sum",
+          "new": "small leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "小和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-017.22",
+      "changes": [
+        {
+          "old": "rectangular area",
+          "new": "rectangular product",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "直積; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-017.31",
+      "changes": [
+        {
+          "old": "void area",
+          "new": "void rectangular product",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "虚積; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-017.34",
+      "changes": [
+        {
+          "old": "height area",
+          "new": "height rectangular product",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "髙積; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-019.1",
+      "changes": [
+        {
+          "old": "imperial pole sum",
+          "new": "imperial-pole leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "皇極和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "great sum",
+          "new": "great leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "大和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "small sum",
+          "new": "small leg sum",
+          "all": true,
+          "layer": "composite: unattributed small-print note; classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "小和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-019.4",
+      "changes": [
+        {
+          "old": "great sum",
+          "new": "great leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "大和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "small sum",
+          "new": "small leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "小和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-020.7",
+      "changes": [
+        {
+          "old": "void area",
+          "new": "void rectangular product",
+          "all": true,
+          "layer": "composite: classic; translator's note",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "虚積; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-020.13",
+      "changes": [
+        {
+          "old": "void sum",
+          "new": "void leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "虚和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "rectangular area",
+          "new": "rectangular product",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "直積; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-020.14",
+      "changes": [
+        {
+          "old": "small sum",
+          "new": "small leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "小和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-020.15",
+      "changes": [
+        {
+          "old": "void sum",
+          "new": "void leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "虚和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "small sum",
+          "new": "small leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "小和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "void area",
+          "new": "void rectangular product",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "虚積; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-020.19",
+      "changes": [
+        {
+          "old": "rectangular area",
+          "new": "rectangular product",
+          "all": true,
+          "layer": "composite: classic; translator's note",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "直積; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-020.20",
+      "changes": [
+        {
+          "old": "rectangular area",
+          "new": "rectangular product",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "直積; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-020.21",
+      "changes": [
+        {
+          "old": "rectangular area",
+          "new": "rectangular product",
+          "all": true,
+          "layer": "composite: classic; translator's note",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "直積; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-020.22",
+      "changes": [
+        {
+          "old": "rectangular area",
+          "new": "rectangular product",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "直積; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-020.24",
+      "changes": [
+        {
+          "old": "rectangular area",
+          "new": "rectangular product",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "直積; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-020.28",
+      "changes": [
+        {
+          "old": "rectangular area",
+          "new": "rectangular product",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "直積; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-021.18",
+      "changes": [
+        {
+          "old": "void sum",
+          "new": "void leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "虚和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-021.19",
+      "changes": [
+        {
+          "old": "void sum",
+          "new": "void leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "虚和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "rectangle area",
+          "new": "rectangular product",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "直積; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-021.25",
+      "changes": [
+        {
+          "old": "void sum",
+          "new": "void leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "虚和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-022.6",
+      "changes": [
+        {
+          "old": "imperial-pole sum",
+          "new": "imperial-pole leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "皇極和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "rectangle area",
+          "new": "rectangular product",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "直積; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-022.9",
+      "changes": [
+        {
+          "old": "imperial-pole sum",
+          "new": "imperial-pole leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "皇極和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        },
+        {
+          "old": "rectangle area",
+          "new": "rectangular product",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "直積; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-022.12",
+      "changes": [
+        {
+          "old": "rectangle area",
+          "new": "rectangular product",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "直積; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-022.25",
+      "changes": [
+        {
+          "old": "great sum",
+          "new": "great leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "大和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-023.10",
+      "changes": [
+        {
+          "old": "bright sum",
+          "new": "bright leg sum",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "明和; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-024.24",
+      "changes": [
+        {
+          "old": "void difference",
+          "new": "void leg difference",
+          "all": true,
+          "layer": "Siku editors",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "虚差 / 虚較; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    },
+    {
+      "id": "ceyuan-029.28",
+      "changes": [
+        {
+          "old": "base square-difference",
+          "new": "base-square difference",
+          "all": true,
+          "layer": "classic",
+          "reason": "Use the same explicit name for the named triangle’s leg sum, leg difference, or base–altitude rectangular product throughout.",
+          "evidence": "勾方差; compare the definitions and values in ceyuan-002.4–22.",
+          "kind": "term"
+        }
+      ],
+      "review": "Named sum/difference and product consistency checked against the established triangle definitions; each change receives a separate rereading."
+    }
+  ]
+}

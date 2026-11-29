@@ -1,0 +1,215 @@
+category	zh	romanization	rendering	reason
+Geometry	勾、句	gou	base	First leg of a right triangle; keep the supplied edition’s orientation.
+Geometry	股	gu	altitude	Second leg, distinguished from a general height.
+Geometry	弦	xian	hypotenuse	Side opposite the right angle.
+Geometry	勾股	gougu	right triangle; base and altitude	Figure in geometric constructions; the two named operands in operations.
+Geometry	勾股和、和	gougu he; he	leg sum	Sum of the two legs, not the perimeter; explicit “sum of base and altitude” has the same referent.
+Geometry	勾股較、勾股差、較	gougu jiao; gougu cha; jiao	leg difference	Altitude minus base in the stated configuration; retain explicitly reversed subtractions when stated.
+Geometry	三事和、三事	sanshi he	perimeter	Sum of the three sides; distinguish from the two-leg sum.
+Geometry	勾弦和	gouxianhe	sum of base and hypotenuse	Preserve the named operands.
+Geometry	股弦和	guxianhe	sum of altitude and hypotenuse	Preserve the named operands.
+Geometry	勾弦較、勾弦差	gouxianjiao; gouxian cha	base–hypotenuse difference	Hypotenuse minus base, the greater hypotenuse–leg difference.
+Geometry	股弦較、股弦差	guxianjiao; guxian cha	altitude–hypotenuse difference	Hypotenuse minus altitude, the lesser hypotenuse–leg difference.
+Geometry	弦較和、弦較共	xianjiao he; xianjiaogong	sum of hypotenuse and leg difference	Add the hypotenuse and altitude-minus-base difference.
+Geometry	弦較較	xianjiao jiao	difference between hypotenuse and leg difference	Subtract the leg difference from the hypotenuse.
+Geometry	弦和和	xianhe he	sum of hypotenuse and leg sum	Equivalent to perimeter; keep the explicit operands when the argument uses them.
+Geometry	弦和較	xianhe jiao	difference between leg sum and hypotenuse	Leg sum minus hypotenuse; the order is essential.
+Geometry	大差	dacha	great difference	Hypotenuse minus base; in qualified smaller triangles, greater hypotenuse–leg difference.
+Geometry	小差	xiaocha	small difference	Hypotenuse minus altitude; in qualified smaller triangles, lesser hypotenuse–leg difference.
+Geometry	中差	zhongcha	middle difference	Altitude minus base of the full triangle, unless the text explicitly specifies another figure.
+Geometry	大中差	dazhongcha	great middle difference	Retain the distinct received label; determine its value from its local definition.
+Geometry	小中差	xiaozhongcha	small middle difference	Retain the distinct received label; determine its value from its local definition.
+Geometry	雙差	shuangcha	double difference	The two hypotenuse–leg differences together, not automatically twice one difference.
+Geometry	角差	jiaocha	corner difference	Height altitude minus level base; 161 in the standard configuration.
+Geometry	逺差、遠差	yuancha	far difference	Alternative name of corner difference in 002.21.
+Geometry	次差	cicha	secondary difference	Bright and □ leg differences together; 77.
+Geometry	近差	jincha	near difference	Alternative name of secondary difference.
+Geometry	戾〈音列〉和	liehe	contrary sum	Received 戾 with the pronunciation gloss 音列 in 002.21; a defined sum of 77.
+Geometry	混同和	huntong he	amalgamated sum	The stated combined segments; a defined label, not any ordinary addition.
+Geometry	旁差、傍差	pangcha; bangcha	adjacent difference	49 in the standard configuration; not 邊差, the side triangle’s leg difference.
+Geometry	蓌差	cuocha	cuo difference	Adjacent minus void leg difference, 7; retain the rare-character reading supplied by 蓌音剉.
+Geometry	蓌和	cuohe	cuo sum	Adjacent plus void leg difference, 91.
+Geometry	勾圓差	gouyuan cha	base–circle difference	Base minus circle diameter in the full construction; 80.
+Geometry	股圓差	guyuan cha	altitude–circle difference	Altitude minus circle diameter in the full construction; 360.
+Geometry	勾方差	gou fangcha	base-square difference	Base minus yellow-square side in the specified figure; a length, not a difference of squared lengths.
+Geometry	股方差	gu fangcha	altitude-square difference	Altitude minus yellow-square side; a length.
+Geometry	太差	tai cha	tai difference	Retain this local received label rather than silently substituting 大差.
+Geometry	圓徑、城徑、全徑	jing; yuanjing; chengjing; quanjing	circle diameter; city diameter; full diameter	Same length with the source’s explicit qualifier preserved.
+Geometry	半徑、半城徑	banjing	radius; half the city diameter	Canonical noun radius; the explicit operation “halve the diameter” is retained as an operation.
+Geometry	圓半、容圓半	gou wai rong yuan ban; gu wai rong yuan ban	half circle; half-circle construction	A construction, not a synonym for radius; see 006.34/37 and 020.22.
+Geometry	黄方、黄、黄方面	huangfang; huang; huangfang mian	yellow-square side	The length unless 冪 or an area operation explicitly specifies its square.
+Geometry	黄方冪	huang fang mi	area of the yellow square	Square of the yellow-square side, kept distinct from the side itself.
+Geometry	冪、羃、幂	mi	square; area	Square of a stated length in computations; area for a figure already named as a square.
+Geometry	積、直積	ji; zhiji	rectangular product	Unhalved base times altitude in this work’s circle identities; do not substitute the triangle’s half-product area.
+Geometry	倍積、二積、陪積	bei ji; peiji	doubled product	Twice the stated unhalved base–altitude product.
+Geometry	梯、矮梯	 ti; aiti	trapezoid; low trapezoid	Retain the shape and its distinguishing adjective.
+Geometry	半梯、半矮梯	banti; ban aiti	half trapezoid; half low trapezoid	The named construction, not an instruction to halve every associated length.
+Geometry	梯頭、梯底	titou; tidi	trapezoid head; trapezoid bottom	The two specified parallel ends; preserve numerator/denominator roles in similar triangles.
+Geometry	股尖	gujian	altitude tip	The small end segment in the auxiliary triangle.
+Geometry	正勾、正股	zhenggou; zhenggu	proper base; proper altitude	Retain the qualification identifying the construction’s own leg.
+Geometry	内率、外率、虚率	neilü; wailü; xulü	inner rate; outer rate; void rate	Three defined combinations used to obtain the void rectangular product.
+Geometry	古率、徽率、密率	gu lü; Hui lü; mi lü	ancient rate; Hui’s rate; close rate	Names in the preface; do not import numerical values absent from the passage.
+Geometry	截弧、截矢、截背	jiehu; jieshi; jiebei	cut arc; cut sagitta; cut back	Keep the received construction names and distinguish their objects.
+Geometry	角	jiao	angle	Geometrical sense, distinct from 較 and 角差.
+Geometry	九容	jiu rong	nine containments	The received name of Dongyuan’s circle constructions.
+Geometry	勾股容圓	gougu rong yuan	circle inscribed in a right triangle	The full triangle’s inscribed circle.
+Geometry	勾上容圓	gou shang rong yuan	circle contained on the base	Distinct named construction; do not replace with the ordinary incircle.
+Geometry	股上容圓	gu shang rong yuan	circle contained on the altitude	Distinct named construction.
+Geometry	勾股上容圓	gougu shang rong yuan	circle contained on the base and altitude	Distinct named construction.
+Geometry	弦上容圓	xian shang rong yuan	circle contained on the hypotenuse	The construction of 006.19, used again in 029.25; not the ordinary incircle formula.
+Geometry	勾外容圓	gou wai rong yuan	circle contained outside the base	Use the specified hypotenuse/leg-difference denominator.
+Geometry	股外容圓	gu wai rong yuan	circle contained outside the altitude	Keep distinct from the exterior-base construction.
+Geometry	弦外容圓	xian wai rong yuan	circle contained outside the hypotenuse	Diameter uses hypotenuse plus leg sum, as the source states.
+Operations	立天元一、天元	tianyuan; li tianyuan yi	set up the celestial unknown; celestial unknown	Historical unknown setup, without adding modern variable symbols to the running text.
+Operations	太	tai	constant term	Coefficient-column marker; not a numerical one.
+Operations	元	yuan	unknown-term position; unknown term	Marker or term according to syntax; do not infer a complete array from a surviving glyph.
+Operations	實	shi	dividend	Dividend in division or root extraction, retaining the historical role.
+Operations	法	fa	divisor; method	Divisor within an operation; method or rule when it names a procedure.
+Operations	平實、平方實	pingshi; pingfangshi	dividend for square-root extraction	Here a root-extraction dividend, distinct from the equalizing dividend of the Nine Chapters.
+Operations	立實、立方實	lishi; lifangshi	dividend for cube-root extraction	Degree-sensitive historical dividend.
+Operations	弦方實	xian fang shi	dividend for square-root extraction of the hypotenuse	Do not mistake 方 for an unrelated geometric area.
+Operations	從、縱、從方	cong; zong; congfang	following coefficient	Historical coefficient slot; not a free-standing instruction to join or a spatial length.
+Operations	亷、廉	lian	edge coefficient	Coefficient slot, with first/second etc. preserved.
+Operations	從亷	conglian	following edge coefficient	Preserve the coefficient’s historical qualification.
+Operations	隅、隅法	yu; yufa	corner coefficient	Leading coefficient in the relevant root-extraction arrangement.
+Operations	常法	changfa	constant divisor	The historical fixed/leading divisor, not the polynomial’s constant term.
+Operations	益	yi	augmenting	Historical coefficient qualification; do not assign one universal modern algebraic sign.
+Operations	益從	yicong	augmenting following coefficient	Preserve the source’s role; sign interpretation is checked in each equation.
+Operations	益方	yifang	augmenting coefficient	The specified following/square-root coefficient slot.
+Operations	益亷	yilian	augmenting edge coefficient	Keep the ordinal and coefficient magnitude.
+Operations	益隅	yiyu	augmenting corner coefficient	Not interchangeable with an empty corner.
+Operations	負隅	fu yu	negative corner coefficient	Explicit negative qualification.
+Operations	虚法、虛法	xufa	void divisor	Historical sign/operation qualification; does not mean a missing or zero divisor.
+Operations	虚隅	xuyu	void corner coefficient	Distinct from 隅空.
+Operations	虚從	xu cong	void following coefficient	Preserve the historical qualifier.
+Operations	空	kong	zero; empty	An empty coefficient position is zero; distinguish from 虚.
+Operations	平方、開平方、平開	pingfang; pingkai	apply square-root extraction	The historical procedure may include following coefficients, so it is not always a bare radical operation.
+Operations	立方、開立方	lifang	apply cube-root extraction	Preserve coefficient-bearing historical procedure; “cube” when naming a power.
+Operations	帶縱平方	daizong pingfang	square-root extraction with a following coefficient	The following coefficient is algebraic, not a lengthwise extension.
+Operations	帶縱立方	daizong lifang	cube-root extraction with accompanying coefficients	The root extraction includes the stated lower-order coefficients.
+Operations	三乘方、三乗方	sanchengfang; san cheng fang	third-multiplication power	Fourth degree in modern notation; retain the historical name in running translation.
+Operations	五乘方	wucheng fang	fifth-multiplication power	Sixth degree in modern notation; do not misread as a fifth power.
+Operations	益積	yiji	augmented dividend	Historical procedure; not an instruction to add an unspecified area.
+Operations	倒積開	daoji kai	root extraction with reversal of the dividend	No reciprocal is taken unless explicitly specified.
+Operations	翻法、翻開	fanfa; fankai	root extraction with reversal	Keep the reversal qualification rather than silently replacing it with a modern equation.
+Operations	相消	xiangxiao	cancel; cancellation	Cancel equal expressions by corresponding additions/subtractions; distinct from 方程.
+Operations	方程	fangcheng	rectangular arrays	The historically named arrangement and procedure; not the tianyuan setup.
+Operations	大衍術	dayan shu	Great Extension method	Retain the method’s own name and the editors’ distinction from rectangular arrays.
+Operations	借根方、借根法	jiegenfang; jiegen fa	borrowed-root method	Received later terminology in the Siku commentary, without endorsing its historical claims.
+Operations	正、負	zhengfu	positive and negative	Preserve explicitly stated sign distinctions.
+Operations	多、少	duo; shao	more; less	Signed coefficient wording in arrays; in walks, excess or shortfall as syntax requires.
+Operations	自之、自乘、自增乘	zizengcheng	multiply by itself	Square the specified quantity, with its retained denominator still attached.
+Operations	再自之、再自乘	zaizicheng	multiply once more by the original quantity	Often produces a cube after a preceding square; context and stated numbers control the repeated multiplication.
+Operations	相乘、相增乘	xiangzeng cheng	multiply together	The two operands multiply one another, not separately by themselves.
+Operations	因、乘	yin	multiply	Preserve the explicitly stated multiplier.
+Operations	併、並、共、得	bing; gong; de; xiangde	add; together; joined with	得 may express addition in the named-segment identities; distinguish from obtaining a result.
+Operations	倍、二之	bei	double	Multiply by 2, preserving any already retained denominator.
+Operations	半、折半	ban	halve	Divide the stated number by 2.
+Operations	加五	jia wu	add five; add half the amount	Retain literal running wording where received; the Siku 018.10 gloss explains the computational half increment.
+Operations	段	duan	times; one full quantity; half the quantity	Counting multiplicity, not a separate length or arbitrary piece.
+Operations	置、在地	zai di	set out; set out for calculation	Placement of a quantity in the calculation, not physical placement on earth.
+Operations	副置、副之	fuzhi; fu	set out in duplicate; duplicate	Preserve the distinct upper and lower copies.
+Operations	上位、下位	shangwei	upper position; lower position	Positions in the working, not geographical locations.
+Operations	寄左	jizuo	set aside on the left	Store an expression for later comparison.
+Operations	寄、寄數	ji; jishu	set aside; stored number	Temporary storage; “retain” when the object is a denominator.
+Operations	泛寄、權寄	fanji; quanji	set aside provisionally	Temporary storage of an intermediate quantity.
+Operations	寄母、帶分、寄分	jimu; jifen	retain the denominator; carrying a denominator	The division has not been performed; track denominator factors throughout.
+Operations	不受除、不除	bushouchu	do not perform the division	Unperformed division gives an expression carrying the stated denominator, not an actual unscaled length.
+Operations	分母、母	fenmu	denominator	Also a fixed ratio denominator; keep distinct from an actual divisor operation.
+Operations	分子、子	fenzi	numerator	Use the stated fraction’s numerator, not an unrelated quantity.
+Operations	通之	tong	multiply by the retained denominator	In denominator-clearing contexts; the actual operand must be explicit.
+Operations	通分	tongfen	working with fractions; convert to fractional parts; bring to the same denominator	General discussion of fractions in 033.19; specific operations depend on local numerator/denominator context.
+Operations	就分	jiu fen	working with the retained fraction	Respect the fraction’s numerator scale.
+Operations	齊同	qi tong	bring to the same denominator	Equalize the scales before cancellation.
+Operations	約、相約、約分	yue; yuefen	reduce; reduce fractions	Reduction by a common measure; not a rough approximation.
+Operations	度盡	dujin	measure out completely	Exact divisibility in the reduction procedure.
+Operations	率	lü	rate	A proportional quantity; do not replace all occurrences with an unspecified ratio.
+Operations	泛率、汎率	fanlü	provisional rate	An introduced intermediate rate.
+Operations	泛實	fanshi	provisional dividend	Intermediate dividend in the proportion/reduction procedure.
+Operations	差率、和率、較率	chalü; helü; jiaolü	difference rate; leg-sum rate; leg-difference rate	Distinguish the rate’s mathematical object.
+Operations	壘率	leilü	scale factor	Multiplier recovering each similar figure’s quantities.
+Operations	真數	zhenshu	true number	The recovered unscaled quantity, after reducing rates and restoring scale.
+Operations	次率、平率、旁率	cilü; pinglü; panglü	secondary rate; level rate; adjacent rate	The named intermediate roles in the algorithm.
+Operations	消息	xiaoxi	adjust	The stated adjustment of the reduced difference rate.
+Operations	同數、相同數	tongshu; xiangtong shu	equal quantity	An expression equal to the one set aside, before cancellation.
+Operations	前數、後數	qian shu; hou shu	former number; latter number	Ordered quantities; never reverse their roles.
+Operations	行	hang	column	Arrangement of coefficients in rectangular arrays, according to the local orientation.
+Operations	式、下式	shi; xiashi	form; following form	The transmitted computational display; do not reconstruct missing entries.
+Operations	條段、段落	tiaoduan; duanluo	provisions; intermediate steps	Algorithmic organization, not extra numerical factors.
+Operations	筆算、布算	bisuan; bu suan	written calculation; applying reckoning	Distinguish the later written procedure from setting out reckoning.
+Operations	九九	jiujiu	nine-nines	Elementary multiplication reckoning; preserve the historical idiom.
+Operations	奇零、竒零	jiling	fractional parts	Not parity or an unexplained odd remainder.
+Operations	之分	zhi fen	fractional parts	Chapter heading introduces fractionally specified walking relations.
+Operations	我取汝	—	I take a fraction of yours	Add the stated fraction of the other person’s distance to one’s own; do not equate the two directly.
+Problems	或問	—	Someone asks	Preserve the question marker.
+Problems	答曰、荅曰	—	Answer:	Preserve the answer marker and all stated numbers.
+Problems	法曰	—	Rule:	Keep distinct from Method and Working.
+Problems	草曰、細草	cao; xicao	Working:	Detailed working, not an editorial summary.
+Problems	問答同前	—	question and answer are the same as before	Do not invent a new answer or drop the reference.
+Problems	合問	—	this agrees with the question	Retain the received closing claim even where a separate note identifies a defect.
+Problems	識别、别得	shibie; bie	by identification; separately one finds	Marks a geometrical identification used by the working.
+Problems	共步、和步	gong bu; hebu	combined distance; sum in bu	Total of the specified walks, with the participants retained.
+Problems	少步、不及步	shao bu; buji bu	shortfall in bu	Subtraction direction follows the problem’s comparison.
+Problems	多步、却多步	duo bu; que duo bu	excess in bu	Preserve whose distance exceeds whose.
+Problems	斜步、斜行	xie bu	oblique distance; walk obliquely	Sightline traversal, distinct from straight walks.
+Problems	就步、就數	jiubu; jiu shu	return-and-join distance	Use the specific returning/joining segment, not every oblique segment indiscriminately.
+Problems	大斜、大平	da xie; da ping	great oblique; great level	Retain the local descriptive names.
+Problems	甲、乙、丙、丁、戊、己、庚、壬	Jia; Yi; Bing; Ding; Wu; Ji; Geng; Ren	Jia, Yi, Bing, Ding, Wu, Ji, Geng, Ren	People labels kept in the edition’s romanization; no substitution with modern variables.
+Problems	乾、艮、坤、㢲、巽	Qian; Gen; Kun; Xun	Qian northwest; Gen northeast; Kun southwest; Xun southeast	Directional corner labels in the city diagram; variants preserved in Chinese.
+Problems	槐	huai	locust tree	Preserve the ordinary tree name; no unsupported Latin species identification.
+Measures	步、歩	bu	bu	Retain the received unit, including when area-like quantities are numerically labelled 步; no modern SI conversion.
+Measures	分	fen	fen; part	Decimal subdivision in coefficient magnitudes; fractional part where syntax specifies a fraction.
+Measures	釐	li	li	Hundredth in the stated decimal coefficient convention; distinguish from 里.
+Measures	里	li	li	Distance measure where present; do not conflate with decimal 釐.
+Measures	卷	juan	juan	Book division, not a physical roll-count reconstruction.
+Editorial	案、按、臣等謹案	—	Siku editors	Explicit editorial voice, including the complete opening abstract; nested small-print notes remain distinct.
+Editorial	〈unattributed small print〉	—	[Note: …]	Typography alone does not establish authorship.
+Editorial	□	—	□	Retain the supplied blank; it can be a figure label or untranscribed computational material.
+Editorial	叀	zhuan	叀	Retain the received figure label; do not silently replace the source’s □ occurrences.
+Editorial	丨、○	—	丨, ○	Preserve surviving array signs, conventionally one/zero where positional context supports that reading.
+Editorial	卜、呔	—	卜, 呔	Retain anomalous array material without inventing missing coefficients.
+Editorial	總纂官	zongzuan guan	Chief compilers	Title in the Siku sign-off.
+Editorial	總校官	zongjiao guan	Chief collator	Distinct editorial office.
+Editorial	翰林學士	Hanlin xueshi	Hanlin Academician	Received biographical office in the abstract.
+Editorial	翰林修撰	xiuzhuan	Senior Compiler of the Hanlin Academy	Office in the postface; Hucker (1985), p. 247, entry 2614.
+Editorial	承直郎	chengzhi lang	Gentleman for Fostering Uprightness	Rank title, distinct from a generic gentleman; Hucker (1985), p. 126, entry 467.
+Editorial	進士	jinshi	jinshi	Examination designation; do not substitute a modern academic degree.
+Editorial	籌人、疇人	chouren	mathematical specialists	Received collective description.
+Editorial	立成	licheng	ready-made tables	Precomputed tables criticized in the Siku historical account.
+Editorial	蒙養齋	Mengyang zhai	Mengyang Studio	Retain the named institution.
+Works	測圓海鏡	Ceyuan haijing	Sea Mirror of Circle Measurements	The supplied edition’s title.
+Works	欽定四庫全書	Qinding Siku quanshu	Imperially Commissioned Complete Library of the Four Treasuries	Keep the collection’s established title and official qualifier.
+Works	元史	Yuanshi	History of the Yuan	Received historical work cited in the abstract.
+Works	九章	Jiuzhang	Nine Chapters	In 001.3 Qin’s work is meant; in 001.4 the ancient work is meant. Preserve the received abbreviated title, with context distinguished.
+Works	授時草	Shoushi cao	Workings of the Season-Granting System	Received title; no completion from another edition.
+Works	四元玉鑑	Siyuan yujian	Jade Mirror of the Four Unknowns	Retain the inherited title.
+Works	分類釋術	Fenlei shishu	Methods Explained by Category	Received title of Gu Yingxiang’s work.
+Works	同文算指	Tongwen suanzhi	Guide to Calculation in the Common Script	Retain the inherited title.
+Works	勾股義	Gougu yi	Meaning of Base and Altitude	Retain title and its technical operands; an initial English article is not a different title.
+Works	赤水遺珍	Chishui yizhen	Pearls Left at the Red Water	Retain the received work title.
+Works	唐百家詩選	Tang baijia shixuan	Selection of Poems by a Hundred Tang Poets	Literary work cited by Li Ye.
+Works	鈐經	Qianjing	Qianjing	Retain the cited title without inventing bibliographical identification.
+Works	算經	Suanjing	Mathematical Classic	Generic/abbreviated received title in the commentary.
+Works	張邱建算經	Zhang Qiujian suanjing	Mathematical Classic of Zhang Qiujian	Keep the cited author and work distinct from Qin’s Nine Sections.
+Works	測圓門	Ceyuan men	Circle-Measuring Section	Dongyuan’s named section, not the title of this whole book.
+Works	提要、子部、天文算法類	tiyao; zibu; tianwen suanfa lei	Summary; Masters section; category of astronomy and mathematical methods	Preserve collection classification and its stated numbers.
+Operations	減、減於、減去	jian	subtract; subtract from	減於 reverses the surface order of the named operands; preserve the minuend explicitly.
+Operations	除、除之	chu	divide	The specified divisor acts on the stated dividend; distinguish cancellation/removal where the context expressly requires it.
+Operations	實如法而一、如法而一	—	divide the dividend by the divisor	Historical division instruction, preserving numerator and denominator order.
+Operations	上法下實	—	divisor above, dividend below	The source’s display order does not reverse the division.
+Operations	自增乘	zizeng cheng	multiply by itself	Retain as self-multiplication rather than adding an extra increment.
+Operations	帶縱	daizong	with a following coefficient; with accompanying coefficients	Quadratic following coefficient or the stated lower coefficients of higher-degree extraction.
+Operations	方	fang	coefficient; square term	Coefficient slot in a rule, squared unknown term in a polynomial description; distinguish both from an ordinary geometric square.
+Operations	商、次商	shang; cishang	quotient; secondary quotient	Root-extraction quotient or its next increment as context states; do not add an absent secondary quotient.
+Operations	不足	buzu	deficit	Preserve the specified amount and its subtraction direction.
+Problems	假令	—	Suppose	Actual setup marker of the city construction in 006.5.
+Names	李冶、鏡齋、敬齋	Li Ye; Jingzhai	Li Ye; Master Jingzhai	Retain the received author and appellation forms; their biographical characterization is reported, not independently established.
+Names	秦九韶	Qin Jiushao	Qin Jiushao	Author named in the Siku discussion of Great Extension.
+Names	唐順之、頋應祥	Tang Shunzhi; Gu Yingxiang	Tang Shunzhi; Gu Yingxiang	Retain the people named in the correspondence and later adaptation.
+Names	利瑪竇、徐光啟、李之𧁑	Matteo Ricci; Xu Guangqi; Li Zhizao	Matteo Ricci; Xu Guangqi; Li Zhizao	Preserve the supplied romanized identifications and the rare Chinese character.
+Names	梅㲄成、瑴成	Mei Juecheng	Mei Juecheng	Received variant characters remain unchanged; use one English personal name.
+Names	聖祖仁皇帝	Shengzu Ren	Emperor Shengzu Ren	Translate the received imperial designation without silently replacing it with a different reign-name form.
+Names	紀昀、陸錫熊、孫士毅、陸費墀	Ji Yun; Lu Xixiong; Sun Shiyi; Lufei Chi	Ji Yun; Lu Xixiong; Sun Shiyi; Lufei Chi	Names in the Siku compilers’ and collator’s sign-off; retain Lufei as the compound surname.
+Names	洞淵	Dongyuan	Dongyuan	The named authority for the nine containments; do not conflate with the later scholar Dai Zhen’s Dongyuan appellation in a companion work.
+Names	克修、王德淵	Kexiu; Wang Deyuan	Kexiu; Wang Deyuan	Names in the postface; keep the son and the postface author distinct.
+Names	張邱建、夏侯陽、孫子	Zhang Qiujian; Xiahou Yang; Sunzi	Zhang Qiujian; Xiahou Yang; Sunzi	Mathematical authors named by the commentary; preserve its claims as attributed statements.

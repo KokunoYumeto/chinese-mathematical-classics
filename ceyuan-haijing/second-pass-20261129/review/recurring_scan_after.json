@@ -1,0 +1,478 @@
+{
+  "date_utc": "2026-11-29T06:47:19Z",
+  "categories": {
+    "ground": {
+      "pattern": "on the ground|earth.{0,15}position",
+      "matches": 0,
+      "units": 0,
+      "hits": []
+    },
+    "unknown": {
+      "pattern": "not knowing|does not know|do not know|doesn.t know",
+      "matches": 1,
+      "units": 1,
+      "hits": [
+        {
+          "unit": "ceyuan-001.10",
+          "match": "do not know",
+          "start": 663,
+          "context": "could not stop; it is as if something possessed me, and I myself do not know why it is so, yet so it is. Therefore I once privately offered an explanation of it,"
+        }
+      ]
+    },
+    "square": {
+      "pattern": "(?:area|areas) of|(?:base|altitude|hypotenuse|difference) area",
+      "matches": 9,
+      "units": 7,
+      "hits": [
+        {
+          "unit": "ceyuan-007.13",
+          "match": "area of",
+          "start": 1011,
+          "context": "tial unknown and double it, obtaining □□, which is also half the area of the yellow square. Cancelling this against the left (xiangxiao) gives 丨□□; treating "
+        },
+        {
+          "unit": "ceyuan-011.31",
+          "match": "area of",
+          "start": 1277,
+          "context": "s no further need to multiply, and this is taken directly as the area of the yellow square (huang fang) [Note: there is no longer any denominator]; set it as"
+        },
+        {
+          "unit": "ceyuan-012.4",
+          "match": "area of",
+          "start": 1066,
+          "context": "fference, and multiply the upper position by it: □□□ is half the area of the yellow square (huangfang) [Note: The base rate is retained as denominator.]; set"
+        },
+        {
+          "unit": "ceyuan-014.25",
+          "match": "area of",
+          "start": 1205,
+          "context": "no further need to multiply, and one simply takes it as half the area of the yellow square. [Note: there is no longer any denominator.] Further take 2 times "
+        },
+        {
+          "unit": "ceyuan-014.25",
+          "match": "area of",
+          "start": 1326,
+          "context": " denominator.] Further take 2 times it, obtaining □□ as the full area of the yellow square. [Note: Set this aside on the left.] Then take the square of the c"
+        },
+        {
+          "unit": "ceyuan-017.25",
+          "match": "area of",
+          "start": 982,
+          "context": "ere is no further need to multiply: simply take this as half the area of the yellow square [Note: there is no longer any denominator]. Further double it, obt"
+        },
+        {
+          "unit": "ceyuan-017.25",
+          "match": "area of",
+          "start": 1097,
+          "context": "r any denominator]. Further double it, obtaining □□, as the full area of the yellow square [Note: Set this aside on the left.]. Then cancel the square of the"
+        },
+        {
+          "unit": "ceyuan-021.2",
+          "match": "area of",
+          "start": 467,
+          "context": "lestial unknown and again double it, obtaining □□□, which is the area of the yellow square (huangfang) within the imperial pole [Note: Set this aside provisi"
+        },
+        {
+          "unit": "ceyuan-029.34",
+          "match": "area of",
+          "start": 680,
+          "context": " Multiply base and altitude together, obtaining 丨□□, as half the area of the yellow square (huangfang) [Note: Set this aside on the left.]. Then again set up"
+        }
+      ]
+    },
+    "coefficient": {
+      "pattern": "joining|following term|follower|subtractiv|empty (?:corner|divisor)|plane dividend|level dividend|square dividend|thrice.multiplied|third.multiplication.power extraction|fifth.multiplied",
+      "matches": 0,
+      "units": 0,
+      "hits": []
+    },
+    "storage": {
+      "pattern": "lodg\\w*|deposit\\w*|floating|general rate|rough rate",
+      "matches": 0,
+      "units": 0,
+      "hits": []
+    },
+    "radius": {
+      "pattern": "half.diameter|semi.diameter",
+      "matches": 0,
+      "units": 0,
+      "hits": []
+    },
+    "names": {
+      "pattern": "august|Supreme Pole|Imperial|\\b(?:[Hh]igh|[Pp]ing|[Gg]ao|[Mm]ing|[Hh]uangji|[Tt]aixu|[Tt]ong|[Xx]u|[Zz]huan) (?:base|altitude|hypotenuse|sum|difference|yellow)|huangimperial|huangji|\\b(?:Large|large) (?:base|altitude|hypotenuse)|\\bSpecial\\b|\\bexclusive\\b",
+      "matches": 33,
+      "units": 31,
+      "hits": [
+        {
+          "unit": "ceyuan-001.1",
+          "match": "Imperial",
+          "start": 0,
+          "context": "Imperially Commissioned Complete Library of the Four Treasuries (Qinding Siku quanshu). Maste"
+        },
+        {
+          "unit": "ceyuan-002.2",
+          "match": "huangji",
+          "start": 1431,
+          "context": " to Di is the base. Ri to Chuan is the imperial-pole hypotenuse (huangji xian); Ri to Xin (心) is the altitude; Xin to Chuan is the base. Yue to Shan is the g"
+        },
+        {
+          "unit": "ceyuan-002.13",
+          "match": "Imperial",
+          "start": 0,
+          "context": "Imperial-pole hypotenuse 289; base 136; altitude 255. Sum of base and altitude 391, differenc"
+        },
+        {
+          "unit": "ceyuan-003.4",
+          "match": "huangji",
+          "start": 19,
+          "context": "The imperial-pole (huangji) sum of base and altitude is the height (gao) hypotenuse and the level hypotenuse to"
+        },
+        {
+          "unit": "ceyuan-003.14",
+          "match": "huangji",
+          "start": 365,
+          "context": "m each other, the remainder is the imperial-pole leg difference (huangjicha). Those equal to this number are the most numerous; therefore it [Note: also] is "
+        },
+        {
+          "unit": "ceyuan-004.5",
+          "match": "huangji",
+          "start": 493,
+          "context": "; [Note: also] it is the base and altitude of the imperial pole (huangji) together."
+        },
+        {
+          "unit": "ceyuan-006.1",
+          "match": "Imperial",
+          "start": 0,
+          "context": "Imperially Commissioned Complete Library of the Four Treasuries (Qinding Siku quanshu)"
+        },
+        {
+          "unit": "ceyuan-008.1",
+          "match": "Imperial",
+          "start": 0,
+          "context": "Imperially Commissioned Complete Library of the Four Treasuries (Qinding Siku quanshu)"
+        },
+        {
+          "unit": "ceyuan-009.27",
+          "match": "huangji",
+          "start": 77,
+          "context": " also finds that the level hypotenuse is the imperial-pole base (huangji gou). Set up the celestial unknown as the radius and duplicate it. To the upper posi"
+        },
+        {
+          "unit": "ceyuan-011.1",
+          "match": "Imperial",
+          "start": 0,
+          "context": "Imperially Commissioned Complete Library of the Four Treasuries (Qinding Siku quanshu)"
+        },
+        {
+          "unit": "ceyuan-012.28",
+          "match": "huangji",
+          "start": 97,
+          "context": "btains that the height hypotenuse is the imperial-pole altitude (huangji gu). Set up the celestial unknown as the radius, and duplicate it. To the upper posi"
+        },
+        {
+          "unit": "ceyuan-014.1",
+          "match": "Imperial",
+          "start": 0,
+          "context": "Imperially Commissioned Complete Library of the Four Treasuries (Qinding Siku quanshu)"
+        },
+        {
+          "unit": "ceyuan-016.1",
+          "match": "huangji",
+          "start": 1734,
+          "context": "f the city; it is also the proper altitude of the imperial pole (huangji zheng gu). Again multiply it by itself, and subtract the number obtained from the sq"
+        },
+        {
+          "unit": "ceyuan-016.1",
+          "match": "huangji",
+          "start": 2041,
+          "context": "willow tree, which is also the proper base of the imperial pole (huangji zheng gou). Multiply the base and the altitude together and double it as the dividen"
+        },
+        {
+          "unit": "ceyuan-016.4",
+          "match": "huangji",
+          "start": 139,
+          "context": "ed distance plus the city diameter is the imperial-pole leg sum (huangji he); it is also the summed distance of the hypotenuse whose base is the radius and t"
+        },
+        {
+          "unit": "ceyuan-017.1",
+          "match": "Imperial",
+          "start": 0,
+          "context": "Imperially Commissioned Complete Library of the Four Treasuries (Qinding Siku quanshu)"
+        },
+        {
+          "unit": "ceyuan-019.1",
+          "match": "huangji",
+          "start": 1161,
+          "context": "ed walk in bu, obtaining □□, which is the imperial-pole leg sum (huangji he) [Note: that is, the small leg sum (xiao he); it is also the combined number of t"
+        },
+        {
+          "unit": "ceyuan-020.1",
+          "match": "Imperial",
+          "start": 0,
+          "context": "Imperially Commissioned Complete Library of the Four Treasuries (Qinding Siku quanshu)"
+        },
+        {
+          "unit": "ceyuan-020.19",
+          "match": "huangji",
+          "start": 119,
+          "context": "added together and subtracted from the imperial-pole hypotenuse (huangji xian), the remainder is the sum of the void base and the void altitude. Taking the d"
+        },
+        {
+          "unit": "ceyuan-022.3",
+          "match": "huangji",
+          "start": 229,
+          "context": "ce of the stated numbers gives the imperial-pole leg difference (huangji cha), which is also the number by which Jia's walk falls short of Bing's walk. Set u"
+        },
+        {
+          "unit": "ceyuan-022.6",
+          "match": "huangji",
+          "start": 119,
+          "context": " the city diameter added together are the imperial-pole leg sum (huangji he). Set up the celestial unknown as the diameter of the circle; add the combined bu"
+        },
+        {
+          "unit": "ceyuan-022.9",
+          "match": "huangji",
+          "start": 251,
+          "context": "g sum minus the void hypotenuse is the imperial-pole hypotenuse (huangji xian). Further, the difference between the combined bu and the separation, □, is the"
+        },
+        {
+          "unit": "ceyuan-023.1",
+          "match": "Imperial",
+          "start": 0,
+          "context": "Imperially Commissioned Complete Library of the Four Treasuries (Qinding Siku quanshu). Sea M"
+        },
+        {
+          "unit": "ceyuan-026.1",
+          "match": "Imperial",
+          "start": 0,
+          "context": "Imperially Commissioned Complete Library of the Four Treasuries (Siku quanshu). Sea Mirror of"
+        },
+        {
+          "unit": "ceyuan-027.7",
+          "match": "huangji",
+          "start": 304,
+          "context": ". The given sum is the great hypotenuse minus the imperial-pole (huangji) hypotenuse, and also the sum of the imperial-pole base and altitude; the given diff"
+        },
+        {
+          "unit": "ceyuan-028.1",
+          "match": "Imperial",
+          "start": 0,
+          "context": "Imperially Commissioned Complete Library of the Four Treasuries (Qinding Siku quanshu)"
+        },
+        {
+          "unit": "ceyuan-029.1",
+          "match": "Imperial",
+          "start": 0,
+          "context": "Imperially Commissioned Complete Library of the Four Treasuries (Qinding Siku quanshu)"
+        },
+        {
+          "unit": "ceyuan-029.7",
+          "match": "huangji",
+          "start": 571,
+          "context": " the base–altitude difference (gougu jiao) of the imperial pole (huangji). Double the imperial-pole hypotenuse and subtract it from the larger triangle’s hyp"
+        },
+        {
+          "unit": "ceyuan-029.10",
+          "match": "huangji",
+          "start": 537,
+          "context": "wo numbers leaves □, which is two imperial-pole leg differences (huangji cha); adding the two numbers and halving gives □, which is the imperial-pole leg sum"
+        },
+        {
+          "unit": "ceyuan-029.10",
+          "match": "huangji",
+          "start": 631,
+          "context": "numbers and halving gives □, which is the imperial-pole leg sum (huangji he). Set up the celestial unknown as the void hypotenuse and subtract it from the im"
+        },
+        {
+          "unit": "ceyuan-030.1",
+          "match": "huangji",
+          "start": 111,
+          "context": " total of Jia and Bing is the leg sum (he) of the imperial-pole (huangji), and is also the pole hypotenuse and the pole yellow-square side (jihuang) together"
+        },
+        {
+          "unit": "ceyuan-032.1",
+          "match": "Imperial",
+          "start": 0,
+          "context": "Imperially Commissioned Complete Library of the Four Treasuries (Qinding Siku quanshu). Sea M"
+        },
+        {
+          "unit": "ceyuan-032.20",
+          "match": "huangji",
+          "start": 124,
+          "context": " together give 187; this is the hypotenuse of the imperial pole (huangji) less one side (mian) of the imperial pole yellow square (huang fang). It is further"
+        }
+      ]
+    },
+    "arrays": {
+      "pattern": "\\[illegible\\]|\\[Note: [□丨○川]+\\]|each □|□ stands|□ marks|row of a counting|\\b1 □",
+      "matches": 17,
+      "units": 17,
+      "hits": [
+        {
+          "unit": "ceyuan-002.2",
+          "match": "□ stands",
+          "start": 1782,
+          "context": ". Shan to Chuan is the □ hypotenuse (□ xian) [Translator's note: □ stands for a character left blank in the transcription]; Shan to Dong (東) is the altitude; "
+        },
+        {
+          "unit": "ceyuan-003.1",
+          "match": "□ marks",
+          "start": 438,
+          "context": "he side base; their difference is the □ base [Translator's note: □ marks a character not reproduced in the transcription; it names one of the figures, like \""
+        },
+        {
+          "unit": "ceyuan-004.1",
+          "match": "□ marks",
+          "start": 612,
+          "context": "h the □ altitude is the bottom base (digou). [Translator's note: □ marks a character not reproduced in the supplied transcription, the name of one of the tri"
+        },
+        {
+          "unit": "ceyuan-007.13",
+          "match": "□ marks",
+          "start": 225,
+          "context": "aining □□ as the altitude–circle difference. [Translator's note: □ marks material not reproduced in the supplied transcription; the surviving array signs are"
+        },
+        {
+          "unit": "ceyuan-008.10",
+          "match": "□ marks",
+          "start": 147,
+          "context": " from twice Jia's southward bu, obtaining □□ [Translator's note: □ marks material not reproduced in the supplied transcription; the surviving array signs are"
+        },
+        {
+          "unit": "ceyuan-009.1",
+          "match": "□ marks",
+          "start": 490,
+          "context": " the celestial unknown into it, obtaining □□ [Translator's note: □ marks material not reproduced in the supplied transcription; the surviving array signs are"
+        },
+        {
+          "unit": "ceyuan-010.1",
+          "match": "□ stands",
+          "start": 653,
+          "context": ". This gives the □ altitude. [Translator's note: here and below, □ stands for a character or counting-rod diagram not reproduced in the transcription. Taking "
+        },
+        {
+          "unit": "ceyuan-011.10",
+          "match": "□ marks",
+          "start": 192,
+          "context": "ing [□]□ as two small differences (xiao cha) [Translator's note: □ marks material not reproduced in the supplied transcription; the surviving array signs are"
+        },
+        {
+          "unit": "ceyuan-012.1",
+          "match": "□ marks",
+          "start": 192,
+          "context": "lks, obtaining □□ as half the city diameter. [Translator's note: □ marks material not reproduced in the supplied transcription; the surviving array signs are"
+        },
+        {
+          "unit": "ceyuan-015.2",
+          "match": "□ marks",
+          "start": 235,
+          "context": "adius; add the oblique-walk bu, obtaining □□ [Translator's note: □ marks material not reproduced in the supplied transcription; the surviving array signs are"
+        },
+        {
+          "unit": "ceyuan-018.1",
+          "match": "□ marks",
+          "start": 227,
+          "context": "adius; add the oblique-walk bu, obtaining □□ [Translator's note: □ marks material not reproduced in the supplied transcription; the surviving array signs are"
+        },
+        {
+          "unit": "ceyuan-022.3",
+          "match": "□ marks",
+          "start": 537,
+          "context": "ubtract Bing's shortfall in bu, obtaining □□ [Translator's note: □ marks material not reproduced in the supplied transcription; the surviving array signs are"
+        },
+        {
+          "unit": "ceyuan-023.5",
+          "match": "□ marks",
+          "start": 786,
+          "context": "e difference of the two totals, obtaining □□ [Translator's note: □ marks material not reproduced in the supplied transcription; the surviving array signs are"
+        },
+        {
+          "unit": "ceyuan-024.1",
+          "match": "□ marks",
+          "start": 163,
+          "context": "al unknown, and divide it by 50, obtaining □ [Translator's note: □ marks material not reproduced in the supplied transcription; the surviving array signs are"
+        },
+        {
+          "unit": "ceyuan-025.7",
+          "match": "□ marks",
+          "start": 543,
+          "context": "rence; multiply it by 4 1/2 bu, obtaining □元 [Translator's note: □ marks an entry not transcribed in the source; 元 marks the unknown-term position.], as the "
+        },
+        {
+          "unit": "ceyuan-026.5",
+          "match": "□ marks",
+          "start": 295,
+          "context": " base. Add the shortfall in bu, obtaining □□ [Translator's note: □ marks an entry not transcribed in the source; it does not specify a recoverable row of coe"
+        },
+        {
+          "unit": "ceyuan-028.7",
+          "match": "□ marks",
+          "start": 291,
+          "context": "add twice the small difference, obtaining □□ [Translator's note: □ marks material not transcribed in the source; the missing arrays are not reconstructed.] a"
+        }
+      ]
+    },
+    "units": {
+      "pattern": "\\bpaces\\b|\\bpace\\b",
+      "matches": 0,
+      "units": 0,
+      "hits": []
+    },
+    "compound": {
+      "pattern": "hypotenuse.difference (?:sum|difference)|sum of the three (?:things|elements|items)|\\b(?:minor|major) difference",
+      "matches": 0,
+      "units": 0,
+      "hits": []
+    },
+    "other": {
+      "pattern": "the fourth power|\\beliminat\\w*|Great Extension|great extension",
+      "matches": 5,
+      "units": 3,
+      "hits": [
+        {
+          "unit": "ceyuan-001.3",
+          "match": "Great Extension",
+          "start": 1204,
+          "context": "at the method of setting up the celestial unknown appears in the Great Extension method (dayan shu) of the Nine Chapters (Jiuzhang) by Qin Jiushao of the Song; there"
+        },
+        {
+          "unit": "ceyuan-022.28",
+          "match": "the fourth power",
+          "start": 2107,
+          "context": "lled 徑冪, \"the square of the diameter\", but the actual product is the fourth power of the diameter, as the following instruction to square the unknown twice confirms. "
+        },
+        {
+          "unit": "ceyuan-033.19",
+          "match": "Great Extension",
+          "start": 1232,
+          "context": "hen Qin Jiushao says that people of his time mistakenly took the Great Extension (dayan, 大衍) method for rectangular arrays, it is probably of this kind.]\n\n[Translato"
+        },
+        {
+          "unit": "ceyuan-033.19",
+          "match": "elimination",
+          "start": 1519,
+          "context": "uan-033.6, for example, the walks are found by rectangular-array elimination and the diameter by a direct square root, without an explicit celestial-unknown setu"
+        },
+        {
+          "unit": "ceyuan-033.19",
+          "match": "elimination",
+          "start": 1676,
+          "context": "setup. The editors themselves then distinguish rectangular-array elimination from that method.]"
+        }
+      ]
+    },
+    "segments": {
+      "pattern": "\\b(?:pieces?|portions?)\\b",
+      "matches": 0,
+      "units": 0,
+      "hits": []
+    },
+    "fraction": {
+      "pattern": "half.method|half of the circle|side difference|huangpole|huangimperial|Jia (?:leading|tree)",
+      "matches": 0,
+      "units": 0,
+      "hits": []
+    }
+  }
+}

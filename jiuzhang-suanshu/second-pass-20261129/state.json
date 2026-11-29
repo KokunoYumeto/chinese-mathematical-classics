@@ -1,0 +1,18 @@
+{
+  "start_utc": "2026-11-28T22:37:41Z",
+  "next_index": 689,
+  "checkpoint_number": 3,
+  "last_checkpoint_utc": "2026-11-29T03:00:45Z",
+  "status": "complete",
+  "completed_utc": "2026-11-29T03:12:52Z",
+  "final_counts": {
+    "units": 689,
+    "changed_units": 405,
+    "unchanged_units": 284,
+    "correction_rows": 805,
+    "check_events": 2218,
+    "terms": 666,
+    "crosswork_contrasts": 177,
+    "pdf_pages": 157
+  }
+}

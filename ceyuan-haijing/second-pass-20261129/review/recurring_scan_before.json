@@ -1,0 +1,2742 @@
+{
+  "date_utc": "2026-11-29T05:49:34Z",
+  "categories": {
+    "ground": {
+      "pattern": "on the ground|earth.{0,15}position",
+      "matches": 9,
+      "units": 7,
+      "hits": [
+        {
+          "unit": "ceyuan-006.8",
+          "match": "on the ground",
+          "start": 49,
+          "context": "Working: Set down Jia's southward walk of 600 bu on the ground; multiply it by Yi's eastward walk of 320 bu, obtaining 192000 bu; double it, obtain"
+        },
+        {
+          "unit": "ceyuan-006.11",
+          "match": "on the ground",
+          "start": 49,
+          "context": "Working: Set down Jia's southward walk of 480 bu on the ground; multiply it by Yi's eastward walk of 256 bu, obtaining 122880 bu; double it, obtain"
+        },
+        {
+          "unit": "ceyuan-007.9",
+          "match": "on the ground",
+          "start": 41,
+          "context": "Working: Set down the bu out of the gate on the ground and multiply it by 5, obtaining 240 bu, which is the diameter of the city. According"
+        },
+        {
+          "unit": "ceyuan-007.9",
+          "match": "on the ground",
+          "start": 199,
+          "context": "rding to this rule, one ought to set down the bu out of the gate on the ground, multiply it by 10 and divide by 2; because the two numbers can be reduced against e"
+        },
+        {
+          "unit": "ceyuan-007.13",
+          "match": "on the ground",
+          "start": 90,
+          "context": "tial unknown (tianyuan) as the radius. Place the bu walked south on the ground and from it subtract the celestial-unknown radius, obtaining □□ as the altitude–circ"
+        },
+        {
+          "unit": "ceyuan-007.13",
+          "match": "on the ground",
+          "start": 442,
+          "context": "1 yuan. The same applies below.] Again place Yi's bu walked east on the ground and from it subtract the celestial unknown, obtaining the following form, □□, as the"
+        },
+        {
+          "unit": "ceyuan-008.22",
+          "match": "on the ground",
+          "start": 349,
+          "context": "ing □□ as the great altitude (dagu). Then set the great altitude on the ground and multiply it by the small base, obtaining the following form (xiashi) 丨□□; it sho"
+        },
+        {
+          "unit": "ceyuan-015.5",
+          "match": "on the ground",
+          "start": 455,
+          "context": "tude (da gu). Then set up Jia's total walk in duplicate (fu zhi) on the ground: to its upper position add 56 bu and halve it, obtaining 600 bu, which is the great "
+        },
+        {
+          "unit": "ceyuan-015.17",
+          "match": "on the ground",
+          "start": 32,
+          "context": "Then set up the oblique-walk bu on the ground and multiply it by the great base, obtaining □□; this should be divided by the great"
+        }
+      ]
+    },
+    "unknown": {
+      "pattern": "not knowing|does not know|do not know|doesn.t know",
+      "matches": 5,
+      "units": 4,
+      "hits": [
+        {
+          "unit": "ceyuan-001.10",
+          "match": "do not know",
+          "start": 663,
+          "context": "could not stop; it is as if something possessed me, and I myself do not know why it is so, yet so it is. Therefore I once privately offered an explanation of it,"
+        },
+        {
+          "unit": "ceyuan-026.3",
+          "match": "not knowing",
+          "start": 96,
+          "context": "both at the center. Bing, facing the south gate, walks straight, not knowing the number of bu (步), and stops. Jia goes out of the east gate and walks straight, n"
+        },
+        {
+          "unit": "ceyuan-026.3",
+          "match": "not knowing",
+          "start": 191,
+          "context": "步), and stops. Jia goes out of the east gate and walks straight, not knowing the number of bu, catches sight of Bing, and walks obliquely to meet Bing. The two p"
+        },
+        {
+          "unit": "ceyuan-026.8",
+          "match": "not knowing",
+          "start": 85,
+          "context": "d Bing both set out from the northwest corner. Bing walks south, not knowing the number of bu, and stands. Jia walks east, catches sight of Bing, goes obliquely "
+        },
+        {
+          "unit": "ceyuan-026.18",
+          "match": "not knowing",
+          "start": 295,
+          "context": "an (northwest) corner. Jia walks east and Bing walks south, each not knowing the number of bu, and they stand. The four people look at each other from afar. It i"
+        }
+      ]
+    },
+    "square": {
+      "pattern": "(?:area|areas) of|(?:base|altitude|hypotenuse|difference) area",
+      "matches": 17,
+      "units": 12,
+      "hits": [
+        {
+          "unit": "ceyuan-006.24",
+          "match": "area of",
+          "start": 641,
+          "context": "y because one wishes thereby also to make clear that the doubled area of base and altitude multiplied together is the area of the difference of the hypotenus"
+        },
+        {
+          "unit": "ceyuan-006.24",
+          "match": "area of",
+          "start": 694,
+          "context": "the doubled area of base and altitude multiplied together is the area of the difference of the hypotenuse and the difference and the sum of the hypotenuse an"
+        },
+        {
+          "unit": "ceyuan-006.32",
+          "match": "area of",
+          "start": 137,
+          "context": "an he he) is the diameter of the city. That it takes the doubled area of base and altitude multiplied together as the dividend and the yellow-square side as "
+        },
+        {
+          "unit": "ceyuan-006.32",
+          "match": "area of",
+          "start": 285,
+          "context": " side as the divisor is likewise in order to make clear that the area of the sum of the hypotenuse and the sum and the yellow-square side multiplied together"
+        },
+        {
+          "unit": "ceyuan-006.32",
+          "match": "area of",
+          "start": 402,
+          "context": "e yellow-square side multiplied together is equal to the doubled area of base and altitude multiplied together.]"
+        },
+        {
+          "unit": "ceyuan-007.13",
+          "match": "area of",
+          "start": 984,
+          "context": "and double it, obtaining □□, which is also a half-portion of the area of the yellow square. Cancelling this against the left (xiangxiao) gives 丨□□; treating "
+        },
+        {
+          "unit": "ceyuan-008.24",
+          "match": "difference area",
+          "start": 564,
+          "context": "circle difference, obtaining the following form □□□ as one great-difference area [Note: Set this aside on the left.]. Again subtract the great-difference base from t"
+        },
+        {
+          "unit": "ceyuan-011.27",
+          "match": "difference area",
+          "start": 619,
+          "context": " Multiply base and altitude together, obtaining □□□ as one small-difference area (xiaochaji) [Note: Set this aside on the left.]. Again subtract the small-difference"
+        },
+        {
+          "unit": "ceyuan-011.28",
+          "match": "difference area",
+          "start": 436,
+          "context": "se multiplied by the small-difference altitude, making one small-difference area.]"
+        },
+        {
+          "unit": "ceyuan-011.31",
+          "match": "area of",
+          "start": 1277,
+          "context": "s no further need to multiply, and this is taken directly as the area of the yellow square (huang fang) [Note: there is no longer any denominator]; set it as"
+        },
+        {
+          "unit": "ceyuan-012.4",
+          "match": "area of",
+          "start": 1066,
+          "context": "fference, and multiply the upper position by it: □□□ is half the area of the yellow square (huangfang) [Note: The base rate is retained as denominator.]; set"
+        },
+        {
+          "unit": "ceyuan-014.25",
+          "match": "area of",
+          "start": 1205,
+          "context": "no further need to multiply, and one simply takes it as half the area of the yellow square. [Note: there is no longer any denominator.] Further take 2 times "
+        },
+        {
+          "unit": "ceyuan-014.25",
+          "match": "area of",
+          "start": 1326,
+          "context": " denominator.] Further take 2 times it, obtaining □□ as the full area of the yellow square. [Note: Set this aside on the left.] Then take the square of the c"
+        },
+        {
+          "unit": "ceyuan-017.25",
+          "match": "area of",
+          "start": 982,
+          "context": "ere is no further need to multiply: simply take this as half the area of the yellow square [Note: there is no longer any denominator]. Further double it, obt"
+        },
+        {
+          "unit": "ceyuan-017.25",
+          "match": "area of",
+          "start": 1097,
+          "context": "r any denominator]. Further double it, obtaining □□, as the full area of the yellow square [Note: Set this aside on the left.]. Then cancel the square of the"
+        },
+        {
+          "unit": "ceyuan-021.2",
+          "match": "area of",
+          "start": 467,
+          "context": "lestial unknown and again double it, obtaining □□□, which is the area of the yellow square (huangfang) within the imperial pole [Note: Set this aside provisi"
+        },
+        {
+          "unit": "ceyuan-029.34",
+          "match": "area of",
+          "start": 691,
+          "context": "ase and altitude together, obtaining 丨□□, as half a piece of the area of the yellow square (huangfang) [Note: Set this aside on the left.]. Then again set up"
+        }
+      ]
+    },
+    "coefficient": {
+      "pattern": "joining|following term|follower|subtractiv|empty (?:corner|divisor)|plane dividend|level dividend|square dividend|thrice.multiplied|third.multiplication.power extraction|fifth.multiplied",
+      "matches": 11,
+      "units": 11,
+      "hits": [
+        {
+          "unit": "ceyuan-006.8",
+          "match": "square dividend",
+          "start": 430,
+          "context": "u mi). Add the two squares together, obtaining 462400 bu, as the square dividend of the hypotenuse (xian fang shi); extract its square root, obtaining 680 bu, which "
+        },
+        {
+          "unit": "ceyuan-006.11",
+          "match": "square dividend",
+          "start": 433,
+          "context": "s of the base and altitude together, obtaining 295936 bu, as the square dividend of the hypotenuse; extract its square root, obtaining 544 bu, as the hypotenuse. Add"
+        },
+        {
+          "unit": "ceyuan-006.14",
+          "match": "square dividend",
+          "start": 422,
+          "context": "s of the base and altitude together, obtaining 180625 bu, as the square dividend of the hypotenuse; apply the square-root procedure (ru pingfang er yi), obtaining 42"
+        },
+        {
+          "unit": "ceyuan-006.17",
+          "match": "square dividend",
+          "start": 379,
+          "context": "titude. Add the two squares together, obtaining 83521 bu, as the square dividend of the hypotenuse; extract its square root, obtaining 289 bu, which is the hypotenus"
+        },
+        {
+          "unit": "ceyuan-006.23",
+          "match": "square dividend",
+          "start": 398,
+          "context": "itude. Add the two squares together, obtaining 166464 bu, as the square dividend of the hypotenuse; extract its square root, obtaining 408, which is the hypotenuse. "
+        },
+        {
+          "unit": "ceyuan-006.27",
+          "match": "square dividend",
+          "start": 378,
+          "context": "es of the base and altitude together, obtaining 28900 bu, as the square dividend of the hypotenuse; extract its square root, obtaining 170 bu, which is the hypotenus"
+        },
+        {
+          "unit": "ceyuan-006.31",
+          "match": "square dividend",
+          "start": 354,
+          "context": "of the base. Combine the two squares, obtaining 10404 bu, as the square dividend of the hypotenuse; extract its square root, obtaining 102 bu, as the hypotenuse. Fur"
+        },
+        {
+          "unit": "ceyuan-006.35",
+          "match": "square dividend",
+          "start": 367,
+          "context": "titude. Add the two squares together, obtaining 23409 bu, as the square dividend of the hypotenuse; extract its square root, obtaining 153 bu, which is the hypotenus"
+        },
+        {
+          "unit": "ceyuan-006.38",
+          "match": "square dividend",
+          "start": 362,
+          "context": "ltitude. Add the two squares together, obtaining 1156 bu, as the square dividend of the hypotenuse; extract its square root, obtaining 34 bu, which is the hypotenuse"
+        },
+        {
+          "unit": "ceyuan-022.27",
+          "match": "third-multiplication-power extraction",
+          "start": 197,
+          "context": "ultiply the two squares together again; this is the dividend for third-multiplication-power extraction. Multiply Jia and Yi combined by itself to obtain its square and multiply it by Bing"
+        },
+        {
+          "unit": "ceyuan-022.28",
+          "match": "third-multiplication-power extraction",
+          "start": 1820,
+          "context": "cel it against the left, obtaining the array below, □□□□□. Apply third-multiplication-power extraction, obtaining 240 bu, which is the city diameter. This matches the question.\n\n[Translat"
+        }
+      ]
+    },
+    "storage": {
+      "pattern": "lodg\\w*|deposit\\w*|floating|general rate|rough rate",
+      "matches": 15,
+      "units": 10,
+      "hits": [
+        {
+          "unit": "ceyuan-010.1",
+          "match": "floating",
+          "start": 89,
+          "context": "ide altitude (bian gu) and half the sum-bu (hebu), obtaining the floating rate (fanlü). Subtract half the floating rate from the side altitude and multiply it"
+        },
+        {
+          "unit": "ceyuan-010.1",
+          "match": "floating",
+          "start": 130,
+          "context": "u (hebu), obtaining the floating rate (fanlü). Subtract half the floating rate from the side altitude and multiply it by itself; again multiply it by 2, placi"
+        },
+        {
+          "unit": "ceyuan-010.1",
+          "match": "floating",
+          "start": 249,
+          "context": "y itself; again multiply it by 2, placing it above. Multiply the floating rate by the sum-bu and subtract it from the upper position, as the dividend (shi). S"
+        },
+        {
+          "unit": "ceyuan-010.1",
+          "match": "floating",
+          "start": 354,
+          "context": " it from the upper position, as the dividend (shi). Subtract the floating rate from the side altitude and multiply it by 6, placing it above; into this furthe"
+        },
+        {
+          "unit": "ceyuan-010.1",
+          "match": "floating",
+          "start": 759,
+          "context": "reproduced in the transcription. Taking 汎半 literally as half the floating rate gives a dividend of 456,525/2, a following-coefficient magnitude of 1,680, and "
+        },
+        {
+          "unit": "ceyuan-013.4",
+          "match": "lodged",
+          "start": 1586,
+          "context": "nown with twice the bottom base, obtaining □; multiply it by the lodged denominator, obtaining □, as the mutually equal number (xiang tong shu); cancel it a"
+        },
+        {
+          "unit": "ceyuan-015.10",
+          "match": "lodged",
+          "start": 329,
+          "context": "here is the great-hypotenuse denominator; because the separately lodged great-hypotenuse denominator originally carries the great-difference denominator, th"
+        },
+        {
+          "unit": "ceyuan-023.10",
+          "match": "lodged",
+          "start": 772,
+          "context": "perial-pole altitude [Note: within it the square of the 叀 sum is lodged as denominator]. Further add the celestial unknown to the void hypotenuse, obtaining"
+        },
+        {
+          "unit": "ceyuan-023.15",
+          "match": "lodged",
+          "start": 1380,
+          "context": "□, obtaining □□□ as the equal number. Cancel it against what was lodged on the left, obtaining □□; the upper is the divisor, the lower the dividend; dividin"
+        },
+        {
+          "unit": "ceyuan-024.11",
+          "match": "lodged",
+          "start": 417,
+          "context": "e this □ as the through base [Note: within, the latter number is lodged as denominator]. Again subtract the two numbers from each other; from the number obt"
+        },
+        {
+          "unit": "ceyuan-024.27",
+          "match": "lodged",
+          "start": 746,
+          "context": "倍之, \"further double it\", have dropped out]; subtract it from the lodged position; this is the following coefficient. Multiply the former number by itself, f"
+        },
+        {
+          "unit": "ceyuan-024.27",
+          "match": "lodged",
+          "start": 1362,
+          "context": "take the combination and subtract it from what was provisionally lodged; this is the constant divisor [Siku editors: Alternatively: combine the two sums and"
+        },
+        {
+          "unit": "ceyuan-029.13",
+          "match": "lodged",
+          "start": 1258,
+          "context": ". Then cancel the square of the oblique walk, □, against what is lodged on the left, obtaining the form below □□□. Apply square-root extraction, obtaining 1"
+        },
+        {
+          "unit": "ceyuan-029.34",
+          "match": "lodged",
+          "start": 1113,
+          "context": " □□□; further halve it, obtaining □□□; cancel it against what is lodged on the left, obtaining 丨□□. Apply square-root extraction, obtaining 48 bu, which is "
+        },
+        {
+          "unit": "ceyuan-031.2",
+          "match": "lodged",
+          "start": 2142,
+          "context": "s also one hypotenuse–difference sum. Cancel it against what was lodged on the left (xiangxiao), obtaining the following expression 丨□□□□. Apply extraction "
+        }
+      ]
+    },
+    "radius": {
+      "pattern": "half.diameter|semi.diameter",
+      "matches": 119,
+      "units": 77,
+      "hits": [
+        {
+          "unit": "ceyuan-003.2",
+          "match": "half-diameter",
+          "start": 555,
+          "context": "ce between the sum of the bright altitude and hypotenuse and the half-diameter (banjing)]; their difference is the void base. The sum of hypotenuse and difference "
+        },
+        {
+          "unit": "ceyuan-003.3",
+          "match": "half-diameter",
+          "start": 398,
+          "context": " difference between the sum of the □ base and hypotenuse and the half-diameter]; their difference is the void altitude. Altitude and hypotenuse together are the gr"
+        },
+        {
+          "unit": "ceyuan-003.15",
+          "match": "half-diameter",
+          "start": 242,
+          "context": "he side hypotenuse from the great altitude; the remainder is the half-diameter with the level base subtracted, [Note: also] is the level hypotenuse with the small-"
+        },
+        {
+          "unit": "ceyuan-003.15",
+          "match": "half-diameter",
+          "start": 466,
+          "context": "ct the great base; the remainder is the height altitude with the half-diameter subtracted, [Note: also] is the great-difference altitude with the height hypotenuse"
+        },
+        {
+          "unit": "ceyuan-003.19",
+          "match": "half-diameter",
+          "start": 68,
+          "context": " height hypotenuse with the bright altitude subtracted gives the half-diameter; the level hypotenuse with the □ base subtracted is also the same as above. The impe"
+        },
+        {
+          "unit": "ceyuan-004.2",
+          "match": "half-diameter",
+          "start": 1227,
+          "context": "otenuse (gaoxian): the remainder is the height altitude less the half-diameter (banjing); from the level hypotenuse (pingxian) subtract the small-difference base: "
+        },
+        {
+          "unit": "ceyuan-004.2",
+          "match": "half-diameter",
+          "start": 1346,
+          "context": "ngxian) subtract the small-difference base: the remainder is the half-diameter less the level base. From the leg difference of the great-difference triangle subtra"
+        },
+        {
+          "unit": "ceyuan-004.15",
+          "match": "half-diameter",
+          "start": 217,
+          "context": "ract the height difference from the height altitude: this is the half-diameter; add the level difference to the level base: also the same as the above. Subtract th"
+        },
+        {
+          "unit": "ceyuan-004.16",
+          "match": "half-diameter",
+          "start": 74,
+          "context": "t altitude is the altitude-square difference (gu fangcha) on the half-diameter; the level base is the base-square difference on the half-diameter; therefore the he"
+        },
+        {
+          "unit": "ceyuan-004.16",
+          "match": "half-diameter",
+          "start": 141,
+          "context": "lf-diameter; the level base is the base-square difference on the half-diameter; therefore the height base and the level altitude together make the full diameter (q"
+        },
+        {
+          "unit": "ceyuan-004.18",
+          "match": "half-diameter",
+          "start": 73,
+          "context": " great base subtract the bottom hypotenuse: the remainder is the half-diameter, which is the middle difference of the base; from the great altitude subtract the si"
+        },
+        {
+          "unit": "ceyuan-004.18",
+          "match": "half-diameter",
+          "start": 207,
+          "context": "reat altitude subtract the side hypotenuse: the remainder is the half-diameter, which is the middle difference of the altitude. The side altitude and the bottom ba"
+        },
+        {
+          "unit": "ceyuan-004.18",
+          "match": "half-diameter",
+          "start": 485,
+          "context": " (tong zhongcha).\n\n[Translator's note: The two references to the half-diameter do not agree with the table. The first subtraction, in the direction rendered here, "
+        },
+        {
+          "unit": "ceyuan-004.18",
+          "match": "half-diameter",
+          "start": 683,
+          "context": "ives 105. The second is 600 − 544 = 56. Neither magnitude is the half-diameter, 120. Both received statements and their names for the differences are retained.]"
+        },
+        {
+          "unit": "ceyuan-004.28",
+          "match": "half-diameter",
+          "start": 427,
+          "context": "otenuse [Note: also] is the great-difference hypotenuse less the half-diameter. The difference of the side altitude and the side hypotenuse [Note: also] is the □ a"
+        },
+        {
+          "unit": "ceyuan-004.32",
+          "match": "half-diameter",
+          "start": 138,
+          "context": "ss the side base are alike the imperial-pole hypotenuse less the half-diameter."
+        },
+        {
+          "unit": "ceyuan-004.33",
+          "match": "half-diameter",
+          "start": 128,
+          "context": "nder is the level base; if the □ base is subtracted, this is the half-diameter; doubling the pole base then makes the bottom base and the bright base together. Fro"
+        },
+        {
+          "unit": "ceyuan-004.33",
+          "match": "half-diameter",
+          "start": 377,
+          "context": "tude; if the bright altitude is subtracted, the remainder is the half-diameter; doubling the pole altitude then makes the side altitude and the □ altitude together"
+        },
+        {
+          "unit": "ceyuan-004.34",
+          "match": "half-diameter",
+          "start": 123,
+          "context": "eight altitude; the bright base joined with the void base is the half-diameter; the □ altitude joined with the void altitude is the half-diameter; the □ base joine"
+        },
+        {
+          "unit": "ceyuan-004.34",
+          "match": "half-diameter",
+          "start": 190,
+          "context": "lf-diameter; the □ altitude joined with the void altitude is the half-diameter; the □ base joined with the void base is the level base. From the height hypotenuse "
+        },
+        {
+          "unit": "ceyuan-005.5",
+          "match": "half-diameter",
+          "start": 390,
+          "context": " base together are the level hypotenuse; their difference is the half-diameter (banjing) with the □ base subtracted from it. The height sum and the □ sum together "
+        },
+        {
+          "unit": "ceyuan-005.6",
+          "match": "half-diameter",
+          "start": 303,
+          "context": "ght hypotenuse; their difference is the bright altitude with the half-diameter subtracted from it. The two bases of bright and level together are also the level hy"
+        },
+        {
+          "unit": "ceyuan-005.8",
+          "match": "half-diameter",
+          "start": 561,
+          "context": "e difference; subtracting the bottom altitude from it, it is the half-diameter and the adjacent difference together, [Note: also] it is the pole hypotenuse less th"
+        },
+        {
+          "unit": "ceyuan-005.8",
+          "match": "half-diameter",
+          "start": 661,
+          "context": "erence together, [Note: also] it is the pole hypotenuse less the half-diameter; subtracting the bottom base from it, it is the great altitude (dagu) with the side "
+        },
+        {
+          "unit": "ceyuan-005.9",
+          "match": "half-diameter",
+          "start": 561,
+          "context": "ted from the side altitude, it is the bottom difference with the half-diameter removed; subtracting the side base from it, it is the height difference and the leve"
+        },
+        {
+          "unit": "ceyuan-005.10",
+          "match": "half-diameter",
+          "start": 147,
+          "context": "rence of the level base and the height altitude. Subtracting the half-diameter from the height altitude, it is the height difference; the half-diameter with the le"
+        },
+        {
+          "unit": "ceyuan-005.10",
+          "match": "half-diameter",
+          "start": 220,
+          "context": "meter from the height altitude, it is the height difference; the half-diameter with the level base subtracted from it is the level difference. The bright base with"
+        },
+        {
+          "unit": "ceyuan-008.11",
+          "match": "half-diameter",
+          "start": 202,
+          "context": "oefficient (cong); 1 bu as the constant divisor; one obtains the half-diameter."
+        },
+        {
+          "unit": "ceyuan-008.12",
+          "match": "half-diameter",
+          "start": 221,
+          "context": "f the eastward bu, obtaining □□, which is the square (mi) of the half-diameter [Note: Set this aside on the left.]. Then take the square (mi) of the celestial unkn"
+        },
+        {
+          "unit": "ceyuan-008.14",
+          "match": "half-diameter",
+          "start": 170,
+          "context": "g coefficient; 1 is the corner coefficient (yu); one obtains the half-diameter."
+        },
+        {
+          "unit": "ceyuan-008.15",
+          "match": "half-diameter",
+          "start": 262,
+          "context": "tidi) and multiply by it, obtaining □□ as the square (mi) of the half-diameter [Note: Set this aside on the left.]. Then eliminate the square (mi) of the celestial"
+        },
+        {
+          "unit": "ceyuan-008.21",
+          "match": "half-diameter",
+          "start": 309,
+          "context": "fficient (yilian); 1 bu as the constant divisor; one obtains the half-diameter."
+        },
+        {
+          "unit": "ceyuan-008.22",
+          "match": "half-diameter",
+          "start": 668,
+          "context": "ained as the denominator.]. Further set up the celestial-unknown half-diameter and multiply it by the denominator, the small altitude, obtaining □□; subtract it fr"
+        },
+        {
+          "unit": "ceyuan-008.22",
+          "match": "half-diameter",
+          "start": 981,
+          "context": "per position (shangwei), obtaining □□□ as the square (mi) of the half-diameter [Note: The small altitude is retained as the denominator.]; Set this aside on the le"
+        },
+        {
+          "unit": "ceyuan-008.22",
+          "match": "half-diameter",
+          "start": 1439,
+          "context": "rees with the question.\n\n[Translator’s note: With r denoting the half-diameter, the retained denominator is 480 − r. The two numerators are 72[(480 + r)(72 + r) − "
+        },
+        {
+          "unit": "ceyuan-008.23",
+          "match": "half-diameter",
+          "start": 202,
+          "context": "or (xufa); apply square-root extraction (pingkai), obtaining the half-diameter."
+        },
+        {
+          "unit": "ceyuan-008.24",
+          "match": "half-diameter",
+          "start": 225,
+          "context": "great-difference hypotenuse. Set up the celestial unknown as the half-diameter and set it up in duplicate (fuzhi): subtract the upper position from 480, obtaining "
+        },
+        {
+          "unit": "ceyuan-008.24",
+          "match": "half-diameter",
+          "start": 1049,
+          "context": "□□; apply square-root extraction, obtaining 120 bu, which is the half-diameter. This agrees with the question. The previous rule was too cumbersome; therefore this"
+        },
+        {
+          "unit": "ceyuan-008.26",
+          "match": "half-diameter",
+          "start": 565,
+          "context": "fficient (yifang); 1 bu as the constant divisor; one obtains the half-diameter."
+        },
+        {
+          "unit": "ceyuan-008.29",
+          "match": "half-diameter",
+          "start": 337,
+          "context": " to the southward bu, as the corner coefficient; one obtains the half-diameter.\n\n[Translator’s note: Read literally, the dividend is (544/2 − 480/2) × 480 = 15,360"
+        },
+        {
+          "unit": "ceyuan-008.29",
+          "match": "half-diameter",
+          "start": 552,
+          "context": "= 512. With an empty following coefficient, these give a squared half-diameter of 30, not 14,400. Multiplication by the square of the southward distance would inst"
+        },
+        {
+          "unit": "ceyuan-008.29",
+          "match": "half-diameter",
+          "start": 692,
+          "context": "ard distance would instead give 7,372,800 and recover the stated half-diameter of 120 bu. The received wording 南行步 is retained.]"
+        },
+        {
+          "unit": "ceyuan-008.30",
+          "match": "half-diameter",
+          "start": 131,
+          "context": "rom each other leave 64 bu, which is the base (gou) of which the half-diameter is the altitude (gu). Set up the celestial unknown as the half-diameter and directly"
+        },
+        {
+          "unit": "ceyuan-008.30",
+          "match": "half-diameter",
+          "start": 203,
+          "context": "ameter is the altitude (gu). Set up the celestial unknown as the half-diameter and directly take it as the small altitude; the remainder of the two walks subtracte"
+        },
+        {
+          "unit": "ceyuan-008.30",
+          "match": "half-diameter",
+          "start": 931,
+          "context": "e upper position by it, obtaining 丨□○□ as the square (mi) of the half-diameter [Note: Set this aside on the left.]. Then eliminate the square (mi) of the celestial"
+        },
+        {
+          "unit": "ceyuan-008.34",
+          "match": "half-diameter",
+          "start": 324,
+          "context": "owing coefficient; 2 bu as the constant divisor; one obtains the half-diameter."
+        },
+        {
+          "unit": "ceyuan-008.39",
+          "match": "half-diameter",
+          "start": 224,
+          "context": " dividend (shi); 2 bu as the corner coefficient; one obtains the half-diameter."
+        },
+        {
+          "unit": "ceyuan-010.2",
+          "match": "half-diameter",
+          "start": 784,
+          "context": "btract the great difference from within it, and obtain □□ as the half-diameter (banjing). Multiply it by itself to obtain □□□; again double it to obtain the arrang"
+        },
+        {
+          "unit": "ceyuan-010.3",
+          "match": "half-diameter",
+          "start": 377,
+          "context": "the sum of the base-hypotenuse difference (gouxian jiao) and the half-diameter of the inscribed circle (rongyuan). If one supposes a base (gou) of 20, an altitude "
+        },
+        {
+          "unit": "ceyuan-010.3",
+          "match": "half-diameter",
+          "start": 566,
+          "context": "e (xian) of 29, then the base-hypotenuse difference is 9 and the half-diameter of the inscribed circle is 6; combining them gives 15, which is the side altitude; t"
+        },
+        {
+          "unit": "ceyuan-010.5",
+          "match": "half-diameter",
+          "start": 1258,
+          "context": "ude and the □ altitude together to obtain □ as the square of the half-diameter; multiply it by 4 to obtain □ as the square of the circle diameter; again multiply i"
+        },
+        {
+          "unit": "ceyuan-011.11",
+          "match": "half-diameter",
+          "start": 203,
+          "context": "owing coefficient; 1 bu is the constant divisor; one obtains the half-diameter (ban jing)."
+        },
+        {
+          "unit": "ceyuan-011.12",
+          "match": "half-diameter",
+          "start": 259,
+          "context": "ly the small difference by it, obtaining □□ as the square of the half-diameter [Note: Set this aside on the left.]. Then make the square of the celestial unknown, "
+        },
+        {
+          "unit": "ceyuan-011.14",
+          "match": "half-diameter",
+          "start": 411,
+          "context": " contextual reading; the Chinese is unchanged.]; one obtains the half-diameter."
+        },
+        {
+          "unit": "ceyuan-011.15",
+          "match": "half-diameter",
+          "start": 45,
+          "context": "Working: Set up the celestial unknown as the half-diameter; subtract it from Yi's eastward walk, obtaining □□. Multiply it by Jia's walk in bu,"
+        },
+        {
+          "unit": "ceyuan-011.15",
+          "match": "half-diameter",
+          "start": 178,
+          "context": "ltiply it by Jia's walk in bu, obtaining □□ as the square of the half-diameter [Note: Set this aside on the left.]. Then make the square of the celestial unknown, "
+        },
+        {
+          "unit": "ceyuan-011.21",
+          "match": "half-diameter",
+          "start": 26,
+          "context": "Another rule, to find the half-diameter: Multiply the square of the eastward walk by the southward walk in bu, as the divide"
+        },
+        {
+          "unit": "ceyuan-011.21",
+          "match": "half-diameter",
+          "start": 259,
+          "context": " edge coefficient; 2 bu is the constant divisor; one obtains the half-diameter.\n\n[Translator’s note: The received rule assigns the eastward distance, 200, to the e"
+        },
+        {
+          "unit": "ceyuan-011.22",
+          "match": "half-diameter",
+          "start": 45,
+          "context": "Working: Set up the celestial unknown as the half-diameter; double it and add the southward walk in bu, obtaining □□ as the altitude rate; take"
+        },
+        {
+          "unit": "ceyuan-011.22",
+          "match": "half-diameter",
+          "start": 569,
+          "context": "ase rate, obtaining the following array, □, as the square of the half-diameter [Note: Set this aside on the left.]. Again set up the celestial-unknown half-diamete"
+        },
+        {
+          "unit": "ceyuan-011.22",
+          "match": "half-diameter",
+          "start": 655,
+          "context": "Set this aside on the left.]. Again set up the celestial-unknown half-diameter, multiply it by itself, and further multiply it by the denominator, the altitude rat"
+        },
+        {
+          "unit": "ceyuan-011.24",
+          "match": "half-diameter",
+          "start": 319,
+          "context": "icient (yilian); 1 bu is the corner coefficient; one obtains the half-diameter."
+        },
+        {
+          "unit": "ceyuan-011.25",
+          "match": "half-diameter",
+          "start": 623,
+          "context": "retained as denominator.]. Further set out the celestial-unknown half-diameter and multiply it by the denominator, the small base, obtaining □□; subtract it from t"
+        },
+        {
+          "unit": "ceyuan-011.25",
+          "match": "half-diameter",
+          "start": 839,
+          "context": "by Yi's southward walk in bu, obtaining □□□ as the square of the half-diameter [Note: The small base is retained as denominator.]; set it aside on the left. Then s"
+        },
+        {
+          "unit": "ceyuan-011.26",
+          "match": "half-diameter",
+          "start": 266,
+          "context": "r coefficient; extracting by reversal (fan kai), one obtains the half-diameter."
+        },
+        {
+          "unit": "ceyuan-011.27",
+          "match": "half-diameter",
+          "start": 251,
+          "context": " hypotenuse (xiao cha xian). Set up the celestial unknown as the half-diameter and set it out in duplicate (fu zhi): subtract the upper position from 200 bu, obtai"
+        },
+        {
+          "unit": "ceyuan-011.28",
+          "match": "half-diameter",
+          "start": 140,
+          "context": "fference difference on the level hypotenuse (ping xian), and the half-diameter as the level altitude (ping gu); therefore the hypotenuse–difference difference on t"
+        },
+        {
+          "unit": "ceyuan-011.28",
+          "match": "half-diameter",
+          "start": 287,
+          "context": " difference on the small-difference hypotenuse multiplied by the half-diameter is equal to the hypotenuse–difference difference on the level hypotenuse multiplied "
+        },
+        {
+          "unit": "ceyuan-011.30",
+          "match": "half-diameter",
+          "start": 190,
+          "context": "oefficient (fang); 1 bu is the constant divisor; one obtains the half-diameter."
+        },
+        {
+          "unit": "ceyuan-011.31",
+          "match": "half-diameter",
+          "start": 1692,
+          "context": "uare-root extraction, obtaining 120 bu; doubling it, this is the half-diameter [Translator’s note: The received text says ‘half-diameter’ after doubling 120. The w"
+        },
+        {
+          "unit": "ceyuan-011.31",
+          "match": "half-diameter",
+          "start": 1750,
+          "context": "is the half-diameter [Translator’s note: The received text says ‘half-diameter’ after doubling 120. The working’s unknown is already the half-diameter, so doubling"
+        },
+        {
+          "unit": "ceyuan-011.31",
+          "match": "half-diameter",
+          "start": 1822,
+          "context": "ameter’ after doubling 120. The working’s unknown is already the half-diameter, so doubling gives the full diameter, 240 bu. The Chinese 半徑 is retained.]. This agr"
+        },
+        {
+          "unit": "ceyuan-011.33",
+          "match": "half-diameter",
+          "start": 304,
+          "context": "o the upper position, as the corner coefficient; one obtains the half-diameter.\n\n[Translator’s note: Taken literally, the dividend is 2(425 − 200) × (2 × 200) = 18"
+        },
+        {
+          "unit": "ceyuan-011.33",
+          "match": "half-diameter",
+          "start": 549,
+          "context": "owing coefficient empty, their quotient is 144 and the resulting half-diameter is 12 bu, rather than the expected 120. The received operations are retained.]"
+        },
+        {
+          "unit": "ceyuan-011.34",
+          "match": "half-diameter",
+          "start": 113,
+          "context": "fference of the two walks, 225 bu, is the altitude for which the half-diameter is the base. Set up the celestial unknown as the half-diameter; this is the small ba"
+        },
+        {
+          "unit": "ceyuan-011.34",
+          "match": "half-diameter",
+          "start": 176,
+          "context": "e half-diameter is the base. Set up the celestial unknown as the half-diameter; this is the small base, and the difference of the two walks is the small altitude. "
+        },
+        {
+          "unit": "ceyuan-011.37",
+          "match": "half-diameter",
+          "start": 560,
+          "context": "owing coefficient; 2 bu is the constant divisor; one obtains the half-diameter."
+        },
+        {
+          "unit": "ceyuan-011.38",
+          "match": "half-diameter",
+          "start": 202,
+          "context": " other leave 480 bu, which is Yi's southward walk in bu less the half-diameter. Set up the celestial unknown as half the city diameter and set it out in duplicate:"
+        },
+        {
+          "unit": "ceyuan-014.6",
+          "match": "half-diameter",
+          "start": 532,
+          "context": "r coefficient (yiyu). Apply square-root extraction to obtain the half-diameter."
+        },
+        {
+          "unit": "ceyuan-014.7",
+          "match": "half-diameter",
+          "start": 56,
+          "context": "Working: Set up the celestial unknown (tianyuan) as the half-diameter. Add 2 times it to Yi's southward walk in bu, obtaining □□ as the middle altitude (z"
+        },
+        {
+          "unit": "ceyuan-014.7",
+          "match": "half-diameter",
+          "start": 398,
+          "context": " obtaining □□ as the altitude rate (gulü). The celestial-unknown half-diameter is the base rate (goulü). Set up Jia's southward walk as the great altitude and mult"
+        },
+        {
+          "unit": "ceyuan-014.9",
+          "match": "half-diameter",
+          "start": 211,
+          "context": " (cong); 2 is the augmenting corner coefficient; one obtains the half-diameter."
+        },
+        {
+          "unit": "ceyuan-014.10",
+          "match": "half-diameter",
+          "start": 272,
+          "context": " the through base (tonggou). Set up the celestial unknown as the half-diameter; subtract Yi's eastward walk from it, obtaining □□ as the void base; with it multipl"
+        },
+        {
+          "unit": "ceyuan-014.10",
+          "match": "half-diameter",
+          "start": 775,
+          "context": "grees with the question.\n\n[Translator’s note: The unknown is the half-diameter, and 600(r − 72) = 2r² gives r = 120 or 180. The text selects 120 but calls it the c"
+        },
+        {
+          "unit": "ceyuan-014.12",
+          "match": "half-diameter",
+          "start": 271,
+          "context": "is empty; 2 bu is the corner coefficient (yufa); one obtains the half-diameter."
+        },
+        {
+          "unit": "ceyuan-014.13",
+          "match": "half-diameter",
+          "start": 716,
+          "context": " (di) of the half-trapezoid], obtaining □□□ as the square of the half-diameter [Note: The base rate is retained as denominator.]; set it aside on the left. Then se"
+        },
+        {
+          "unit": "ceyuan-014.15",
+          "match": "half-diameter",
+          "start": 171,
+          "context": "ficient; 1 bu is the constant divisor (changfa); one obtains the half-diameter.\n\n[Translator’s note: The received text has 寳 where the formula’s context calls for "
+        },
+        {
+          "unit": "ceyuan-014.16",
+          "match": "half-diameter",
+          "start": 45,
+          "context": "Working: Set up the celestial unknown as the half-diameter; subtract it from Jia's southward walk, obtaining □□ as the bottom of the half-trape"
+        },
+        {
+          "unit": "ceyuan-014.16",
+          "match": "half-diameter",
+          "start": 270,
+          "context": "-trapezoid and multiply by it, obtaining □□ as the square of the half-diameter. [Note: Set this aside on the left.] Then eliminate the square of the celestial unkn"
+        },
+        {
+          "unit": "ceyuan-014.18",
+          "match": "half-diameter",
+          "start": 131,
+          "context": "he two walks in bu together as the divisor (fa); one obtains the half-diameter."
+        },
+        {
+          "unit": "ceyuan-014.19",
+          "match": "half-diameter",
+          "start": 45,
+          "context": "Working: Set up the celestial unknown as the half-diameter and set it out in duplicate (fuzhi): the upper one is subtracted from Yi's southward"
+        },
+        {
+          "unit": "ceyuan-014.19",
+          "match": "half-diameter",
+          "start": 373,
+          "context": "ply upper and lower together, obtaining 丨□□ as the square of the half-diameter. [Note: Set this aside on the left.] Then eliminate the square of the celestial unkn"
+        },
+        {
+          "unit": "ceyuan-014.27",
+          "match": "half-diameter",
+          "start": 313,
+          "context": "of the two walks is the corner coefficient (yu); one obtains the half-diameter."
+        },
+        {
+          "unit": "ceyuan-014.28",
+          "match": "half-diameter",
+          "start": 270,
+          "context": "eed to use the oblique walk. Set up the celestial unknown as the half-diameter and subtract it from the difference of the two walks, 192, obtaining □□, which is th"
+        },
+        {
+          "unit": "ceyuan-014.31",
+          "match": "half-diameter",
+          "start": 169,
+          "context": "ude of the void area (xuji). Set up the celestial unknown as the half-diameter; subtract from it the difference of the two walks in bu, obtaining □□ as the trapezo"
+        },
+        {
+          "unit": "ceyuan-014.31",
+          "match": "half-diameter",
+          "start": 765,
+          "context": "the question.\n\n[Translator’s note: The unknown is explicitly the half-diameter. At the selected value 120, the two factors are 30 and 480, whose product is 14,400,"
+        },
+        {
+          "unit": "ceyuan-014.33",
+          "match": "half-diameter",
+          "start": 526,
+          "context": "fficient (yilian); 1 bu is the constant divisor; one obtains the half-diameter."
+        },
+        {
+          "unit": "ceyuan-014.34",
+          "match": "half-diameter",
+          "start": 132,
+          "context": "each other give the base–altitude difference (gougu jiao) on the half-diameter. [Note: this altitude is the half-diameter.] Separately one further obtains that thi"
+        },
+        {
+          "unit": "ceyuan-014.34",
+          "match": "half-diameter",
+          "start": 175,
+          "context": "e (gougu jiao) on the half-diameter. [Note: this altitude is the half-diameter.] Separately one further obtains that this is the amount by which the great base–cir"
+        },
+        {
+          "unit": "ceyuan-014.34",
+          "match": "half-diameter",
+          "start": 1419,
+          "context": "ultiply the small difference, obtaining □□□ as the square of the half-diameter. [Note: Set this aside on the left.] Then multiply the celestial unknown by itself a"
+        },
+        {
+          "unit": "ceyuan-019.4",
+          "match": "half-diameter",
+          "start": 190,
+          "context": " this is the small sum. Then set up the celestial unknown as the half-diameter (ban jing); double it and subtract it from Jia's eastward walk, obtaining □□, which "
+        },
+        {
+          "unit": "ceyuan-020.8",
+          "match": "half-diameter",
+          "start": 199,
+          "context": "ng coefficient; 1 bu as the void divisor (xufa); one obtains the half-diameter (banjing)."
+        },
+        {
+          "unit": "ceyuan-020.9",
+          "match": "half-diameter",
+          "start": 45,
+          "context": "Working: Set up the celestial unknown as the half-diameter and place it in duplicate in 2 positions. To the upper add the eastward walking dist"
+        },
+        {
+          "unit": "ceyuan-020.10",
+          "match": "half-diameter",
+          "start": 505,
+          "context": " bu as the augmenting corner coefficient (yiyu); one obtains the half-diameter."
+        },
+        {
+          "unit": "ceyuan-020.11",
+          "match": "half-diameter",
+          "start": 45,
+          "context": "Working: Set up the celestial unknown as the half-diameter and duplicate it. From the upper subtract the bright base (minggou), obtaining the f"
+        },
+        {
+          "unit": "ceyuan-020.23",
+          "match": "half-diameter",
+          "start": 620,
+          "context": "ient; apply extraction with an augmented dividend, obtaining the half-diameter [Note: its first edge coefficient is simply four times the product of the two walks]"
+        },
+        {
+          "unit": "ceyuan-020.26",
+          "match": "half-diameter",
+          "start": 723,
+          "context": "multiply the upper position, obtaining □□□□ as the number of the half-diameter multiplied by itself, which carries within it the square of the altitude rate as the"
+        },
+        {
+          "unit": "ceyuan-020.29",
+          "match": "half-diameter",
+          "start": 85,
+          "context": " the city diameter: separately set up the celestial unknown, the half-diameter, and duplicate it; add the eastward walk, as the base; add the southward walk, as th"
+        },
+        {
+          "unit": "ceyuan-020.29",
+          "match": "half-diameter",
+          "start": 399,
+          "context": "city diameter.\n\n[Translator’s note: The unknown is expressly the half-diameter. With the hypotenuse 289 just obtained, the comparison is (r + 16)² + (r + 135)² = 2"
+        },
+        {
+          "unit": "ceyuan-022.2",
+          "match": "half diameter",
+          "start": 835,
+          "context": "ation power (kai san cheng fang), obtaining 120 bu, which is the half diameter."
+        },
+        {
+          "unit": "ceyuan-022.25",
+          "match": "half diameter",
+          "start": 230,
+          "context": "Further, Yi's eastward walk, plus one void base (xu gou), is the half diameter; Ding's southward walk, plus one void altitude (xu gu), is the half diameter. Furthe"
+        },
+        {
+          "unit": "ceyuan-022.25",
+          "match": "half diameter",
+          "start": 307,
+          "context": "r; Ding's southward walk, plus one void altitude (xu gu), is the half diameter. Further, the two excess numbers added together give □, which is the great sum (da h"
+        },
+        {
+          "unit": "ceyuan-022.25",
+          "match": "half diameter",
+          "start": 581,
+          "context": "orner differences (jiao cha). Further, Jia's excess bu minus the half diameter is the base-square difference (gou fang cha); Bing's excess bu minus the half diamet"
+        },
+        {
+          "unit": "ceyuan-022.25",
+          "match": "half diameter",
+          "start": 668,
+          "context": "ase-square difference (gou fang cha); Bing's excess bu minus the half diameter is the altitude-square difference (gu fang cha). Set up the celestial unknown as the"
+        },
+        {
+          "unit": "ceyuan-022.25",
+          "match": "half diameter",
+          "start": 902,
+          "context": "g □□, which is the base-square difference. Further, subtract the half diameter from Bing's excess bu, obtaining □□, which is the altitude-square difference. Multip"
+        },
+        {
+          "unit": "ceyuan-022.28",
+          "match": "half diameter",
+          "start": 163,
+          "context": "itude, and Ding is the 叀 altitude. Jia and Yi combined minus the half diameter is the yellow-length hypotenuse (huang chang xian); Bing and Ding combined minus the"
+        },
+        {
+          "unit": "ceyuan-022.28",
+          "match": "half diameter",
+          "start": 262,
+          "context": " hypotenuse (huang chang xian); Bing and Ding combined minus the half diameter is the yellow-breadth hypotenuse (huang guang xian). The two numbers, the yellow-len"
+        },
+        {
+          "unit": "ceyuan-027.16",
+          "match": "half-diameter",
+          "start": 106,
+          "context": "he side hypotenuse from the great altitude, the remainder is the half-diameter (banjing) minus the level base, and also the level hypotenuse minus the base–circle "
+        },
+        {
+          "unit": "ceyuan-027.16",
+          "match": "half-diameter",
+          "start": 317,
+          "context": "om the great base, the remainder is the height altitude less the half-diameter, and also the altitude–circle difference less the height altitude. The two stated nu"
+        }
+      ]
+    },
+    "names": {
+      "pattern": "august|Supreme Pole|Imperial|\\b(?:[Hh]igh|[Pp]ing|[Gg]ao|[Mm]ing|[Hh]uangji|[Tt]aixu|[Tt]ong|[Xx]u|[Zz]huan) (?:base|altitude|hypotenuse|sum|difference|yellow)|huangimperial|huangji|\\b(?:Large|large) (?:base|altitude|hypotenuse)|\\bSpecial\\b|\\bexclusive\\b",
+      "matches": 50,
+      "units": 33,
+      "hits": [
+        {
+          "unit": "ceyuan-001.1",
+          "match": "Imperial",
+          "start": 0,
+          "context": "Imperially Commissioned Complete Library of the Four Treasuries (Qinding Siku quanshu). Maste"
+        },
+        {
+          "unit": "ceyuan-002.2",
+          "match": "huangji",
+          "start": 1431,
+          "context": " to Di is the base. Ri to Chuan is the imperial-pole hypotenuse (huangji xian); Ri to Xin (心) is the altitude; Xin to Chuan is the base. Yue to Shan is the g"
+        },
+        {
+          "unit": "ceyuan-002.13",
+          "match": "Imperial",
+          "start": 0,
+          "context": "Imperial-pole hypotenuse 289; base 136; altitude 255. Sum of base and altitude 391, differenc"
+        },
+        {
+          "unit": "ceyuan-003.4",
+          "match": "huangji",
+          "start": 19,
+          "context": "The imperial-pole (huangji) sum of base and altitude is the height (gao) hypotenuse and the level hypotenuse to"
+        },
+        {
+          "unit": "ceyuan-003.14",
+          "match": "huangji",
+          "start": 357,
+          "context": " from each other, the remainder is the imperial-pole difference (huangjicha). Those equal to this number are the most numerous; therefore it [Note: also] is "
+        },
+        {
+          "unit": "ceyuan-004.5",
+          "match": "huangji",
+          "start": 481,
+          "context": "; [Note: also] it is the base and altitude of the imperial pole (huangji) together."
+        },
+        {
+          "unit": "ceyuan-006.1",
+          "match": "Imperial",
+          "start": 0,
+          "context": "Imperially Commissioned Complete Library of the Four Treasuries (Qinding Siku quanshu)"
+        },
+        {
+          "unit": "ceyuan-008.1",
+          "match": "Imperial",
+          "start": 0,
+          "context": "Imperially Commissioned Complete Library of the Four Treasuries (Qinding Siku quanshu)"
+        },
+        {
+          "unit": "ceyuan-009.27",
+          "match": "huangji",
+          "start": 77,
+          "context": " also finds that the level hypotenuse is the imperial-pole base (huangji gou). Set up the celestial unknown as the radius and duplicate it. To the upper posi"
+        },
+        {
+          "unit": "ceyuan-011.1",
+          "match": "Imperial",
+          "start": 0,
+          "context": "Imperially Commissioned Complete Library of the Four Treasuries (Qinding Siku quanshu)"
+        },
+        {
+          "unit": "ceyuan-012.28",
+          "match": "huangji",
+          "start": 97,
+          "context": "btains that the height hypotenuse is the imperial-pole altitude (huangji gu). Set up the celestial unknown as the radius, and duplicate it. To the upper posi"
+        },
+        {
+          "unit": "ceyuan-014.1",
+          "match": "Imperial",
+          "start": 0,
+          "context": "Imperially Commissioned Complete Library of the Four Treasuries (Qinding Siku quanshu)"
+        },
+        {
+          "unit": "ceyuan-016.1",
+          "match": "huangji",
+          "start": 1737,
+          "context": "f the city; it is also the proper altitude of the imperial pole (huangji zheng gu). Again multiply it by itself, and subtract the number obtained from the sq"
+        },
+        {
+          "unit": "ceyuan-016.1",
+          "match": "huangji",
+          "start": 2044,
+          "context": "willow tree, which is also the proper base of the imperial pole (huangji zheng gou). Multiply the base and the altitude together and double it as the dividen"
+        },
+        {
+          "unit": "ceyuan-016.4",
+          "match": "huangji",
+          "start": 135,
+          "context": "mbined distance plus the city diameter is the imperial-pole sum (huangji he); it is also the summed distance of the hypotenuse whose base is the radius and t"
+        },
+        {
+          "unit": "ceyuan-017.1",
+          "match": "Imperial",
+          "start": 0,
+          "context": "Imperially Commissioned Complete Library of the Four Treasuries (Qinding Siku quanshu)"
+        },
+        {
+          "unit": "ceyuan-019.1",
+          "match": "huangji",
+          "start": 1153,
+          "context": "mbined walk in bu, obtaining □□, which is the imperial pole sum (huangji he) [Note: that is, the small sum (xiao he); it is also the combined number of the h"
+        },
+        {
+          "unit": "ceyuan-020.1",
+          "match": "Imperial",
+          "start": 0,
+          "context": "Imperially Commissioned Complete Library of the Four Treasuries (Qinding Siku quanshu)"
+        },
+        {
+          "unit": "ceyuan-020.19",
+          "match": "huangji",
+          "start": 119,
+          "context": "added together and subtracted from the imperial-pole hypotenuse (huangji xian), the remainder is the sum of the void base and the void altitude. Taking the d"
+        },
+        {
+          "unit": "ceyuan-022.3",
+          "match": "huangji",
+          "start": 229,
+          "context": "ce of the stated numbers gives the imperial-pole leg difference (huangji cha), which is also the number by which Jia's walk falls short of Bing's walk. Set u"
+        },
+        {
+          "unit": "ceyuan-022.6",
+          "match": "huangji",
+          "start": 115,
+          "context": " and the city diameter added together are the imperial-pole sum (huangji he). Set up the celestial unknown as the diameter of the circle; add the combined bu"
+        },
+        {
+          "unit": "ceyuan-022.9",
+          "match": "huangji",
+          "start": 243,
+          "context": "e sum minus the void hypotenuse is the imperial-pole hypotenuse (huangji xian). Further, the difference between the combined bu and the separation, □, is the"
+        },
+        {
+          "unit": "ceyuan-023.1",
+          "match": "Imperial",
+          "start": 0,
+          "context": "Imperially Commissioned Complete Library of the Four Treasuries (Qinding Siku quanshu). Sea M"
+        },
+        {
+          "unit": "ceyuan-026.1",
+          "match": "Imperial",
+          "start": 0,
+          "context": "Imperially Commissioned Complete Library of the Four Treasuries (Siku quanshu). Sea Mirror of"
+        },
+        {
+          "unit": "ceyuan-027.7",
+          "match": "huangji",
+          "start": 304,
+          "context": ". The given sum is the great hypotenuse minus the imperial-pole (huangji) hypotenuse, and also the sum of the imperial-pole base and altitude; the given diff"
+        },
+        {
+          "unit": "ceyuan-028.1",
+          "match": "Imperial",
+          "start": 0,
+          "context": "Imperially Commissioned Complete Library of the Four Treasuries (Qinding Siku quanshu)"
+        },
+        {
+          "unit": "ceyuan-029.1",
+          "match": "Imperial",
+          "start": 0,
+          "context": "Imperially Commissioned Complete Library of the Four Treasuries (Qinding Siku quanshu)"
+        },
+        {
+          "unit": "ceyuan-029.7",
+          "match": "huangji",
+          "start": 571,
+          "context": " the base–altitude difference (gougu jiao) of the imperial pole (huangji). Double the imperial-pole hypotenuse and subtract it from the larger triangle’s hyp"
+        },
+        {
+          "unit": "ceyuan-029.10",
+          "match": "huangji",
+          "start": 537,
+          "context": "wo numbers leaves □, which is two imperial-pole leg differences (huangji cha); adding the two numbers and halving gives □, which is the imperial-pole leg sum"
+        },
+        {
+          "unit": "ceyuan-029.10",
+          "match": "huangji",
+          "start": 631,
+          "context": "numbers and halving gives □, which is the imperial-pole leg sum (huangji he). Set up the celestial unknown as the void hypotenuse and subtract it from the im"
+        },
+        {
+          "unit": "ceyuan-030.1",
+          "match": "huangji",
+          "start": 111,
+          "context": " total of Jia and Bing is the leg sum (he) of the imperial-pole (huangji), and is also the pole hypotenuse and the pole yellow-square side (jihuang) together"
+        },
+        {
+          "unit": "ceyuan-031.1",
+          "match": "large base",
+          "start": 161,
+          "context": "m of the east walk and the west walk, obtaining □□, which is the large base (gou). Again put down the celestial unknown and add it to the sum of the south walk "
+        },
+        {
+          "unit": "ceyuan-031.1",
+          "match": "large altitude",
+          "start": 303,
+          "context": "of the south walk and the north walk, obtaining □□, which is the large altitude (gu). Put down the west walk, 8 bu (步), and multiply it by the large altitude, obtai"
+        },
+        {
+          "unit": "ceyuan-031.1",
+          "match": "large altitude",
+          "start": 381,
+          "context": "e (gu). Put down the west walk, 8 bu (步), and multiply it by the large altitude, obtaining the following expression (shi) □□. It should be divided by the large base"
+        },
+        {
+          "unit": "ceyuan-031.1",
+          "match": "large base",
+          "start": 470,
+          "context": "g the following expression (shi) □□. It should be divided by the large base; do not divide, but retain the large base as the denominator, and take this as the a"
+        },
+        {
+          "unit": "ceyuan-031.1",
+          "match": "large base",
+          "start": 512,
+          "context": "ould be divided by the large base; do not divide, but retain the large base as the denominator, and take this as the altitude tip (gujian). Put down the south w"
+        },
+        {
+          "unit": "ceyuan-031.1",
+          "match": "large base",
+          "start": 706,
+          "context": "stial unknown, obtaining □□. Multiply it by the denominator, the large base; when the multiplication is finished, one obtains the following expression □□□. From"
+        },
+        {
+          "unit": "ceyuan-031.1",
+          "match": "large base",
+          "start": 897,
+          "context": "leaving □□□, which is the small altitude. [Note: It contains the large base as denominator.] Put down the small altitude; it should be multiplied by the large b"
+        },
+        {
+          "unit": "ceyuan-031.1",
+          "match": "large base",
+          "start": 985,
+          "context": "or.] Put down the small altitude; it should be multiplied by the large base and then divided by the large altitude to make the small base. Now, since the small "
+        },
+        {
+          "unit": "ceyuan-031.1",
+          "match": "large altitude",
+          "start": 1020,
+          "context": "t should be multiplied by the large base and then divided by the large altitude to make the small base. Now, since the small altitude already contains the large bas"
+        },
+        {
+          "unit": "ceyuan-031.1",
+          "match": "large base",
+          "start": 1110,
+          "context": "e small base. Now, since the small altitude already contains the large base as denominator, there is no further need to multiply: just take the small altitude □"
+        },
+        {
+          "unit": "ceyuan-031.1",
+          "match": "large altitude",
+          "start": 1250,
+          "context": "the small altitude □□□ as the small base. [Note: It contains the large altitude as denominator.] Multiply the small base and the small altitude together; the number"
+        },
+        {
+          "unit": "ceyuan-031.1",
+          "match": "large base",
+          "start": 1507,
+          "context": "er, which contains as denominator the rectangular product of the large base and altitude. Then divide it by half the city diameter [Note: that is, the celestial"
+        },
+        {
+          "unit": "ceyuan-031.2",
+          "match": "large base",
+          "start": 145,
+          "context": "e large rectangular product, but because it already contains the large base as denominator, now just multiply it by the large altitude □□, obtaining □□□□, which"
+        },
+        {
+          "unit": "ceyuan-031.2",
+          "match": "large altitude",
+          "start": 200,
+          "context": "tains the large base as denominator, now just multiply it by the large altitude □□, obtaining □□□□, which is the small altitude multiplied by the large rectangular "
+        },
+        {
+          "unit": "ceyuan-031.2",
+          "match": "large altitude",
+          "start": 447,
+          "context": "e large rectangular product, but because it already contains the large altitude as denominator, one should just multiply it by the large base □□, obtaining □□□□, wh"
+        },
+        {
+          "unit": "ceyuan-031.2",
+          "match": "large base",
+          "start": 513,
+          "context": "arge altitude as denominator, one should just multiply it by the large base □□, obtaining □□□□, which is the small base multiplied by the large rectangular prod"
+        },
+        {
+          "unit": "ceyuan-031.2",
+          "match": "large base",
+          "start": 965,
+          "context": "ying the denominator. Again, with the rectangular product of the large base and altitude, 丨□□, multiply twice the celestial-unknown radius, obtaining □□□, which"
+        },
+        {
+          "unit": "ceyuan-032.1",
+          "match": "Imperial",
+          "start": 0,
+          "context": "Imperially Commissioned Complete Library of the Four Treasuries (Qinding Siku quanshu). Sea M"
+        },
+        {
+          "unit": "ceyuan-032.20",
+          "match": "huangji",
+          "start": 127,
+          "context": " together give 187; this is the hypotenuse of the imperial pole (huangji) less one side (mian) of the imperial pole yellow square (huang fang). It is further"
+        }
+      ]
+    },
+    "arrays": {
+      "pattern": "\\[illegible\\]|\\[Note: [□丨○川]+\\]|each □|□ stands|□ marks|row of a counting|\\b1 □",
+      "matches": 17,
+      "units": 17,
+      "hits": [
+        {
+          "unit": "ceyuan-002.2",
+          "match": "□ stands",
+          "start": 1782,
+          "context": ". Shan to Chuan is the □ hypotenuse (□ xian) [Translator's note: □ stands for a character left blank in the transcription]; Shan to Dong (東) is the altitude; "
+        },
+        {
+          "unit": "ceyuan-003.1",
+          "match": "□ marks",
+          "start": 438,
+          "context": "he side base; their difference is the □ base [Translator's note: □ marks a character not reproduced in the transcription; it names one of the figures, like \""
+        },
+        {
+          "unit": "ceyuan-004.1",
+          "match": "□ marks",
+          "start": 577,
+          "context": "h the □ altitude is the bottom base (digou). [Translator's note: □ marks a character not reproduced in the supplied transcription, the name of one of the tri"
+        },
+        {
+          "unit": "ceyuan-007.13",
+          "match": "each □",
+          "start": 223,
+          "context": "aining □□ as the altitude–circle difference. [Translator's note: each □ stands for a counting-rod figure not reproduced in the transcription.] [Siku editors"
+        },
+        {
+          "unit": "ceyuan-008.10",
+          "match": "□ marks",
+          "start": 163,
+          "context": "s southward bu, obtaining □□ [Translator's note: here and below, □ marks array content not reproduced in the transcription; 丨 and ○ are the rod numerals 1 an"
+        },
+        {
+          "unit": "ceyuan-009.1",
+          "match": "□ stands",
+          "start": 506,
+          "context": "nknown into it, obtaining □□ [Translator's note: here and below, □ stands for a counting-rod array, or part of one, not reproduced in the transcription; 丨 is "
+        },
+        {
+          "unit": "ceyuan-010.1",
+          "match": "□ stands",
+          "start": 641,
+          "context": ". This gives the □ altitude. [Translator's note: here and below, □ stands for a character or counting-rod diagram not reproduced in the transcription. Taking "
+        },
+        {
+          "unit": "ceyuan-011.10",
+          "match": "each □",
+          "start": 208,
+          "context": "small differences (xiao cha) [Translator's note: here and below, each □ stands for an entry of a counting-rod array not reproduced in the transcription; 丨 i"
+        },
+        {
+          "unit": "ceyuan-012.1",
+          "match": "□ stands",
+          "start": 208,
+          "context": "□ as half the city diameter. [Translator's note: here and below, □ stands for entries of the counting-rod diagrams that the transcription does not reproduce; "
+        },
+        {
+          "unit": "ceyuan-015.2",
+          "match": "□ marks",
+          "start": 235,
+          "context": "adius; add the oblique-walk bu, obtaining □□ [Translator's note: □ marks counting-rod notation not reproduced in the transcription] as the bu from the tree t"
+        },
+        {
+          "unit": "ceyuan-018.1",
+          "match": "□ marks",
+          "start": 227,
+          "context": "adius; add the oblique-walk bu, obtaining □□ [Translator's note: □ marks blanks in the transcription, standing for counting-rod numerals or characters; 丨 is "
+        },
+        {
+          "unit": "ceyuan-022.3",
+          "match": "□ marks",
+          "start": 553,
+          "context": "hortfall in bu, obtaining □□ [Translator's note: here and below, □ marks an array or a character not reproduced in the transcription], which is the imperial-"
+        },
+        {
+          "unit": "ceyuan-023.5",
+          "match": "□ marks",
+          "start": 786,
+          "context": "e difference of the two totals, obtaining □□ [Translator's note: □ marks counting-rod entries or characters not transcribed in the source.] as the height hyp"
+        },
+        {
+          "unit": "ceyuan-024.1",
+          "match": "□ marks",
+          "start": 163,
+          "context": "al unknown, and divide it by 50, obtaining □ [Translator's note: □ marks a counting-rod figure not reproduced in the transcription.], which is the through (通"
+        },
+        {
+          "unit": "ceyuan-025.7",
+          "match": "□ marks",
+          "start": 543,
+          "context": "rence; multiply it by 4 1/2 bu, obtaining □元 [Translator's note: □ marks an entry not transcribed in the source; 元 marks the unknown-term position.], as the "
+        },
+        {
+          "unit": "ceyuan-026.5",
+          "match": "□ marks",
+          "start": 308,
+          "context": " base. Add the shortfall in bu, obtaining □□ [Translator's note: □ marks an entry not transcribed in the source; it does not specify a recoverable row of coe"
+        },
+        {
+          "unit": "ceyuan-028.7",
+          "match": "□ marks",
+          "start": 304,
+          "context": "add twice the small difference, obtaining □□ [Translator's note: □ marks material not transcribed in the source; the missing arrays are not reconstructed.] a"
+        }
+      ]
+    },
+    "units": {
+      "pattern": "\\bpaces\\b|\\bpace\\b",
+      "matches": 46,
+      "units": 22,
+      "hits": [
+        {
+          "unit": "ceyuan-032.3",
+          "match": "paces",
+          "start": 111,
+          "context": " at the northwest corner. Yi walks due east an unknown number of paces (bu 步) and stops; Jia walks due south, catches sight of Yi, and then walks obliquely"
+        },
+        {
+          "unit": "ceyuan-032.3",
+          "match": "paces",
+          "start": 298,
+          "context": "raight walk and oblique walk together are 1280 bu; your eastward paces amount to 8/15 of my southward paces.\""
+        },
+        {
+          "unit": "ceyuan-032.3",
+          "match": "paces",
+          "start": 335,
+          "context": " are 1280 bu; your eastward paces amount to 8/15 of my southward paces.\""
+        },
+        {
+          "unit": "ceyuan-032.4",
+          "match": "paces",
+          "start": 44,
+          "context": "Rule: 16 times the square (mi) of the total paces is the dividend (shi); 257 times the total paces is the augmenting following coeffic"
+        },
+        {
+          "unit": "ceyuan-032.4",
+          "match": "paces",
+          "start": 93,
+          "context": "i) of the total paces is the dividend (shi); 257 times the total paces is the augmenting following coefficient (yi cong); 16 bu is the constant divisor (ch"
+        },
+        {
+          "unit": "ceyuan-032.5",
+          "match": "paces",
+          "start": 50,
+          "context": "Working: It is separately obtained that the total paces are the altitude and the hypotenuse combined (gu xian gong). Set up the celestial un"
+        },
+        {
+          "unit": "ceyuan-032.5",
+          "match": "paces",
+          "start": 212,
+          "context": "tianyuan) as the small difference (xiao cha); multiply the total paces by it, obtaining □ as the square of the base. In accordance with the fraction (jiu f"
+        },
+        {
+          "unit": "ceyuan-032.5",
+          "match": "paces",
+          "start": 467,
+          "context": "et this aside on the left (ji zuo).] Then again set up the total paces and subtract the small difference from it, obtaining □□ as 2 altitudes; in accordanc"
+        },
+        {
+          "unit": "ceyuan-032.5",
+          "match": "paces",
+          "start": 873,
+          "context": "rence. Having obtained the small difference, add it to the total paces and halve, obtaining 680 bu, which is the hypotenuse; if one subtracts it from the t"
+        },
+        {
+          "unit": "ceyuan-032.5",
+          "match": "paces",
+          "start": 968,
+          "context": " bu, which is the hypotenuse; if one subtracts it from the total paces and halves, one obtains 600 bu, which is the altitude. Subtract the altitude square "
+        },
+        {
+          "unit": "ceyuan-032.6",
+          "match": "paces",
+          "start": 112,
+          "context": "at the northwest corner. Yi walks due south an unknown number of paces and stands; Jia walks due east, catches sight of Yi, then walks obliquely toward Yi "
+        },
+        {
+          "unit": "ceyuan-032.6",
+          "match": "paces",
+          "start": 292,
+          "context": "Altogether I have walked 1000 bu.\" He further says: \"My eastward paces amount to 8/15 of your southward paces.\""
+        },
+        {
+          "unit": "ceyuan-032.6",
+          "match": "paces",
+          "start": 331,
+          "context": "urther says: \"My eastward paces amount to 8/15 of your southward paces.\""
+        },
+        {
+          "unit": "ceyuan-032.7",
+          "match": "paces",
+          "start": 44,
+          "context": "Rule: 225 pieces of the square of the total paces are the dividend; 706 times the total paces is the augmenting following coefficient;"
+        },
+        {
+          "unit": "ceyuan-032.7",
+          "match": "paces",
+          "start": 88,
+          "context": " square of the total paces are the dividend; 706 times the total paces is the augmenting following coefficient; 225 bu is the constant divisor; one obtains"
+        },
+        {
+          "unit": "ceyuan-032.8",
+          "match": "paces",
+          "start": 50,
+          "context": "Working: It is separately obtained that the total paces are the base and the hypotenuse combined (gou xian gong). Set up the celestial unkno"
+        },
+        {
+          "unit": "ceyuan-032.8",
+          "match": "paces",
+          "start": 196,
+          "context": "ial unknown as the great difference (da cha); multiply the total paces by it, obtaining □; further, in accordance with the fraction, multiply it through by"
+        },
+        {
+          "unit": "ceyuan-032.8",
+          "match": "paces",
+          "start": 392,
+          "context": " [Note: Set this aside on the left.] Then again set up the total paces and subtract the celestial-unknown great difference from it, obtaining □□ as 2 bases"
+        },
+        {
+          "unit": "ceyuan-032.8",
+          "match": "paces",
+          "start": 753,
+          "context": ", obtaining 360, which is the great difference. Set up the total paces in two positions (fu zhi): from the upper position subtract the great difference and"
+        },
+        {
+          "unit": "ceyuan-032.9",
+          "match": "paces",
+          "start": 108,
+          "context": "rthwest corner of the city. Jia walks south an unknown number of paces and stands; Yi walks east another unknown number of paces, catches sight of Jia, wal"
+        },
+        {
+          "unit": "ceyuan-032.9",
+          "match": "paces",
+          "start": 166,
+          "context": "ber of paces and stands; Yi walks east another unknown number of paces, catches sight of Jia, walks obliquely to Jia and meets him. Yi says: \"My eastward p"
+        },
+        {
+          "unit": "ceyuan-032.9",
+          "match": "paces",
+          "start": 255,
+          "context": "Jia, walks obliquely to Jia and meets him. Yi says: \"My eastward paces are less than the city’s circumference by 5/9 of that circumference.\" Jia says: \"My "
+        },
+        {
+          "unit": "ceyuan-032.10",
+          "match": "paces",
+          "start": 257,
+          "context": "cified. One should add the 24 characters: \"Double the difference paces (jiao bu) as the dividend; square the number of parts of the diameter, subtract from"
+        },
+        {
+          "unit": "ceyuan-032.11",
+          "match": "paces",
+          "start": 362,
+          "context": "ence.] Again set up the small difference and add in Jia’s excess paces, obtaining □□ as the great difference. Double the great difference and multiply it b"
+        },
+        {
+          "unit": "ceyuan-032.12",
+          "match": "paces",
+          "start": 81,
+          "context": "a goes out of the west gate and walks south an unknown number of paces and stands; Yi goes out of the north gate and walks east and catches sight of Jia. T"
+        },
+        {
+          "unit": "ceyuan-032.13",
+          "match": "paces",
+          "start": 25,
+          "context": "Rule: 4 times the excess paces (que duo bu) is the dividend. Square the denominator’s number of parts, putting this"
+        },
+        {
+          "unit": "ceyuan-032.14",
+          "match": "paces",
+          "start": 51,
+          "context": "Working: It is separately obtained that the excess paces are the difference between base and altitude (gou gu cha). Then set up the celestial"
+        },
+        {
+          "unit": "ceyuan-032.14",
+          "match": "paces",
+          "start": 368,
+          "context": ", obtaining □ as the small difference; further add in the excess paces, obtaining □□; further multiply by 2, obtaining □□ as 2 great differences; further m"
+        },
+        {
+          "unit": "ceyuan-032.14",
+          "match": "paces",
+          "start": 876,
+          "context": "r; multiplied by 5, it is then Yi's walk; further add the excess paces to Yi's walk, and that is Jia's paces walked. This agrees with the question."
+        },
+        {
+          "unit": "ceyuan-032.14",
+          "match": "paces",
+          "start": 914,
+          "context": "lk; further add the excess paces to Yi's walk, and that is Jia's paces walked. This agrees with the question."
+        },
+        {
+          "unit": "ceyuan-032.15",
+          "match": "paces",
+          "start": 110,
+          "context": "oth at the northwest corner. Jia heads east an unknown number of paces and stands; Bing heads south, catches sight of Jia, and meets him. Bing says to Jia:"
+        },
+        {
+          "unit": "ceyuan-032.16",
+          "match": "paces",
+          "start": 99,
+          "context": "r from double the denominator, and further multiply by the total paces walked, as the dividend. Subtract double the numerator from double the denominator a"
+        },
+        {
+          "unit": "ceyuan-032.17",
+          "match": "paces",
+          "start": 50,
+          "context": "Working: It is separately obtained that the total paces walked are the through leg sum (tong he). It is further separately obtained that 16/"
+        },
+        {
+          "unit": "ceyuan-032.17",
+          "match": "paces",
+          "start": 408,
+          "context": "ter, and by 40 as Bing's walk. Subtract Bing's walk from the sum paces, obtaining □□ as the through base (tong gou); subtract the diameter from the base; t"
+        },
+        {
+          "unit": "ceyuan-032.18",
+          "match": "paces",
+          "start": 135,
+          "context": " out of the east gate and walks straight on an unknown number of paces and stands; Jia goes out of the south gate and walks straight on another unknown num"
+        },
+        {
+          "unit": "ceyuan-032.18",
+          "match": "paces",
+          "start": 232,
+          "context": "f the south gate and walks straight on another unknown number of paces, catches sight of Yi, walks obliquely toward Yi and meets him. Yi says: \"Mine amount"
+        },
+        {
+          "unit": "ceyuan-032.18",
+          "match": "paces",
+          "start": 395,
+          "context": "5 of your southward walk.\" He further says: \"If from the oblique paces one subtracts Jia's straight walk, 34 bu remain; if one subtracts Yi's straight walk"
+        },
+        {
+          "unit": "ceyuan-032.19",
+          "match": "paces",
+          "start": 39,
+          "context": "Rule: Take the stated numbers, the two paces from the subtractions, as the small difference and the great difference; multiply th"
+        },
+        {
+          "unit": "ceyuan-032.20",
+          "match": "paces",
+          "start": 51,
+          "context": "Working: It is separately obtained that the stated paces added together give 187; this is the hypotenuse of the imperial pole (huangji) less "
+        },
+        {
+          "unit": "ceyuan-032.20",
+          "match": "paces",
+          "start": 848,
+          "context": "te: Set this aside on the left.] Then multiply 153 by the stated paces 34, obtaining 5202; further double it, obtaining 10,404 as the dividend for square-r"
+        },
+        {
+          "unit": "ceyuan-032.22",
+          "match": "paces",
+          "start": 31,
+          "context": "Rule: Square twice the oblique paces as the dividend; take the square of the number of parts of each walk [Siku editors: "
+        },
+        {
+          "unit": "ceyuan-032.23",
+          "match": "paces",
+          "start": 549,
+          "context": " diameter in two positions: to the upper position add Jia's walk paces, obtaining □; square it, obtaining □□ as the square of Jia’s walk; to the lower posi"
+        },
+        {
+          "unit": "ceyuan-032.23",
+          "match": "paces",
+          "start": 658,
+          "context": "as the square of Jia’s walk; to the lower position add Yi's walk paces, obtaining □; square it, obtaining □□ as the square of Yi’s walk. The two squares, f"
+        },
+        {
+          "unit": "ceyuan-032.24",
+          "match": "paces",
+          "start": 81,
+          "context": "a goes out of the west gate and walks south an unknown number of paces and stands; Yi goes out of the north gate and walks east, sees him, and Yi walks obl"
+        },
+        {
+          "unit": "ceyuan-032.25",
+          "match": "paces",
+          "start": 47,
+          "context": "Rule: It is separately obtained that the total paces are 2 hypotenuses. Halve the total paces, obtaining 680 bu; set it up in two positio"
+        },
+        {
+          "unit": "ceyuan-032.25",
+          "match": "paces",
+          "start": 88,
+          "context": "obtained that the total paces are 2 hypotenuses. Halve the total paces, obtaining 680 bu; set it up in two positions: the upper position multiplied by 5 gi"
+        }
+      ]
+    },
+    "compound": {
+      "pattern": "hypotenuse.difference (?:sum|difference)|sum of the three (?:things|elements|items)|\\b(?:minor|major) difference",
+      "matches": 58,
+      "units": 29,
+      "hits": [
+        {
+          "unit": "ceyuan-002.25",
+          "match": "sum of the three things",
+          "start": 621,
+          "context": "ference is the great base and the small difference together. The sum of the three things (sanshi he) is the sum of the three things on the side hypotenuse with the great bas"
+        },
+        {
+          "unit": "ceyuan-002.25",
+          "match": "sum of the three things",
+          "start": 664,
+          "context": "ference together. The sum of the three things (sanshi he) is the sum of the three things on the side hypotenuse with the great base added on (shangdai), [Note: also] it is t"
+        },
+        {
+          "unit": "ceyuan-002.25",
+          "match": "sum of the three things",
+          "start": 775,
+          "context": " with the great base added on (shangdai), [Note: also] it is the sum of the three things on the bottom hypotenuse with the great altitude added on; its difference is the cit"
+        },
+        {
+          "unit": "ceyuan-002.26",
+          "match": "sum of the three things",
+          "start": 638,
+          "context": "e on the great difference; its difference is the great base. The sum of the three things is the sum of altitude and hypotenuse on the through hypotenuse, [Note: also] it is "
+        },
+        {
+          "unit": "ceyuan-002.26",
+          "match": "sum of the three things",
+          "start": 750,
+          "context": "and hypotenuse on the through hypotenuse, [Note: also] it is the sum of the three things of the yellow breadth with the base-circle difference added on; its difference is th"
+        },
+        {
+          "unit": "ceyuan-002.27",
+          "match": "sum of the three things",
+          "start": 427,
+          "context": "ight altitude. The sum of altitude and hypotenuse is half of the sum of the three things on the through hypotenuse; its difference is the sum of base and hypotenuse on the □"
+        },
+        {
+          "unit": "ceyuan-002.27",
+          "match": "sum of the three things",
+          "start": 722,
+          "context": "e is the sum of base and hypotenuse on the small difference. The sum of the three things is the sum of base and hypotenuse on the through hypotenuse, [Note: also] it is the "
+        },
+        {
+          "unit": "ceyuan-002.27",
+          "match": "sum of the three things",
+          "start": 830,
+          "context": "and hypotenuse on the through hypotenuse, [Note: also] it is the sum of the three things of the yellow length with the altitude-circle difference added on; its difference is"
+        },
+        {
+          "unit": "ceyuan-002.28",
+          "match": "sum of the three things",
+          "start": 704,
+          "context": "altitudes; its difference is two small-difference altitudes. The sum of the three things is two great altitudes; its difference is two void altitudes."
+        },
+        {
+          "unit": "ceyuan-002.29",
+          "match": "sum of the three things",
+          "start": 630,
+          "context": "ference bases; its difference is two small-difference bases. The sum of the three things is two great bases; its difference is two void bases."
+        },
+        {
+          "unit": "ceyuan-002.30",
+          "match": "sum of the three things",
+          "start": 642,
+          "context": "altitude; their difference is the small-difference altitude. The sum of the three things is the great altitude; its difference is the void altitude, [Note: also] it is the d"
+        },
+        {
+          "unit": "ceyuan-003.1",
+          "match": "sum of the three things",
+          "start": 690,
+          "context": "se; their difference is the small-difference (xiaocha) base. The sum of the three things (sanshi he) is the great base; its difference is the void base, [Note: also] is the "
+        },
+        {
+          "unit": "ceyuan-003.2",
+          "match": "sum of the three things",
+          "start": 772,
+          "context": "potenuse; their difference is the city diameter (chengjing). The sum of the three things is the great altitude together with the altitude–circle difference (guyuancha), [Not"
+        },
+        {
+          "unit": "ceyuan-003.3",
+          "match": "sum of the three things",
+          "start": 797,
+          "context": " also] is 2 sums of base and hypotenuse on the □ hypotenuse. The sum of the three things is the great base together with the base–circle difference (gouyuancha), also is the"
+        },
+        {
+          "unit": "ceyuan-003.4",
+          "match": "sum of the three things",
+          "start": 657,
+          "context": "potenuse; its difference is the small-difference hypotenuse. The sum of the three things is the through hypotenuse; its difference is the great-void hypotenuse, [Note: also]"
+        },
+        {
+          "unit": "ceyuan-003.5",
+          "match": "sum of the three things",
+          "start": 1020,
+          "context": "ide of the yellow square on the small-difference hypotenuse. The sum of the three things is the great yellow-square side (da huangfang); its difference is 2 differences of a"
+        },
+        {
+          "unit": "ceyuan-003.6",
+          "match": "sum of the three things",
+          "start": 688,
+          "context": "n the great difference; its difference is the void altitude. The sum of the three things is the altitude–circle difference; its difference is the difference of base and hypo"
+        },
+        {
+          "unit": "ceyuan-003.7",
+          "match": "sum of the three things",
+          "start": 659,
+          "context": "fference of altitude and hypotenuse on the small difference. The sum of the three things is the base–circle difference; its difference is the difference of altitude and hypo"
+        },
+        {
+          "unit": "ceyuan-003.22",
+          "match": "sum of the three things",
+          "start": 1348,
+          "context": "r; with the adjacent difference subtracted, it is the great void sum of the three things with the pole double difference (ji shuangcha) removed [Siku editors: the double dif"
+        },
+        {
+          "unit": "ceyuan-004.1",
+          "match": "hypotenuse-difference difference",
+          "start": 4,
+          "context": "The hypotenuse-difference difference (xianjiaojiao) on the great difference (dacha) is the circle diameter (yuanjing); th"
+        },
+        {
+          "unit": "ceyuan-004.1",
+          "match": "hypotenuse-difference sum",
+          "start": 123,
+          "context": " great difference (dacha) is the circle diameter (yuanjing); the hypotenuse-difference sum (xianjiaohe) on the small difference (xiaocha) is also the same as the above. The sm"
+        },
+        {
+          "unit": "ceyuan-004.1",
+          "match": "hypotenuse-difference sum",
+          "start": 1396,
+          "context": " joined with the void base is the small-difference altitude. The hypotenuse-difference sum of the bright segment (duan) is the base-hypotenuse difference (gouxianjiao) on the "
+        },
+        {
+          "unit": "ceyuan-004.1",
+          "match": "hypotenuse-difference difference",
+          "start": 1528,
+          "context": "hypotenuse difference (gouxianjiao) on the great difference; the hypotenuse-difference difference of the bright segment is the base-hypotenuse difference on the small difference; the"
+        },
+        {
+          "unit": "ceyuan-004.1",
+          "match": "hypotenuse-difference sum",
+          "start": 1646,
+          "context": "t is the base-hypotenuse difference on the small difference; the hypotenuse-difference sum of the □ segment is the altitude-hypotenuse difference (guxianjiao) on the great dif"
+        },
+        {
+          "unit": "ceyuan-004.1",
+          "match": "hypotenuse-difference difference",
+          "start": 1769,
+          "context": "-hypotenuse difference (guxianjiao) on the great difference; the hypotenuse-difference difference of the □ segment is the altitude-hypotenuse difference on the small difference.\n\n[Tr"
+        },
+        {
+          "unit": "ceyuan-004.3",
+          "match": "sum of the three things",
+          "start": 143,
+          "context": "-difference base together: this is the circle diameter; from the sum of the three things (sanshihe) subtract 2 times the great-difference altitude and the small-difference b"
+        },
+        {
+          "unit": "ceyuan-005.3",
+          "match": "sum of the three things",
+          "start": 4,
+          "context": "The sum of the three things (sanshi he), halved: add half the yellow-square side (huangfang) to it, and it is th"
+        },
+        {
+          "unit": "ceyuan-007.14",
+          "match": "sum of the three things",
+          "start": 550,
+          "context": "t by the celestial unknown gives the following form, □□□, as the sum of the three things (sanshi he). [Note: Set this aside on the left. Dividing twice the area by the yello"
+        },
+        {
+          "unit": "ceyuan-007.14",
+          "match": "sum of the three things",
+          "start": 682,
+          "context": "eft. Dividing twice the area by the yellow-square side gives the sum of the three things; now dividing the rectangular area by half the yellow-square side also gives the sum"
+        },
+        {
+          "unit": "ceyuan-007.14",
+          "match": "sum of the three things",
+          "start": 787,
+          "context": "e rectangular area by half the yellow-square side also gives the sum of the three things.] After that, add together the bu of the two walks, and further add in the base and "
+        },
+        {
+          "unit": "ceyuan-011.27",
+          "match": "hypotenuse–difference difference",
+          "start": 919,
+          "context": "difference hypotenuse, obtaining the following array, □□, as one hypotenuse–difference difference (xian jiao jiao). Multiply it by the celestial unknown, obtaining the following arra"
+        },
+        {
+          "unit": "ceyuan-011.28",
+          "match": "hypotenuse–difference difference",
+          "start": 62,
+          "context": "[Siku editors: Here the small-difference base is taken as the hypotenuse–difference difference on the level hypotenuse (ping xian), and the half-diameter as the level altitude (pi"
+        },
+        {
+          "unit": "ceyuan-011.28",
+          "match": "hypotenuse–difference difference",
+          "start": 201,
+          "context": "the half-diameter as the level altitude (ping gu); therefore the hypotenuse–difference difference on the small-difference hypotenuse multiplied by the half-diameter is equal to the h"
+        },
+        {
+          "unit": "ceyuan-011.28",
+          "match": "hypotenuse–difference difference",
+          "start": 317,
+          "context": "rence hypotenuse multiplied by the half-diameter is equal to the hypotenuse–difference difference on the level hypotenuse multiplied by the small-difference altitude, making one smal"
+        },
+        {
+          "unit": "ceyuan-017.22",
+          "match": "sum of the three things",
+          "start": 474,
+          "context": "add base, altitude and hypotenuse together, obtaining □□, as the sum of the three things (san shi he). Multiply it by the celestial unknown, obtaining 丨□, as the equal quant"
+        },
+        {
+          "unit": "ceyuan-020.7",
+          "match": "sum of the three things",
+          "start": 862,
+          "context": " from the city diameter: then it is 2 void altitudes (xugu). The sum of the three things (sanshi he) on the void area is the city diameter. Then set up the celestial unknown"
+        },
+        {
+          "unit": "ceyuan-020.7",
+          "match": "sum of the three things",
+          "start": 1031,
+          "context": "nown (tianyuan) as the circle diameter, and this is taken as the sum of the three things. Double the two walking distances and subtract them from it, obtaining □□ [Translato"
+        },
+        {
+          "unit": "ceyuan-020.15",
+          "match": "sum of the three things",
+          "start": 113,
+          "context": "ll sum; add the two walking distances to it, obtaining □□ as the sum of the three things. Double the two walking distances and add them together, obtaining □; subtract it fr"
+        },
+        {
+          "unit": "ceyuan-020.15",
+          "match": "sum of the three things",
+          "start": 228,
+          "context": "stances and add them together, obtaining □; subtract it from the sum of the three things; the remainder, □□, is the side of the yellow square. Then multiply it by the sum of"
+        },
+        {
+          "unit": "ceyuan-020.15",
+          "match": "sum of the three things",
+          "start": 330,
+          "context": "r, □□, is the side of the yellow square. Then multiply it by the sum of the three things, obtaining the following 丨□□ as 2 void areas [Note: Set this aside on the left.]. Th"
+        },
+        {
+          "unit": "ceyuan-029.31",
+          "match": "hypotenuse–difference sum",
+          "start": 854,
+          "context": "upper position add the pole leg difference, obtaining □□, as the hypotenuse–difference sum (xianjiao he); from the lower position subtract the pole leg difference, obtaining □"
+        },
+        {
+          "unit": "ceyuan-029.31",
+          "match": "hypotenuse–difference difference",
+          "start": 974,
+          "context": " position subtract the pole leg difference, obtaining □□, as the hypotenuse–difference difference (xianjiao jiao). Multiply upper and lower together, obtaining 丨□□, as twice the rect"
+        },
+        {
+          "unit": "ceyuan-030.8",
+          "match": "hypotenuse–difference difference",
+          "start": 18,
+          "context": "Someone asks: The hypotenuse–difference difference (xianjiao jiao) of the great difference, subtracted from the hypotenuse of the imper"
+        },
+        {
+          "unit": "ceyuan-030.8",
+          "match": "hypotenuse–difference sum",
+          "start": 163,
+          "context": "cted from the hypotenuse of the imperial-pole, leaves 49 bu; the hypotenuse–difference sum (xianjiao he) of the small difference, diminished by the hypotenuse of the great voi"
+        },
+        {
+          "unit": "ceyuan-030.10",
+          "match": "hypotenuse–difference difference",
+          "start": 41,
+          "context": "Working: Separately it is found that the hypotenuse–difference difference of the great difference and the hypotenuse–difference sum of the small difference ar"
+        },
+        {
+          "unit": "ceyuan-030.10",
+          "match": "hypotenuse–difference sum",
+          "start": 106,
+          "context": "hypotenuse–difference difference of the great difference and the hypotenuse–difference sum of the small difference are both equal to the diameter of the circle (yuanjing). Fur"
+        },
+        {
+          "unit": "ceyuan-031.1",
+          "match": "hypotenuse–difference sum",
+          "start": 1624,
+          "context": "city diameter [Note: that is, the celestial unknown], making one hypotenuse–difference sum (xianjiaohe): 丨□□□□. This method is originally taken from the circle contained outsi"
+        },
+        {
+          "unit": "ceyuan-031.1",
+          "match": "hypotenuse–difference sum",
+          "start": 2021,
+          "context": "product by the celestial-unknown radius, one instead obtains one hypotenuse–difference sum. Inside, it still carries the large rectangular product as denominator, as before. ["
+        },
+        {
+          "unit": "ceyuan-031.2",
+          "match": "hypotenuse–difference difference",
+          "start": 1068,
+          "context": " twice the celestial-unknown radius, obtaining □□□, which is one hypotenuse–difference difference (xianjiaojiao) carrying the denominator. [Note: The hypotenuse–difference difference"
+        },
+        {
+          "unit": "ceyuan-031.2",
+          "match": "hypotenuse–difference difference",
+          "start": 1153,
+          "context": "e difference (xianjiaojiao) carrying the denominator. [Note: The hypotenuse–difference difference multiplied by the hypotenuse–difference sum makes twice the rectangular product. Sin"
+        },
+        {
+          "unit": "ceyuan-031.2",
+          "match": "hypotenuse–difference sum",
+          "start": 1204,
+          "context": "r. [Note: The hypotenuse–difference difference multiplied by the hypotenuse–difference sum makes twice the rectangular product. Since dividing the 200 rectangular products [Tr"
+        },
+        {
+          "unit": "ceyuan-031.2",
+          "match": "hypotenuse–difference sum",
+          "start": 1649,
+          "context": " the received 二百積 is retained.] by the circle diameter makes the hypotenuse–difference sum, the circle diameter is the hypotenuse–difference difference. Now, moreover, because"
+        },
+        {
+          "unit": "ceyuan-031.2",
+          "match": "hypotenuse–difference difference",
+          "start": 1703,
+          "context": " makes the hypotenuse–difference sum, the circle diameter is the hypotenuse–difference difference. Now, moreover, because dividing one rectangular product by half the circle diameter"
+        },
+        {
+          "unit": "ceyuan-031.2",
+          "match": "hypotenuse–difference sum",
+          "start": 1855,
+          "context": "ct by half the circle diameter, the celestial unknown, makes the hypotenuse–difference sum, therefore double the celestial-unknown radius to make one hypotenuse–difference dif"
+        },
+        {
+          "unit": "ceyuan-031.2",
+          "match": "hypotenuse–difference difference",
+          "start": 1940,
+          "context": "e sum, therefore double the celestial-unknown radius to make one hypotenuse–difference difference.] Then add this hypotenuse–difference difference to the preceding 2 differences, obt"
+        },
+        {
+          "unit": "ceyuan-031.2",
+          "match": "hypotenuse–difference difference",
+          "start": 1989,
+          "context": "ius to make one hypotenuse–difference difference.] Then add this hypotenuse–difference difference to the preceding 2 differences, obtaining □□□□, which is also one hypotenuse–differe"
+        },
+        {
+          "unit": "ceyuan-031.2",
+          "match": "hypotenuse–difference sum",
+          "start": 2088,
+          "context": "o the preceding 2 differences, obtaining □□□□, which is also one hypotenuse–difference sum. Cancel it against what was lodged on the left (xiangxiao), obtaining the following "
+        },
+        {
+          "unit": "ceyuan-031.3",
+          "match": "hypotenuse–difference sum",
+          "start": 252,
+          "context": "the circle contained outside the base in order to enter into the hypotenuse–difference sum. But its numbers are numerous and cumbersome, and it is roundabout and laborious. No"
+        }
+      ]
+    },
+    "other": {
+      "pattern": "the fourth power|\\beliminat\\w*|Great Extension|great extension",
+      "matches": 75,
+      "units": 66,
+      "hits": [
+        {
+          "unit": "ceyuan-001.3",
+          "match": "great extension",
+          "start": 1204,
+          "context": "at the method of setting up the celestial unknown appears in the great extension method (dayan shu) of the Nine Chapters (Jiuzhang) by Qin Jiushao of the Song; there"
+        },
+        {
+          "unit": "ceyuan-008.10",
+          "match": "eliminate",
+          "start": 433,
+          "context": "ircle diameter [Note: Set this aside on the left (jizuo).]. Then eliminate (xiangxiao) the square (mi) of the celestial unknown against the left, obtaining 丨□□"
+        },
+        {
+          "unit": "ceyuan-008.12",
+          "match": "eliminate",
+          "start": 359,
+          "context": "mi) of the celestial unknown as the equal quantity (tongshu) and eliminate it against the left, obtaining 丨□□; apply square-root extraction with a following co"
+        },
+        {
+          "unit": "ceyuan-008.15",
+          "match": "eliminate",
+          "start": 318,
+          "context": ") of the half-diameter [Note: Set this aside on the left.]. Then eliminate the square (mi) of the celestial unknown against the left, obtaining 丨□□; apply squa"
+        },
+        {
+          "unit": "ceyuan-008.18",
+          "match": "eliminate",
+          "start": 864,
+          "context": "multiply by the middle base, obtaining □□ as the equal quantity; eliminate it against the left, obtaining 丨□□□; apply cube-root extraction with accompanying co"
+        },
+        {
+          "unit": "ceyuan-008.22",
+          "match": "eliminate",
+          "start": 1237,
+          "context": "inator, the small altitude, obtaining □□□ as the equal quantity; eliminate it against the left, obtaining □□□□; apply cube-root extraction, obtaining 120 bu; d"
+        },
+        {
+          "unit": "ceyuan-008.24",
+          "match": "eliminate",
+          "start": 942,
+          "context": "it by the celestial unknown, obtaining □□ as the equal quantity; eliminate it against the left, obtaining □□□; apply square-root extraction, obtaining 120 bu, "
+        },
+        {
+          "unit": "ceyuan-008.27",
+          "match": "eliminate",
+          "start": 1662,
+          "context": "tself and further double it, obtaining □□ as the equal quantity; eliminate it against the left, obtaining □□□; apply square-root extraction, obtaining 120 bu; "
+        },
+        {
+          "unit": "ceyuan-008.30",
+          "match": "eliminate",
+          "start": 987,
+          "context": ") of the half-diameter [Note: Set this aside on the left.]. Then eliminate the square (mi) of the celestial unknown against the left, obtaining the following f"
+        },
+        {
+          "unit": "ceyuan-008.35",
+          "match": "eliminate",
+          "start": 922,
+          "context": "y the upper position by it, obtaining □□□ as the equal quantity; eliminate it against the left, obtaining □□□; apply square-root extraction, obtaining 120 bu; "
+        },
+        {
+          "unit": "ceyuan-008.37",
+          "match": "eliminate",
+          "start": 521,
+          "context": "y by the celestial unknown, obtaining □□○ as the equal quantity; eliminate it against the left, obtaining the following form □□□; apply square-root extraction,"
+        },
+        {
+          "unit": "ceyuan-009.6",
+          "match": "the fourth power",
+          "start": 125,
+          "context": "0 cubic terms less one third-multiplication power (sanchengfang, the fourth power), equal to 100,800 square terms. These are all expressions containing powers of the "
+        },
+        {
+          "unit": "ceyuan-009.10",
+          "match": "elimination",
+          "start": 32,
+          "context": "[Siku editors: In the workings, elimination generally leaves terms on both sides; here alone it leaves two terms from one side. "
+        },
+        {
+          "unit": "ceyuan-009.10",
+          "match": "elimination",
+          "start": 419,
+          "context": " terms are subtracted or added. This is another variation of the elimination method.]"
+        },
+        {
+          "unit": "ceyuan-009.18",
+          "match": "the fourth power",
+          "start": 729,
+          "context": "nt divisor. Apply extraction for the third-multiplication power, the fourth power, obtaining the bright base (ming gou)."
+        },
+        {
+          "unit": "ceyuan-009.19",
+          "match": "the fourth power",
+          "start": 1153,
+          "context": "elow 丨□□□□; apply extraction for the third-multiplication power, the fourth power, obtaining 72 bu, which is the bright base. The rest are each found according to the"
+        },
+        {
+          "unit": "ceyuan-009.20",
+          "match": "the fourth power",
+          "start": 229,
+          "context": "s the dividend for extraction of the third-multiplication power, the fourth power. The edge coefficients and the following coefficient are all the same as before."
+        },
+        {
+          "unit": "ceyuan-010.2",
+          "match": "eliminate",
+          "start": 915,
+          "context": "n double it to obtain the arrangement (shi) below, □□□; mutually eliminate it with the left to obtain the arrangement below, □□□. Apply square-root extraction "
+        },
+        {
+          "unit": "ceyuan-010.5",
+          "match": "eliminate",
+          "start": 1456,
+          "context": "potenuse sum, to obtain □ as the same number (tongshu). Mutually eliminate it with the left to obtain 丨□□□; apply cube-root extraction with accompanying coeffi"
+        },
+        {
+          "unit": "ceyuan-012.18",
+          "match": "the fourth power",
+          "start": 425,
+          "context": "s the dividend for extraction of the third-multiplication power, the fourth power (sanchengfang). Double the bottom base and multiply it by the square of the □ hypote"
+        },
+        {
+          "unit": "ceyuan-012.19",
+          "match": "the fourth power",
+          "start": 1243,
+          "context": "ning 丨□□□□. Apply extraction for the third-multiplication power, the fourth power, obtaining 30 bu, which is the □ altitude. The rest are each found according to the "
+        },
+        {
+          "unit": "ceyuan-012.20",
+          "match": "the fourth power",
+          "start": 229,
+          "context": "s the dividend for extraction of the third-multiplication power, the fourth power. The remaining edge coefficients and the following coefficient are all the same as b"
+        },
+        {
+          "unit": "ceyuan-014.7",
+          "match": "eliminate",
+          "start": 1432,
+          "context": "urther double it, obtaining □□□ as the equal quantity (tongshu); eliminate (xiangxiao) it against the left, obtaining the following form □□□. Apply square-root"
+        },
+        {
+          "unit": "ceyuan-014.7",
+          "match": "elimination",
+          "start": 1690,
+          "context": "\n[Translator’s note: The retained altitude rate is 465 − 2r. The elimination has a common factor r; cancelling this nonzero radius gives 4r² − 2,130r + 198,000 ="
+        },
+        {
+          "unit": "ceyuan-014.10",
+          "match": "eliminate",
+          "start": 582,
+          "context": "nown, and further double it, obtaining □□ as the equal quantity; eliminate it against the left, obtaining □□□. Apply square-root extraction, obtaining 120 bu, "
+        },
+        {
+          "unit": "ceyuan-014.13",
+          "match": "eliminate",
+          "start": 954,
+          "context": "se-rate denominator (tong), obtaining □□□ as the equal quantity; eliminate it against the left, obtaining □○□□. Apply cube-root extraction, obtaining 120 bu; d"
+        },
+        {
+          "unit": "ceyuan-014.16",
+          "match": "eliminate",
+          "start": 326,
+          "context": "e of the half-diameter. [Note: Set this aside on the left.] Then eliminate the square of the celestial unknown against the left, obtaining 丨□□. Apply square-ro"
+        },
+        {
+          "unit": "ceyuan-014.19",
+          "match": "eliminate",
+          "start": 429,
+          "context": "e of the half-diameter. [Note: Set this aside on the left.] Then eliminate the square of the celestial unknown against the left, obtaining the following form □"
+        },
+        {
+          "unit": "ceyuan-014.22",
+          "match": "eliminate",
+          "start": 397,
+          "context": "e of the city diameter. [Note: Set this aside on the left.] Then eliminate the square of the celestial unknown against the left, obtaining 丨□□. Apply square-ro"
+        },
+        {
+          "unit": "ceyuan-014.25",
+          "match": "eliminate",
+          "start": 1461,
+          "context": "ke the square of the celestial unknown as the equal quantity and eliminate it against the left, obtaining □□□. Apply square-root extraction, obtaining 240 bu, "
+        },
+        {
+          "unit": "ceyuan-014.28",
+          "match": "eliminate",
+          "start": 1265,
+          "context": "known by the altitude rate, obtaining □□□ as the equal quantity; eliminate it against the left, obtaining □□□. Apply square-root extraction, obtaining 120 bu; "
+        },
+        {
+          "unit": "ceyuan-014.31",
+          "match": "eliminate",
+          "start": 528,
+          "context": "of the circle diameter. [Note: Set this aside on the left.] Then eliminate the square of the celestial unknown against the left, obtaining □□□. Apply square-ro"
+        },
+        {
+          "unit": "ceyuan-014.34",
+          "match": "eliminate",
+          "start": 1622,
+          "context": "iddle-altitude denominator, obtaining □□□ as the equal quantity; eliminate it against the left, obtaining 丨□□□. Apply cube-root extraction, obtaining 120 bu; d"
+        },
+        {
+          "unit": "ceyuan-014.34",
+          "match": "elimination",
+          "start": 1868,
+          "context": " method (fanfa) is in the record (ji).]\n\n[Translator’s note: The elimination gives (r − 120)(r² − 1,080r + 84,000) = 0. Besides 120, the root 540 − 20√519 lies b"
+        },
+        {
+          "unit": "ceyuan-015.2",
+          "match": "eliminate",
+          "start": 1022,
+          "context": "e radius [Note: Set this aside on the left (jizuo).]. Afterwards eliminate the square of the celestial unknown against the left (xiang xiao), obtaining the fol"
+        },
+        {
+          "unit": "ceyuan-015.6",
+          "match": "eliminate",
+          "start": 1186,
+          "context": "g the following expression □□□ as the equal quantity (tong shu); eliminate it against the left, obtaining □□□□. Apply cube-root extraction, obtaining 240 bu, w"
+        },
+        {
+          "unit": "ceyuan-015.10",
+          "match": "eliminate",
+          "start": 830,
+          "context": "n by the great hypotenuse, obtaining □□□□ as the equal quantity; eliminate it against the left, obtaining □□□□□. Apply extraction for the third-multiplication "
+        },
+        {
+          "unit": "ceyuan-015.10",
+          "match": "the fourth power",
+          "start": 931,
+          "context": "ning □□□□□. Apply extraction for the third-multiplication power, the fourth power (sanchengfang), obtaining 120 bu, which is half the city diameter. This agrees with "
+        },
+        {
+          "unit": "ceyuan-015.13",
+          "match": "eliminate",
+          "start": 1235,
+          "context": "t-hypotenuse denominator, obtaining □□□□□ as the equal quantity; eliminate it against the left, obtaining □□□□□. Apply extraction for the third-multiplication "
+        },
+        {
+          "unit": "ceyuan-015.13",
+          "match": "the fourth power",
+          "start": 1336,
+          "context": "ning □□□□□. Apply extraction for the third-multiplication power, the fourth power, obtaining 360 bu, which is the altitude–circle difference. Subtract the altitude–ci"
+        },
+        {
+          "unit": "ceyuan-015.17",
+          "match": "eliminate",
+          "start": 1017,
+          "context": "great-hypotenuse divisor, obtaining □□□□□ as the equal quantity; eliminate it against the left, obtaining □□□□. Apply cube-root extraction, obtaining 120 bu, w"
+        },
+        {
+          "unit": "ceyuan-015.21",
+          "match": "eliminate",
+          "start": 1264,
+          "context": "eat-hypotenuse denominator, obtaining □○□ as the equal quantity; eliminate it against the left, obtaining □○□□. Apply cube-root extraction, obtaining 360 bu, w"
+        },
+        {
+          "unit": "ceyuan-015.24",
+          "match": "eliminate",
+          "start": 754,
+          "context": "e square of the radius [Note: Set this aside on the left.]. Then eliminate with the square of the celestial unknown, obtaining the following expression 丨□□□. A"
+        },
+        {
+          "unit": "ceyuan-018.1",
+          "match": "eliminate",
+          "start": 1257,
+          "context": "ion by it, obtaining □□□, as the square (mi) of the radius. Then eliminate (xiang xiao) the square of the celestial unknown against the left, obtaining the fol"
+        },
+        {
+          "unit": "ceyuan-018.5",
+          "match": "eliminate",
+          "start": 1783,
+          "context": "ly it by the retained middle-base divisor (tong), obtaining □□□; eliminate it against the left, obtaining □□□□; apply cube-root extraction, obtaining 240 bu, w"
+        },
+        {
+          "unit": "ceyuan-018.8",
+          "match": "eliminate",
+          "start": 1380,
+          "context": "reat hypotenuse, obtaining □□□□, as the equal number (tong shu); eliminate it against the left, obtaining □□□□□; apply extraction for the third-multiplication "
+        },
+        {
+          "unit": "ceyuan-018.11",
+          "match": "eliminate",
+          "start": 1723,
+          "context": "n by the small difference, obtaining □□□□□, as the equal number; eliminate it against the left, obtaining □□□□; apply cube-root extraction, obtaining 240 bu, w"
+        },
+        {
+          "unit": "ceyuan-018.14",
+          "match": "eliminate",
+          "start": 1846,
+          "context": " great-hypotenuse numerator, obtaining □○□, as the equal number; eliminate it against the left, obtaining □○□□; apply cube-root extraction, obtaining 80 bu, wh"
+        },
+        {
+          "unit": "ceyuan-018.17",
+          "match": "eliminate",
+          "start": 785,
+          "context": "e square of the radius [Note: Set this aside on the left.]. Then eliminate the square of the celestial unknown against the left, obtaining 丨□□□; apply cube-roo"
+        },
+        {
+          "unit": "ceyuan-018.20",
+          "match": "eliminate",
+          "start": 1287,
+          "context": " the half trapezoid bottom, obtaining □□□□, as the equal number; eliminate it against the left, obtaining □□□□□; apply extraction for the third-multiplication "
+        },
+        {
+          "unit": "ceyuan-020.9",
+          "match": "eliminate",
+          "start": 533,
+          "context": " up the celestial unknown, multiply it by itself, and double it; eliminate it against the left, obtaining 丨□□; apply square-root extraction with an augmented d"
+        },
+        {
+          "unit": "ceyuan-020.13",
+          "match": "eliminate",
+          "start": 469,
+          "context": "outhward walk and multiply the eastward walk by it, obtaining □; eliminate it against the left, obtaining 丨□□; apply square-root extraction, obtaining 48 bu, w"
+        },
+        {
+          "unit": "ceyuan-020.29",
+          "match": "eliminate",
+          "start": 250,
+          "context": "altitude; square the base and the altitude separately, add them, eliminate against the hypotenuse square, apply root extraction, and one obtains the city diame"
+        },
+        {
+          "unit": "ceyuan-022.28",
+          "match": "the fourth power",
+          "start": 2113,
+          "context": "lled 徑冪, \"the square of the diameter\", but the actual product is the fourth power of the diameter, as the following instruction to square the unknown twice confirms. "
+        },
+        {
+          "unit": "ceyuan-030.1",
+          "match": "eliminate",
+          "start": 879,
+          "context": " obtaining 丨□□ [Note: Set this aside on the left (jizuo).]. Then eliminate (xiangxiao) the square (mi) of the celestial unknown against the left, obtaining □□;"
+        },
+        {
+          "unit": "ceyuan-030.1",
+          "match": "elimination",
+          "start": 1233,
+          "context": " [Siku editors: This too is one of the cases in which, after the elimination, the two numbers of one side are obtained.]"
+        },
+        {
+          "unit": "ceyuan-030.4",
+          "match": "eliminate",
+          "start": 780,
+          "context": "lique walk by itself, obtaining □ as the equal number (tongshu); eliminate it against the left, obtaining □□□; extracting the square root gives 300, which is J"
+        },
+        {
+          "unit": "ceyuan-030.7",
+          "match": "eliminate",
+          "start": 1715,
+          "context": " the void altitude together, obtaining 丨□□, as the equal number; eliminate it against the left, obtaining □□□; extracting the square root gives 36 bu, which is"
+        },
+        {
+          "unit": "ceyuan-030.10",
+          "match": "eliminate",
+          "start": 1015,
+          "context": " sum; multiply it by itself, obtaining □□□, as the equal number; eliminate it against the left, obtaining □□□; extracting the square root gives 102 bu, which i"
+        },
+        {
+          "unit": "ceyuan-030.13",
+          "match": "eliminate",
+          "start": 1580,
+          "context": "ude by the celestial unknown, obtaining 丨□, as the equal number; eliminate it against the left, obtaining □□; the upper is the divisor, the lower the dividend;"
+        },
+        {
+          "unit": "ceyuan-030.18",
+          "match": "eliminate",
+          "start": 493,
+          "context": "t by the celestial unknown, and further double it, obtaining □□; eliminate it against the left, obtaining □□□; applying square-root extraction gives 80 bu, whi"
+        },
+        {
+          "unit": "ceyuan-030.21",
+          "match": "eliminate",
+          "start": 972,
+          "context": "ugh hypotenuse, obtaining the following □□, as the equal number; eliminate it against the left, obtaining □□□; applying square-root extraction gives 240 bu, wh"
+        },
+        {
+          "unit": "ceyuan-030.23",
+          "match": "the fourth power",
+          "start": 1099,
+          "context": "ent (xuyu). Apply extraction for the third-multiplication power, the fourth power (sancheng fang), obtaining the radius."
+        },
+        {
+          "unit": "ceyuan-030.24",
+          "match": "eliminate",
+          "start": 1110,
+          "context": "r product; further double it, obtaining □□, as the equal number; eliminate it against the left, obtaining □□□□□; reversing the method (fanfa), apply extraction"
+        },
+        {
+          "unit": "ceyuan-030.24",
+          "match": "the fourth power",
+          "start": 1241,
+          "context": "od (fanfa), apply extraction for the third-multiplication power, the fourth power, obtaining 120 bu, which is half the diameter of the city. This agrees with the ques"
+        },
+        {
+          "unit": "ceyuan-030.26",
+          "match": "the fourth power",
+          "start": 757,
+          "context": "s the dividend for extraction of the third-multiplication power, the fourth power. Subtract the first and middle provisional [rates] from each other, leaving 46, and "
+        },
+        {
+          "unit": "ceyuan-031.2",
+          "match": "the fourth power",
+          "start": 2269,
+          "context": "sion 丨□□□□. Apply extraction for the third-multiplication power, the fourth power (sancheng fang), obtaining 120 bu, which is the city radius. This agrees with the qu"
+        },
+        {
+          "unit": "ceyuan-032.14",
+          "match": "eliminate",
+          "start": 575,
+          "context": " square of the diameter [Note: Set this aside on the left.] Then eliminate the square of the diameter, □□, against the left, obtaining the following □□: the up"
+        },
+        {
+          "unit": "ceyuan-032.17",
+          "match": "eliminate",
+          "start": 899,
+          "context": "quare the 16 parts of the numerator, obtaining the following □□; eliminate it against the left, obtaining □□: the upper is the divisor, the lower the dividend;"
+        },
+        {
+          "unit": "ceyuan-032.20",
+          "match": "eliminate",
+          "start": 1290,
+          "context": "le difference, 14,161, from the upper position, the remainder □; eliminate it against the left, obtaining □□□; extract the square root, obtaining 17 bu, which "
+        },
+        {
+          "unit": "ceyuan-032.23",
+          "match": "eliminate",
+          "start": 947,
+          "context": "arger triangle’s hypotenuse, 680 bu, and square it, obtaining □; eliminate it against the left, obtaining □□□; extract the square root, obtaining 40 bu, which "
+        },
+        {
+          "unit": "ceyuan-033.9",
+          "match": "eliminate",
+          "start": 589,
+          "context": " the left.]. Then take 5 times the bu of the subtraction, □, and eliminate it against the left, obtaining □□. The upper is the divisor and the lower the divide"
+        },
+        {
+          "unit": "ceyuan-033.19",
+          "match": "Great Extension",
+          "start": 1232,
+          "context": "hen Qin Jiushao says that people of his time mistakenly took the Great Extension (dayan, 大衍) method for rectangular arrays, it is probably of this kind.]\n\n[Translato"
+        },
+        {
+          "unit": "ceyuan-033.19",
+          "match": "elimination",
+          "start": 1519,
+          "context": "uan-033.6, for example, the walks are found by rectangular-array elimination and the diameter by a direct square root, without an explicit celestial-unknown setu"
+        },
+        {
+          "unit": "ceyuan-033.19",
+          "match": "elimination",
+          "start": 1676,
+          "context": "setup. The editors themselves then distinguish rectangular-array elimination from that method.]"
+        }
+      ]
+    },
+    "segments": {
+      "pattern": "\\b(?:pieces?|portions?)\\b",
+      "matches": 16,
+      "units": 11,
+      "hits": [
+        {
+          "unit": "ceyuan-002.23",
+          "match": "portion",
+          "start": 107,
+          "context": "de and the small-difference base multiplied together make half a portion (duan) of the diameter area (mi); the great-difference base and the small-difference"
+        },
+        {
+          "unit": "ceyuan-002.23",
+          "match": "portion",
+          "start": 324,
+          "context": "e void base multiplied by the great altitude (dagu) gives half a portion of the diameter area; the void altitude multiplied by the great base (dagou) is also"
+        },
+        {
+          "unit": "ceyuan-002.23",
+          "match": "portion",
+          "start": 1175,
+          "context": "hypotenuse and the level hypotenuse multiplied together make one portion of the imperial-pole area. The bright base and the □ altitude multiplied together an"
+        },
+        {
+          "unit": "ceyuan-002.23",
+          "match": "portion",
+          "start": 1286,
+          "context": "base and the □ altitude multiplied together and doubled make one portion of the great-void area; the bright altitude and the □ base are treated in the same w"
+        },
+        {
+          "unit": "ceyuan-007.13",
+          "match": "portion",
+          "start": 728,
+          "context": "丨□□ is 1 square, less 680 yuan, more 96000 bu.], which is a half-portion of the area (mi) of the yellow square, that is, half of the square (mi) of the city "
+        },
+        {
+          "unit": "ceyuan-007.13",
+          "match": "portion",
+          "start": 969,
+          "context": "estial unknown and double it, obtaining □□, which is also a half-portion of the area of the yellow square. Cancelling this against the left (xiangxiao) gives"
+        },
+        {
+          "unit": "ceyuan-008.18",
+          "match": "piece",
+          "start": 599,
+          "context": "aining 3686400; further multiply by 4, obtaining 14745600 as one piece of the square (mi) of the circle diameter [Note: The middle base is retained as the "
+        },
+        {
+          "unit": "ceyuan-016.3",
+          "match": "portion",
+          "start": 216,
+          "context": "g bu), add Jia's southward walk, and with this multiply the half portion of the square of Jia's walk, as the following coefficient (congfang). Jia's walk mul"
+        },
+        {
+          "unit": "ceyuan-025.7",
+          "match": "portions",
+          "start": 1047,
+          "context": " this from the two sums added together, obtaining □□, which is 2 portions (duan) of the great-void greater and lesser hypotenuse–leg differences added togethe"
+        },
+        {
+          "unit": "ceyuan-025.7",
+          "match": "portions",
+          "start": 1157,
+          "context": " lesser hypotenuse–leg differences added together. To this add 3 portions of the void yellow-square side (xuhuangfang), □, obtaining □□, which together make o"
+        },
+        {
+          "unit": "ceyuan-029.25",
+          "match": "piece",
+          "start": 511,
+          "context": "ately one finds that the product of the two walks is exactly one piece (duan) of the square of the radius; this is exactly the same in meaning as multiplyi"
+        },
+        {
+          "unit": "ceyuan-029.34",
+          "match": "piece",
+          "start": 678,
+          "context": "e. Multiply base and altitude together, obtaining 丨□□, as half a piece of the area of the yellow square (huangfang) [Note: Set this aside on the left.]. Th"
+        },
+        {
+          "unit": "ceyuan-031.4",
+          "match": "portion",
+          "start": 1533,
+          "context": " obtaining the following expression 丨□[□□]□[□□], which is a half portion of the square (mi) of the circle diameter; it contains the through rectangular produ"
+        },
+        {
+          "unit": "ceyuan-032.5",
+          "match": "pieces",
+          "start": 361,
+          "context": "(jiu fen), multiply it through (tong) by 225, obtaining □ as 225 pieces (duan) of the base square [Note: Set this aside on the left (ji zuo).] Then again se"
+        },
+        {
+          "unit": "ceyuan-032.7",
+          "match": "pieces",
+          "start": 10,
+          "context": "Rule: 225 pieces of the square of the total paces are the dividend; 706 times the total paces is the "
+        },
+        {
+          "unit": "ceyuan-032.11",
+          "match": "piece",
+          "start": 497,
+          "context": "ce and multiply it by the celestial unknown, obtaining □□ as one piece of the square of the circle's diameter [Note: Set this aside on the left.] Again set"
+        }
+      ]
+    },
+    "fraction": {
+      "pattern": "half.method|half of the circle|side difference|huangpole|huangimperial|Jia (?:leading|tree)",
+      "matches": 3,
+      "units": 3,
+      "hits": [
+        {
+          "unit": "ceyuan-004.10",
+          "match": "side difference",
+          "start": 103,
+          "context": "e level difference: this makes the adjacent difference; from the side difference subtract the bottom difference: also the same as the above; from the bright differen"
+        },
+        {
+          "unit": "ceyuan-005.8",
+          "match": "side difference",
+          "start": 408,
+          "context": "ence; subtracting the through base from it, the remainder is the side difference; subtracting the bottom (底) hypotenuse from it, the remainder is the pole difference"
+        },
+        {
+          "unit": "ceyuan-005.14",
+          "match": "side difference",
+          "start": 145,
+          "context": "difference; with the level difference removed from it, it is the side difference. The void great difference gaining 2 void bases is the altitude of the base–circle d"
+        }
+      ]
+    }
+  }
+}

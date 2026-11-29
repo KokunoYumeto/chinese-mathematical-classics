@@ -1,0 +1,178 @@
+# term number | work S=Shushu, C=Ceyuan, Z=Sunzi | differing rendering(s) | attestation unit IDs | contextual explanation
+2|S|Nine Sections (in the title Shuxue jiuzhang)|shushu-006.16|The two books have distinct established English titles; a shared Chinese title component does not make them the same work.
+3|Z|Volume|sunzi-002.11|Juan is retained as the physical/textual division; Sunzi also uses Juan elsewhere.
+12|S|Nine Calculations|shushu-001.9|The Nine Chapters passage names a curriculum of branches, so branches of mathematics avoids implying nine individual computations.
+13|Z|section of nines; 9 times 9|sunzi-001.25; sunzi-001.20|The historical table name and the spoken multiplication are distinct uses; retain nine-nines where it names the tradition.
+14|Z|square field|sunzi-003.27|This is the square-field sense of 方, rather than the chapter title. Record the distinction without imposing the chapter title on a problem.
+15|S|Millet and Rice|shushu-039.3; shushu-044.2; shushu-036.8|米 is hulled or processed grain in this chapter and is not restricted to rice.
+15|Z|Millet and Rice; millet grain|sunzi-001.4; sunzi-001.18|The title and the commodity phrase have different syntax; retain the broader Grain for the Nine Chapters title.
+16|S|proportional distribution; Distribution by Proportion; distribution in proportion|shushu-035.4; shushu-039.3; shushu-063.7|Retain one chapter/method title, Graded Distribution, while the register explains its proportional procedure.
+17|S|Lesser Breadth; Small Width; Diminishing Breadth|shushu-021.2; shushu-019.2; shushu-023.6|Small Breadth retains the literal chapter name and the chosen breadth terminology.
+18|S|Construction Works|shushu-062.12; shushu-060.6|Assessing Works covers measurement of excavations, solids and labour, not construction alone.
+19|S|Fair Transport|shushu-045.9|Equitable Transport preserves the selected chapter title; the same other reader also uses equitable transport.
+19|Z|Fair Transport|sunzi-001.4|Use the same chapter title as in this reader's contents and chapter heading.
+23|S|Double Differences|shushu-001.14; shushu-027.2|Retain the singular title Double Difference consistently in this reader.
+29|S|root extraction|shushu-001.8; shushu-027.21|Shushu uses a general name for root-extraction procedures; here the unqualified procedure is specifically a square-root extraction.
+29|C|extract the root|ceyuan-020.29|Keep the explicit square-root sense where this reader's procedure establishes it.
+38|S|shi (untranslated)|shushu-041.5|Render the computational operand dividend; preserve other attested senses of 實 separately.
+39|S|standard|shushu-008.6|This is a normalization standard, not always an actual division step; in the Nine Chapters divisor is used for the operand.
+41|S|own rate|shushu-063.9|Original rate identifies the rate attached to the original quantity; the possessive in the other reader is contextual.
+43|S|definite rate|shushu-046.5|Use fixed for the established working rate consistently.
+44|S|close rate; accurate rate|shushu-030.1; shushu-029.5|Precise rate is a historical designation; its use does not endorse every approximation as exact.
+44|C|close rate|ceyuan-001.9|Keep the same historical term precise rate throughout this reader.
+45|S|dividing rates; reduction rate; reducing rate|shushu-042.11; shushu-011.10; shushu-026.1|These concern functional reduction/division rates; here reduced rate names the reduced numerical proportion.
+46|S|make uniform|shushu-046.14|Homogenize is kept distinct from equalizing denominators in the Nine Chapters explanation.
+46|C|make equal; equalize|ceyuan-015.21; ceyuan-016.12|The same denominator-clearing action is expressed differently; keep the paired 齊/同 vocabulary of this work.
+48|S|convert; make common|shushu-004.9; shushu-043.10|The fuller rendering specifies common terms; ordinary grammatical conversion phrases remain contextual.
+48|C|multiply through; make uniform; bring to common terms; make commensurable; full; overall; comprehensive|ceyuan-028.25; ceyuan-011.18; ceyuan-015.17; ceyuan-018.5; ceyuan-003.3; ceyuan-027.1; ceyuan-030.13|Ceyuan also uses 通 as a named geometrical qualifier. These are recorded as separate senses, not mistaken for fraction conversion.
+51|S|share; tenths; fen (named numerical or metrological subdivision)|shushu-033.5; shushu-044.5; shushu-013.1|Fractions/parts, proportional shares and named subdivisions must be distinguished by context; named fen is retained in this reader's measures.
+51|Z|shares; tenths|sunzi-004.13; sunzi-005.10|The quantities are allocated shares or decimal tenths; keep fraction/part for the arithmetic sense and fen for named subunits.
+53|S|mother (in extension mother)|shushu-013.13|Shushu's extension algorithm has a specific named composite; ordinary fractional 母 is denominator here.
+54|S|simplify; divide; estimate|shushu-037.14; shushu-055.14; shushu-055.8|Reduce identifies the arithmetic reduction; division and approximate estimation are separate contextual uses.
+55|S|simplification of fractions|shushu-037.16|Use reducing fractions as the stable method name.
+56|S|equal amount; common divisor; common measure|shushu-006.3; shushu-005.8; shushu-046.9|The common measure is the outcome of the equal-remainders procedure; retain equal number as the historical wording here.
+60|S|equal division|shushu-045.20|The Nine Chapters method equalizes the listed fractions; distinguish its method name from ordinary division into equal shares.
+62|S|multiplied fen|shushu-013.3|This is a calendrical product of fen, not an invocation of the named fraction-multiplication method.
+63|S|reducing/bringing to a common denominator; making fractions common|shushu-064.17; shushu-026.7; shushu-043.14|Convert into parts follows the historical computational wording; common-denominator explanations are retained where supplied by the text.
+63|C|connecting of parts; brought to common parts|ceyuan-033.19; ceyuan-015.21|Record the alternative verbal rendering of denominator clearing.
+64|S|convert to parts and add in the numerator; convert by the denominator and include the numerator|shushu-004.8; shushu-051.9|The same mixed-number conversion has an expanded operational rendering in the other reader.
+65|S|add in the numerator|shushu-004.8; shushu-058.7|Include/incorporate the numerator denotes the addition after conversion of whole units.
+66|Z|name the parts|sunzi-003.10|Use fraction where a remainder is named over its divisor.
+67|S|command; apply; call|shushu-003.28; shushu-017.9; shushu-062.13|Retain name for the historical operation, with the operands supplied by context.
+69|S|greater half|shushu-035.1; shushu-046.8|The value is 2/3; the literal term in this reader is large half when the name is being explained.
+70|S|excess numbers|shushu-005.17|These are residues in Shushu's algorithm, not necessarily fractional remainders; do not force the fractional sense onto that context.
+71|S|remainder|shushu-057.10; shushu-041.3|Not exhausted retains the source's procedural description; a remainder is its resulting quantity.
+75|S|accumulated fen|shushu-013.20; shushu-013.17|The calendrical fen is a named subunit; its accumulated total is not a sum of abstract fractions.
+76|C|level dividend; square dividend; plane dividend|ceyuan-029.18; ceyuan-030.3; ceyuan-012.15|Ceyuan uses a root-equation quantity. Here 平實 is the equalizing dividend in the fraction method.
+76|Z|levelling dividend|sunzi-003.6|Equalizing dividend follows the purpose of the same named fractional procedure.
+77|S|lay out as shi|shushu-041.5|Here 列 is a verb and 實 the operand; the Nine Chapters compound entry dividend is recorded separately.
+78|S|laid-out numbers; numbers laid out|shushu-065.2; shushu-032.4|The Nine Chapters uses the count of entries in the equalizing-fractions method; distinguish a count from the entries themselves.
+79|S|graded shares; gradation|shushu-001.15; shushu-056.3|Proportional part identifies the quantity used as a weight in allocation.
+80|S|arranged proportions; listed proportion|shushu-063.9; shushu-064.12|Use arrayed proportions consistently for the laid-out allocation weights.
+80|Z|ranked proportions|sunzi-005.4|Use arrayed proportions; the order of the entries need not be an official rank.
+86|C|level rate|ceyuan-024.19|Average rate expresses the averaging operation in this work; Ceyuan's term belongs to its geometrical construction.
+93|S|secondary; deputy; duplicate; auxiliary|shushu-003.16; shushu-043.11; shushu-035.8; shushu-023.17|Keep copying and auxiliary placement explicit; these abbreviated counting-board labels designate related functions.
+94|S|set up in duplicate|shushu-060.6; shushu-015.3|A copy is placed separately; the duplicate expression is a grammatical alternative used in this reader too.
+94|C|set up in two places; in two positions; set out in duplicate|ceyuan-028.13; ceyuan-032.8; ceyuan-017.19|Record the explicit placement formulations of the same copying operation.
+94|Z|set out in duplicate|sunzi-002.13|The operation is the same auxiliary copying; the wording differs.
+95|S|add together in a side position; add together on the side; add in a duplicate position|shushu-045.11; shushu-059.2; shushu-035.4|Auxiliary position names the separate place where the sum is retained.
+96|S|combine|shushu-016.13|Use add together for arithmetic aggregation; combine remains appropriate for physical joining in a dissection.
+96|C|combine|ceyuan-005.1|The sum of the two lengths is an addition; record the other reader's combining wording.
+102|S|multiply crosswise; multiply mutually|shushu-058.7; shushu-006.6; shushu-057.17|Cross-multiply keeps the paired arrangement explicit; mutual multiplication has the same operands in these passages.
+107|S|remove|shushu-061.9|Subtractive elimination is a contextual sense of 除, distinct from division by a divisor.
+107|Z|remove|sunzi-007.4|The rod operation is removal/subtraction, not an instruction to divide by 3.
+112|S|subtract correspondingly|shushu-042.5|The opposite entries are subtracted; against one another retains the paired arrangement.
+118|C|eliminate; eliminate against the left|ceyuan-008.10; ceyuan-009.1|The polynomial expressions are cancelled against each other. This reader keeps cancel one another for the signed-array operation.
+121|S|rod; reckoning|shushu-003.28; shushu-001.15|Counting rod, computation and fiscal reckoning are related but distinct senses.
+122|S|stalks; tally|shushu-001.11; shushu-013.11|The calendrical tally and divinatory stalk differ in context from the rod manipulations described here.
+123|S|place|shushu-042.5|Position is used consistently for a place in a numerical arrangement.
+123|Z|place|sunzi-001.15; sunzi-001.16|Record the alternative counting-board/place-value wording.
+124|S|row; file|shushu-058.8; shushu-040.7; shushu-058.1|Column describes the assessment orientation of the Nine Chapters; a military file is a distinct use.
+125|S|right row|shushu-040.7|Retain right column for assessment arrays in this reader.
+126|Z|leading place|sunzi-001.16; sunzi-001.21|Head position follows the compound consistently; Sunzi also uses head position elsewhere.
+128|S|lower position|shushu-025.16|Bottom position is the selected spatial term for the array operations.
+128|C|lower position|ceyuan-017.19|The lower member of a duplicate arrangement is named differently in Ceyuan.
+128|Z|lower place|sunzi-001.16|Retain bottom position in this reader's rod-array terminology.
+133|Z|zheng (large-number name)|sunzi-001.12|This is a named large magnitude, not the positive sign. The crosswork difference is a distinct technical sense.
+153|S|joined method|shushu-024.2|In the Nine Chapters root operation, appended divisor is the quantity added to the evolving divisor, not a generic name for a method.
+170|S|mean motion; mean rate of travel|shushu-014.14; shushu-015.12|Shushu discusses astronomical mean motion; here uniform travel is the baseline before daily increases or decreases.
+174|S|width|shushu-021.10|Use breadth for the same dimension throughout this reader.
+174|Z|width|sunzi-004.1; sunzi-004.9|Use breadth consistently with the chapter Small Breadth and the mensuration rules.
+175|S|following terms; attached lengths|shushu-020.25; shushu-027.26|These are algebraic/root-extraction uses, distinct from the longitudinal dimension.
+175|C|joining term; follower; following term; joint; linear coefficient|ceyuan-011.9; ceyuan-020.6; ceyuan-022.5; ceyuan-024.4; ceyuan-010.4|Ceyuan's coefficient terminology is not the length sense of 從 in field mensuration.
+176|S|extent|shushu-047.3; shushu-048.4|Length is the chosen longitudinal dimension in this reader.
+178|C|high; gao|ceyuan-030.11; ceyuan-005.2|Ceyuan uses High as a named triangle qualifier; height remains the dimension here.
+183|S|perimeter; period|shushu-056.16; shushu-004.1|A boundary length and a calendrical round are different contextual uses. Circumference is selected for circles here.
+186|C|half-diameter; semi-diameter|ceyuan-020.8; ceyuan-029.12|Radius denotes the same length; the literal compound forms are transparent but differ lexically.
+186|Z|halve the diameter|sunzi-004.8|Here 半 is a verbal instruction; this reader uses radius for the resulting named length and retains halving where the syntax is verbal.
+197|S|ring field|shushu-023.4|Annular field is the stable figure name in this reader; 徑 in its rules is separately identified as ring breadth.
+208|S|jiao (area subdivision)|shushu-022.1; shushu-032.7|The area subdivision is a separate technical sense from a geometric corner.
+211|S|total; reserve|shushu-065.2; shushu-045.9|Accumulated totals or reserved quantities need not be geometrical areas or volumes. Keep the context-dependent content sense here.
+211|Z|product|sunzi-005.2|Product expresses the arithmetic operation; the Nine Chapters often names the geometrical content it produces.
+222|C|side term|ceyuan-012.18|This is a coefficient in root extraction; edge and side-strip are the corresponding geometric terms in this reader's layout.
+225|S|side|shushu-055.8|方 can name the side obtained by root extraction as well as a square; retain the context rather than importing an equation.
+225|Z|fang (untranslated)|sunzi-004.1; sunzi-003.32|This reader translates the geometrical square or rectangular arrangement and identifies the dimensional use in notes.
+228|S|square-cone (in square-cone difference)|shushu-042.8|The other text names a graded interest pattern by a solid; square pyramid is the solid's chosen name here.
+250|S|green (in green thatch)|shushu-051.12; shushu-050.7|Commodity colour is distinct from the blue-green pieces of the dissection diagrams; those contextual colours are preserved.
+250|C|Qing (point name)|ceyuan-002.2|A named point is transliterated in Ceyuan, whereas the Nine Chapters describes a coloured piece.
+249|C|Zhu (point name)|ceyuan-002.2|Retain the distinction between a diagram point's proper name and the colour vermilion.
+260|S|image|shushu-027.9|The surveying image/sight alignment differs from a shadow length; shadow is retained where that is the given quantity here.
+262|C|base-hypotenuse difference|ceyuan-020.17; ceyuan-015.20|A compressed compound for the same difference; this reader uses the expanded phrase consistently.
+263|C|altitude-hypotenuse difference|ceyuan-020.20; ceyuan-029.13|Keep the expanded difference phrase; the order of subtraction is set by the positive geometrical length.
+264|C|base-altitude difference|ceyuan-015.5; ceyuan-029.7|The compact compound and the expanded phrase name the same length.
+271|C|pace|ceyuan-032.3; ceyuan-032.8|Retain the historical unit bu rather than suggesting a modern person's measured pace.
+279|S|hundredths|shushu-044.5|This is a fineness fraction; named metrological li remains transliterated here.
+286|S|he; pair|shushu-063.6; shushu-064.12|Paired ivory is a different counting use from the capacity unit ge; do not equate the quantities merely because the graph is the same.
+298|Z|cash|sunzi-005.1|The monetary unit qian is retained when counted; cash is its commodity/contextual gloss.
+306|S|rice|shushu-060.14; shushu-050.7|The Nine Chapters commodity table uses 米 more broadly as hulled or processed grain, so rice is not imposed on it.
+307|Z|coarse hulled grain|sunzi-001.18|The expanded gloss describes the same product as coarse grain in this reader.
+317|S|beans|shushu-043.5; shushu-043.7|Keep soybeans for 菽 and small beans for 荅/答; this distinguishes the two products in the chapter's rates.
+319|S|sesame (in 油麻)|shushu-043.5; shushu-043.7|The compound 油麻 specifies sesame; bare 麻 in this reader is kept as hemp seed. This is a compound-specific commodity distinction.
+326|Z|millet grain|sunzi-001.10|Broomcorn millet distinguishes 黍 from 粟 in this reader's commodity terminology.
+348|S|pounding|shushu-046.3|The action of ramming/pounding differs grammatically from the compacted material named by the earth-rate table.
+350|S|dug; digging|shushu-050.4; shushu-046.3|Excavated ground names the state of the earth whose volume is converted; digging names the work.
+351|S|loose earth|shushu-053.5|The earth-state nomenclature differs. This reader follows the received four-unit pit/excavated quantity in its own rate comparison.
+352|Z|autumn norm|sunzi-004.9; sunzi-004.10|Use standard consistently for the stated seasonal labour output.
+353|S|labour; worker|shushu-053.5; shushu-048.8|The source alternates work quantities and their labour equivalents; work is the chosen general name here.
+353|Z|labour|sunzi-004.9|The same counted work quantity receives a different English noun.
+356|Z|man's labour|sunzi-004.9|Person's work follows 人 without specifying a sex not needed by the arithmetic.
+363|S|levy rate; assessment rate|shushu-053.2; shushu-037.1|Graded rate follows the allocation context here; fiscal assessment is explicit in the other work.
+433|S|Zhou Offices|shushu-001.9|Use Offices of Zhou consistently for the cited work.
+444|S|Sea Island Mathematical Manual (Haidao suanjing)|shushu-025.4|The other text gives the expanded 算經 title; this reader retains Sea Island Computations for 海島算.
+445|S|Linking Method; zhui technique|shushu-014.3; shushu-001.9|This reader's phrase is not silently identified with a reconstructed lost treatise; art of connecting preserves the expression.
+458|S|total bu|shushu-053.3|Here the accumulated quantity is a linear amount of embankment built; square-bu area is a separate sense.
+465|S|mu-rule; mu standard|shushu-032.7; shushu-021.3|The number 240 functions as the divisor converting square bu to mu in this reader.
+474|Z|yi (large-number name)|sunzi-001.12|The large-number hierarchy is work-specific. The Nine Chapters numerical contexts establish 100,000,000; do not force that value onto Sunzi's stated hierarchy.
+476|S|number of 60-year rounds|shushu-013.3|A calendrical round is distinct from the circumference of a figure.
+477|C|offset each other|ceyuan-007.9|The term describes cancellation/offsetting; the Nine Chapters also retains offset for buying and selling, distinct from ratio reduction.
+497|S|Graded Distribution|shushu-031.4; shushu-038.2|The title is written 差分 in the other reader; the Nine Chapters isolated 差分 expression is rendered differentiated division, while 衰分 names its chapter.
+497|Z|Distribution by Proportion|sunzi-001.4|Record the alternative cited chapter label; preserve this work's distinct wording for the graph forms it actually prints.
+503|S|canton|shushu-058.6|Township is the selected administrative unit here; Shushu also uses township elsewhere.
+505|S|Jia, Yi, Bing, Ding, Wu, Ji|shushu-032.4; shushu-034.1; shushu-034.4; shushu-034.7; shushu-034.10|A–F are the reader's stable labels for the six stems in problems; personal or place names remain proper names.
+505|C|Jia, Yi|ceyuan-006.6; ceyuan-017.19|Use A and B for the hypothetical persons in this work; the other reader also alternates with those letters.
+505|Z|Jia, Yi|sunzi-006.31; sunzi-006.32|Keep the selected problem labels A and B consistently.
+506|S|convert; spread out|shushu-019.3; shushu-027.4|Expand names the change into smaller units here; physical spreading and conversion can be stated separately in other contexts.
+524|S|retreat; move back|shushu-025.6; shushu-020.10|Distinguish physical retreat of an observer from backward movement of numerical positions; step back is the selected rod-operation expression.
+524|Z|move back|sunzi-001.16; sunzi-006.18|A different verbal rendering of the backward counting-board movement.
+527|S|listed positions|shushu-045.10|Position in the array expresses the same arrangement explicitly.
+531|S|Work Quotas|shushu-057.3; shushu-057.5|Labour standards is kept consistent with 程 as standard in construction and transport.
+532|S|dividend (in 積實)|shushu-027.24|The root-extraction operand is named dividend there; the Nine Chapters chapter-purpose phrase names volumes.
+534|C|city|ceyuan-029.27; ceyuan-008.6|Ceyuan's city is the enclosing circular figure; this reader's construction problems specify the wall being measured.
+537|Z|gou (large-number name)|sunzi-001.12|The large-number name is a distinct technical homograph of ditch.
+539|Z|channel|sunzi-007.6|Canal is the stable name for the excavated watercourse here.
+540|C|solid dividend; cubic dividend|ceyuan-012.27; ceyuan-027.3|Ceyuan names a cubic-equation operand; here dimensions distinguish vertical-section quantity from volume.
+553|S|Rates of Travel|shushu-009.9; shushu-009.21|The Nine Chapters standard travel is the given daily work/travel allowance.
+566|S|equalize the transport|shushu-058.6|The other reader uses a verbal construction for the same allocation of transport burden.
+570|S|apportion by rank|shushu-058.7; shushu-058.14|The term concerns apportionment of fractional remainders there; here match retains the lexical gloss 配 in the source.
+573|S|rent|shushu-042.3|Hire is the chosen transport-service sense; the other title uses rent.
+575|S|rent charge|shushu-042.3|Hire charge follows the cart-transport setting in this work.
+578|S|test; check|shushu-002.24; shushu-016.15|The verb for checking a computation differs from the assessed work quantity here.
+579|S|li rule; li-measure; li-rate|shushu-025.6; shushu-030.12; shushu-053.1|Li standard identifies the stated conversion number; its numerical value remains work- and passage-specific.
+586|S|awl-shaped column; awl formation|shushu-032.3; shushu-007.9|The other work explicitly names the arrangement of entries; this reader describes an awl-shaped progression.
+598|S|general method|shushu-017.10|通法 is a nominal general method there, whereas 通 is a conversion verb acting on the divisor in the Nine Chapters passage.
+599|C|half-method|ceyuan-021.2|The circle construction's 半法 is a named method, distinct from half the numerical divisor here.
+611|S|difference, the dividend|shushu-016.8|The same difference is used as a dividend; this reader keeps the compound difference dividend.
+619|Z|official (in ferry official)|sunzi-006.9|The office and duties differ; clerk is used for the ranked problem participant here.
+622|S|zero|shushu-011.3|Keep empty for the vacant position in this reader; zero is an explicit numerical interpretation in the other reader.
+633|S|correspond|shushu-043.15|Mutual equivalence is the quantitative relation; the other reader uses a verb of correspondence.
+660|C|Level; ping|ceyuan-030.11; ceyuan-005.2|A named triangle qualifier is distinct from equality or equalizing numbers in this work.
+58|S|reduction parts|shushu-042.5|These are the parts to be deducted in successive reductions, not the title of the Nine Chapters method for subtracting fractions.
+120|Z|subtract the lesser from the greater|sunzi-002.13|The same ordered subtraction is phrased with lesser/greater in the other reader.
+153|C|method with an attached extension|ceyuan-007.13|The 帶縱 compound names the root procedure with an attached coefficient; this reader names the appended divisor used within its procedure.
+173|S|day fen|shushu-013.1|A calendrical subdivision uses a stipulated day divisor, whereas fraction of a day is the general duration here.
+188|S|outer perimeter|shushu-056.9|Circumference is the chosen term for a circular boundary here.
+188|Z|outer perimeter|sunzi-006.23|The square bundle has a polygonal perimeter; preserve the shape-specific distinction.
+192|C|sagitta|ceyuan-001.9|Arrow follows the literal historical geometric term, with its segment-depth meaning supplied by the construction.
+218|Z|try-square|sunzi-001.7|Set-square is the selected measuring-tool rendering; gnomon is reserved for the dissection shape.
+352|S|autumn schedule; work quota|shushu-045.5; shushu-057.5|Use standard for the same class of stipulated daily work or travel allowance.
+382|C|Li Shou|ceyuan-001.8|This is only spacing of the same untoned personal name; Lishou is retained from this edition and no new identity is implied.
+427|S|grandee|shushu-001.8|In the Nine Chapters dafu is one named rank in a numerical rank sequence; Shushu's preface speaks more generally of the literate elite.
+478|S|reduce mutually; reduce against each other|shushu-005.12; shushu-010.6|The pairwise common-measure operation is the same; this reader uses reduce together.
+478|C|reduce by each other|ceyuan-025.7|The verbal formulation differs but the paired reduction is retained.
+510|S|mutually convert|shushu-012.9|The conversion action is explicit in the other reader; mutually convertible describes the relation here.
+510|C|pass into one another|ceyuan-022.16|The statement concerns the connections among operations, rather than convertible commodity quantities.
+536|Z|embankment|sunzi-003.32|Dike is the selected construction name here; the arithmetic preserves the actual cross section in each text.
+613|Z|beam|sunzi-001.7|The beam is a component of a balance; balance names the weighing apparatus in this reader's bird problem.
+632|S|equal|shushu-045.17|Equivalent preserves the work-rate relation; these equalities compare corresponding amounts of work, not equal physical distances.
+633|Z|correspond|sunzi-001.15|The correspondence is between rod places in the other passage; here the expression denotes equivalence of quantities.
+665|S|measure|shushu-031.6|Measuring land is a different contextual application from weighing objects; the graph alone does not make the procedure a weight measurement.

@@ -1,0 +1,173 @@
+unit	date_utc	note
+jiuzhang-001.7	2026-11-28T23:42:20Z	Withdraw the first-pass note: finite-source shadow triangles use the height above the gnomon tops, so the received addition of the gnomon height is correct.
+jiuzhang-007.1	2026-11-28T23:42:49Z	Narrow the annular-breadth translation: the π ratio 周三徑一 still uses circle diameter.
+jiuzhang-007.2	2026-11-28T23:42:49Z	Narrow the annular-breadth translation: the π ratio 周三徑一 still uses circle diameter.
+jiuzhang-041.12	2026-11-28T23:43:21Z	Withdraw the first-pass colour-area note: the stated decompositions require each red piece to equal ab/2, precisely the right-triangle area, so Dai’s final statement is consistent.
+jiuzhang-034.10	2026-11-28T23:45:35Z	Restore the literal force of 終: the received commentary describes a final blank, although that is incompatible with the stated elimination. The first-pass change concealed this source problem.
+jiuzhang-034.10	2026-11-28T23:45:35Z	Preserve the defective elimination claim and explain the contradiction instead of silently reinterpreting 終.
+jiuzhang-034.17	2026-11-28T23:45:35Z	Restore war horse: Li Ji’s primary Yinyi explicitly glosses 武馬 as 戎馬, explaining its strength without replacing the lexical military sense.
+jiuzhang-035.11	2026-11-28T23:49:09Z	Second reading corrected a case-sensitive commodity replacement.
+jiuzhang-036.9	2026-11-28T23:49:09Z	Second reading restored the literal terminal-empty claim in the quoted lemma.
+jiuzhang-033.13	2026-11-28T23:49:09Z	Second reading separated a valid sign-reversal derivation from an uncertain interpretation of 異算.
+jiuzhang-036.8	2026-11-28T23:49:09Z	Second reading aligned the repeated lemma while keeping its uncertainty visible.
+jiuzhang-037.9	2026-11-28T23:49:35Z	Second reading corrected the compound form of the small-bean commodity name.
+jiuzhang-038.16	2026-11-28T23:49:35Z	Second reading made the grouping in the recomputation note explicit.
+jiuzhang-039.12	2026-11-28T23:49:35Z	Second reading made explicit the unit interpretation of 一步.
+jiuzhang-002.1	2026-11-28T23:52:39Z	Full-reader terminology reconciliation: 重差
+jiuzhang-002.2	2026-11-28T23:52:39Z	Full-reader terminology reconciliation: 附；凡
+jiuzhang-002.3	2026-11-28T23:52:39Z	Full-reader terminology reconciliation: 附；凡
+jiuzhang-002.4	2026-11-28T23:52:39Z	Full-reader terminology reconciliation: 粟米, 附；凡
+jiuzhang-002.5	2026-11-28T23:52:39Z	Full-reader terminology reconciliation: 附；凡
+jiuzhang-002.6	2026-11-28T23:52:39Z	Full-reader terminology reconciliation: 附；凡
+jiuzhang-002.7	2026-11-28T23:52:39Z	Full-reader terminology reconciliation: 附；凡
+jiuzhang-002.8	2026-11-28T23:52:39Z	Full-reader terminology reconciliation: 附；凡
+jiuzhang-002.9	2026-11-28T23:52:39Z	Full-reader terminology reconciliation: 附；凡
+jiuzhang-002.10	2026-11-28T23:52:39Z	Full-reader terminology reconciliation: 附；凡
+jiuzhang-002.11	2026-11-28T23:52:39Z	Full-reader terminology reconciliation: 附；凡
+jiuzhang-003.1	2026-11-28T23:52:39Z	Full-reader terminology reconciliation: 算經十書
+jiuzhang-006.10	2026-11-28T23:52:39Z	Full-reader terminology reconciliation: 朱
+jiuzhang-007.1	2026-11-28T23:52:39Z	Full-reader terminology reconciliation: 廣；徑
+jiuzhang-007.6	2026-11-28T23:52:39Z	Full-reader terminology reconciliation: 算經十書
+jiuzhang-008.1	2026-11-28T23:52:39Z	Full-reader terminology reconciliation: 算經十書
+jiuzhang-011.1	2026-11-28T23:52:39Z	Full-reader terminology reconciliation: 算經十書
+jiuzhang-011.3	2026-11-28T23:52:39Z	Full-reader terminology reconciliation: 錢
+jiuzhang-011.4	2026-11-28T23:52:39Z	Full-reader terminology reconciliation: 算經十書
+jiuzhang-011.6	2026-11-28T23:52:39Z	Full-reader terminology reconciliation: 衰别
+jiuzhang-011.8	2026-11-28T23:52:39Z	Full-reader terminology reconciliation: 各自爲衰
+jiuzhang-011.11	2026-11-28T23:52:39Z	Full-reader terminology reconciliation: 錢
+jiuzhang-011.12	2026-11-28T23:52:39Z	Full-reader terminology reconciliation: 錢
+jiuzhang-012.4	2026-11-28T23:52:39Z	Full-reader terminology reconciliation: 齊卽衰, 爲不動者衰
+jiuzhang-014.1	2026-11-28T23:52:39Z	Full-reader terminology reconciliation: 算經十書
+jiuzhang-017.14	2026-11-28T23:52:39Z	Full-reader terminology reconciliation: 算經十書
+jiuzhang-018.1	2026-11-28T23:52:39Z	Full-reader terminology reconciliation: 算經十書
+jiuzhang-023.4	2026-11-28T23:52:39Z	Full-reader terminology reconciliation: 衰分
+jiuzhang-023.13	2026-11-28T23:52:39Z	Full-reader terminology reconciliation: 反衰
+jiuzhang-024.3	2026-11-28T23:52:40Z	Full-reader terminology reconciliation: 爲衰, 衰, 衰分
+jiuzhang-024.5	2026-11-28T23:52:40Z	Full-reader terminology reconciliation: 反衰
+jiuzhang-026.14	2026-11-28T23:52:40Z	Full-reader terminology reconciliation: 列衰, 衰
+jiuzhang-028.17	2026-11-28T23:52:40Z	Full-reader terminology reconciliation: 衰
+jiuzhang-028.18	2026-11-28T23:52:40Z	Full-reader terminology reconciliation: 衰, 反衰
+jiuzhang-034.8	2026-11-28T23:52:40Z	Full-reader terminology reconciliation: 同齊
+jiuzhang-035.13	2026-11-28T23:52:40Z	Full-reader terminology reconciliation: 今有, 齊之
+jiuzhang-035.19	2026-11-28T23:52:40Z	Full-reader terminology reconciliation: 今有
+jiuzhang-038.10	2026-11-28T23:52:40Z	Full-reader terminology reconciliation: 廣；徑
+jiuzhang-038.11	2026-11-28T23:52:40Z	Full-reader terminology reconciliation: 廣；徑
+jiuzhang-038.13	2026-11-28T23:52:40Z	Full-reader terminology reconciliation: 廣；徑, 矩
+jiuzhang-038.15	2026-11-28T23:52:40Z	Full-reader terminology reconciliation: 廣；徑, 矩
+jiuzhang-038.17	2026-11-28T23:52:40Z	Full-reader terminology reconciliation: 矩
+jiuzhang-038.22	2026-11-28T23:52:40Z	Full-reader terminology reconciliation: 廣；徑
+jiuzhang-038.23	2026-11-28T23:52:40Z	Full-reader terminology reconciliation: 廣；徑
+jiuzhang-039.1	2026-11-28T23:52:40Z	Full-reader terminology reconciliation: 廣；徑
+jiuzhang-039.2	2026-11-28T23:52:40Z	Full-reader terminology reconciliation: 廣；徑, 朱
+jiuzhang-039.4	2026-11-28T23:52:40Z	Full-reader terminology reconciliation: 廣；徑, 從法
+jiuzhang-039.5	2026-11-28T23:52:40Z	Full-reader terminology reconciliation: 廣；徑
+jiuzhang-039.6	2026-11-28T23:52:40Z	Full-reader terminology reconciliation: 廣；徑, 靑
+jiuzhang-039.10	2026-11-28T23:52:40Z	Full-reader terminology reconciliation: 廣；徑, 朱, 靑
+jiuzhang-039.12	2026-11-28T23:52:40Z	Full-reader terminology reconciliation: 廣；徑, 朱, 靑, 修幂；脩幂, 衰分
+jiuzhang-040.3	2026-11-28T23:52:40Z	Full-reader terminology reconciliation: 廣；徑, 朱, 靑, 列衰
+jiuzhang-040.11	2026-11-28T23:52:40Z	Full-reader terminology reconciliation: 廣；徑
+jiuzhang-041.6	2026-11-28T23:52:40Z	Full-reader terminology reconciliation: 朝議大夫
+jiuzhang-041.10	2026-11-28T23:52:40Z	Full-reader terminology reconciliation: 廣；徑, 靑線
+jiuzhang-041.11	2026-11-28T23:52:40Z	Full-reader terminology reconciliation: 廣；徑, 矩
+jiuzhang-041.13	2026-11-28T23:52:40Z	Full-reader terminology reconciliation: 廣；徑, 矩
+jiuzhang-041.14	2026-11-28T23:52:40Z	Full-reader terminology reconciliation: 廣；徑, 矩
+jiuzhang-041.16	2026-11-28T23:52:40Z	Full-reader terminology reconciliation: 廣；徑, 廣, 矩
+jiuzhang-041.17	2026-11-28T23:52:40Z	Full-reader terminology reconciliation: 矩
+jiuzhang-041.18	2026-11-28T23:52:40Z	Full-reader terminology reconciliation: 廣；徑
+jiuzhang-041.19	2026-11-28T23:52:40Z	Full-reader terminology reconciliation: 廣；徑
+jiuzhang-041.22	2026-11-28T23:52:40Z	Full-reader terminology reconciliation: 廣；徑, 矩
+jiuzhang-041.23	2026-11-28T23:52:40Z	Full-reader terminology reconciliation: 廣；徑
+jiuzhang-041.24	2026-11-28T23:52:40Z	Full-reader terminology reconciliation: 廣；徑, 列衰
+jiuzhang-042.3	2026-11-28T23:52:40Z	Full-reader terminology reconciliation: 廣；徑
+jiuzhang-042.4	2026-11-28T23:52:40Z	Full-reader terminology reconciliation: 廣；徑
+jiuzhang-042.7	2026-11-28T23:52:41Z	Full-reader terminology reconciliation: 廣；徑
+jiuzhang-001.4	2026-11-29T02:18:29Z	Terminology register comparison: 規矩
+jiuzhang-002.12	2026-11-29T02:18:29Z	Terminology register comparison: 音義
+jiuzhang-006.7	2026-11-29T02:18:29Z	Terminology register comparison: 開立圓
+jiuzhang-013.2	2026-11-29T02:18:29Z	Terminology register comparison: 今有／今有術
+jiuzhang-013.4	2026-11-29T02:18:29Z	Terminology register comparison: 今有／今有術
+jiuzhang-013.6	2026-11-29T02:18:29Z	Terminology register comparison: 今有／今有術
+jiuzhang-015.13	2026-11-29T02:18:29Z	Terminology register comparison: 微數
+jiuzhang-019.2	2026-11-29T02:18:30Z	Terminology register comparison: 連除
+jiuzhang-019.7	2026-11-29T02:18:30Z	Terminology register comparison: 圓錐；連除
+jiuzhang-020.4	2026-11-29T02:18:30Z	Terminology register comparison: 陽馬之棊
+jiuzhang-020.5	2026-11-29T02:18:30Z	Terminology register comparison: 陽馬之棊
+jiuzhang-020.9	2026-11-29T02:18:30Z	Terminology register comparison: 環田
+jiuzhang-021.7	2026-11-29T02:18:30Z	Terminology register comparison: 連除圓錐之積
+jiuzhang-025.5	2026-11-29T02:18:30Z	Terminology register comparison: 重今有
+jiuzhang-025.7	2026-11-29T02:18:30Z	Terminology register comparison: 列衰
+jiuzhang-025.11	2026-11-29T02:18:30Z	Terminology register comparison: 重今有
+jiuzhang-028.14	2026-11-29T02:18:30Z	Terminology register comparison: 連除
+jiuzhang-028.16	2026-11-29T02:18:30Z	Terminology register comparison: 訂訛
+jiuzhang-028.18	2026-11-29T02:18:30Z	Terminology register comparison: 反衰
+jiuzhang-031.7	2026-11-29T02:18:30Z	Terminology register comparison: 殘分
+jiuzhang-031.9	2026-11-29T02:18:30Z	Terminology register comparison: 平行；殘分
+jiuzhang-034.2	2026-11-29T02:18:30Z	Terminology register comparison: 物程
+jiuzhang-034.12	2026-11-29T02:18:30Z	Terminology register comparison: 程數；再程；異術
+jiuzhang-035.12	2026-11-29T02:18:30Z	Terminology register comparison: 重衰；異術；䇿
+jiuzhang-036.10	2026-11-29T02:18:30Z	Terminology register comparison: 程數；再程；異術
+jiuzhang-037.4	2026-11-29T02:18:30Z	Terminology register comparison: 重衰；異術
+jiuzhang-039.4	2026-11-29T02:18:30Z	Terminology register comparison: 矩句
+jiuzhang-041.22	2026-11-29T02:18:30Z	Terminology register comparison: 長方
+jiuzhang-041.22	2026-11-29T02:23:24Z	Terminology comparison: 長方
+jiuzhang-011.15	2026-11-29T02:23:24Z	Terminology comparison: 算／算數
+jiuzhang-011.16	2026-11-29T02:23:24Z	Terminology comparison: 算／算數
+jiuzhang-015.12	2026-11-29T02:23:24Z	Terminology comparison: 超一等
+jiuzhang-015.15	2026-11-29T02:23:24Z	Terminology comparison: 超一等
+jiuzhang-015.14	2026-11-29T02:23:24Z	Terminology comparison: 報除
+jiuzhang-016.11	2026-11-29T02:23:24Z	Terminology comparison: 議／上議／折議
+jiuzhang-016.12	2026-11-29T02:23:24Z	Terminology comparison: 議／上議／折議
+jiuzhang-016.15	2026-11-29T02:23:24Z	Terminology comparison: 議／上議／折議
+jiuzhang-016.16	2026-11-29T02:23:24Z	Terminology comparison: 議／上議／折議
+jiuzhang-019.3	2026-11-29T02:23:24Z	Terminology comparison: 圓堢壔
+jiuzhang-022.7	2026-11-29T02:23:24Z	Terminology comparison: 圓堢壔
+jiuzhang-019.6	2026-11-29T02:23:24Z	Terminology comparison: 圓錐
+jiuzhang-029.7	2026-11-29T02:23:24Z	Terminology comparison: 兩設；設差；少設
+jiuzhang-029.8	2026-11-29T02:23:24Z	Terminology comparison: 兩設；設差；少設
+jiuzhang-029.14	2026-11-29T02:23:24Z	Terminology comparison: 兩設；設差；少設
+jiuzhang-032.10	2026-11-29T02:23:24Z	Terminology comparison: 正數；朒數
+jiuzhang-035.13	2026-11-29T02:23:24Z	Terminology comparison: 下實；減行
+jiuzhang-035.14	2026-11-29T02:23:24Z	Terminology comparison: 下實；減行
+jiuzhang-035.18	2026-11-29T02:23:25Z	Terminology comparison: 下實；減行
+jiuzhang-035.19	2026-11-29T02:23:25Z	Terminology comparison: 下實；減行
+jiuzhang-036.4	2026-11-29T02:23:25Z	Terminology comparison: 同名；異名
+jiuzhang-036.5	2026-11-29T02:23:25Z	Terminology comparison: 同名；異名
+jiuzhang-036.7	2026-11-29T02:23:25Z	Terminology comparison: 同名；異名
+jiuzhang-036.8	2026-11-29T02:23:41Z	Terminology comparison: 同名；異名
+jiuzhang-036.9	2026-11-29T02:23:41Z	Terminology comparison: 同名；異名
+jiuzhang-037.8	2026-11-29T02:23:41Z	Terminology comparison: 下位
+jiuzhang-041.15	2026-11-29T02:23:41Z	Terminology comparison: 鐻道；半徑
+jiuzhang-042.4	2026-11-29T02:23:41Z	Terminology comparison: 半徑
+jiuzhang-042.7	2026-11-29T02:23:41Z	Terminology comparison: 半徑
+jiuzhang-006.1	2026-11-29T02:23:42Z	Terminology comparison: 六觚；十二觚
+jiuzhang-006.3	2026-11-29T02:23:42Z	Terminology comparison: 六觚；十二觚
+jiuzhang-006.4	2026-11-29T02:23:42Z	Terminology comparison: 六觚；十二觚
+jiuzhang-006.10	2026-11-29T02:23:42Z	Terminology comparison: 六觚；十二觚
+jiuzhang-007.9	2026-11-29T02:23:42Z	Terminology comparison: 六觚；十二觚
+jiuzhang-007.10	2026-11-29T02:23:42Z	Terminology comparison: 六觚；十二觚
+jiuzhang-026.1	2026-11-29T02:23:42Z	Terminology comparison: 惡粟
+jiuzhang-026.2	2026-11-29T02:23:42Z	Terminology comparison: 惡粟
+jiuzhang-020.13	2026-11-29T02:23:42Z	Terminology comparison: 秋程
+jiuzhang-020.14	2026-11-29T02:23:42Z	Terminology comparison: 程行
+jiuzhang-021.1	2026-11-29T02:23:42Z	Terminology comparison: 程行
+jiuzhang-021.2	2026-11-29T02:23:42Z	Terminology comparison: 程行
+jiuzhang-024.2	2026-11-29T02:23:42Z	Terminology comparison: 程行；今有術
+jiuzhang-025.4	2026-11-29T02:23:42Z	Terminology comparison: 程
+jiuzhang-025.6	2026-11-29T02:23:42Z	Terminology comparison: 程
+jiuzhang-007.3	2026-11-29T02:23:42Z	Terminology comparison: 中平
+jiuzhang-022.7	2026-11-29T02:23:42Z	Terminology comparison: 見羃
+jiuzhang-032.7	2026-11-29T02:23:42Z	Terminology comparison: 所出率
+jiuzhang-032.8	2026-11-29T02:23:42Z	Terminology comparison: 所出率
+jiuzhang-032.9	2026-11-29T02:23:42Z	Terminology comparison: 所出率
+jiuzhang-034.4	2026-11-29T02:23:42Z	Terminology comparison: 差實
+jiuzhang-034.6	2026-11-29T02:23:42Z	Terminology comparison: 差實
+jiuzhang-037.4	2026-11-29T02:23:42Z	Terminology comparison: 設通
+jiuzhang-005.14	2026-11-29T02:23:42Z	Terminology comparison: 庣旁
+jiuzhang-021.9	2026-11-29T02:23:42Z	Terminology comparison: 庣旁
+jiuzhang-007.9	2026-11-29T02:25:07Z	Final layer search found an unlabelled quoted lemma before the separately labelled editorial note.
+jiuzhang-007.11	2026-11-29T02:25:07Z	Final layer search found an unlabelled quoted lemma before the separately labelled editorial note.
+jiuzhang-007.12	2026-11-29T02:25:07Z	Final layer search found an unlabelled quoted lemma before the separately labelled editorial note.
+jiuzhang-011.2	2026-11-29T02:25:07Z	Final layer search found an unlabelled quoted lemma before the separately labelled editorial note.
+jiuzhang-041.5	2026-11-29T02:41:22Z	Corrected the external source location in the colophon rank note: the wording is positively attested in Song shi, Juan 169, immediately before 爵; the earlier Juan 158 pointer was wrong.
+jiuzhang-006.3	2026-11-29T02:44:49Z	Final whole-reader search found the unhyphenated half diameter variant; aligned 半徑 with radius.
+jiuzhang-006.10	2026-11-29T02:44:49Z	Final whole-reader search found the unhyphenated half diameter variant; aligned 半徑 with radius.

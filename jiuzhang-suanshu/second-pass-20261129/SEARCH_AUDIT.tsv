@@ -1,0 +1,90 @@
+search_type	query	unit_hits	units	disposition	reason
+repeated old literal; case-insensitive	the nine numbers	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	makes the numerators uniform	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	length (zong)	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	width	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	straight length	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	mi lü	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	square cone	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	round cone	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	diameter	56	jiuzhang-001.7; jiuzhang-005.7; jiuzhang-005.8; jiuzhang-005.9; jiuzhang-005.10; jiuzhang-005.13; jiuzhang-005.14; jiuzhang-005.15; jiuzhang-006.1; jiuzhang-006.2; jiuzhang-006.3; jiuzhang-006.4; jiuzhang-006.5; jiuzhang-006.6; jiuzhang-006.7; jiuzhang-006.10; jiuzhang-007.1; jiuzhang-007.2; jiuzhang-007.8; jiuzhang-007.9; jiuzhang-007.10; jiuzhang-007.13; jiuzhang-016.4; jiuzhang-016.5; jiuzhang-017.1; jiuzhang-017.2; jiuzhang-017.4; jiuzhang-017.5; jiuzhang-017.6; jiuzhang-017.7; jiuzhang-017.8; jiuzhang-017.10; jiuzhang-017.11; jiuzhang-017.12; jiuzhang-017.16; jiuzhang-017.17; jiuzhang-018.29; jiuzhang-019.2; jiuzhang-019.3; jiuzhang-019.7; jiuzhang-021.7; jiuzhang-021.9; jiuzhang-038.10; jiuzhang-038.11; jiuzhang-038.20; jiuzhang-038.21; jiuzhang-039.3; jiuzhang-040.1; jiuzhang-040.2; jiuzhang-040.3; jiuzhang-041.1; jiuzhang-041.2; jiuzhang-042.4; jiuzhang-042.5; jiuzhang-042.6; jiuzhang-042.7	contextually retained	Retained for actual circles, spheres, circle-ratio formulas and explicit discussion of the received term. Annular field dimensions use ring breadth; a circle ratio inside the same unit still needs diameter.
+repeated old literal; case-insensitive	close rate	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	Chapter 1	2	jiuzhang-002.3; jiuzhang-002.12	contextually retained	The genuine contents entry is Chapter 1; the substring also matches Chapter 10. Juan end headings and editorial headings use Juan.
+repeated old literal; case-insensitive	Your servants Chunfeng et al. respectfully note:	12	jiuzhang-005.7; jiuzhang-005.8; jiuzhang-005.15; jiuzhang-007.1; jiuzhang-007.2; jiuzhang-007.7; jiuzhang-007.13; jiuzhang-014.3; jiuzhang-014.4; jiuzhang-023.5; jiuzhang-023.8; jiuzhang-023.12	contextually retained	Every surviving occurrence is inside an explicitly named Li Chunfeng bracket, including quoted lemmata; the honorific formula does not merge layers.
+repeated old literal; case-insensitive	juan 2	3	jiuzhang-008.1; jiuzhang-010.21; jiuzhang-011.1	contextually retained	Case-insensitive hits are the correct capitalized Juan 2. The lower-case old spelling does not survive.
+repeated old literal; case-insensitive	acting Grand Astrologer	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	small groats	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	large groats	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	paddy	6	jiuzhang-008.3; jiuzhang-009.1; jiuzhang-009.2; jiuzhang-009.6; jiuzhang-009.19; jiuzhang-009.20	contextually retained	The six surviving units refer to 稻 and correctly retain paddy rice. 米 is hulled grain in the conversion table.
+repeated old literal; case-insensitive	cooked beans	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	coarse hulled grain	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	fine hulled grain	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	refined hulled grain	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	imperial hulled grain	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	from beans	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	fine silk	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	coarse cooked grain	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	accurate rate	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	[Liu Hui: According to the accurate rate	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	the square at the cut top of the inner block the altitude	2	jiuzhang-017.11; jiuzhang-017.16	contextually retained	This survives only within the repaired phrase the side of the square at the cut top of the inner block the altitude. The stated magnitude is a side length, not an area; units 017.11 and 017.16 were reread in full.
+repeated old literal; case-insensitive	juan 4	3	jiuzhang-014.1; jiuzhang-017.13; jiuzhang-017.14	contextually retained	Case-insensitive hits are the correct capitalized Juan 4. The lower-case old spelling does not survive.
+repeated old literal; case-insensitive	hard earth	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	turtle's forelimbs	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	turtle's forelimb	1	jiuzhang-019.11	contextually retained	Retained once as the explicit literal gloss of bienao in unit 019.11; it is not the repeated technical name of the solid. The chosen technical rendering and geometry are explained there.
+repeated old literal; case-insensitive	corner beam	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	widths	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	corner beams	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	trench wall	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	trench walls	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	dug earth	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	firm earth	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	husked grain	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	Chapter 5	1	jiuzhang-002.7	contextually retained	Genuine chapter title in the contents, not a juan heading.
+repeated old literal; case-insensitive	[Note:	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	Supreme Commandant	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	rice	58	jiuzhang-008.3; jiuzhang-009.1; jiuzhang-009.2; jiuzhang-009.6; jiuzhang-009.19; jiuzhang-009.20; jiuzhang-009.38; jiuzhang-010.6; jiuzhang-010.20; jiuzhang-012.10; jiuzhang-012.11; jiuzhang-012.12; jiuzhang-012.13; jiuzhang-012.14; jiuzhang-012.15; jiuzhang-012.16; jiuzhang-012.17; jiuzhang-012.18; jiuzhang-012.19; jiuzhang-013.3; jiuzhang-013.4; jiuzhang-023.11; jiuzhang-023.12; jiuzhang-023.13; jiuzhang-024.1; jiuzhang-024.3; jiuzhang-026.10; jiuzhang-029.3; jiuzhang-029.4; jiuzhang-029.5; jiuzhang-029.6; jiuzhang-029.8; jiuzhang-029.9; jiuzhang-029.10; jiuzhang-029.11; jiuzhang-029.13; jiuzhang-029.14; jiuzhang-029.15; jiuzhang-029.16; jiuzhang-029.17; jiuzhang-029.19; jiuzhang-031.1; jiuzhang-032.7; jiuzhang-032.8; jiuzhang-032.9; jiuzhang-034.9; jiuzhang-034.15; jiuzhang-034.16; jiuzhang-035.9; jiuzhang-035.15; jiuzhang-035.16; jiuzhang-035.17; jiuzhang-035.18; jiuzhang-035.19; jiuzhang-036.9; jiuzhang-037.6; jiuzhang-037.7; jiuzhang-037.10	contextually retained	Most substring hits are in price. Word-boundary matches refer to the six 稻 passages and retain paddy rice.
+repeated old literal; case-insensitive	The dividend divided by the divisor gives 1 person [per divisor].	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	stone 1 cun square	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	Chapter (juan) 7	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	sheaves	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	sheaf	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	Chapter 9	1	jiuzhang-002.11	contextually retained	Genuine chapter title in the contents, not a juan heading.
+repeated old literal; case-insensitive	Suppose-there-is	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	"double ""suppose there is"""	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	a different method	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	repeated proportions	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	tax counts	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	skipping one rank	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	Deliberate	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	deliberated	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	deliberation	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	round fort (yuan baodao)	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	posits	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	small posit	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	bottom dividend	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	subtracted column	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	unlike names	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	like names	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	half-diameter	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	hexagon	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	dodecagon	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	bad millet	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	standard march	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	quota (cheng)	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	rates of payment	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	difference shi	0		absent	The old span is absent after the recorded corrections.
+repeated old literal; case-insensitive	half diameter	0		absent	The old span is absent after the recorded corrections.
+error family regex	\bwidths?\b	0		absent	Old geometric width terminology is absent; 廣 consistently uses breadth.
+error family regex	half[- ]diameter	0		absent	Both hyphenated and unhyphenated old renderings are absent. The late search found two unhyphenated instances, corrected in rows 801–802.
+error family regex	\[Note:	0		absent	No generic [Note:] remains in place of an identifiable author layer.
+error family regex	^(?:Your servants|Liu Hui:|Li Chunfeng)	0		absent	No English unit begins with an unbracketed commentary attribution.
+error family regex	\b(?:hexagon|dodecagon|square cone|round cone)\b|\bround fort\b(?!-mound)	0		absent	The selected polygon, pyramid, circular-cone and fort-mound renderings replace the inconsistent alternatives.
+error family regex	\b(?:coarse hulled grain|fine hulled grain|refined hulled grain|imperial hulled grain|large groats|small groats|bad millet|tax counts|standard march)\b	0		absent	The reconciled commodity and labour terminology replaces these old alternatives.
+error family regex	\b(?:unlike names|like names|makes numerators uniform|repeated proportions|small posit|rates of payment|quotient 1 person)\b	0		absent	Algorithmic names and roles follow the selected entries; no old literal alternative remains.
+error family regex	\b(?:acting Grand Astrologer|Supreme Commandant)\b	0		absent	The corrected office and merit-rank renderings replace these alternatives.
+error family regex	\b(?:mi lü|length \(zong\))	0		absent	The edition’s milü and the chosen cong reading are consistent.
+error family regex	Suppose there is Suppose there is	0		absent	No duplicated introductory formula remains.
+error family regex	\bjuan\s+[1-9]\b	0		absent	The heading spelling is Juan; the case-sensitive search has no residual lowercase form.
+boundary-qualified literal	\brice\b	6	jiuzhang-008.3; jiuzhang-009.1; jiuzhang-009.2; jiuzhang-009.6; jiuzhang-009.19; jiuzhang-009.20	retained in the correct sense	All six are 稻 / paddy rice. Substring matches inside price are excluded.
+structural check	balanced English square brackets	0		passed	All 689 units have balanced English brackets.
+structural check	Chinese small print without an English bracket	0		passed	Every unit containing Chinese small-print markers has an English bracketed passage; authorship was reviewed contextually, not inferred from this mechanical check.
