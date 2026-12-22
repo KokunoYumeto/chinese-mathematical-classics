@@ -1,0 +1,169 @@
+% Reader navigation and the setting of the text.
+\usepackage{bookmark}
+\definecolor{Ink}{HTML}{182D3E}\definecolor{Sea}{HTML}{185966}\definecolor{Ochre}{HTML}{88471F}\definecolor{Hairline}{HTML}{A8BCC0}
+\hypersetup{pdflinkmargin=0pt,pdftitle={Mathematical Treatise in Nine Sections (Shushu jiuzhang). Chinese text and English AI translation},pdfsubject={數書九章. Generated under the coordination of Floris Alderliefste.},
+pdfauthor={Qin Jiushao (about 1202–1261)},pdfdisplaydoctitle=true,pdfstartview=FitH,linkcolor=Sea,urlcolor=Sea}
+\pdfinfoomitdate=1 \pdftrailerid{} \pdfsuppressptexinfo=15
+\newcommand{\BookName}{shushu-zh-en-}
+\renewcommand*{\HyperDestNameFilter}[1]{\BookName#1}
+\makeatletter
+\newcommand{\AtKey}[1]{\Hy@raisedlink{\hypertarget{#1}{}}\zref@labelbyprops{#1}{abspage}}
+\newcommand{\PageFor}[1]{\zref@extractdefault{#1}{abspage}{--}}
+\newcommand{\Go}[2]{\hyperlink{#1}{\textcolor{Sea}{#2}}}
+\newcommand{\Drop}[3]{\AtKey{#1}\bookmark[dest=\BookName#1,level=#2]{#3}}
+\newcommand{\Rule}{{\color{Hairline}\hrule height .48pt}}
+\newcommand{\Series}[1]{{\sffamily\small\bfseries\color{Ochre}\textls[97]{#1}}}
+\newcommand{\Banner}[2]{\par\noindent\Series{#1}\par\vspace{7pt}{\huge\color{Ink}\raggedright\hyphenpenalty=10000\noindent #2\par}\vspace{9pt}\Rule\vspace{12pt}}
+\newcommand{\Subhead}[1]{\par\addvspace{12pt}\needspace{5\baselineskip}\noindent{\large\bfseries\color{Ink}#1}\par\nobreak\smallskip}
+\newcommand{\THead}{\noindent{\sffamily\footnotesize\bfseries\color{Ink}PART\hfill PAGE}\par\vskip 6pt\Rule}
+\newcommand{\TFill}{\vfil}
+\newcommand{\TRow}[3]{\par\TFill\noindent\hbox to\linewidth{\parbox[t]{.2\linewidth}{\raggedright\Go{ch-#1}{\large\strut #2}}\parbox[t]{.68\linewidth}{\raggedright\Go{ch-#1}{\large\strut #3\strut}}\hfill{\sffamily\bfseries\Go{ch-#1}{\PageFor{ch-#1}}}}\par\TFill\Rule}
+\newcommand{\ARow}[2]{\par\TFill\noindent\hbox to\linewidth{\hskip .2\linewidth\Go{#1}{#2}\hfil{\sffamily\bfseries\Go{#1}{\PageFor{#1}}}}\par\TFill\Rule}
+\newcommand{\PRow}[3]{\par\vskip 2.2pt\noindent\hbox to\linewidth{\hskip.2\linewidth\parbox[t]{.17\linewidth}{\raggedright\Go{pr-#1}{\strut#2}}\parbox[t]{.55\linewidth}{\raggedright\Go{pr-#1}{\strut#3\strut}}\hfill{\sffamily\small\Go{pr-#1}{\PageFor{pr-#1}}}}\par}
+\newcommand{\ContentsFoot}{\vskip 12pt\par\noindent{\sffamily\small\Go{cover}{Title}\hfill\thepage}\par}
+\newmarks\PlaceMarks \newmarks\ChapterMarks
+\newcommand{\ReadHeader}{\begingroup\normalfont\sffamily\footnotesize\color{Ink}%
+ \vbox{\hbox to\textwidth{\Go{cover}{\bfseries Nine Sections}\quad\firstmarks\ChapterMarks\hfil\Go{list}{Contents}\quad\Go{glossary}{Glossary}\quad\Go{measures}{Measures}\quad\Go{edition}{Edition}\quad\Go{faults}{Faults}}\kern4pt\Rule}\endgroup}
+\def\ps@reading{\def\@oddhead{\ReadHeader}\let\@evenhead\@oddhead\def\@oddfoot{\hfil{\normalfont\sffamily\small\color{Ink}\thepage}\hfil}\let\@evenfoot\@oddfoot}
+\def\ps@guide{\def\@oddhead{\vbox{\hbox to\textwidth{\sffamily\footnotesize\Go{cover}{\bfseries Nine Sections}\quad\textcolor{Ink}{Editorial appendix}\hfil\Go{list}{Contents}\quad\Go{glossary}{Glossary}\quad\Go{measures}{Measures}\quad\Go{edition}{Edition}\quad\Go{faults}{Faults}}\kern4pt\Rule}}\let\@evenhead\@oddhead
+ \def\@oddfoot{\hfil{\normalfont\sffamily\small\color{Ink}\thepage}\hfil}\let\@evenfoot\@oddfoot}
+\makeatother
+\newcommand{\ZhSize}{\fontsize{12}{19.5}\selectfont\lineskiplimit=1pt \lineskip=4pt\relax}
+\newcommand{\zhsmall}{\fontsize{10.3}{19.5}\selectfont\color{black!75}}
+\newcommand{\EnSize}{\fontsize{10.4}{13.6}\selectfont}
+% \notestrue in main.tex prints the translator's notes, \notesfalse leaves them out
+\newif\ifnotes\newcommand{\Note}[1]{\ifnotes\ {\zhsmall[Translator's note: #1]}\fi}
+\newcommand{\UnitNo}[2]{\leavevmode\AtKey{u-#1}\llap{\normalfont\sffamily\scriptsize\color{Ochre}#2\hskip 8pt}}
+\newcommand{\Chapter}[5]{\clearpage\marks\ChapterMarks{\unexpanded{#5}}{\noindent\Drop{ch-#1}{1}{#4}{\fontsize{21}{27}\selectfont\color{Ink}\textbf{#2}\par}\nobreak\vskip 3pt\noindent{\LARGE\color{Ink}\raggedright #3\par}}\nobreak\vskip 7pt\Rule\nobreak\vskip 9pt\relax}
+\newcommand{\UnitMark}[2]{}
+\newcommand{\Unit}[4]{\par\addvspace{15pt plus 4pt minus 2pt}\Needspace{5\baselineskip}\noindent\UnitNo{#1}{#2}{\ZhSize\ignorespaces #3\par}\nobreak\vskip 4pt\noindent{\EnSize\ignorespaces #4\par}}
+\newcommand{\UnitHead}[4]{\par\addvspace{20pt plus 4pt minus 2pt}\Needspace{8\baselineskip}\noindent\UnitNo{#1}{#2}\ProblemMark\gdef\ProblemMark{}{\color{Ink}\fontsize{13}{19}\selectfont\textbf{#3}\quad{\large\itshape #4}\par}\nobreak}
+\newcommand{\UnitCont}[2]{\par\addvspace{9pt plus 3pt}\Needspace{4\baselineskip}\noindent{\ZhSize\ignorespaces #1\par}\nobreak\vskip 4pt\noindent{\EnSize\ignorespaces #2\par}}
+\newcommand{\UnitTag}[2]{\par\addvspace{13pt plus 4pt minus 2pt}\Needspace{4\baselineskip}\gdef\BoardTag{\UnitNo{#1}{#2}}}
+\newcommand{\BoardTag}{}
+\newcommand{\Problem}[2]{\gdef\ProblemMark{\Drop{pr-#1}{2}{#2}}}\newcommand{\ProblemMark}{}
+\newcommand{\Diagram}[2]{\par\nobreak\vskip 9pt plus 2pt\noindent\hbox to\linewidth{\hfil #1\hfil}\par\nobreak\vskip 5pt{\centering\small\color{Ink}#2\par}\vskip 4pt plus 2pt}
+\newcommand{\Pinyin}[2]{\mbox{\pdfliteral direct{/Span<</ActualText<#1>>>BDC}#2\pdfliteral direct{EMC}}}
+\newcommand{\GlossHead}[1]{\par\addvspace{15pt}\Needspace{8\baselineskip}\noindent{\large\color{Ink}#1}\par\nobreak\vskip 5pt\Rule\nobreak\vskip 5pt}
+\newcommand{\GlossSep}{\hskip .5em plus .1em}
+\newcommand{\TermRow}[7]{\par\Needspace{3\baselineskip}\noindent\hbox to\linewidth{%
+ \parbox[t]{.27\linewidth}{\raggedright\strut{\fontsize{12.6}{17.5}\selectfont\color{Ink}\textbf{#2}}\par\vskip 1pt{\small\itshape #3}\strut}\hfil
+ \parbox[t]{.42\linewidth}{\raggedright\strut #4\ifx\relax#5\relax\else\par\vskip 1pt{\small\color{black!75}#5}\fi\strut}\hfil
+ \parbox[t]{.27\linewidth}{\raggedright\strut{\small #6}\par\vskip 1pt{\footnotesize\color{black!75}#7}\strut}}\par\nobreak\vskip 3pt\Rule\vskip 4pt}
+\newcommand{\SlipLine}[4]{\par\vskip1.2pt\noindent\hbox to\linewidth{\parbox[t]{.075\linewidth}{\raggedright\strut #1}\hfil\parbox[t]{.255\linewidth}{\raggedright\strut #2\strut}\hfil\parbox[t]{.235\linewidth}{\raggedright\strut #3\strut}\hfil\parbox[t]{.405\linewidth}{\raggedright\strut #4\strut}}}
+\newcommand{\MeasureHead}[1]{\multicolumn{2}{@{}l}{\large\color{Ink}#1}\\[3pt]\arrayrulecolor{Hairline}\hline\noalign{\vskip 3pt}}
+% counting rods: \Rods{6728} sets units and hundreds upright, tens and thousands lying
+\newcount\RodPlace \newdimen\RodU \RodU=.21em
+\newcommand{\RodStroke}[4]{\hbox to 0pt{\kern#1\vrule width #3 height\dimexpr#2+#4\relax depth-#2\hss}}
+\newcommand{\RodUp}[1]{\hbox to 6\RodU{\hss\ifcase#1\relax\hskip 4\RodU\or\RodA1\or\RodA2\or\RodA3\or\RodA4\or\RodA5\or\RodB1\or\RodB2\or\RodB3\or\RodB4\fi\hss}}
+\newcommand{\RodA}[1]{\hbox to\dimexpr#1\RodU-.6\RodU\relax{\RodLoop{#1}{0}{0pt}{5.4\RodU}}}
+\newcommand{\RodB}[1]{\hbox to 3.6\RodU{\RodStroke{0pt}{4.95\RodU}{3.6\RodU}{.45\RodU}\kern\dimexpr1.8\RodU-.5\dimexpr#1\RodU-.6\RodU\relax\relax\RodLoop{#1}{0}{0pt}{4.95\RodU}}}
+\newcommand{\RodLoop}[4]{\ifnum#2<#1\relax\RodStroke{\dimexpr#2\RodU\relax}{#3}{.42\RodU}{#4}\expandafter\RodLoop\expandafter{\number#1\expandafter}\expandafter{\number\numexpr#2+1\relax}{#3}{#4}\fi}
+\newcommand{\RodFlat}[1]{\hbox to 6\RodU{\hss\ifcase#1\relax\hskip 4\RodU\or\RodC1\or\RodC2\or\RodC3\or\RodC4\or\RodC5\or\RodD1\or\RodD2\or\RodD3\or\RodD4\fi\hss}}
+\newcommand{\RodC}[1]{\hbox to 5\RodU{\RodPile{#1}{0}}}
+\newcommand{\RodD}[1]{\hbox to 5\RodU{\RodStroke{2.29\RodU}{\dimexpr#1\RodU-.58\RodU\relax}{.42\RodU}{\dimexpr5.98\RodU-#1\RodU\relax}\RodPile{#1}{0}}}
+\newcommand{\RodPile}[2]{\ifnum#2<#1\relax\RodStroke{0pt}{\dimexpr#2\RodU\relax}{5\RodU}{.42\RodU}\expandafter\RodPile\expandafter{\number#1\expandafter}\expandafter{\number\numexpr#2+1\relax}\fi}
+\makeatletter
+\newcommand{\Rods}[1]{\mbox{\RodPlace=0\relax\@tfor\Rod@d:=#1\do{\advance\RodPlace1\relax}\@tfor\Rod@d:=#1\do{\advance\RodPlace-1\relax\ifodd\RodPlace\RodFlat{\Rod@d}\else\RodUp{\Rod@d}\fi}}}
+\makeatother
+\setlength\parindent{0pt}\setlength\emergencystretch{4em}
+\widowpenalty=3000 \clubpenalty=3000 \raggedbottom
+% ---- counting-rod expressions. \Tian{1;-680元;96000}: the rows from the highest power down; 元 or 太 beside its row; a stroke through the last digit that is not 0
+% makes the row negative; a point stands after the units of a fraction. The digits are drawn once and used as forms; copied text gives the figures.
+\newdimen\TU \TU=1.4pt
+\makeatletter
+\newcommand{\RodBar}[4]{\rlap{\kern#1\TU\raise#2\TU\hbox{\vrule\@width#3\TU\@height#4\TU}}}
+\newcommand{\RodForm}[3]{\setbox0\hbox to#2\TU{\vrule\@width\z@\@height5.4\TU\relax#3\hss}\immediate\pdfxform0 \expandafter\xdef\csname rod@#1\endcsname{\noexpand\pdfrefxform\the\pdflastxform\space}\expandafter\gdef\csname rodw@#1\endcsname{#2}}
+\newcommand{\RodDigit}[3]{\RodForm{#1}{#2}{#3}}
+\edef\RodScale{\strip@pt\dimexpr.99626\TU\relax}
+\RodForm{0}{3.4}{\pdfliteral{q \RodScale\space 0 0 \RodScale\space 0 0 cm .42 w 3.19 2.7 m 3.19 3.523 2.523 4.19 1.7 4.19 c .877 4.19 .21 3.523 .21 2.7 c .21 1.877 .877 1.21 1.7 1.21 c 2.523 1.21 3.19 1.877 3.19 2.7 c S Q}}
+\RodDigit{u1}{0.44}{\RodBar{0}{0}{0.44}{5.4}}
+\RodDigit{f1}{4.3}{\RodBar{0}{2.48}{4.3}{0.44}}
+\RodDigit{u2}{1.44}{\RodBar{0}{0}{0.44}{5.4}\RodBar{1}{0}{0.44}{5.4}}
+\RodDigit{f2}{4.3}{\RodBar{0}{1.98}{4.3}{0.44}\RodBar{0}{2.98}{4.3}{0.44}}
+\RodDigit{u3}{2.44}{\RodBar{0}{0}{0.44}{5.4}\RodBar{1}{0}{0.44}{5.4}\RodBar{2}{0}{0.44}{5.4}}
+\RodDigit{f3}{4.3}{\RodBar{0}{1.48}{4.3}{0.44}\RodBar{0}{2.48}{4.3}{0.44}\RodBar{0}{3.48}{4.3}{0.44}}
+\RodDigit{u4}{3.44}{\RodBar{0}{0}{0.44}{5.4}\RodBar{1}{0}{0.44}{5.4}\RodBar{2}{0}{0.44}{5.4}\RodBar{3}{0}{0.44}{5.4}}
+\RodDigit{f4}{4.3}{\RodBar{0}{0.98}{4.3}{0.44}\RodBar{0}{1.98}{4.3}{0.44}\RodBar{0}{2.98}{4.3}{0.44}\RodBar{0}{3.98}{4.3}{0.44}}
+\RodDigit{u5}{4.44}{\RodBar{0}{0}{0.44}{5.4}\RodBar{1}{0}{0.44}{5.4}\RodBar{2}{0}{0.44}{5.4}\RodBar{3}{0}{0.44}{5.4}\RodBar{4}{0}{0.44}{5.4}}
+\RodDigit{f5}{4.3}{\RodBar{0}{0.48}{4.3}{0.44}\RodBar{0}{1.48}{4.3}{0.44}\RodBar{0}{2.48}{4.3}{0.44}\RodBar{0}{3.48}{4.3}{0.44}\RodBar{0}{4.48}{4.3}{0.44}}
+\RodDigit{u6}{3.4}{\RodBar{0}{4.96}{3.4}{0.44}\RodBar{1.48}{0}{0.44}{4.96}}
+\RodDigit{f6}{4.3}{\RodBar{1.93}{0.44}{0.44}{4.96}\RodBar{0}{0}{4.3}{0.44}}
+\RodDigit{u7}{3.4}{\RodBar{0}{4.96}{3.4}{0.44}\RodBar{0.98}{0}{0.44}{4.96}\RodBar{1.98}{0}{0.44}{4.96}}
+\RodDigit{f7}{4.3}{\RodBar{1.93}{1.44}{0.44}{3.96}\RodBar{0}{0}{4.3}{0.44}\RodBar{0}{1}{4.3}{0.44}}
+\RodDigit{u8}{3.64}{\RodBar{0}{4.96}{3.64}{0.44}\RodBar{0.6}{0}{0.44}{4.96}\RodBar{1.6}{0}{0.44}{4.96}\RodBar{2.6}{0}{0.44}{4.96}}
+\RodDigit{f8}{4.3}{\RodBar{1.93}{2.44}{0.44}{2.96}\RodBar{0}{0}{4.3}{0.44}\RodBar{0}{1}{4.3}{0.44}\RodBar{0}{2}{4.3}{0.44}}
+\RodDigit{u9}{4.64}{\RodBar{0}{4.96}{4.64}{0.44}\RodBar{0.6}{0}{0.44}{4.96}\RodBar{1.6}{0}{0.44}{4.96}\RodBar{2.6}{0}{0.44}{4.96}\RodBar{3.6}{0}{0.44}{4.96}}
+\RodDigit{f9}{4.3}{\RodBar{1.93}{3.44}{0.44}{1.96}\RodBar{0}{0}{4.3}{0.44}\RodBar{0}{1}{4.3}{0.44}\RodBar{0}{2}{4.3}{0.44}\RodBar{0}{3}{4.3}{0.44}}
+\newif\ifTianNeg \newcount\TianN \newcount\TianI \newcount\TianL \newdimen\TianA \newdimen\TianB
+\def\TianCutY#1元#2\TianStop{\def\TianNum{#1}\let\TianSide\@empty\ifx\TianStop#2\TianStop\TianCutT#1太\TianStop\else\def\TianSide{元}\def\TianHex{5143}\fi}
+\def\TianCutT#1太#2\TianStop{\ifx\TianStop#2\TianStop\else\def\TianNum{#1}\def\TianSide{太}\def\TianHex{592A}\fi}
+\def\TianPoint#1.#2.#3\TianStop{\def\TianWhole{#1}\def\TianPart{#2}}
+\newcommand{\TianEach}[2]{\expandafter\@tfor\expandafter\TianD\expandafter:\expandafter=#1\do{#2}}
+\newcommand{\TianStroke}[1]{\rlap{\pdfliteral{q \RodScale\space 0 0 \RodScale\space 0 0 cm .5 w 1 J \strip@pt\dimexpr#1pt*5/12-1.2pt\relax\space 4.4 m \strip@pt\dimexpr#1pt+2.2pt\relax\space -.9 l S Q}}}
+\newcommand{\TianPut}[1]{\advance\TianI1 \ifnum\TianD=0 \def\TianKey{0}\else\edef\TianKey{#1\TianD}\fi
+ \ifTianNeg\ifnum\TianI=\TianL\TianStroke{\csname rodw@\TianKey\endcsname}\fi\fi\csname rod@\TianKey\endcsname\kern1.5\TU}
+% \TianRow{-680元}: the rods of one row in \box0, without the side mark
+\def\TianRow#1{\TianNegfalse\@ifnextchar-{\TianNegtrue\TianRowB}{\TianRowB-}#1\TianStop}
+\def\TianRowB-#1\TianStop{\TianCutY#1元\TianStop\expandafter\TianPoint\TianNum..\TianStop
+ \TianN=0 \TianI=0 \TianL=0 \TianEach\TianWhole{\advance\TianN1 \advance\TianI1 \ifnum\TianD>0 \TianL=\TianI\fi}\TianEach\TianPart{\advance\TianI1 \ifnum\TianD>0 \TianL=\TianI\fi}%
+ \setbox0\hbox{\TianI=0 \TianEach\TianWhole{\advance\TianN-1 \ifodd\TianN\TianPut f\else\TianPut u\fi}%
+  \ifx\TianPart\@empty\else\raise.3\TU\hbox{\vrule\@width.7\TU\@height.7\TU}\kern1.1\TU \TianN=\ifnum\TianWhole=0 1 \else0 \fi\TianEach\TianPart{\ifodd\TianN\TianPut u\else\TianPut f\fi\advance\TianN1 }\fi\unkern}}
+\def\TianRows#1;{\ifx;#1;\else\TianDo{#1}\expandafter\TianRows\fi}
+\newcommand{\TianMarkBox}{\ifx\TianSide\@empty\else\kern1.2\TU\raise1.7\TU\hbox{\fontsize{6.4}{7}\selectfont\TianSide}\fi}
+\newcommand{\TianMeasure}[1]{\TianRow{#1}\dimen0=.5\wd0 \ifdim\dimen0>\TianA\TianA=\dimen0 \fi\setbox2\hbox{\TianMarkBox}\advance\dimen0\wd2 \ifdim\dimen0>\TianB\TianB=\dimen0 \fi
+ \ifx\TianCopy\@empty\else\edef\TianCopy{\TianCopy003B0020}\fi\ifTianNeg\edef\TianCopy{\TianCopy2212}\fi
+ \TianEach\TianWhole{\edef\TianCopy{\TianCopy003\TianD}}\ifx\TianPart\@empty\else\edef\TianCopy{\TianCopy002E}\TianEach\TianPart{\edef\TianCopy{\TianCopy003\TianD}}\fi\ifx\TianSide\@empty\else\edef\TianCopy{\TianCopy\TianHex}\fi}
+\newcommand{\TianSet}[1]{\TianRow{#1}\hbox to\dimexpr\TianA+\TianB\relax{\kern\dimexpr\TianA-.5\wd0\relax\box0 \TianMarkBox\hss}}
+\newcommand{\Tian}[1]{\leavevmode\begingroup\TianA=\z@\TianB=\z@\let\TianCopy\@empty\let\TianDo\TianMeasure\TianRows#1;;%
+ \setbox4\vbox{\baselineskip\z@skip\lineskiplimit\maxdimen\lineskip2.4\TU\let\TianDo\TianSet\TianRows#1;;}%
+ \hskip.22em plus .08em\relax\pdfliteral direct{/Span<</ActualText<FEFF\TianCopy>>>BDC}\rlap{\pdfliteral direct{3 Tr}.\pdfliteral direct{0 Tr}}\raise1.6pt\hbox{\(\vcenter{\box4}\)}\pdfliteral direct{EMC}\endgroup\hskip.22em plus .08em\relax}
+\makeatother
+% ---- the counting boards. A frame: rods and Chinese labels on the left, numerals and English labels on the right
+\newdimen\BoardLab \BoardLab=86pt \newcount\BoardNo
+\makeatletter
+\newcommand{\RodInt}[1]{\TianRow{#1}\ifx\TianPart\@empty\else\TianRow{\TianSign\TianWhole}\fi\edef\TianCopy{}\TianEach\TianWhole{\edef\TianCopy{\TianCopy003\TianD}}\RodSpan}
+\newcommand{\RodSpan}{\pdfliteral direct{/Span<</ActualText<FEFF\TianCopy>>>BDC}\rlap{\pdfliteral direct{3 Tr}.\pdfliteral direct{0 Tr}}\box0 \pdfliteral direct{EMC}}
+\newcommand{\RodFrac}[1]{\def\TianPart{#1}\TianNegfalse\TianI=0 \TianL=0 \edef\TianCopy{002E}\TianEach\TianPart{\edef\TianCopy{\TianCopy003\TianD}}%
+ \setbox0\hbox{\kern1.1\TU\raise.3\TU\hbox{\vrule\@width.7\TU\@height.7\TU}\kern1.1\TU\TianN=0 \TianEach\TianPart{\ifodd\TianN\TianPut u\else\TianPut f\fi\advance\TianN1 }\unkern}\RodSpan}
+\newcommand{\BoardZh}[1]{{\fontsize{8.6}{11}\selectfont\color{black!70}#1}}
+\newcommand{\BoardEn}[1]{{\fontsize{8.2}{9.8}\selectfont\setbox0\hbox{#1}\ifdim\wd0>\BoardLab\parbox[t]{\BoardLab}{\raggedright\hangindent=6pt #1\strut}\else\box0\fi}}
+\newcommand{\BoardStrut}{\vrule\@width\z@\@height9.2pt\@depth3.6pt\relax}
+\newcommand{\Frame}[4]{% columns, rows, width of the text under it, text
+ \hbox{\setbox4\hbox{\vtop{\offinterlineskip{\color{Hairline}\hrule}\vskip2pt\halign{#1\cr#2}\vskip2pt{\color{Hairline}\hrule}}}\BoardSidefalse
+ \if\relax\detokenize{#4}\relax\box4 \else\ifdim\wd4>.44\linewidth\ifdim\wd4<.72\linewidth\BoardSidetrue\fi\fi
+ \ifBoardSide\dimen8=\dimexpr\linewidth-\wd4-14pt\relax\box4\hskip14pt\vtop{\hrule\@height\z@\vskip3pt\hbox{\parbox[t]{\dimen8}{\BoardTextSize\strut #4\strut}}}%
+ \else\vtop{\offinterlineskip\box4\vskip4pt\hbox{\parbox[t]{#3}{\BoardTextSize #4}}}\fi\fi}}
+\newcommand{\FrameTwo}[6]{\hbox{\vtop{\offinterlineskip{\color{Hairline}\hrule}\vskip2pt\halign{#3\cr#4}\vskip2pt{\color{Hairline}\hrule}\vskip2pt\halign{#1\cr#2}\vskip2pt{\color{Hairline}\hrule}%
+ \if\relax\detokenize{#6}\relax\else\vskip4pt\hbox{\parbox[t]{#5}{\BoardTextSize #6}}\fi}}}
+\newif\ifBoardSide\newcommand{\BoardTextSize}{\BoardTextSkip\fontsize{8.6}{11.4}\selectfont\raggedright}
+\newcommand{\BoardTextSkip}{\lineskip1pt\lineskiplimit\z@}
+\newcommand{\Board}[3]{\par\nobreak\vskip7pt plus 2pt\begingroup\global\advance\BoardNo1 \small\raggedright\lineskip9pt\lineskiplimit9pt\baselineskip\z@skip\hyphenpenalty10000
+ \if\relax\detokenize{#1}\relax\else\noindent\BoardTag\gdef\BoardTag{}{\color{Ink}\normalsize#1}\par\nobreak\fi\noindent\BoardTag\gdef\BoardTag{}#2\par\if\relax\detokenize{#3}\relax\else\nobreak\vskip4pt{\baselineskip11.4pt\lineskip1pt\noindent\fontsize{8.8}{11.4}\selectfont\color{black!75}#3\par}\fi\endgroup\vskip3pt plus 2pt}
+\newcommand{\BoardFit}[1]{\setbox6\hbox{#1}\ifdim\wd6>\linewidth\typeout{BOARD \the\BoardNo\space wide \the\wd6\space of \the\linewidth}\resizebox{\linewidth}{!}{\box6}\else\box6 \fi\hskip18pt plus 4pt minus 4pt\relax}
+% the lines that join two numbers: their ends are written to the .aux file and the line is drawn in the next run
+\gdef\BoardAt#1#2#3{\expandafter\gdef\csname bp@#1\endcsname{\dimexpr#2sp\relax}\expandafter\gdef\csname bq@#1\endcsname{\dimexpr#3sp\relax}}
+\newcommand{\BoardMark}[1]{\pdfsavepos\edef\BoardKey{\the\BoardNo-#1}\expandafter\BoardWrite\expandafter{\BoardKey}}
+\newcommand{\BoardWrite}[1]{\write\@auxout{\string\BoardAt{#1}{\the\pdflastxpos}{\the\pdflastypos}}}
+\newcommand{\BoardPt}[1]{\strip@pt\dimexpr.99626\dimexpr#1\relax\relax\space}
+\newcommand{\BoardX}[1]{\csname bp@\the\BoardNo-#1\endcsname}\newcommand{\BoardY}[1]{\csname bq@\the\BoardNo-#1\endcsname}
+\newcommand{\BoardKnown}[2]{\@ifundefined{bp@\the\BoardNo-#1}{\@gobble}{\@ifundefined{bp@\the\BoardNo-#2}{\@gobble}{\@firstofone}}}
+\newcommand{\BoardLine}[3]{\BoardKnown{#1}{#2}{\rlap{\pdfliteral{q .45 w .53 .28 .12 RG \BoardPt{\BoardX{#1}-\BoardX{#3}}\BoardPt{\BoardY{#1}-\BoardY{#3}+3pt}m \BoardPt{\BoardX{#2}-\BoardX{#3}}\BoardPt{\BoardY{#2}-\BoardY{#3}+3pt}l S Q}}}}
+\newcommand{\BoardBend}[3]{\BoardKnown{#1}{#2}{\dimen0=\dimexpr\BoardX{#1}-\BoardX{#3}\relax\dimen2=\dimexpr\BoardX{#2}-\BoardX{#3}\relax\ifdim\dimen0<\dimen2\dimen4=\dimen0\else\dimen4=\dimen2\fi\advance\dimen4-5pt
+ \rlap{\pdfliteral{q .45 w .53 .28 .12 RG \BoardPt{\dimen0-1pt}\BoardPt{\BoardY{#1}-\BoardY{#3}+3pt}m \BoardPt{\dimen4}\BoardPt{\BoardY{#1}-\BoardY{#3}+3pt}l \BoardPt{\dimen4}\BoardPt{\BoardY{#2}-\BoardY{#3}+3pt}l \BoardPt{\dimen2-1pt}\BoardPt{\BoardY{#2}-\BoardY{#3}+3pt}l S Q}}}}
+\def\TianRow#1{\TianNegfalse\let\TianSign\@empty\@ifnextchar-{\TianNegtrue\def\TianSign{-}\TianRowB}{\TianRowB-}#1\TianStop}
+\makeatother
+
+\newbox\SlipBox
+\newcommand{\SlipItem}[2]{\par\noindent\hangindent=3.1em\hangafter1\hbox to3.1em{#1\hfil}#2\par}
+\newenvironment{SlipList}{\setbox\SlipBox\vbox\bgroup\hsize=.482\linewidth\linewidth=\hsize\columnwidth=\hsize\fontsize{7.6}{9.6}\selectfont\parskip=0pt\parindent=0pt\raggedright\hyphenpenalty=300\rightskip=0pt plus 4em\tolerance=9999\emergencystretch=9em}{\egroup\SlipPages}
+\newdimen\SlipHeight
+\newcommand{\SlipPages}{\par\splittopskip=7pt\splitmaxdepth=3pt\vbadness=10000
+\loop\ifdim\ht\SlipBox>1pt
+  \SlipHeight=\pagegoal\advance\SlipHeight by-\pagetotal\ifdim\pagegoal=\maxdimen\SlipHeight=\textheight\fi\advance\SlipHeight by-6pt
+  \dimen0=.5\ht\SlipBox\advance\dimen0 by12pt\ifdim\dimen0<\SlipHeight\SlipHeight=\dimen0\fi
+  \setbox2=\vsplit\SlipBox to\SlipHeight\setbox4=\vsplit\SlipBox to\SlipHeight
+  \noindent\hbox to\linewidth{\vtop to\SlipHeight{\hrule height0pt\kern0pt\unvbox2\vfil}\hfil\vtop to\SlipHeight{\hrule height0pt\kern0pt\unvbox4\vfil}}\par
+  \ifdim\ht\SlipBox>1pt\clearpage\fi
+\repeat}
+\pagestyle{empty}
