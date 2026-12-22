@@ -5,6 +5,18 @@ Chinese text: text as transcribed on Chinese Wikisource, with the Siku quanshu a
 - [孫子算經](https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E7%AE%97%E7%B6%93), revision 2436749
 
 
+## Comparison with the print (22 December 2026)
+
+The whole text was compared with the printed pages by Claude Opus 5.6 (Anthropic, effort max), and corrected; every correction is in [CORRECTIONS_20261222.tsv](CORRECTIONS_20261222.tsv).
+
+- *Siku quanshu*, Wenyuange copy, reprint, volume 797, pages 139 to 159 ([scan on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0797%E5%86%8A.djvu), pages 144 to 164 of the file). The text of this edition is that of this print, with its abstract, dated 1778, in place of the later version in the General Catalogue.
+- The Song print, made after the Imperial Library's edition of 1084 ([scan at the Internet Archive](https://archive.org/details/02094034.cn)), for doubtful places.
+- Conway, *Sun Tzŭ's Computational Classic*, 2019 to 2023 ([web edition](https://yawnoc.github.io/sun-tzu/)), which compares four texts, was used as a check of the comparison.
+
+Six places where the print has a slip are kept in the Chinese and marked in the English with "this edition": 1.9, 2.9, 6.6, 6.20, 6.29 and 6.32.
+
+The sections below are the records of the second reading of November 2026. They describe the text as it was then.
+
 ## Audit provenance
 
 The second pass uses only the supplied transcription and revision as the Chinese witness. The complete Chinese strings, unit identifiers, section values, source links and revision identifiers are preserved. Other supplied works are consulted for terminology only. No external edition or translation was used to complete missing characters.

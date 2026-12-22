@@ -1,0 +1,63 @@
+% Reader navigation and the setting of the text.
+\usepackage{bookmark}
+\definecolor{Ink}{HTML}{182D3E}\definecolor{Sea}{HTML}{185966}\definecolor{Ochre}{HTML}{88471F}\definecolor{Hairline}{HTML}{A8BCC0}
+\hypersetup{pdflinkmargin=0pt,pdftitle={The Mathematical Classic of Master Sun (Sunzi suanjing). Chinese text and English AI translation},pdfsubject={孫子算經. Generated under the coordination of Floris Alderliefste.},
+pdfauthor={Anonymous, known as Master Sun (Sunzi)},pdfdisplaydoctitle=true,pdfstartview=FitH,linkcolor=Sea,urlcolor=Sea}
+\pdfinfoomitdate=1 \pdftrailerid{} \pdfsuppressptexinfo=15
+\newcommand{\BookName}{sunzi-zh-en-}
+\renewcommand*{\HyperDestNameFilter}[1]{\BookName#1}
+\makeatletter
+\newcommand{\AtKey}[1]{\Hy@raisedlink{\hypertarget{#1}{}}\zref@labelbyprops{#1}{abspage}}
+\newcommand{\PageFor}[1]{\zref@extractdefault{#1}{abspage}{--}}
+\newcommand{\Go}[2]{\hyperlink{#1}{\textcolor{Sea}{#2}}}
+\newcommand{\Drop}[3]{\AtKey{#1}\bookmark[dest=\BookName#1,level=#2]{#3}}
+\newcommand{\Rule}{{\color{Hairline}\hrule height .48pt}}
+\newcommand{\Series}[1]{{\sffamily\small\bfseries\color{Ochre}\textls[97]{#1}}}
+\newcommand{\Banner}[2]{\par\noindent\Series{#1}\par\vspace{7pt}{\huge\color{Ink}\raggedright\hyphenpenalty=10000\noindent #2\par}\vspace{9pt}\Rule\vspace{12pt}}
+\newcommand{\Subhead}[1]{\par\addvspace{12pt}\needspace{5\baselineskip}\noindent{\large\bfseries\color{Ink}#1}\par\nobreak\smallskip}
+\newcommand{\THead}{\noindent{\sffamily\footnotesize\bfseries\color{Ink}PART\hfill PAGE}\par\vskip 6pt\Rule}
+\newcommand{\TRow}[3]{\par\vfil\noindent\hbox to\linewidth{\parbox[t]{.2\linewidth}{\raggedright\Go{ch-#1}{\large\strut #2}}\parbox[t]{.68\linewidth}{\raggedright\Go{ch-#1}{\large\strut #3\strut}}\hfill{\sffamily\bfseries\Go{ch-#1}{\PageFor{ch-#1}}}}\par\vfil\Rule}
+\newcommand{\ARow}[2]{\par\vfil\noindent\hbox to\linewidth{\hskip .2\linewidth\Go{#1}{#2}\hfil{\sffamily\bfseries\Go{#1}{\PageFor{#1}}}}\par\vfil\Rule}
+\newcommand{\ContentsFoot}{\vskip 12pt\par\noindent{\sffamily\small\Go{cover}{Title}\hfill\thepage}\par}
+\newmarks\PlaceMarks \newmarks\ChapterMarks
+\newcommand{\ReadHeader}{\begingroup\normalfont\sffamily\footnotesize\color{Ink}%
+ \vbox{\hbox to\textwidth{\Go{cover}{\bfseries Master Sun's Mathematical Classic}\quad\firstmarks\ChapterMarks\hfil\Go{list}{Contents}\quad\Go{glossary}{Glossary}\quad\Go{measures}{Measures}\quad\Go{edition}{Edition}}\kern4pt\Rule}\endgroup}
+\def\ps@reading{\def\@oddhead{\ReadHeader}\let\@evenhead\@oddhead\def\@oddfoot{\hfil{\normalfont\sffamily\small\color{Ink}\thepage}\hfil}\let\@evenfoot\@oddfoot}
+\def\ps@guide{\def\@oddhead{\vbox{\hbox to\textwidth{\sffamily\footnotesize\Go{cover}{\bfseries Master Sun's Mathematical Classic}\quad\textcolor{Ink}{Editorial appendix}\hfil\Go{list}{Contents}\quad\Go{glossary}{Glossary}\quad\Go{measures}{Measures}\quad\Go{edition}{Edition}}\kern4pt\Rule}}\let\@evenhead\@oddhead
+ \def\@oddfoot{\hfil{\normalfont\sffamily\small\color{Ink}\thepage}\hfil}\let\@evenfoot\@oddfoot}
+\makeatother
+\newcommand{\ZhSize}{\fontsize{12}{19.5}\selectfont}
+\newcommand{\zhsmall}{\fontsize{10.3}{19.5}\selectfont\color{black!75}}
+\newcommand{\EnSize}{\fontsize{10.4}{13.6}\selectfont}
+% \notestrue in main.tex prints the translator's notes, \notesfalse leaves them out
+\newif\ifnotes\newcommand{\Note}[1]{\ifnotes\ {\zhsmall[Translator's note: #1]}\fi}
+\newcommand{\UnitNo}[2]{\leavevmode\AtKey{u-#1}\llap{\normalfont\sffamily\scriptsize\color{Ochre}#2\hskip 8pt}}
+\newcommand{\Chapter}[5]{\par\addvspace{34pt plus 6pt}\Needspace{16\baselineskip}\marks\ChapterMarks{\unexpanded{#5}}{\noindent\Drop{ch-#1}{1}{#4}{\fontsize{21}{27}\selectfont\color{Ink}\textbf{#2}\par}\nobreak\vskip 3pt\noindent{\LARGE\color{Ink}\raggedright #3\par}}\nobreak\vskip 7pt\Rule\nobreak\vskip 9pt\relax}
+\newcommand{\UnitMark}[2]{}
+\newcommand{\Unit}[4]{\par\addvspace{15pt plus 4pt minus 2pt}\Needspace{5\baselineskip}\noindent\UnitNo{#1}{#2}{\ZhSize\ignorespaces #3\par}\nobreak\vskip 4pt\noindent{\EnSize\ignorespaces #4\par}}
+\newcommand{\UnitHead}[4]{\par\addvspace{20pt plus 4pt minus 2pt}\Needspace{8\baselineskip}\noindent\UnitNo{#1}{#2}{\color{Ink}\fontsize{13}{19}\selectfont\textbf{#3}\quad{\large\itshape #4}\par}\nobreak}
+\newcommand{\Pinyin}[2]{\mbox{\pdfliteral direct{/Span<</ActualText<#1>>>BDC}#2\pdfliteral direct{EMC}}}
+\newcommand{\GlossHead}[1]{\par\addvspace{15pt}\Needspace{8\baselineskip}\noindent{\large\color{Ink}#1}\par\nobreak\vskip 5pt\Rule\nobreak\vskip 5pt}
+\newcommand{\GlossSep}{\hskip .5em plus .1em}
+\newcommand{\TermRow}[7]{\par\Needspace{3\baselineskip}\noindent\hbox to\linewidth{%
+ \parbox[t]{.27\linewidth}{\raggedright\strut{\fontsize{12.6}{17.5}\selectfont\color{Ink}\textbf{#2}}\par\vskip 1pt{\small\itshape #3}\strut}\hfil
+ \parbox[t]{.42\linewidth}{\raggedright\strut #4\ifx\relax#5\relax\else\par\vskip 1pt{\small\color{black!75}#5}\fi\strut}\hfil
+ \parbox[t]{.27\linewidth}{\raggedright\strut{\small #6}\par\vskip 1pt{\footnotesize\color{black!75}#7}\strut}}\par\nobreak\vskip 3pt\Rule\vskip 4pt}
+\newcommand{\MeasureHead}[1]{\multicolumn{2}{@{}l}{\large\color{Ink}#1}\\[3pt]\arrayrulecolor{Hairline}\hline\noalign{\vskip 3pt}}
+% counting rods: \Rods{6728} sets units and hundreds upright, tens and thousands lying
+\newcount\RodPlace \newdimen\RodU \RodU=.21em
+\newcommand{\RodStroke}[4]{\hbox to 0pt{\kern#1\vrule width #3 height\dimexpr#2+#4\relax depth-#2\hss}}
+\newcommand{\RodUp}[1]{\hbox to 6\RodU{\hss\ifcase#1\relax\hskip 4\RodU\or\RodA1\or\RodA2\or\RodA3\or\RodA4\or\RodA5\or\RodB1\or\RodB2\or\RodB3\or\RodB4\fi\hss}}
+\newcommand{\RodA}[1]{\hbox to\dimexpr#1\RodU-.6\RodU\relax{\RodLoop{#1}{0}{0pt}{5.4\RodU}}}
+\newcommand{\RodB}[1]{\hbox to 3.6\RodU{\RodStroke{0pt}{4.95\RodU}{3.6\RodU}{.45\RodU}\kern\dimexpr1.8\RodU-.5\dimexpr#1\RodU-.6\RodU\relax\relax\RodLoop{#1}{0}{0pt}{4.95\RodU}}}
+\newcommand{\RodLoop}[4]{\ifnum#2<#1\relax\RodStroke{\dimexpr#2\RodU\relax}{#3}{.42\RodU}{#4}\expandafter\RodLoop\expandafter{\number#1\expandafter}\expandafter{\number\numexpr#2+1\relax}{#3}{#4}\fi}
+\newcommand{\RodFlat}[1]{\hbox to 6\RodU{\hss\ifcase#1\relax\hskip 4\RodU\or\RodC1\or\RodC2\or\RodC3\or\RodC4\or\RodC5\or\RodD1\or\RodD2\or\RodD3\or\RodD4\fi\hss}}
+\newcommand{\RodC}[1]{\hbox to 5\RodU{\RodPile{#1}{0}}}
+\newcommand{\RodD}[1]{\hbox to 5\RodU{\RodStroke{2.29\RodU}{\dimexpr#1\RodU-.58\RodU\relax}{.42\RodU}{\dimexpr5.98\RodU-#1\RodU\relax}\RodPile{#1}{0}}}
+\newcommand{\RodPile}[2]{\ifnum#2<#1\relax\RodStroke{0pt}{\dimexpr#2\RodU\relax}{5\RodU}{.42\RodU}\expandafter\RodPile\expandafter{\number#1\expandafter}\expandafter{\number\numexpr#2+1\relax}\fi}
+\makeatletter
+\newcommand{\Rods}[1]{\mbox{\RodPlace=0\relax\@tfor\Rod@d:=#1\do{\advance\RodPlace1\relax}\@tfor\Rod@d:=#1\do{\advance\RodPlace-1\relax\ifodd\RodPlace\RodFlat{\Rod@d}\else\RodUp{\Rod@d}\fi}}}
+\makeatother
+\setlength\parindent{0pt}\setlength\emergencystretch{4em}
+\widowpenalty=3000 \clubpenalty=3000 \raggedbottom
+\pagestyle{empty}

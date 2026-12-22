@@ -9,28 +9,41 @@ passage of commentary).
 | 九章算術 *The Nine Chapters on the Mathematical Art*, with the commentary of Liu Hui and the annotations of Li Chunfeng and others | Sibu congkan photo-reprint of the Weiboxie edition | [jiuzhang-suanshu-zh-en.pdf](jiuzhang-suanshu-zh-en.pdf), diplomatic, 152 pages · [with the translator's notes](jiuzhang-suanshu-zh-en-notes.pdf), 157 pages; the English read against the Chinese a second time (29 November 2026) |
 | 測圓海鏡 *Sea Mirror of Circle Measurements*, Li Ye (1248) | Siku quanshu | [ceyuan-haijing-zh-en.pdf](ceyuan-haijing-zh-en.pdf), diplomatic, 174 pages · [with the translator's notes](ceyuan-haijing-zh-en-notes.pdf), 185 pages; the English read against the Chinese a second time (29 November 2026) |
 | 數書九章 *Mathematical Treatise in Nine Sections*, Qin Jiushao (1247) | Siku quanshu (titled 數學九章 there) | [shushu-jiuzhang-zh-en.pdf](shushu-jiuzhang-zh-en.pdf), diplomatic, 254 pages · [with the translator's notes](shushu-jiuzhang-zh-en-notes.pdf), 286 pages; the English read against the Chinese a second time (29 November 2026) |
-| 孫子算經 *The Mathematical Classic of Master Sun* | Chinese Wikisource text, with the Siku quanshu abstract | [sunzi-suanjing-zh-en.pdf](sunzi-suanjing-zh-en.pdf), diplomatic, 28 pages · [with the translator's notes](sunzi-suanjing-zh-en-notes.pdf), 29 pages; the English read against the Chinese a second time (29 November 2026) |
+| 孫子算經 *The Mathematical Classic of Master Sun* | Siku quanshu; the whole text compared with the print (22 December 2026) | [sunzi-suanjing-zh-en.pdf](sunzi-suanjing-zh-en.pdf), 37 pages, with a Chinese–English glossary, the measures and the counting-rod numerals · [with the translator's notes](sunzi-suanjing-zh-en-notes.pdf), 38 pages |
 
-Each work has two readers. The diplomatic reader gives the received Chinese text and the English translation, with the commentary and the small-print notes of the source (Liu Hui; Li Chunfeng and others; Dai Zhen; the Siku editors; the edition's own notes), and nothing else: no translator's notes. The second reader is the same with the translator's notes, which are AI writing. The Chinese text is never corrected: where a figure of the received text does not add up, the diplomatic reader prints it as received.
+The reader of *Master Sun* has a new form, made in December 2026; the other three will follow.
 
-Each work's folder holds the XeLaTeX sources of both readers (`<work>-diplomatic.tex` and `<work>.tex`), `units.jsonl` and, without the translator's notes, `units-diplomatic.jsonl` (one unit per line: identifier, section,
-Wikisource page and revision, punctuated Chinese, English) and `SOURCES.md` (the Wikisource pages and revisions used).
-The readers use Noto Serif and Noto Serif CJK SC. For the rare characters Noto Serif CJK SC lacks, the readers of the *Nine Chapters*, the *Sea Mirror* and the *Nine Sections* use a renamed subset of BabelStone Han (Arphic Public License), which is in their `fonts/` folders with its licence and provenance; *Master Sun* uses SimSun-ExtB. The *Nine Sections* also sets three signs (−, √, ≈) in a renamed subset of Noto Sans Math (SIL Open Font License), in the same folder.
+## The readers and the files
+
+Each work has two readers. One gives the Chinese text and the English translation, with the commentary and the small-print notes of the source (Liu Hui; Li Chunfeng and others; Dai Zhen; the Siku editors; the edition's own notes). The other is the same with the translator's notes, which are AI writing. The Chinese text is that of the edition named in the table. Where a figure in it does not add up, it stays as it is.
+
+Each work has a folder with these files:
+
+- `units-diplomatic.jsonl` and, with the translator's notes, `units.jsonl`: one passage per line, with its identifier, section, Wikisource page and revision, the punctuated Chinese and the English;
+- `SOURCES.md`: the pages and revisions used, and the prints;
+- for *Master Sun*, `reader/`: the LaTeX source of the reader, for pdfLaTeX. The Chinese characters are drawn from `glyphs.tex`, so no Chinese font is needed. `\notestrue` in `main.tex` prints the translator's notes. `CORRECTIONS_20261222.tsv` lists every correction of December 2026 with its reason;
+- for the other three, the XeLaTeX sources of both readers (`<work>-diplomatic.tex` and `<work>.tex`). They use Noto Serif and Noto Serif CJK SC. For the rare characters that Noto Serif CJK SC lacks they use a renamed subset of BabelStone Han (Arphic Public License), which is in their `fonts/` folders with its licence and provenance. The *Nine Sections* also sets three signs (−, √, ≈) in a renamed subset of Noto Sans Math (SIL Open Font License), in the same folder.
+
+To translate a reader into another language, start from `reader/text.tex`. It holds each passage as `\Unit{identifier}{number}{Chinese}{English}`. Build a glossary with references in your language, replace the English passage by passage, for example through a batch API, and compare each passage with the Chinese. `cover.tex`, `contents.tex` and `appendix.tex` are translated in the same way.
 
 ## How the editions were made
 
-The Chinese text is the transcription on Chinese Wikisource of the editions named above; `SOURCES.md` lists every page
-and revision. Punctuation, division into units and the English translation are AI-produced by Claude Opus 5.5
-(Anthropic) at effort max, October 2026. A program checked every unit: the punctuated Chinese reproduces each character of the
-Wikisource text in the same order, and small print stays small print. In the English, commentary is given in square
-brackets with its author (Liu Hui; Li Chunfeng and others; the Siku editors), and the translator's notes are marked as
-such. The punctuation, the division into units and the English translation were made by AI models under the coordination of Floris Alderliefste, who has checked them and takes responsibility for their quality. On 29 November 2026 the English of *The Mathematical Classic of Master Sun* was read against the Chinese a second time, unit by unit, with every number and computation worked out, by GPT-6 Astra (OpenAI, ChatGPT Pro mode): 91 of its 166 units were corrected (the meaning of operations, the rod-numeral rules, the layers of commentary and the Siku editors' notes); where a figure of the received text does not add up, it is kept and a note says what the arithmetic gives. The records are in [sunzi-suanjing/second-pass-20261129](sunzi-suanjing/second-pass-20261129/). On the same day the English of *The Nine Chapters* and of the *Sea Mirror* was read against the Chinese a second time in the same way, by the same model: 405 of the 689 units of *The Nine Chapters* were corrected, with 1,551 of its computations replayed by program, and 653 of the 821 units of the *Sea Mirror*, with exact computations for all 170 of its problems; the corrections are mostly of terms, of meaning, and of which layer of commentary a passage belongs to. The Chinese of both was not changed. Their records are in [jiuzhang-suanshu/second-pass-20261129](jiuzhang-suanshu/second-pass-20261129/) and [ceyuan-haijing/second-pass-20261129](ceyuan-haijing/second-pass-20261129/) (the Sea Mirror's page previews left out). The *Mathematical Treatise in Nine Sections* followed the same day, read the same way: 983 of its 1,106 units were corrected (6,663 correction rows, each reread), again mostly terms and meaning, and its Chinese was not changed; its records are in [shushu-jiuzhang/second-pass-20261129](shushu-jiuzhang/second-pass-20261129/). Claude Opus 5.5 (Anthropic, effort max) rebuilt and checked each of these readers before publication.
+The Chinese text comes from the transcription on Chinese Wikisource of the editions named above. Claude Opus 5.5 (Anthropic, effort max) punctuated it, divided it into passages and translated it into English in October 2026. A program checked that the punctuated Chinese has each character of the Wikisource text in the same order and that small print stays small print. In the English, commentary stands in square brackets with its author. All of this was done under the coordination of Floris Alderliefste, who checked the text for quality and takes responsibility for it.
+
+On 28 and 29 November 2026 GPT-6 Astra (OpenAI, ChatGPT Pro mode) read the English of all four works against the Chinese a second time, passage by passage, and worked out the numbers and computations. The corrections were mostly of terms, of meaning, and of which layer of commentary a passage belongs to; the Chinese was not changed.
+
+| Work | Passages | Corrected in November | Records |
+|---|---|---|---|
+| *The Nine Chapters* | 689 | 405 | [second-pass-20261129](jiuzhang-suanshu/second-pass-20261129/), with 1,551 computations replayed by program |
+| *Sea Mirror* | 821 | 653 | [second-pass-20261129](ceyuan-haijing/second-pass-20261129/), with exact computations for all 170 problems (the page previews left out) |
+| *Nine Sections* | 1,106 | 983 | [second-pass-20261129](shushu-jiuzhang/second-pass-20261129/), 6,663 corrections, each reread |
+| *Master Sun* | 166 | 91 | [second-pass-20261129](sunzi-suanjing/second-pass-20261129/) |
+
+On 22 December 2026 Claude Opus 5.6 (Anthropic, effort max) compared the whole Chinese text of *Master Sun* with the print of the Siku quanshu, and in doubtful places with the Song print. The transcription had lost words, figures and one whole question. 31 passages were corrected, with their translation: [CORRECTIONS_20261222.tsv](sunzi-suanjing/CORRECTIONS_20261222.tsv). Six places where the print itself has a slip are marked in the translation. The same model wrote the glossary, whose references were looked up on the pages named, and made the new reader.
 
 ## Rights
 
-The works are in the public domain. The Wikisource transcription is credited above, page by page; Wikisource offers
-its texts under CC BY-SA 4.0 where any rights exist in them. The punctuation, the division into units and the English
-translation are dedicated to the public domain under [CC0 1.0](LICENSE).
+The works are in the public domain. The Wikisource transcription is credited page by page in each `SOURCES.md`; Wikisource offers its texts under CC BY-SA 4.0 where any rights exist in them. The punctuation, the division into passages, the English translation, the glossary and the typesetting are dedicated to the public domain under [CC0 1.0](LICENSE). The outlines of the Chinese characters in `reader/glyphs.tex` come from Noto Serif CJK (SIL Open Font License 1.1).
 
 ---
 

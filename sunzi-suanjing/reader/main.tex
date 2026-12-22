@@ -1,0 +1,40 @@
+% Compile main.tex with pdfLaTeX until the references settle. The Chinese characters are drawn from glyphs.tex; no font package for Chinese is needed.
+\pdfminorversion=7
+\documentclass[11pt]{article}
+\usepackage[a4paper,left=21mm,right=21mm,top=21.5mm,bottom=20.5mm,headheight=16pt,headsep=11pt,footskip=25pt]{geometry}
+\usepackage{cmap}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{textcomp}
+\usepackage[english]{babel}
+\babelhyphenation{Floris Alderliefste}
+\usepackage{amsmath,amssymb}
+\usepackage{needspace}
+\usepackage{multicol}
+\usepackage{array}
+\usepackage{url}
+\usepackage[protrusion=true,expansion=false]{microtype}
+\microtypesetup{letterspace=150}
+\usepackage{xcolor}
+\usepackage{colortbl}
+\usepackage[unicode,colorlinks=true,bookmarksopen=true,bookmarksopenlevel=1,pdfpagemode=UseOutlines,hypertexnames=false]{hyperref}
+\usepackage[user,abspage,lastpage]{zref}
+\input{glyphtounicode}\pdfgentounicode=1
+\DeclareUnicodeCharacter{2212}{\ensuremath{-}}\DeclareUnicodeCharacter{221A}{\ensuremath{\surd}}\DeclareUnicodeCharacter{2248}{\ensuremath{\approx}}
+\DeclareUnicodeCharacter{25A1}{\raisebox{-.08em}{\ensuremath{\square}}\hskip.06em plus .05em\relax}\DeclareUnicodeCharacter{25CB}{\raisebox{-.02em}{\ensuremath{\bigcirc}}}
+\DeclareUnicodeCharacter{2070}{\textsuperscript{0}}\DeclareUnicodeCharacter{2074}{\textsuperscript{4}}\DeclareUnicodeCharacter{2075}{\textsuperscript{5}}\DeclareUnicodeCharacter{2076}{\textsuperscript{6}}\DeclareUnicodeCharacter{2078}{\textsuperscript{8}}\DeclareUnicodeCharacter{2080}{\textsubscript{0}}
+\DeclareUnicodeCharacter{2153}{\ensuremath{\tfrac13}}\DeclareUnicodeCharacter{2159}{\ensuremath{\tfrac16}}\DeclareUnicodeCharacter{0394}{\ensuremath{\Delta}}\DeclareUnicodeCharacter{03C0}{\ensuremath{\pi}}
+\usepackage{glyphsource}
+\input{glyphs}
+\input{style}
+\notesfalse % \notestrue prints the translator's notes as well
+\GlyphFace{TC}
+\begin{document}
+\input{cover}
+\input{contents}
+\pagestyle{reading}
+\input{text}
+\clearpage\pagestyle{guide}
+\input{appendix}
+\end{document}
