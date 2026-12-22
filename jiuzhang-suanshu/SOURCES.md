@@ -14,6 +14,20 @@ Chinese text: Sibu congkan photo-reprint of the Weiboxie edition (四部叢刊, 
 - [卷第八](https://zh.wikisource.org/wiki/%E4%B9%9D%E7%AB%A0%E7%AE%97%E8%A1%93_%28%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC%29/%E5%8D%B7%E7%AC%AC%E5%85%AB), revision 2658141
 - [卷第九](https://zh.wikisource.org/wiki/%E4%B9%9D%E7%AB%A0%E7%AE%97%E8%A1%93_%28%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC%29/%E5%8D%B7%E7%AC%AC%E4%B9%9D), revision 2658142
 
+## Comparison with the print (22 December 2026)
+
+Claude Opus 5.6 (Anthropic, effort extra high) compared the text by program with that of the *Siku quanshu* and looked up each of the 1,593 places where the two differ in the scans of the print. Claude Opus 5.6 (effort max) then read the whole English against the Chinese and set one wording for each term ([STYLE.md](STYLE.md)). Every correction is in [CORRECTIONS_20261222.tsv](CORRECTIONS_20261222.tsv).
+
+- The print: *Sibu congkan*, volumes 390 to 392 ([scans on Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Sibu_Congkan)). In the list of corrections "390/092 c8" is volume 390, image 92, column 8 counted from the right (from 0 where a frame begins the page).
+- The *Siku quanshu*, Wenyuange copy, volume 797 ([scan](https://commons.wikimedia.org/wiki/File:%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0797%E5%86%8A.djvu)), for the comparison. Its readings were not taken into the text.
+- The diagrams of the reader are drawn after the thirteen diagrams of the print.
+
+In 52 passages a figure or a word of the print does not fit the calculation or the sense. The Chinese keeps them, the English marks them with "this edition", and the reader has a table of them with the reasons.
+
+The passages 2.1, 6.1, 28.1 and 42.1 of the older data files continue the sentence of the passage before them and are now joined to it.
+
+The sections below are the records of the second reading of November 2026. They describe the text and the typesetting as they were then.
+
 ## Second-pass source policy
 
 The supplied revision snapshots are the authority for the Chinese. All 32 manifest-listed files passed byte-length and SHA-256 checks. No Chinese character, unit identifier, section, URL, or revision is to be altered. Outside primary-source consultation is used only to interpret terminology or to assess a discrepancy; it supplies no replacement text.
