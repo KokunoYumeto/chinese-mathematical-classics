@@ -16,8 +16,10 @@ pdfauthor={Anonymous, with the commentary of Liu Hui and the annotations of Li C
 \newcommand{\Banner}[2]{\par\noindent\Series{#1}\par\vspace{7pt}{\huge\color{Ink}\raggedright\hyphenpenalty=10000\noindent #2\par}\vspace{9pt}\Rule\vspace{12pt}}
 \newcommand{\Subhead}[1]{\par\addvspace{12pt}\needspace{5\baselineskip}\noindent{\large\bfseries\color{Ink}#1}\par\nobreak\smallskip}
 \newcommand{\THead}{\noindent{\sffamily\footnotesize\bfseries\color{Ink}PART\hfill PAGE}\par\vskip 6pt\Rule}
-\newcommand{\TRow}[3]{\par\vfil\noindent\hbox to\linewidth{\parbox[t]{.2\linewidth}{\raggedright\Go{ch-#1}{\large\strut #2}}\parbox[t]{.68\linewidth}{\raggedright\Go{ch-#1}{\large\strut #3\strut}}\hfill{\sffamily\bfseries\Go{ch-#1}{\PageFor{ch-#1}}}}\par\vfil\Rule}
-\newcommand{\ARow}[2]{\par\vfil\noindent\hbox to\linewidth{\hskip .2\linewidth\Go{#1}{#2}\hfil{\sffamily\bfseries\Go{#1}{\PageFor{#1}}}}\par\vfil\Rule}
+\newcommand{\TFill}{\vfil}
+\newcommand{\TRow}[3]{\par\TFill\noindent\hbox to\linewidth{\parbox[t]{.2\linewidth}{\raggedright\Go{ch-#1}{\large\strut #2}}\parbox[t]{.68\linewidth}{\raggedright\Go{ch-#1}{\large\strut #3\strut}}\hfill{\sffamily\bfseries\Go{ch-#1}{\PageFor{ch-#1}}}}\par\TFill\Rule}
+\newcommand{\ARow}[2]{\par\TFill\noindent\hbox to\linewidth{\hskip .2\linewidth\Go{#1}{#2}\hfil{\sffamily\bfseries\Go{#1}{\PageFor{#1}}}}\par\TFill\Rule}
+\newcommand{\PRow}[3]{\par\vskip 2.2pt\noindent\hbox to\linewidth{\hskip.2\linewidth\parbox[t]{.17\linewidth}{\raggedright\Go{pr-#1}{\strut#2}}\parbox[t]{.55\linewidth}{\raggedright\Go{pr-#1}{\strut#3\strut}}\hfill{\sffamily\small\Go{pr-#1}{\PageFor{pr-#1}}}}\par}
 \newcommand{\ContentsFoot}{\vskip 12pt\par\noindent{\sffamily\small\Go{cover}{Title}\hfill\thepage}\par}
 \newmarks\PlaceMarks \newmarks\ChapterMarks
 \newcommand{\ReadHeader}{\begingroup\normalfont\sffamily\footnotesize\color{Ink}%
@@ -35,7 +37,11 @@ pdfauthor={Anonymous, with the commentary of Liu Hui and the annotations of Li C
 \newcommand{\Chapter}[5]{\clearpage\marks\ChapterMarks{\unexpanded{#5}}{\noindent\Drop{ch-#1}{1}{#4}{\fontsize{21}{27}\selectfont\color{Ink}\textbf{#2}\par}\nobreak\vskip 3pt\noindent{\LARGE\color{Ink}\raggedright #3\par}}\nobreak\vskip 7pt\Rule\nobreak\vskip 9pt\relax}
 \newcommand{\UnitMark}[2]{}
 \newcommand{\Unit}[4]{\par\addvspace{15pt plus 4pt minus 2pt}\Needspace{5\baselineskip}\noindent\UnitNo{#1}{#2}{\ZhSize\ignorespaces #3\par}\nobreak\vskip 4pt\noindent{\EnSize\ignorespaces #4\par}}
-\newcommand{\UnitHead}[4]{\par\addvspace{20pt plus 4pt minus 2pt}\Needspace{8\baselineskip}\noindent\UnitNo{#1}{#2}{\color{Ink}\fontsize{13}{19}\selectfont\textbf{#3}\quad{\large\itshape #4}\par}\nobreak}
+\newcommand{\UnitHead}[4]{\par\addvspace{20pt plus 4pt minus 2pt}\Needspace{8\baselineskip}\noindent\UnitNo{#1}{#2}\ProblemMark\gdef\ProblemMark{}{\color{Ink}\fontsize{13}{19}\selectfont\textbf{#3}\quad{\large\itshape #4}\par}\nobreak}
+\newcommand{\UnitCont}[2]{\par\addvspace{9pt plus 3pt}\Needspace{4\baselineskip}\noindent{\ZhSize\ignorespaces #1\par}\nobreak\vskip 4pt\noindent{\EnSize\ignorespaces #2\par}}
+\newcommand{\UnitTag}[2]{\par\addvspace{13pt plus 4pt minus 2pt}\Needspace{4\baselineskip}\gdef\BoardTag{\UnitNo{#1}{#2}}}
+\newcommand{\BoardTag}{}
+\newcommand{\Problem}[2]{\gdef\ProblemMark{\Drop{pr-#1}{2}{#2}}}\newcommand{\ProblemMark}{}
 \newcommand{\Diagram}[2]{\par\nobreak\vskip 9pt plus 2pt\noindent\hbox to\linewidth{\hfil #1\hfil}\par\nobreak\vskip 5pt{\centering\small\color{Ink}#2\par}\vskip 4pt plus 2pt}
 \newcommand{\Pinyin}[2]{\mbox{\pdfliteral direct{/Span<</ActualText<#1>>>BDC}#2\pdfliteral direct{EMC}}}
 \newcommand{\GlossHead}[1]{\par\addvspace{15pt}\Needspace{8\baselineskip}\noindent{\large\color{Ink}#1}\par\nobreak\vskip 5pt\Rule\nobreak\vskip 5pt}
