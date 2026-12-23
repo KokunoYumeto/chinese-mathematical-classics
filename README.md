@@ -49,7 +49,7 @@ The transcription of the *Nine Sections* leaves out every counting board. Claude
 
 ## Rights
 
-The works are in the public domain. The Wikisource transcription is credited page by page in each `SOURCES.md`; Wikisource offers its texts under CC BY-SA 4.0 where any rights exist in them. The punctuation, the division into passages, the English translation, the glossary and the typesetting are dedicated to the public domain under [CC0 1.0](LICENSE). The outlines of the Chinese characters in `reader/glyphs.tex` come from Noto Serif CJK and, for a few rare characters, from Jigmo (CC0). The data of Noto Serif CJK remain under the SIL Open Font License 1.1, whose full text stands at the top of each of these files, and are not covered by this dedication.
+The works are in the public domain, and a faithful transcription creates no new rights in them; that of the volunteers of Wikisource is credited page by page in each `SOURCES.md`. The punctuation, the division into passages, the English translation, the glossary and the typesetting are dedicated to the public domain under [CC0 1.0](LICENSE). The outlines of the Chinese characters in `reader/glyphs.tex` come from Noto Serif CJK and, for a few rare characters, from Jigmo (CC0). The data of Noto Serif CJK remain under the SIL Open Font License 1.1, whose full text stands at the top of each of these files, and are not covered by this dedication.
 
 ---
 
