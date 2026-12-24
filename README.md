@@ -33,7 +33,7 @@ To translate a reader into another language, start from `reader/text.tex`. It ho
 
 ## How the editions were made
 
-All of this was done under the coordination of Floris Alderliefste, who checked the text for quality and takes responsibility for it.
+All of this was done under the coordination of Floris Alderliefste, who takes responsibility for it.
 
 **The Chinese.** The text comes from the transcription on Chinese Wikisource of the editions named above. In October 2026 Claude Opus 5.5 (Anthropic, effort max) punctuated it and divided it into passages; a program checked that every character of the transcription is there, in the same order. In December Claude Opus 5.6 (Anthropic, efforts max and extra high) compared it with the prints:
 
