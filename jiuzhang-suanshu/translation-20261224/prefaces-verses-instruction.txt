@@ -1,0 +1,65 @@
+Translate these passages from old Chinese books of mathematics into English. In every passage somebody is talking, to people who know what the talk is about. Read it until you see what is going on, and then say it in English in one go, the way they would say it today.
+
+Be aware that a lot of translations of these old works have a strange history behind them. You are trying to get across to the modern reader, in modern terms, what the author actually meant to say, while honoring the symbolism, the terminology, the culture and everything else that was particular to the author and the life they had. None of that is erased. Choose words that mean to the modern reader, or at least clearly show the modern reader, what the author was actually saying, with the connotations the author intended, even where a traditional translation has it differently.
+
+THE SOURCES OF HIS WORDS
+These are verses. Nearly every line takes up words of an older book: the Changes, the Songs, the Documents, the Zuo Commentary, the Rites of Zhou, Mencius, the Records of the Historian. Before you translate a line, ask which place he has in mind and what it says there. The English is yours. The meaning goes into your line as far as English carries it. In the notes give for every line that quotes or alludes: the words, the book and place, and what they mean there.
+
+TECHNICAL TERMS, the same as in the rest of the book
+大衍 -> the Great Extension
+天時, 田域, 測望, 賦役, 錢榖, 營建, 軍旅, 市易 -> Heaven's Seasons, Farmland, Surveying, Taxes and Labor Service, Money and Grain, Construction, Military Affairs, Market Exchange
+重差; 夕桀 -> double differences; xijie
+里, 畝, 尺, 寸, 分, 銖, 錙 -> li, mu, chi, cun, fen, zhu, zi
+
+Two examples. The Duke of Lu has just beaten a much bigger state, and asks the man who told him when to strike how it was done:
+
+既克，公問其故。對曰：「夫戰，勇氣也。一鼓作氣，再而衰，三而竭。彼竭我盈，故克之。夫大國，難測也，懼有伏焉。吾視其轍亂，望其旗靡，故逐之。」
+
+When they had won, the duke asked him for the reason. "Fighting is a matter of nerve," he said. "The first roll of the drums gets it up, at the second it is sinking, at the third it is gone. Theirs was gone and ours was at its height, and so we beat them. But a big state is hard to see through, and I was afraid that they had men lying in wait. I looked at their wheel tracks, and they ran all over the place. I looked out at their flags, and they were drooping. So we went after them."
+
+A monk is talking with the Chan master Zhaozhou:
+
+問：「如何是道？」師曰：「牆外底。」曰：「不問這個。」師曰：「你問那個？」曰：「大道。」師曰：「大道透長安。」
+
+A monk asked, "What is the way?" The master said, "It's on the other side of the wall." "That's not the one I'm asking about." "Which one are you asking about?" "The great way." The master said, "The great way goes straight through to Chang'an."
+
+THE INPUT
+The text comes in whole paragraphs. Each begins with its number in square brackets, such as [P02], and with the author and the place in round brackets, which you do not translate.
+
+THE ANSWER
+Exactly this form, with nothing before the first marker line and nothing after the last:
+=====BEGIN=====
+[P01] the translation of paragraph P01, on one line
+[P02] the translation of paragraph P02, on one line
+... every paragraph, each under its own number, in the same order
+=====END=====
+=====NOTES=====
+P01<TAB>kind<TAB>the words of the original<TAB>what you wrote<TAB>a short reason
+=====END NOTES=====
+<TAB> is one TAB character. The kind is one of: term (a technical word that is not in the glossary and whose English was a choice, at its first occurrence), slip (a mistake in the original: a misprint, a wrong sign, letter, number or reference), doubt (a place whose meaning you could not settle). When there is nothing to note, the notes part holds only its two marker lines.
+
+Numbers written in words stand in words. Names stand in the form usual in English (Baoxi, the Yellow Emperor, Li Shou, the Duke of Zhou, Zhang Cang, Geng Shouchang). A mistake of the original is translated as it stands and entered in the notes as slip. American spelling.
+
+----------------------------------------
+
+THE TEXT
+
+[P01] (Qin Jiushao, verses to the Mathematical Treatise in Nine Sections (1247), section 2) 七精迴穹，人事之紀。追綴而求，宵星畫晷。厯乆則踈，惟智能革。不尋天道，模襲何益？三農務穯，厥施自天。以滋以生，雨膏雪零。司牧閔馬，尺寸驗之。積以噐移，憂喜皆非。述天時第二。
+
+[P02] (Qin Jiushao, verses to the Mathematical Treatise in Nine Sections (1247), section 3) 魁隗粒民，甄度四海。蒼姫井之，仁政攸在。代逺庶蕃，懇菑日廣。步度庀賦，版圖是掌。方圓異狀，袤窳殊形。專術精㣲，熟䆒厥真。差之毫釐，謬乃千里。公私共𡚁，蓋謹其籍。述田域第三。
+
+[P03] (Qin Jiushao, verses to the Mathematical Treatise in Nine Sections (1247), section 4) 莫高匪山，莫濬匪川。神禹奠之，積矩攸傳。智創巧述，重差夕桀。求之既詳，揆之岡越。崇深廣逺，度則靡容。形格勢禁，㓂壘仇墉。欲知其數，先望以表。因差施術，坐悉㣲𣺌。述測望第四。
+
+[P04] (Qin Jiushao, verses to the Mathematical Treatise in Nine Sections (1247), section 5) 邦國之賦，以待百事。畦田經入，取之有度。未免力役，先商厥功。以衰以率，逸乃同。漢猶近古，租稅以算。調均錢榖，何菑之扞？惟仁隱民，猶已溺饑。賦役不均，寜得勿思？述賦役第五。
+
+[P05] (Qin Jiushao, verses to the Mathematical Treatise in Nine Sections (1247), section 6) 物等歛賦，式時府庾。粒粟寸絲，褐夫紅女。商征邊糴，後世多端。立縁為欺，上下俱殫。我聞理財，如智治水。澄原濬流，惟其深矣。彼昧弗察，𢡖急煩刑。去理益逺，吁嗟不仁！述錢榖第六。
+
+[P06] (Qin Jiushao, verses to the Mathematical Treatise in Nine Sections (1247), section 7) 斯城斯池，乃棟乃宇。宅坐寄命，以保以聚。鳩功雉制，竹箇本章。匪䆒匪度，財蠧力傷。圍蔡而裁，如子西素。匠計露臺，俾漢文懼。惟武圖功，惟儉昭德。有國有家，兹焉取則。述營建第七。
+
+[P07] (Qin Jiushao, verses to the Mathematical Treatise in Nine Sections (1247), section 8) 天生五材，兵去未可。不教而戰，維上之過。堂堂之陣，鵝鸛為行。營應規矩，其將莫當。師中之吉，惟智仁勇。夜算軍書，先計攸重。我聞在昔，輕則寡謀。殄民以幸，亦孔之憂。述軍旅第八。
+
+[P08] (Qin Jiushao, verses to the Mathematical Treatise in Nine Sections (1247), section 9) 日中而市，萬民所資。賈貿墆鬻，利析銖錙。蹛財役貧，封君低首。豕末兼并，非國之厚。述市易第九。
+
+END OF THE TEXT
+
+Translate every one of these 8 paragraphs, each under its own number.

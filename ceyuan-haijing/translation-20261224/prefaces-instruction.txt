@@ -1,0 +1,196 @@
+Translate these passages from old Chinese books of mathematics into English. In every passage somebody is talking, to people who know what the talk is about. Read it until you see what is going on, and then say it in English in one go, the way they would say it today.
+
+Be aware that a lot of translations of these old works have a strange history behind them. You are trying to get across to the modern reader, in modern terms, what the author actually meant to say, while honoring the symbolism, the terminology, the culture and everything else that was particular to the author and the life they had. None of that is erased. Choose words that mean to the modern reader, or at least clearly show the modern reader, what the author was actually saying, with the connotations the author intended, even where a traditional translation has it differently.
+
+THE GLOSSARY
+What the words say, in Chinese: from the books these authors quote, from the commentators and the old dictionaries. The English is yours. The meaning goes into your sentence as far as English carries it; what is only explanation goes into the notes.
+神
+  陰陽不測之謂神。（周易·繫辭上）
+  利用出入，民咸用之謂之神。（周易·繫辭上）
+  神也者，妙萬物而為言者也。（周易·說卦）
+  萬物各得其和以生，各得其養以成，不見其事，而見其功，夫是之謂神。（《荀子·天論》）
+  聖而不可知之之謂神。（《孟子·盡心下》）
+  原夫兩儀之運，萬物之動，豈有使之然哉！莫不獨化於大虛，欻爾而自造矣。……故不知所以然，而況之神。（韓康伯 (4th c.) 注「陰陽不測之謂神」）
+
+通神明之德，類萬物之情
+  仰則觀象於天，俯則觀法於地，觀鳥獸之文，與地之宜，近取諸身，遠取諸物；於是始作八卦，以通神明之德，以類萬物之情。（周易·繫辭下）
+
+神明
+  乾坤為天地，離坎為日月，震巽為雷風，艮兌為山澤，此皆神明之德也。（荀爽 (128–190) 注「以通神明之德」）
+  心者，形之君也，而神明之主也。（《荀子·解蔽》）
+  通於神明者，得其內者也。（《淮南子·原道》）
+
+通
+  往來不窮謂之通。（周易·繫辭上）
+
+德
+  外得於人，內得於己也。（許慎《說文解字》(100) 悳）
+
+類
+  方以類聚，物以羣分。（周易·繫辭上）
+
+情
+  夫物之不齊，物之情也。（《孟子·滕文公上》）
+
+九九
+  圓出于方，方出于矩，矩出于九九八十一。（《周髀算經》）
+
+六爻之變
+  爻者，言乎變者也。（周易·繫辭上）
+
+神而化之
+  黃帝、堯、舜氏作，通其變，使民不倦；神而化之，使民宜之。（周易·繫辭下）
+
+引而伸之；觸類而長之
+  引而伸之，觸類而長之，天下之能事畢矣。（周易·繫辭上）
+
+兩儀，四象
+  易有太極，是生兩儀，兩儀生四象，四象生八卦。（周易·繫辭上）
+  四象，四時也。兩儀，謂乾坤也。（虞翻 (164–233) 注）
+
+氣
+  天有六氣。……六氣曰陰、陽、風、雨、晦、明也。分為四時，序為五節。（《左傳·昭公元年》）
+  陰陽之施化，萬物之終始，既類旅於律呂，又經歷於日辰，而變化之情可見矣。（《漢書·律曆志上》）
+
+定律而知氣
+  天效以景，地效以響，即律也。陰陽和則景至，律氣應則灰除。（《續漢書·律曆志上》）
+
+效
+  象也。（許慎《說文解字》(100) 效）
+  爻也者，效此者也；象也者，像此者也。（周易·繫辭下）
+
+道
+  一陰一陽之謂道。（周易·繫辭上）
+  有物混成，先天地生。……吾不知其名，……字之曰道。（《老子》25）
+
+由技進乎道
+  臣之所好者，道也，進乎技矣。（《莊子·養生主》）
+
+無方
+  神无方而易无體。（周易·繫辭上）
+
+散之，斂之
+  舒之幎於六合，卷之不盈於一握。（《淮南子·原道》, of 道）
+
+道德之理，性命之情
+  和順於道德而理於義；窮理盡性以至於命。（周易·說卦）
+
+順性命
+  昔者，聖人之作《易》也，將以順性命之理。（周易·說卦）
+
+性，命
+  天命之謂性，率性之謂道。（《中庸》）
+
+冥冥，昭昭
+  夫昭昭生於冥冥，有倫生於无形。（《莊子·知北遊》）
+
+自然
+  自然者，無稱之言，窮極之辭也。（王弼 (226–249) 注《老子》25）
+
+神情鬼狀；鬼神之情
+  精氣為物，遊魂為變，是故知鬼神之情狀。（周易·繫辭上）
+
+鬼神
+  鬼神，天地之功用，而造化之跡也。（程子 (11th c.)，朱熹《中庸章句》引）
+  鬼神者，二氣之良能也。（張載 (1020–1077)，朱熹《中庸章句》引）
+  以一氣言，則至而伸者為神，反而歸者為鬼，其實一物而已。（朱熹 (1130–1200)《中庸章句》）
+
+太虛
+  太虛無形，氣之本體，其聚其散，變化之客形爾。（張載《正蒙》）
+
+大衍；虛一
+  演天地之數，所賴者五十也。其用四十有九，則其一不用也。不用而用以之通，非數而數以之成，斯易之太極也。（王弼注「大衍之數五十，其用四十有九」）
+
+皇極
+  皇極：皇建其有極。（《尚書·洪範》）
+
+聖人神之；常人昧之，由而莫之覺
+  仁者見之謂之仁，知者見之謂之知；百姓日用而不知，故君子之道鮮矣。（周易·繫辭上）
+
+由而莫之覺
+  行之而不著焉，習矣而不察焉，終身由之而不知其道者，眾也。（《孟子·盡心上》）
+
+人謀鬼謀
+  天地設位，聖人成能；人謀鬼謀，百姓與能。（周易·繫辭下）
+
+TECHNICAL TERMS, the same as in the rest of these books
+經緯 -> warp and weft
+五常; 三光; 五行; 六藝 -> five constant virtues; three lights; five phases; six arts
+天, 地, 人, 四時, 五行, 六律, 七星, 八風, 九州 -> Heaven, Earth, humankind, the four seasons, the five phases, the six pitch pipes, the seven stars, the eight winds, the nine provinces
+八卦; 爻 -> eight trigrams; line of a trigram or hexagram
+九九 -> the nine nines   (the multiplication table)
+九數; 九章 -> the nine kinds of calculation; the Nine Chapters
+九容 -> the nine contained circles
+洞淵 -> Dongyuan   (Li Ye learned the theory of the nine contained circles, 九容, from what he calls so; who or what it was is not known)
+六藝 -> the six arts
+河圖; 洛書 -> River Chart; Luo Writing
+八卦; 九疇 -> eight trigrams; nine divisions
+皇極 -> August Ultimate
+疇人; 府史 -> hereditary calendar-makers; clerks
+綴術; 三式; 太乙, 壬, 甲 -> threaded method; the three boards; Taiyi, Ren, Jia   (kinds of divination)
+内算; 外算 -> inner mathematics; outer mathematics
+太史 -> Astronomical Bureau
+亦無瞢焉 (end of his preface) -> I am not troubled by it   (a phrase of the Zuo Commentary, Duke Xiang, year 14)
+大衍, 大衍求一 -> the Great Extension; the Great Extension method of finding unity
+少廣/衰分/均輸/商功/方程/勾股 -> Small Breadth; Graded Distribution; Equitable Transport; Assessing Works; Rectangular Arrays; Base and Altitude   (Chapters of the Nine Chapters. Qin names them for their methods: roots, unequal shares, transport, volumes, linear equations, right triangles)
+
+Two examples. The Duke of Lu has just beaten a much bigger state, and asks the man who told him when to strike how it was done:
+
+既克，公問其故。對曰：「夫戰，勇氣也。一鼓作氣，再而衰，三而竭。彼竭我盈，故克之。夫大國，難測也，懼有伏焉。吾視其轍亂，望其旗靡，故逐之。」
+
+When they had won, the duke asked him for the reason. "Fighting is a matter of nerve," he said. "The first roll of the drums gets it up, at the second it is sinking, at the third it is gone. Theirs was gone and ours was at its height, and so we beat them. But a big state is hard to see through, and I was afraid that they had men lying in wait. I looked at their wheel tracks, and they ran all over the place. I looked out at their flags, and they were drooping. So we went after them."
+
+A monk is talking with the Chan master Zhaozhou:
+
+問：「如何是道？」師曰：「牆外底。」曰：「不問這個。」師曰：「你問那個？」曰：「大道。」師曰：「大道透長安。」
+
+A monk asked, "What is the way?" The master said, "It's on the other side of the wall." "That's not the one I'm asking about." "Which one are you asking about?" "The great way." The master said, "The great way goes straight through to Chang'an."
+
+THE INPUT
+The text comes in whole paragraphs. Each begins with its number in square brackets, such as [P02], and with the author and the place in round brackets, which you do not translate.
+
+THE ANSWER
+Exactly this form, with nothing before the first marker line and nothing after the last:
+=====BEGIN=====
+[P01] the translation of paragraph P01, on one line
+[P02] the translation of paragraph P02, on one line
+... every paragraph, each under its own number, in the same order
+=====END=====
+=====NOTES=====
+P01<TAB>kind<TAB>the words of the original<TAB>what you wrote<TAB>a short reason
+=====END NOTES=====
+<TAB> is one TAB character. The kind is one of: term (a technical word that is not in the glossary and whose English was a choice, at its first occurrence), slip (a mistake in the original: a misprint, a wrong sign, letter, number or reference), doubt (a place whose meaning you could not settle). When there is nothing to note, the notes part holds only its two marker lines.
+
+Numbers written in words stand in words. Names stand in the form usual in English (Baoxi, the Yellow Emperor, Li Shou, the Duke of Zhou, Zhang Cang, Geng Shouchang). A mistake of the original is translated as it stands and entered in the notes as slip. American spelling.
+
+----------------------------------------
+
+THE TEXT
+
+[P01] (Master Sun, preface to his Mathematical Classic (about 400)) 孫子曰：夫算者：天地之經緯，群生之元首，五常之本末，陰陽之父母，星辰之建號，三光之表裏，五行之準平，四時之終始，萬物之祖宗，六藝之綱紀。稽群倫之聚散，考二氣之降升，推寒暑之迭運，步遠近之殊同，觀天道精微之兆基，察地理從橫之長短，采神祇之所在，極成敗之符驗。窮道德之理，究性命之情。立規矩，準方圓，謹法度，約尺丈，立權衡，平重輕，剖毫釐，析黍絫。歷億載而不朽，施八極而無疆。散之不可勝究，斂之不盈掌握。嚮之者，富有餘；背之者，貧且寠。心開者，幼沖而即悟；意閉者，皓首而難精。夫欲學之者，必務量能揆己，志在所專，如是，則焉有不成者哉！
+
+[P02] (Liu Hui, preface to his commentary on the Nine Chapters (263)) 昔在包犧氏始畫八卦，以通神明之德，以𩔖萬物之情，作九九之術，以合六爻之變。曁於黃帝神而化之，引而伸之，於是建歷紀，協律呂，用稽道原，然後兩儀四象精微之氣可得而效焉。記稱隸首作數，其詳未之聞也。按周公制禮而有九數，九數之流，則《九章》是矣。往者暴秦焚書，經術散壞。自時厥後，漢北平侯張蒼、大司農中丞耿壽昌皆以善算命世。蒼等因舊文之遺殘，各稱刪補。故校其目則與古或異，而所論者多近語也。
+
+[P03] (Liu Hui, preface to his commentary on the Nine Chapters (263)) 徽幼習《九章》，長再詳覽。觀陰陽之割裂，總算術之根源，探𦣱之暇，遂悟其意。是以敢竭頑魯，采其所見，爲之作注。事類相推，各有攸歸，故枝條雖分而同本𠏉者，知發其一端而已。又所析理以辭，解體用圖，庶亦約而能周，通而不黷，覽之者思過半矣。
+
+[P04] (Liu Hui, preface to his commentary on the Nine Chapters (263)) 且算在六藝，古者以賓興賢能，教習國子。雖曰九數，其能窮纖入微，探測無方。至於以法相傳，亦猶規矩度量可得而共，非特難爲也。當今好之者寡，故世雖多通才逹學，而未必能綜於此耳。
+
+[P05] (Liu Hui, preface to his commentary on the Nine Chapters (263)) 雖天圓穹之象猶曰可度，又况泰山之高與江海之廣哉！徽以爲今之史籍且畧舉天地之物，考論厥數，載之於志，以闡世術之美。輒造重差，并爲注解，以究古人之意，綴於句股之下。度高者重表，測深者累矩，孤離者三望，離而又旁求者四望。觸類而長之，則雖幽遐詭伏，靡所不入。博物君子，詳而覽焉。
+
+[P06] (Li Ye, preface to the Sea Mirror of Circle Measurements (1248)) 數本難窮，吾欲以力强窮之，彼其數不惟不能得其凡，而吾之力且憊矣。然則數果不可以窮耶？既已名之數矣，則又何為而不可窮也？故謂數為難窮，斯可；謂數為不可窮，斯不可。何則？彼其冥冥之中，固有昭昭者存。夫昭昭者，其自然之數也；非自然之數，其自然之理也。數一出於自然，吾欲以力强窮之，使隸首復生，亦末如之何也已。苟能推自然之理，以明自然之數，則雖逺而乾端坤倪，幽而神情鬼状，未有不合者矣。
+
+[P07] (Li Ye, preface to the Sea Mirror of Circle Measurements (1248)) 予自幼喜算數，恒病夫考圓之術，例出於牽强，殊乖于自然：如古率、徽率、密率之不同，截弧、截矢、截背之互見，内外諸角，析剖支條，莫不各自名家，與世作法。及反覆研究，卒無以當吾心焉。老大以來，得洞淵九容之說，日夕玩繹，而向之病我者，使爆然落去而無遺餘。山中多暇，客有從余求其說者，於是乎又為衍之，遂累一百七十問。既成編，客復目之《測圓海鏡》，蓋取夫天臨海鏡之義也。
+
+[P08] (Li Ye, preface to the Sea Mirror of Circle Measurements (1248)) 昔半山老人集《唐百家詩選》，自謂「廢日力于此，良可惜」。明道先生以上蔡謝君記誦為「玩物喪志」。夫文史尚矣，猶之為不足貴，況九九賤技能乎？嗜好酸鹹，平生每痛自戒勅，竟莫能已，類有物慿之者，吾亦不知其然而然也。故嘗私為之解曰：由技兼于事者言之，夷之禮、夔之樂，亦不免為一技；由技進乎道者言之，石之斤、扁之輪，非聖人之所與乎？覽吾之編，察吾苦心，其憫我者當百數，其笑我者當千數。乃若吾之所自得，則自得焉耳，寧復為人憫笑計哉！李冶序。
+
+[P09] (Qin Jiushao, preface to the Mathematical Treatise in Nine Sections (1247)) 周教六藝，數實成之，學士大夫所從事尚矣。其用本太虛生一，而周流無窮；大可以通神明、順性命，小足以經世務、類萬物，距容以淺近窺哉？若昔推䇿以迎日，定律而和氣，髀距濬川，土圭度咎，天地之大，囿焉而不能外，况其間總總者乎？爰自河圖、洛書闓發幽祕，八卦、九疇錯綜精㣲，極而至於大衍、皇極之用，而人事之變無不該，鬼神之情莫能隱矣。聖人神之，言而遺其粗；常人昧之，由而莫之覺。要其歸，則數與道非二本也。漢去古未逺，有張蒼、許商、馬延年、耿夀昌、鄭𤣥、張衡、劉洪之倫，或明天道而法傳於後，或計功䇿而效驗於時。後世學者自高，鄙不之講，此學殆絕。惟治厯疇人能為乘除，而弗通於開方衍變。若官府會事，則府史一二絫之；算家位置，素所不識；上之人亦委而聽焉。持算者惟若人，則鄙之也宜矣。嗚呼！樂有制氏，僅記鏗鏘，而謂與天地同和者止於是，可乎？
+
+[P10] (Qin Jiushao, preface to the Mathematical Treatise in Nine Sections (1247)) 今數術之書尚三十餘家：天象厯度謂之綴術，太乙、壬、甲謂之三式，皆曰内算，言其祕也；《九章》所載及《周官》九數擊於方圓者為專術，皆曰外算，對内而言也。其用相通，不可岐二。獨大衍法不載《九章》，未有能推之者；厯家演法頗用之，以為方程者，誤也。且天下之事多矣。古之人先事而計，計定而行；仰觀俯察，人謀鬼謀，無所不用其謹，是以不愆於成，載籍章章可覆也。後世興事造始，鮮能考度，𣹰𣹰乎天紀人事之殽缺矣，可不求其故哉？
+
+[P11] (Qin Jiushao, preface to the Mathematical Treatise in Nine Sections (1247)) 九韶愚陋，不閑於藝。然早嵗侍親中都，因得訪習於太史；又嘗從隱君子受數學。時際兵難，歴嵗遥塞，不自意全於矢石之間；更險離憂，荏苒十禩，心槁氣落，信知失物莫不有數也。乃肆意其間，旁諏方能，探索杳𦕈，粗若有得焉。所謂通神明、順性命，固膚末於見；若其小者，竊嘗設為問荅，以擬於用。積多而惜其棄，因取八十一題，釐為九類，立術具草，間以圖發之。恐或可備博學多識君子之餘觀，曲藝可遂也，願進之於道。儻曰藝成而下，是惟疇人府史流也，烏足盡天下之用，亦無瞢焉。時淳祐七年九月，魯郡秦九韶叙。
+
+[P12] (Qin Jiushao, preface to the Mathematical Treatise in Nine Sections (1247)) 且系之曰：昆崙旁薄，道本虚一。聖有大衍，㣲寓於《易》。竒餘取䇿，郡數皆捐。衍而䆒之，探隱之原。數術之傳，以實為體。其書《九章》，惟兹弗紀。厯家雖用，用而不知。小試經世，姑推所為。述大衍第一。
+
+END OF THE TEXT
+
+Translate every one of these 12 paragraphs, each under its own number.

@@ -4,12 +4,12 @@ Four classics of Chinese mathematics, whole, in Chinese and English: the Chinese
 
 | Work | Base text | Reader |
 |---|---|---|
-| 九章算術 *The Nine Chapters on the Mathematical Art*, with the commentary of Liu Hui and the annotations of Li Chunfeng and others | Sibu congkan photo-reprint of the Weiboxie edition | [jiuzhang-suanshu-zh-en.pdf](jiuzhang-suanshu-zh-en.pdf), 188 pages, with the diagrams, a Chinese–English glossary, the measures and rates, and a table of the 52 passages where the print does not fit the calculation · [with the translator's notes](jiuzhang-suanshu-zh-en-notes.pdf), 190 pages · on Hexagon: [2612.05854](https://hexagonmath.org/abs/2612.05854) |
+| 九章算術 *The Nine Chapters on the Mathematical Art*, with the commentary of Liu Hui and the annotations of Li Chunfeng and others | Sibu congkan photo-reprint of the Weiboxie edition | [jiuzhang-suanshu-zh-en.pdf](jiuzhang-suanshu-zh-en.pdf), 190 pages, with the diagrams, a Chinese–English glossary, the measures and rates, and a table of the 52 passages where the print does not fit the calculation · [with the translator's notes](jiuzhang-suanshu-zh-en-notes.pdf), 192 pages · on Hexagon: [2612.05854](https://hexagonmath.org/abs/2612.05854) |
 | 測圓海鏡 *Sea Mirror of Circle Measurements*, Li Ye (1248) | Siku quanshu | [ceyuan-haijing-zh-en.pdf](ceyuan-haijing-zh-en.pdf), 218 pages, with its 1,459 expressions in counting rods, the diagram, a Chinese–English glossary, tables of the fifteen triangles and the ten circles, and a table of the 80 passages where the print does not fit the calculation · [with the translator's notes](ceyuan-haijing-zh-en-notes.pdf), 219 pages · on Hexagon: [2612.05878](https://hexagonmath.org/abs/2612.05878) |
-| 數書九章 *Mathematical Treatise in Nine Sections*, Qin Jiushao (1247) | Siku quanshu (titled 數學九章 there) | [shushu-jiuzhang-zh-en.pdf](shushu-jiuzhang-zh-en.pdf), 381 pages, with its 317 counting boards in rods and in figures, the drawings, a Chinese–English glossary, a page on the boards and the measures, and a list of the 352 passages where the print does not fit the calculation or the sense · [with the translator's notes](shushu-jiuzhang-zh-en-notes.pdf), 385 pages · on Hexagon: [2612.05880](https://hexagonmath.org/abs/2612.05880) |
-| 孫子算經 *The Mathematical Classic of Master Sun* | Siku quanshu | [sunzi-suanjing-zh-en.pdf](sunzi-suanjing-zh-en.pdf), 41 pages, with a Chinese–English glossary, the measures and the counting-rod numerals · [with the translator's notes](sunzi-suanjing-zh-en-notes.pdf), 41 pages · on Hexagon: [2612.05812](https://hexagonmath.org/abs/2612.05812) |
+| 數書九章 *Mathematical Treatise in Nine Sections*, Qin Jiushao (1247) | Siku quanshu (titled 數學九章 there) | [shushu-jiuzhang-zh-en.pdf](shushu-jiuzhang-zh-en.pdf), 383 pages, with its 317 counting boards in rods and in figures, the drawings, a Chinese–English glossary, a page on the boards and the measures, and a list of the 352 passages where the print does not fit the calculation or the sense · [with the translator's notes](shushu-jiuzhang-zh-en-notes.pdf), 388 pages · on Hexagon: [2612.05880](https://hexagonmath.org/abs/2612.05880) |
+| 孫子算經 *The Mathematical Classic of Master Sun* | Siku quanshu | [sunzi-suanjing-zh-en.pdf](sunzi-suanjing-zh-en.pdf), 42 pages, with a Chinese–English glossary, the measures and the counting-rod numerals · [with the translator's notes](sunzi-suanjing-zh-en-notes.pdf), 42 pages · on Hexagon: [2612.05812](https://hexagonmath.org/abs/2612.05812) |
 
-The appendix of each reader shows what the translator was asked. For three of the works it also sets passages of older English translations, by Alexander Wylie (1852) and Yoshio Mikami (1913), beside the new one; for the *Sea Mirror* we know of none.
+The appendix of each reader shows what the translator was asked, and what the old books say about some words of the preface. For three of the works it also sets passages of older English translations, by Alexander Wylie (1852) and Yoshio Mikami (1913), beside the new one; for the *Sea Mirror* we know of none.
 
 **Corrections, a better word, or a change to the instruction for the translator: write an [issue](https://github.com/KokunoYumeto/chinese-mathematical-classics/issues).** Suggestions from people who know these works are tried out and gladly taken up.
 
@@ -20,7 +20,7 @@ Each work has two readers. One gives the Chinese and the English, with the comme
 Each work has a folder with these files:
 
 - `units-diplomatic.jsonl` and, with the translator's notes, `units.jsonl`: one passage a line, with its identifier, section, Wikisource page and revision, the punctuated Chinese and the English;
-- `translation-20261224/`: how the English was made: the instruction for the translator with the glossary, the translation as the model returned it, the findings of the readers, every change that was made and why, and a test of how closely the reading was done;
+- `translation-20261224/`: how the English was made: the instruction for the translator with the glossary, the translation as the model returned it, the findings of the readers, every change that was made and why, a test of how closely the reading was done, and the explanations of some words of the prefaces in the old books (`old-readers.tsv`);
 - `CORRECTIONS_20261222.tsv`: every correction of the Chinese against the print, with the reason. Its rows on the English belong to the older translation;
 - `second-pass-20261129/`: the records of the reading of November 2026, with the calculations for all problems. They too belong to the older translation;
 - `SOURCES.md`: the pages and revisions used, and the prints;
@@ -42,7 +42,7 @@ All of this was done under the coordination of Floris Alderliefste, who checked 
 - *Sea Mirror*: the transcription has empty boxes where the print has expressions in counting rods. Each of the 1,459 expressions was calculated from the text of its problem and compared with the print. The character 叀, which the transcription lacks, was put back in 341 places.
 - *Nine Sections*: the transcription leaves out every counting board. The 317 boards, 4,951 numbers in 842 frames, were read in the scans of the print and calculated. The other gaps of the transcription were filled from the print, and the drawings were made anew.
 
-**The English.** GPT-6.2 Sol (OpenAI, reasoning effort max) translated all four works anew from the corrected Chinese on 24 December 2026. It was told how the author's voice is to be kept and given a glossary for each book; that instruction is in `translation-20261224/`. Claude Opus 5.6 (effort high) then read every passage beside the Chinese, and Claude Opus 5.6 (effort max) decided the findings, set one word for each term, wrote the glossaries, whose references were looked up on the pages named, and made the readers. To see how closely the reading was done, 258 words and numbers had been changed in the copies that were read; the readers found 257 of them, and the last was corrected as well.
+**The English.** GPT-6.2 Sol (OpenAI, reasoning effort max) translated all four works anew from the corrected Chinese on 24 December 2026. It was told how the author's voice is to be kept and given a glossary for each book; that instruction is in `translation-20261224/`. Claude Opus 5.6 (effort high) then read every passage beside the Chinese, and Claude Opus 5.6 (effort max) decided the findings, set one word for each term, wrote the glossaries, whose references were looked up on the pages named, and made the readers. To see how closely the reading was done, 258 words and numbers had been changed in the copies that were read; the readers found 257 of them, and the last was corrected as well. Some words of the prefaces, such as 神明 or 性命, have no English word of the same reach. They were settled by what the books from which they come and the commentators of these books say.
 
 **Why we say that the print is wrong.** The Chinese keeps every reading of the print. A place is marked "this edition" when two things are settled. It was looked up in the scan, so that the fault is in the book and not in our copy. And the right reading follows from the calculation, from the same words elsewhere in the book, or from the sense; the note says what is needed. How the prints were read is told for each work in `translation-20261224/README.md`.
 
@@ -50,10 +50,10 @@ All of this was done under the coordination of Floris Alderliefste, who checked 
 
 | Work | Passages | Changes to the new English |
 |---|---|---|
-| *Master Sun* | 166 | [62](sunzi-suanjing/translation-20261224/changes.tsv) |
-| *Nine Chapters* | 685 | [108](jiuzhang-suanshu/translation-20261224/changes.tsv) |
+| *Master Sun* | 166 | [65](sunzi-suanjing/translation-20261224/changes.tsv) |
+| *Nine Chapters* | 685 | [109](jiuzhang-suanshu/translation-20261224/changes.tsv) |
 | *Sea Mirror* | 817 | [162](ceyuan-haijing/translation-20261224/changes.tsv) |
-| *Nine Sections* | 1,100 | [281](shushu-jiuzhang/translation-20261224/changes.tsv) |
+| *Nine Sections* | 1,100 | [289](shushu-jiuzhang/translation-20261224/changes.tsv) |
 
 **The older English** was made by Claude Opus 5.5 (effort max) in October 2026, read against the Chinese and corrected by GPT-6 Astra (OpenAI, ChatGPT Pro mode) on 28 and 29 November, and corrected again by Claude Opus 5.6 on 22 December. It kept close to the Chinese and read stiffly. It is in the history of this repository, last in [the version of 23 December](https://github.com/KokunoYumeto/chinese-mathematical-classics/tree/12be7cb).
 

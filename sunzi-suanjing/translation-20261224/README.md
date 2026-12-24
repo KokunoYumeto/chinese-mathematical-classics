@@ -8,7 +8,10 @@ GPT-6.2 Sol (OpenAI, reasoning effort max) translated the corrected Chinese of M
 | `brief-for-the-readers.md` | What the readers were told. |
 | `english-as-returned.jsonl` | The translation as the model gave it, one passage a line. `\Com{...}` marks what stands in small print. |
 | `findings-of-the-readers.tsv` | 36 findings of the readers, with their proposals. Some were not followed. |
-| `changes.tsv` | 62 changes that were made: the words before and after, and the reason. "reader" stands for a finding of the readers, the rest was found in checks of the whole book. |
+| `changes.tsv` | 65 changes that were made: the words before and after, and the reason. "reader" stands for a finding of the readers, the rest was found in checks of the whole book. |
+| `old-readers.tsv` | Words of the four prefaces, explained by the books from which they come, by the commentators of these books, and by the *Shuowen*, a dictionary of the year 100: the Chinese, where it stands, the page on which it was read, and an English translation. |
+| `prefaces-instruction.txt`, `prefaces-verses-instruction.txt` | The prefaces and verses of the four works were translated again for comparison on 24 December, with these explanations beside them. What was asked. |
+| `prefaces-for-comparison.txt` | What came back, two translations of each by Claude Opus 5.6 (efforts medium and high). The words were settled after them; the changes are in `changes.tsv`. |
 | `test-with-planted-changes.tsv` | To see how closely the reading was done, 12 words or numbers had been changed in the copies that were read. The readers knew that there were such changes, but not where or how many. They found all of them. |
 
 ## Why we say that the print is wrong
