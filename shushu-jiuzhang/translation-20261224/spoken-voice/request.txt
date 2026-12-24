@@ -1,0 +1,149 @@
+Translate these passages from an old Chinese book of mathematics into English. In every passage somebody is talking, to people who know what the talk is about. Read it until you see what is going on, and then say it in English in one go, the way they would say it today.
+
+Be aware that a lot of translations of these old works have a strange history behind them. You are trying to get across to the modern reader, in modern terms, what the author actually meant to say, while honoring the symbolism, the terminology, the culture and everything else that was particular to the author and the life they had. None of that is erased. Choose words that mean to the modern reader, or at least clearly show the modern reader, what the author was actually saying, with the connotations the author intended, even where a traditional translation has it differently.
+
+THE BOOK
+This is the Mathematical Treatise in Nine Sections by Qin Jiushao (1247), with the notes of the editors of the 18th century, which begin with 按.
+
+THE GLOSSARY
+What the words say, in Chinese: from the books these authors quote, from the commentators and the old dictionaries. The English is yours. The meaning goes into your sentence as far as English carries it; what is only explanation goes into the notes.
+神
+  陰陽不測之謂神。（周易·繫辭上）
+  利用出入，民咸用之謂之神。（周易·繫辭上）
+  神也者，妙萬物而為言者也。（周易·說卦）
+  萬物各得其和以生，各得其養以成，不見其事，而見其功，夫是之謂神。（《荀子·天論》）
+  聖而不可知之之謂神。（《孟子·盡心下》）
+  原夫兩儀之運，萬物之動，豈有使之然哉！莫不獨化於大虛，欻爾而自造矣。……故不知所以然，而況之神。（韓康伯 (4th c.) 注「陰陽不測之謂神」）
+
+自然
+  自然者，無稱之言，窮極之辭也。（王弼 (226–249) 注《老子》25）
+
+大衍；虛一
+  演天地之數，所賴者五十也。其用四十有九，則其一不用也。不用而用以之通，非數而數以之成，斯易之太極也。（王弼注「大衍之數五十，其用四十有九」）
+
+TECHNICAL WORDS
+What the authors themselves say about them, and the English that all parts of our edition use for them.
+
+齊；同 -> bring into step; make the same   (齊同: bringing into step and making the same)
+  凡母互乘子謂之齊，羣母相乘謂之同。同者，相與通同共一母也；齊者，子與母齊，勢不可失本數也。（劉徽，李淳風）
+
+率；相與率 -> rate, rates   (numbers that stand in relation to one another); rates relative to one another
+  凡數相與者謂之率。率者，自相與通。（劉徽，李淳風）
+
+約；等數 -> reduce; common measure   (更相減損: subtract them from one another in turn)
+  以少減多，更相減損，求其等也。（劉徽，李淳風）
+
+羃，幂 -> area
+  凡廣從相乘謂之羃。（劉徽，李淳風）
+
+少廣 -> small width   (the title of chapter 4)
+  今欲截取其從少，以益其廣，故曰少廣。（劉徽，李淳風）
+
+盈；不足；盈不足；朓，朒；假令 -> too much, the excess; not enough, the shortfall; too much and not enough   (method and title of chapter 7); 朓 and 朒 are said of the Moon that runs ahead and that lags behind; assume   (假令之數: the assumed numbers)
+  盈者謂之朓，不足者謂之朒，所出率謂之假令。（劉徽，李淳風）
+
+方程；程；行 -> measures side by side   (method and title of chapter 8); measure; column
+  程，課程也。羣物總雜，各列有數，總言其實。令每行爲率，二物者再程，三物者三程，皆如物數程之，並列爲行，故謂之方程。（劉徽，李淳風）
+
+正；負 -> positive; negative
+  今兩算得失相反，要令正負以名之。（劉徽，李淳風）
+
+句；股；弦 -> base; altitude; hypotenuse   (so in all four books)
+  短面曰句，長面曰股，相與結角曰弦。（劉徽，李淳風）
+
+The others:
+六藝 -> the six arts
+䇿, 策 -> counting stalk
+聖; 聖人 -> the sages
+綴術; 三式; 太乙, 壬, 甲 -> threaded method; the three boards; Taiyi, Ren, Jia   (kinds of divination)
+問 -> Question:   (what follows the colon begins with a capital letter)
+荅曰, 術曰, 草曰 -> Answer:, Method:, Working:   (what follows the colon begins with a capital letter)
+按 (the label of the editors) -> Note:
+以 X 求之, Y 入之 -> Seek it by X, entering it by Y
+大衍, 大衍求一 -> the Great Extension; the Great Extension method of finding unity
+元數, 收數, 通數, 復數 -> original, collected, converted, repeated numbers   (the four kinds of 2.7)
+定數, 定母; 衍母; 衍數 -> definite number, definite modulus; extension modulus; extension number   (母 of a fraction: denominator)
+竒, 竒數; 乘率, 乘數, 因率, 因數 -> residue; multiplier   (餘: remainder)
+泛用, 定用, 正用; 用數 -> general, definite, correct use number; use number
+各總, 總數; 所求率 -> the totals, the total number; the rate sought
+滿衍母去之, 不滿 -> remove the extension modulus as often as it fits; what is left
+立天元一 -> set up one as the celestial element (in the Great Extension); set up the celestial element as … (in the algebra of the Siku editors)   (元 in that algebra: yuan)
+復乘 -> multiply back
+約; 通; 通分内子 -> reduce; let them pass into one another, convert; convert into parts and add in the numerator   (以 N 約之 where it is a plain division: divide by N)
+置, 列; 副置; 立 -> set out; set out on the side (in duplicate); set up
+上, 副, 次, 下 (places) -> top, side, next, bottom
+商; 續商 -> quotient; continued quotient   (not "trial quotient"; 約商: estimated quotient)
+實; 法 -> dividend; divisor
+方, 上廉, 次廉, 二廉, 下廉, 隅 -> linear, upper edge, second edge, lower edge, corner coefficient   (從: appended; 益: augmenting; 虛: empty; 負: negative)
+生 (以商生隅); 入, 併入; 消, 相消 -> multiply (the corner coefficient by the quotient); enter into, add into; cancel
+進, 退, 超; 一變, 再變 -> advance, move back, skip; first change, second change
+除; 除實; 不盡; 如 N 而一 -> divide, take away (by the sense); subtract from the dividend; remainder; divide by N
+廣, 濶, 長, 袤, 高, 深, 厚 -> breadth, width, length, length, height, depth, thickness
+方面, 方; 圓徑; 圓率, 宻率 -> side of the square; diameter; circle rate, precise rate
+勾, 股, 弦; 重差; 表; 人目 -> base, altitude, hypotenuse; double differences; sighting pole; the eye
+縣, 鄉, 郡, 州, 庫 with such a name -> county A, township A, commandery A, prefecture A, treasury A   (a capital only at the beginning of a sentence)
+仁, 義, 禮, 智, 信 (townships of chapter 8) -> Ren, Yi, Li, Zhi, Xin
+錢; 文; 貫; 足, 陌 -> cash; wen; guan; full cash; hundred rate
+㑹, 㑹子; 舊㑹, 新㑹 -> notes; old notes, new notes
+石, 斛, 斗, 升, 合, 勺; 匹(疋), 丈, 尺, 寸, 分, 釐, 毫; 頃, 畝, 角, 步; 斤, 兩, 錢 -> dan, hu, dou, sheng, ge, shao; pi, zhang, chi, cun, fen, li, hao; qing, mu, jiao, bu; jin, liang, qian   (in pinyin, no sign for the plural)
+米, 穀, 糯, 粳, 麴, 絹, 紬, 綿, 絮 -> rice, unhusked grain, glutinous, non-glutinous, starter, silk, pongee, silk floss, wadding
+工, 功; 人夫; 程; 日 -> labor, workday; laborers; quota, norm; day
+力, 物力 -> assessment weight; property assessment   (tax capacity in chapter 5 where the board has it)
+氣, 朔, 閏; 冬至; 厯; 積年; 日法 -> qi, new moon, intercalation; winter solstice; calendar; accumulated years; day divisor   (qi is a solar term)
+氣骨, 朔骨, 閏骨; 斗分; 蔀率, 朔率, 紀率 -> qi-bone, new-moon bone, intercalary bone; dipper fraction; bu-cycle rate, new-moon rate, cycle rate
+圖 -> diagram   (A counting board as well as a drawing)
+甲子 -> jiazi   (The first day, or year, of the cycle of 60)
+入閏/元閏/閏縮 -> entering intercalation; epoch intercalation; intercalary contraction   (The time by which the solstice stands after a new moon, whole months taken away: for the years of the present epoch; for one epoch of 19,500 years; and what is still missing)
+分母/分子 -> denominator; numerator   (Literally mother and child of the part)
+互乘/維乘 -> cross-multiply
+錐行 -> awl formation   (Numbers set out in order of size)
+廣/闊/長/袤 -> breadth; width; length; length
+積 -> area; volume   (Literally what is piled up)
+本/息 -> principal; interest
+行; 位 -> column; position
+所有數, 所有率, 所求率, 所求數 -> given number, given rate, sought rate, sought number
+適足 -> exactly sufficient
+方冪, 冪 (a square on a side) -> square area
+
+Two examples. The Duke of Lu has just beaten a much bigger state, and asks the man who told him when to strike how it was done:
+
+既克，公問其故。對曰：「夫戰，勇氣也。一鼓作氣，再而衰，三而竭。彼竭我盈，故克之。夫大國，難測也，懼有伏焉。吾視其轍亂，望其旗靡，故逐之。」
+
+When they had won, the duke asked him for the reason. "Fighting is a matter of nerve," he said. "The first roll of the drums gets it up, at the second it is sinking, at the third it is gone. Theirs was gone and ours was at its height, and so we beat them. But a big state is hard to see through, and I was afraid that they had men lying in wait. I looked at their wheel tracks, and they ran all over the place. I looked out at their flags, and they were drooping. So we went after them."
+
+A monk is talking with the Chan master Zhaozhou:
+
+問：「如何是道？」師曰：「牆外底。」曰：「不問這個。」師曰：「你問那個？」曰：「大道。」師曰：「大道透長安。」
+
+A monk asked, "What is the way?" The master said, "It's on the other side of the wall." "That's not the one I'm asking about." "Which one are you asking about?" "The great way." The master said, "The great way goes straight through to Chang'an."
+
+HOW EXACT
+The readers rely on every sentence of yours as if it were the author's. Every sentence is translated in full: nothing left out, nothing shortened, nothing added, no explanation, no bracket of yours; what needs explaining goes into the notes. Quantifiers, conditions, negations and comparisons keep their exact force (皆 all, 各 each, 凡 in every case, 莫不 none that does not, 不可 cannot, 不滿 less than). A mistake of the original is translated as it stands and entered in the notes as slip. Where he says nothing but a rule for calculating, it is a plain rule in English too: "Method: ..." with short imperatives.
+Numbers stand in figures (23; 1,640; 2/3; 5 3/7), with a comma from 1,000 up; a small number in running prose that counts nothing stays a word. Units stay in pinyin: bu, chi, cun, li, zhang, mu, qing, hu, dou, sheng, jin, liang, zhu, dan, jun, pi. 今有 at the beginning of a problem is "Suppose there is", 問 "Question:", 荅曰 or 答曰 "Answer:", 術曰 "Method:".
+Everything in \\Com{...} is small print in the old books, that is, commentary. Your English of it stands in \\Com{...} at the same place. Every \\Com{...} and every mark like {{B:a12}} or {{T5: $x^2$}} (write {{T5}}) appears exactly as often as in the original, at the place where it belongs. 《》 becomes a title with capitals and no brackets, 「」 becomes “ ”.
+
+THE INPUT
+The text comes in whole paragraphs. Each begins with its number in square brackets, such as [P02], and with the author and the place in round brackets, which you do not translate.
+
+THE ANSWER
+Exactly this form, with nothing before the first marker line and nothing after the last:
+=====BEGIN=====
+[P01] the translation of paragraph P01, on one line
+[P02] the translation of paragraph P02, on one line
+... every paragraph, each under its own number, in the same order
+=====END=====
+=====NOTES=====
+P01<TAB>kind<TAB>the words of the original<TAB>what you wrote<TAB>a short reason
+=====END NOTES=====
+<TAB> is one TAB character. The kind is one of: term (a technical word that is not in the glossary and whose English was a choice, at its first occurrence), slip (a mistake in the original: a misprint, a wrong sign, letter, number or reference), doubt (a place whose meaning you could not settle). When there is nothing to note, the notes part holds only its two marker lines.
+
+Numbers written in words stand in words. Names stand in the form usual in English (Baoxi, the Yellow Emperor, Li Shou, the Duke of Zhou, Zhang Cang, Geng Shouchang). A mistake of the original is translated as it stands and entered in the notes as slip. American spelling.
+
+#################### USER
+
+MARKS OF OUR EDITION
+In these paragraphs a remark of ours has to stand behind a certain word, because the old print is wrong there. Put the mark itself, for instance {{M:M188}}, into your English directly behind the words that it belongs to. The words of the former English in front of it are given, so that you find the place; what they say does not bind you.
+P0024: {{M:M188}} stood behind "… original (yuan), finding the definite (ding), finding the method (shu)"; it says [this edition: 求衍, finding the extension numbers, is meant]
+P0027: {{M:M189}} stood behind "… , laying bricks, lost rice and the like are these]. Second, mu numbers"; it says [this edition: 收, collected, as in 2.11]
+P0041: {{M:M190}} stood behind "… ple (beishu) of the extension modulus. The respective extension moduli"; it says [this edition: 衍數, extension numbers, are meant]
+P0287: {{M:M270}} stood behind "… irst multiplies it by the appearance days and afterwards by the 復 days"; it says [this edition: 伏, hidden]

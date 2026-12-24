@@ -1,0 +1,169 @@
+Translate these passages from an old Chinese book of mathematics into English. In every passage somebody is talking, to people who know what the talk is about. Read it until you see what is going on, and then say it in English in one go, the way they would say it today.
+
+Be aware that a lot of translations of these old works have a strange history behind them. You are trying to get across to the modern reader, in modern terms, what the author actually meant to say, while honoring the symbolism, the terminology, the culture and everything else that was particular to the author and the life they had. None of that is erased. Choose words that mean to the modern reader, or at least clearly show the modern reader, what the author was actually saying, with the connotations the author intended, even where a traditional translation has it differently.
+
+THE BOOK
+This is the Sea Mirror of Circle Measurements by Li Ye (1248), with the notes of the editors of the 18th century, which begin with 按.
+
+THE GLOSSARY
+What the words say, in Chinese: from the books these authors quote, from the commentators and the old dictionaries. The English is yours. The meaning goes into your sentence as far as English carries it; what is only explanation goes into the notes.
+神
+  陰陽不測之謂神。（周易·繫辭上）
+  利用出入，民咸用之謂之神。（周易·繫辭上）
+  神也者，妙萬物而為言者也。（周易·說卦）
+  萬物各得其和以生，各得其養以成，不見其事，而見其功，夫是之謂神。（《荀子·天論》）
+  聖而不可知之之謂神。（《孟子·盡心下》）
+  原夫兩儀之運，萬物之動，豈有使之然哉！莫不獨化於大虛，欻爾而自造矣。……故不知所以然，而況之神。（韓康伯 (4th c.) 注「陰陽不測之謂神」）
+
+神明
+  乾坤為天地，離坎為日月，震巽為雷風，艮兌為山澤，此皆神明之德也。（荀爽 (128–190) 注「以通神明之德」）
+  心者，形之君也，而神明之主也。（《荀子·解蔽》）
+  通於神明者，得其內者也。（《淮南子·原道》）
+
+九九
+  圓出于方，方出于矩，矩出于九九八十一。（《周髀算經》）
+
+自然
+  自然者，無稱之言，窮極之辭也。（王弼 (226–249) 注《老子》25）
+
+大衍；虛一
+  演天地之數，所賴者五十也。其用四十有九，則其一不用也。不用而用以之通，非數而數以之成，斯易之太極也。（王弼注「大衍之數五十，其用四十有九」）
+
+皇極
+  皇極：皇建其有極。（《尚書·洪範》）
+
+TECHNICAL WORDS
+What the authors themselves say about them, and the English that all parts of our edition use for them.
+
+齊；同 -> bring into step; make the same   (齊同: bringing into step and making the same)
+  凡母互乘子謂之齊，羣母相乘謂之同。同者，相與通同共一母也；齊者，子與母齊，勢不可失本數也。（劉徽，李淳風）
+
+率；相與率 -> rate, rates   (numbers that stand in relation to one another); rates relative to one another
+  凡數相與者謂之率。率者，自相與通。（劉徽，李淳風）
+
+約；等數 -> reduce; common measure   (更相減損: subtract them from one another in turn)
+  以少減多，更相減損，求其等也。（劉徽，李淳風）
+
+羃，幂 -> area
+  凡廣從相乘謂之羃。（劉徽，李淳風）
+
+方程；程；行 -> measures side by side   (method and title of chapter 8); measure; column
+  程，課程也。羣物總雜，各列有數，總言其實。令每行爲率，二物者再程，三物者三程，皆如物數程之，並列爲行，故謂之方程。（劉徽，李淳風）
+
+正；負 -> positive; negative
+  今兩算得失相反，要令正負以名之。（劉徽，李淳風）
+
+句；股；弦 -> base; altitude; hypotenuse   (so in all four books)
+  短面曰句，長面曰股，相與結角曰弦。（劉徽，李淳風）
+
+The others:
+窮 (in his preface, of numbers) -> fathom   (numbers are hard to fathom; not "exhaust")
+九容 -> the nine contained circles
+九九 -> the nine nines   (the multiplication table)
+或問 -> Someone asks:
+問答同前 -> The question and answer are the same as before.
+法曰, 又法, 又一法 -> Rule:, Another rule:, One more rule:   (not "method"; what follows the colon begins with a capital letter)
+草曰 -> Working:   (what follows the colon begins with a capital letter)
+識别得 -> By identification one obtains   (識别: identification)
+别得 -> Separately one obtains
+合問 -> This agrees with the question.
+甲, 乙, 丙, 丁, 戊, 己 -> A, B, C, D, E, F   (the persons)
+東行, 南行 (as a length) -> A's eastward walk, B's southward walk   (行步: walk; 東行步: eastward walk)
+共行, 和步; 多步, 較步 -> total walk, the sum in bu; the excess in bu
+斜行; 相望, 相就 -> oblique walk; look at each other; approach each other
+望見 -> sights
+立天元一爲 -> set up the celestial element as
+置; 副置; 再置, 復置 -> set out; set out in duplicate; again set out   (在地: on the counting surface)
+天元 -> the celestial element
+得, 得下式 -> obtaining; obtaining the following expression
+寄左; 寄 -> set this aside on the left; set aside
+同數 -> the equal quantity
+與左相消 -> cancel it against the left
+合以 X 除, 不除, 寄爲母 -> it should be divided by X; without dividing, retain it as denominator
+以 X 通之, 以 X 分母通之 -> multiply through by X, by the X denominator
+上法下實 -> the upper is the divisor, the lower the dividend
+如法而一, 如法 -> divide by the divisor
+實; 平方實, 立方實 -> dividend; dividend for square-root, cube-root extraction
+法; 常法; 虛法 -> divisor; constant divisor; empty divisor
+從, 從方; 益從; 虛從 -> appended coefficient; augmenting appended coefficient; empty appended coefficient   (not "following")
+亷, 第一亷, 第二亷; 益亷, 虛亷 -> edge coefficient, first, second edge coefficient; augmenting, empty edge coefficient
+隅, 隅法; 虛隅, 益隅 -> corner coefficient; empty, augmenting corner coefficient
+開平方, 平方開之; 開立方; 開三乘方 -> extract the square root; the cube root; extract the root of the third-multiplication power
+勾, 股, 弦; 和; 較, 差 -> base, altitude, hypotenuse; leg sum; leg difference   (和 and 較 without a noun are those of base and altitude)
+弦和和, 弦和較; 弦較和, 弦較較 -> sum, difference of hypotenuse and leg sum; sum, difference of hypotenuse and difference
+勾弦和, 勾弦較; 股弦和, 股弦較 -> sum, difference of base and hypotenuse; of altitude and hypotenuse
+大差, 小差 -> great difference, small difference   (hypotenuse less base, hypotenuse less altitude; 大差弦: the great-difference hypotenuse, of the triangle of that name)
+勾圓差, 股圓差 -> base–circle difference, altitude–circle difference
+黄方, 黄方面 -> the yellow square, the side of the yellow square
+段 -> piece: 二段: twice; 半段: half
+通, 大; 邊; 底; 黄廣; 黄長; 髙; 平 -> through, great; side; bottom; yellow-breadth; yellow-length; high; level   (the names of the triangles: 髙股, the high altitude)
+大差, 小差; 皇極, 極; 太虛, 虛; 明; 叀 -> great-difference, small-difference; imperial-pole, pole; great-void, void; bright; zhuan
+髙差, 平差, 明差, 叀差, 極差, 虛差 -> high, level, bright, zhuan, pole, void leg difference
+角差; 旁差, 傍差; 次差; 雙差; 蓌差, 蓌和 -> corner; adjacent; secondary; double; cuo difference, cuo sum
+容圓; 勾上, 股上, 弦上; 勾外, 股外, 弦外 -> a circle contained on the base …; contained outside the base …
+城徑; 半徑, 半城徑; 圓徑 -> the diameter of the city; the radius, half the diameter of the city; the diameter of the circle
+乾, 坤, 艮, 巽 -> point Qian, Kun, Gen, Xun   (the corners of the crossroads)
+倍之, 二之; 半之, 折半 -> double it; halve it
+自之, 自乘; 相乘 -> multiply by itself; multiply together
+於上, 於上位; 上位, 下位 -> placed above; the upper, the lower position
+共, 併, 相併 -> together; add together
+内減, 減於 X, 以 X 減之 -> subtract from it; subtract from X; subtract X from it   (mind which is taken from which)
+按 -> Note:
+又 in small print -> also
+步 -> bu   (The pace, the only unit of the work. English walk is 行, the length somebody has gone)
+太虚/虚 -> great void; void   (The triangle on the piece of the hypotenuse that lies within the square about the circle)
+虚差 -> void leg difference
+立天元一 -> set up the celestial element   (One rod is put for the unknown, and named for the line that is sought)
+元/太 -> yuan; tai   (Beside a number in rods: 元 marks the row of the unknown, 太 the row of the constant term)
+相消 -> cancel   (Take the two equal expressions from each other; what is left is the equation)
+借根方 -> borrowed-root method   (The algebra brought to China by the Jesuits, in which the Siku editors recognized the celestial element)
+平方/立方 -> square; cube   (開平方, 開立方: extract the square root, the cube root; also the root of an equation of the second or third degree)
+三乘方/五乘方 -> third-multiplication power; fifth-multiplication power   (the fourth and the sixth power, after the number of multiplications)
+約 -> reduce   (Divide by a common measure)
+方五斜七 -> square side 5, diagonal 7   (an old approximation)
+洞淵 -> Dongyuan   (Li Ye learned the theory of the nine contained circles, 九容, from what he calls so; who or what it was is not known)
+行; 位 -> column; position
+朱, 靑, 黃 -> vermilion, blue-green, yellow
+方冪, 冪 (a square on a side) -> square area
+
+Two examples. The Duke of Lu has just beaten a much bigger state, and asks the man who told him when to strike how it was done:
+
+既克，公問其故。對曰：「夫戰，勇氣也。一鼓作氣，再而衰，三而竭。彼竭我盈，故克之。夫大國，難測也，懼有伏焉。吾視其轍亂，望其旗靡，故逐之。」
+
+When they had won, the duke asked him for the reason. "Fighting is a matter of nerve," he said. "The first roll of the drums gets it up, at the second it is sinking, at the third it is gone. Theirs was gone and ours was at its height, and so we beat them. But a big state is hard to see through, and I was afraid that they had men lying in wait. I looked at their wheel tracks, and they ran all over the place. I looked out at their flags, and they were drooping. So we went after them."
+
+A monk is talking with the Chan master Zhaozhou:
+
+問：「如何是道？」師曰：「牆外底。」曰：「不問這個。」師曰：「你問那個？」曰：「大道。」師曰：「大道透長安。」
+
+A monk asked, "What is the way?" The master said, "It's on the other side of the wall." "That's not the one I'm asking about." "Which one are you asking about?" "The great way." The master said, "The great way goes straight through to Chang'an."
+
+HOW EXACT
+The readers rely on every sentence of yours as if it were the author's. Every sentence is translated in full: nothing left out, nothing shortened, nothing added, no explanation, no bracket of yours; what needs explaining goes into the notes. Quantifiers, conditions, negations and comparisons keep their exact force (皆 all, 各 each, 凡 in every case, 莫不 none that does not, 不可 cannot, 不滿 less than). A mistake of the original is translated as it stands and entered in the notes as slip. Where he says nothing but a rule for calculating, it is a plain rule in English too: "Method: ..." with short imperatives.
+Numbers stand in figures (23; 1,640; 2/3; 5 3/7), with a comma from 1,000 up; a small number in running prose that counts nothing stays a word. Units stay in pinyin: bu, chi, cun, li, zhang, mu, qing, hu, dou, sheng, jin, liang, zhu, dan, jun, pi. 今有 at the beginning of a problem is "Suppose there is", 問 "Question:", 荅曰 or 答曰 "Answer:", 術曰 "Method:".
+Everything in \\Com{...} is small print in the old books, that is, commentary. Your English of it stands in \\Com{...} at the same place. Every \\Com{...} and every mark like {{B:a12}} or {{T5: $x^2$}} (write {{T5}}) appears exactly as often as in the original, at the place where it belongs. 《》 becomes a title with capitals and no brackets, 「」 becomes “ ”.
+
+THE INPUT
+The text comes in whole paragraphs. Each begins with its number in square brackets, such as [P02], and with the author and the place in round brackets, which you do not translate.
+
+THE ANSWER
+Exactly this form, with nothing before the first marker line and nothing after the last:
+=====BEGIN=====
+[P01] the translation of paragraph P01, on one line
+[P02] the translation of paragraph P02, on one line
+... every paragraph, each under its own number, in the same order
+=====END=====
+=====NOTES=====
+P01<TAB>kind<TAB>the words of the original<TAB>what you wrote<TAB>a short reason
+=====END NOTES=====
+<TAB> is one TAB character. The kind is one of: term (a technical word that is not in the glossary and whose English was a choice, at its first occurrence), slip (a mistake in the original: a misprint, a wrong sign, letter, number or reference), doubt (a place whose meaning you could not settle). When there is nothing to note, the notes part holds only its two marker lines.
+
+Numbers written in words stand in words. Names stand in the form usual in English (Baoxi, the Yellow Emperor, Li Shou, the Duke of Zhou, Zhang Cang, Geng Shouchang). A mistake of the original is translated as it stands and entered in the notes as slip. American spelling.
+
+#################### USER
+
+MARKS OF OUR EDITION
+In these paragraphs a remark of ours has to stand behind a certain word, because the old print is wrong there. Put the mark itself, for instance {{M:M145}}, into your English directly behind the words that it belongs to. The words of the former English in front of it are given, so that you find the place; what they say does not bind you.
+P0567: {{M:M145}} stood behind "… fference of the two totals, obtaining \(x+161\) as the high hypotenuse"; it says [this edition: the calculation gives the high altitude, \(64+161=225\)]
+P0597: {{M:M149}} stood behind "… condary rate (cilü). Multiply the provisional rate by it, placed above"; it says [this edition: the calculation gives twice this product: \(2\times 928\times 101{,}376-288\times 101{,}376=158{,}957{,}568\), as in the note that follows]
+P0617: {{M:M154}} stood behind "… ; base 9 and altitude 20, then their sum is 29 and their difference 11"; it says [this edition: 9 and 20 have no whole hypotenuse; 9 and 40 have, with sum 49 and difference 31]

@@ -1,0 +1,124 @@
+Translate these passages from an old Chinese book of mathematics into English. In every passage somebody is talking, to people who know what the talk is about. Read it until you see what is going on, and then say it in English in one go, the way they would say it today.
+
+Be aware that a lot of translations of these old works have a strange history behind them. You are trying to get across to the modern reader, in modern terms, what the author actually meant to say, while honoring the symbolism, the terminology, the culture and everything else that was particular to the author and the life they had. None of that is erased. Choose words that mean to the modern reader, or at least clearly show the modern reader, what the author was actually saying, with the connotations the author intended, even where a traditional translation has it differently.
+
+THE BOOK
+This is Master Sun's Mathematical Classic (about 400), with the notes of the editors of the 18th century.
+
+THE GLOSSARY
+What the words say, in Chinese: from the books these authors quote, from the commentators and the old dictionaries. The English is yours. The meaning goes into your sentence as far as English carries it; what is only explanation goes into the notes.
+神
+  陰陽不測之謂神。（周易·繫辭上）
+  利用出入，民咸用之謂之神。（周易·繫辭上）
+  神也者，妙萬物而為言者也。（周易·說卦）
+  萬物各得其和以生，各得其養以成，不見其事，而見其功，夫是之謂神。（《荀子·天論》）
+  聖而不可知之之謂神。（《孟子·盡心下》）
+  原夫兩儀之運，萬物之動，豈有使之然哉！莫不獨化於大虛，欻爾而自造矣。……故不知所以然，而況之神。（韓康伯 (4th c.) 注「陰陽不測之謂神」）
+
+九九
+  圓出于方，方出于矩，矩出于九九八十一。（《周髀算經》）
+
+TECHNICAL WORDS
+What the authors themselves say about them, and the English that all parts of our edition use for them.
+
+率；相與率 -> rate, rates   (numbers that stand in relation to one another); rates relative to one another
+  凡數相與者謂之率。率者，自相與通。（劉徽，李淳風）
+
+約；等數 -> reduce; common measure   (更相減損: subtract them from one another in turn)
+  以少減多，更相減損，求其等也。（劉徽，李淳風）
+
+均輸 -> fair transport   (the title of chapter 6)
+
+盈；不足；盈不足；朓，朒；假令 -> too much, the excess; not enough, the shortfall; too much and not enough   (method and title of chapter 7); 朓 and 朒 are said of the Moon that runs ahead and that lags behind; assume   (假令之數: the assumed numbers)
+  盈者謂之朓，不足者謂之朒，所出率謂之假令。（劉徽，李淳風）
+
+正；負 -> positive; negative
+  今兩算得失相反，要令正負以名之。（劉徽，李淳風）
+
+The others:
+今有; 又有 -> Suppose there is, Suppose there are; Again, there is   (opens a problem)
+問; 荅曰, 答曰; 術曰 -> Question:; Answer:; Method:   (what follows the colon begins with a capital letter)
+佛書 -> a Buddhist book
+天, 地, 人, 四時, 五行, 六律, 七星, 八風, 九州 -> Heaven, Earth, humankind, the four seasons, the five phases, the six pitch pipes, the seven stars, the eight winds, the nine provinces
+算 -> calculation; counting rod   (Numbers are laid out in rods, one row above the other)
+位 -> place, position   (頭位, 上位, 中位, 下位: leading, upper, middle and lower place)
+置 -> set out   (Put down a number in rods. 重置: set out in two layers)
+乘 -> multiply   (自相乘: multiply by itself. 相乘: multiply together. The same character counts carts in problem 5.18)
+除 -> divide; remove   (Take away once, or as often as possible)
+實 -> dividend   (Literally what is full)
+法 -> divisor; rule
+命 -> call out; name   (Call out a product from the table; name a remainder as a fraction of the divisor)
+并 -> add   (副并: make a duplicate and add. 未并者: those not yet added)
+減 -> subtract   (以少減多: subtract the lesser from the greater)
+半/倍 -> halve; double
+因 -> multiply   (By a single digit)
+進/退 -> advance; move back   (Move a row of rods to the left or to the right)
+不盡 -> not exhausted   (What a division leaves)
+奇 -> over; remainder   (In 7.15 the odd number, beside 耦, even)
+分 -> part; tenth   (九分之八: 8/9. Also the tenth of a cun, and a share of money)
+母/子 -> denominator; numerator   (Literally mother and child)
+互乘/維乘 -> cross-multiply
+約 -> reduce   (Divide both members of a fraction by their common measure)
+命分 -> name the parts   (Give a remainder as a fraction)
+平實 -> leveling dividend
+列數 -> number of listed items
+方 -> square; side of a square   (In 3.32 and 4.1 a block of 1,000 cubic chi)
+邪 -> diagonal
+周/徑 -> circumference; diameter
+積 -> area; volume; product   (Literally what is piled up)
+廣/長 -> width; length
+高/深 -> height; depth
+圓田/方田/邱田 -> round field; square field; hill field   (The area of the hill field is half its circumference times half its diameter)
+窖 -> cellar   (For grain. 圓窖, 方窖: round, rectangular)
+畝法 -> mu divisor   (240 square bu, the size of 1 mu)
+斛法 -> hu divisor   (1.62 cubic chi, the volume of 1 hu)
+堤/溝/渠 -> embankment; ditch; canal
+粟 -> millet   (In the hull. Also one grain of it)
+米 -> hulled grain
+糲米/粺米/糳米/御米 -> coarse, fine, polished and imperial hulled grain   (Four degrees of milling)
+飯 -> cooked grain   (糲飯: cooked coarse grain)
+功 -> labor   (秋程人功: the norm of a person's labor in autumn, 300 cubic chi of earth)
+絲/絹/綿/錦 -> silk; plain silk cloth; silk floss; brocade
+行; 位 -> column; position
+朱, 靑, 黃 -> vermilion, blue-green, yellow
+
+Two examples. The Duke of Lu has just beaten a much bigger state, and asks the man who told him when to strike how it was done:
+
+既克，公問其故。對曰：「夫戰，勇氣也。一鼓作氣，再而衰，三而竭。彼竭我盈，故克之。夫大國，難測也，懼有伏焉。吾視其轍亂，望其旗靡，故逐之。」
+
+When they had won, the duke asked him for the reason. "Fighting is a matter of nerve," he said. "The first roll of the drums gets it up, at the second it is sinking, at the third it is gone. Theirs was gone and ours was at its height, and so we beat them. But a big state is hard to see through, and I was afraid that they had men lying in wait. I looked at their wheel tracks, and they ran all over the place. I looked out at their flags, and they were drooping. So we went after them."
+
+A monk is talking with the Chan master Zhaozhou:
+
+問：「如何是道？」師曰：「牆外底。」曰：「不問這個。」師曰：「你問那個？」曰：「大道。」師曰：「大道透長安。」
+
+A monk asked, "What is the way?" The master said, "It's on the other side of the wall." "That's not the one I'm asking about." "Which one are you asking about?" "The great way." The master said, "The great way goes straight through to Chang'an."
+
+HOW EXACT
+The readers rely on every sentence of yours as if it were the author's. Every sentence is translated in full: nothing left out, nothing shortened, nothing added, no explanation, no bracket of yours; what needs explaining goes into the notes. Quantifiers, conditions, negations and comparisons keep their exact force (皆 all, 各 each, 凡 in every case, 莫不 none that does not, 不可 cannot, 不滿 less than). A mistake of the original is translated as it stands and entered in the notes as slip. Where he says nothing but a rule for calculating, it is a plain rule in English too: "Method: ..." with short imperatives.
+Numbers stand in figures (23; 1,640; 2/3; 5 3/7), with a comma from 1,000 up; a small number in running prose that counts nothing stays a word. Units stay in pinyin: bu, chi, cun, li, zhang, mu, qing, hu, dou, sheng, jin, liang, zhu, dan, jun, pi. 今有 at the beginning of a problem is "Suppose there is", 問 "Question:", 荅曰 or 答曰 "Answer:", 術曰 "Method:".
+Everything in \\Com{...} is small print in the old books, that is, commentary. Your English of it stands in \\Com{...} at the same place. Every \\Com{...} and every mark like {{B:a12}} or {{T5: $x^2$}} (write {{T5}}) appears exactly as often as in the original, at the place where it belongs. 《》 becomes a title with capitals and no brackets, 「」 becomes “ ”.
+
+THE INPUT
+The text comes in whole paragraphs. Each begins with its number in square brackets, such as [P02], and with the author and the place in round brackets, which you do not translate.
+
+THE ANSWER
+Exactly this form, with nothing before the first marker line and nothing after the last:
+=====BEGIN=====
+[P01] the translation of paragraph P01, on one line
+[P02] the translation of paragraph P02, on one line
+... every paragraph, each under its own number, in the same order
+=====END=====
+=====NOTES=====
+P01<TAB>kind<TAB>the words of the original<TAB>what you wrote<TAB>a short reason
+=====END NOTES=====
+<TAB> is one TAB character. The kind is one of: term (a technical word that is not in the glossary and whose English was a choice, at its first occurrence), slip (a mistake in the original: a misprint, a wrong sign, letter, number or reference), doubt (a place whose meaning you could not settle). When there is nothing to note, the notes part holds only its two marker lines.
+
+Numbers written in words stand in words. Names stand in the form usual in English (Baoxi, the Yellow Emperor, Li Shou, the Duke of Zhou, Zhang Cang, Geng Shouchang). A mistake of the original is translated as it stands and entered in the notes as slip. American spelling.
+
+#################### USER
+
+MARKS OF OUR EDITION
+In these paragraphs a remark of ours has to stand behind a certain word, because the old print is wrong there. Put the mark itself, for instance {{M:M1}}, into your English directly behind the words that it belongs to. The words of the former English in front of it are given, so that you find the place; what they say does not bind you.
+P0009: {{M:M1}} stood behind "… chi make 1 zhang (丈); 10 zhang make 1 yin (引); 50 yin make 1 duan (端)"; it says [this edition: the Song print has 50 chi, which fits the measures that follow]
+P0035: {{M:M9}} stood behind "… multiply 108 gives 8748; divided among 54 persons, each person gets 62"; it says [this edition: 8748 divided by 54 is 162, as in the Song print]
