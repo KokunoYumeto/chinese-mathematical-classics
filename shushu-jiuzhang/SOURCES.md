@@ -28,7 +28,7 @@ The transcription leaves out every counting board. Claude Opus 5.6 (Anthropic, e
 
 - The print: *Siku quanshu*, Wenyuange copy, volume 797 ([scan on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0797%E5%86%8A.djvu)).
 
-In 352 passages a figure or a word of the print does not fit the calculation or the sense. The Chinese keeps them, the English marks them with "this edition", and the reader ends with a list of them.
+In 354 passages a figure or a word of the print does not fit the calculation or the sense. The Chinese keeps them, the English marks them with "this edition", and the reader ends with a list of them.
 
 The passages 12.1, 14.1, 26.1, 28.1 and 51.1 of the older data files continue the sentence of the passage before them and are now joined to it.
 
