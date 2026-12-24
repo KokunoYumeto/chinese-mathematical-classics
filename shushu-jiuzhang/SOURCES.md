@@ -34,10 +34,6 @@ The passages 12.1, 14.1, 26.1, 28.1 and 51.1 of the older data files continue th
 
 The line 54.15 of the transcription is navigation of the website and no part of the work; it is left out since 24 December 2026.
 
-The line 54.15 of the transcription is navigation of the website and no part of the work; it is left out since 24 December 2026.
-
-The line 54.15 of the transcription is navigation of the website and no part of the work; it is left out since 24 December 2026.
-
 The sections below are the records of the second reading of November 2026. They describe the text and the typesetting as they were then; the XeLaTeX sources and the font subsets they name are in the history of this repository.
 
 ## Second-pass provenance

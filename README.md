@@ -44,6 +44,10 @@ All of this was done under the coordination of Floris Alderliefste, who checked 
 
 **The English.** GPT-6.2 Sol (OpenAI, reasoning effort max) translated all four works anew from the corrected Chinese on 24 December 2026. It was told how the author's voice is to be kept and given a glossary for each book; that instruction is in `translation-20261224/`. Claude Opus 5.6 (effort high) then read every passage beside the Chinese, and Claude Opus 5.6 (effort max) decided the findings, set one word for each term, wrote the glossaries, whose references were looked up on the pages named, and made the readers. To see how closely the reading was done, 258 words and numbers had been changed in the copies that were read; the readers found 257 of them, and the last was corrected as well.
 
+**Why we say that the print is wrong.** The Chinese keeps every reading of the print. A place is marked "this edition" when two things are settled. It was looked up in the scan, so that the fault is in the book and not in our copy. And the right reading follows from the calculation, from the same words elsewhere in the book, or from the sense; the note says what is needed. How the prints were read is told for each work in `translation-20261224/README.md`.
+
+**What we learned.** The four works were translated in 43 parts that know nothing of each other. The same unit came back with different names in different books: 石 was *dan* in the *Nine Sections* and *shi* in the *Nine Chapters*, 匹 was *pi* in two works and *bolt* in *Master Sun*. A list of every term and unit with its English over all four works showed it. And who speaks in a note is told only by the layout of the Chinese. The names of the commentators were first carried over from the older English by program; in about fifty passages a name was missing or stood in the wrong place, until the two texts were compared name by name.
+
 | Work | Passages | Changes to the new English |
 |---|---|---|
 | *Master Sun* | 166 | [62](sunzi-suanjing/translation-20261224/changes.tsv) |

@@ -5,9 +5,14 @@ GPT-6.2 Sol (OpenAI, reasoning effort max) translated the corrected Chinese of M
 | File | Content |
 |---|---|
 | `instruction.txt` | What the translator was told. The glossary at its end is that of the whole book; each part was sent with the lines whose words occur in it. |
+| `brief-for-the-readers.md` | What the readers were told. |
 | `english-as-returned.jsonl` | The translation as the model gave it, one passage a line. `\Com{...}` marks what stands in small print. |
 | `findings-of-the-readers.tsv` | 36 findings of the readers, with their proposals. Some were not followed. |
 | `changes.tsv` | 62 changes that were made: the words before and after, and the reason. "reader" stands for a finding of the readers, the rest was found in checks of the whole book. |
-| `test-with-planted-changes.tsv` | To see how closely the reading was done, 12 words or numbers had been changed in the copies that were read, without a word to the readers. They found all of them. |
+| `test-with-planted-changes.tsv` | To see how closely the reading was done, 12 words or numbers had been changed in the copies that were read. The readers knew that there were such changes, but not where or how many. They found all of them. |
+
+## Why we say that the print is wrong
+
+The Chinese keeps every reading of the print. A place is marked "this edition" when two things are settled. It was looked up in the scan, so that the fault is in the book and not in our copy. And the right reading follows from the calculation, from the same words elsewhere in the book, or from the sense; the note says what is needed. Every page of the print was read beside our text. The page on the text at the end of the reader names the six places.
 
 The English of October and November 2026 is in the history of this repository, in the version of 23 December 2026.

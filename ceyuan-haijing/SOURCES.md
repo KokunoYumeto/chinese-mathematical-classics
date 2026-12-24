@@ -23,11 +23,7 @@ Claude Opus 5.6 (Anthropic, effort extra high) calculated the 1,459 expressions 
 - The print: *Siku quanshu*, Wenyuange copy, volume 798 ([scan on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0798%E5%86%8A.djvu)).
 - The diagram of the reader is drawn after the one of the print, in exact proportion.
 
-In 80 passages a figure, a stroke or a word of the print, or a note of the Siku editors, does not fit the calculation or the sense. The Chinese keeps them, the English marks them with "this edition", and the reader has a table of them with the calculation.
-
-Four lines of the transcription (1.11, 10.7, 19.9 and 25.16) are navigation of the website and no part of the work; they are left out since 24 December 2026.
-
-Four lines of the transcription (1.11, 10.7, 19.9 and 25.16) are navigation of the website and no part of the work; they are left out since 24 December 2026.
+In 80 passages a figure, a stroke or a word of the print, or a note of the Siku editors, does not fit the calculation or the sense. The Chinese keeps them, the English marks them with "this edition", and the reader has a table of them with the calculation. On 24 December 2026 every place of the table was looked up in the scan once more; all of them stand there as the table says.
 
 Four lines of the transcription (1.11, 10.7, 19.9 and 25.16) are navigation of the website and no part of the work; they are left out since 24 December 2026.
 
