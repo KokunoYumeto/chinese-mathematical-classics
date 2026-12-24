@@ -8,7 +8,7 @@ GPT-6.2 Sol (OpenAI, reasoning effort max) translated the corrected Chinese of t
 | `brief-for-the-readers.md` | What the readers were told. |
 | `english-as-returned.jsonl` | The translation as the model gave it, one passage a line. `\Com{...}` marks what stands in small print. |
 | `findings-of-the-readers.tsv` | 116 findings of the readers, with their proposals. Some were not followed. |
-| `changes.tsv` | 278 changes that were made: the words before and after, and the reason. "reader" stands for a finding of the readers, the rest was found in checks of the whole book. |
+| `changes.tsv` | 281 changes that were made: the words before and after, and the reason. "reader" stands for a finding of the readers, the rest was found in checks of the whole book. |
 | `test-with-planted-changes.tsv` | To see how closely the reading was done, 114 words or numbers had been changed in the copies that were read. The readers knew that there were such changes, but not where or how many. They found all of them. |
 
 ## Why we say that the print is wrong

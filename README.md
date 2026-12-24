@@ -51,9 +51,9 @@ All of this was done under the coordination of Floris Alderliefste, who checked 
 | Work | Passages | Changes to the new English |
 |---|---|---|
 | *Master Sun* | 166 | [62](sunzi-suanjing/translation-20261224/changes.tsv) |
-| *Nine Chapters* | 685 | [107](jiuzhang-suanshu/translation-20261224/changes.tsv) |
-| *Sea Mirror* | 817 | [161](ceyuan-haijing/translation-20261224/changes.tsv) |
-| *Nine Sections* | 1,100 | [278](shushu-jiuzhang/translation-20261224/changes.tsv) |
+| *Nine Chapters* | 685 | [108](jiuzhang-suanshu/translation-20261224/changes.tsv) |
+| *Sea Mirror* | 817 | [162](ceyuan-haijing/translation-20261224/changes.tsv) |
+| *Nine Sections* | 1,100 | [281](shushu-jiuzhang/translation-20261224/changes.tsv) |
 
 **The older English** was made by Claude Opus 5.5 (effort max) in October 2026, read against the Chinese and corrected by GPT-6 Astra (OpenAI, ChatGPT Pro mode) on 28 and 29 November, and corrected again by Claude Opus 5.6 on 22 December. It kept close to the Chinese and read stiffly. It is in the history of this repository, last in [the version of 23 December](https://github.com/KokunoYumeto/chinese-mathematical-classics/tree/12be7cb).
 
