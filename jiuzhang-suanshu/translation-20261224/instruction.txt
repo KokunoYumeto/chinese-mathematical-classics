@@ -1,0 +1,179 @@
+You are translating a classical mathematical book into English, for a printed edition in which the original and your English stand together. It is the Nine Chapters on the Mathematical Art, the classic of Chinese mathematics (first century at the latest), the whole book, with the preface and the commentary of Liu Hui (263) and the notes of Li Chunfeng and his colleagues (656).
+The readers are mathematicians who do not read Chinese. They will rely on every sentence of yours as if it were the author's.
+
+THE INPUT
+The text comes in whole paragraphs. Each begins with its number in square brackets, such as [P07]. You get a part of it, from beginning to end without a gap; lines between === marks are the headings of its parts, only to read. The commentary, which the old books print in small characters, stands in \Com{...}. In this book most of it is by Liu Hui, who argues, proves and speaks for himself; what begins with 臣淳風等謹按 is by Li Chunfeng and his colleagues, who present it to the emperor; short notes on a character of the text are by Dai Zhen and later editors. Its English stands in \Com{...} at the same place, and one that stands in the middle of a sentence stays there. 
+
+THE ANSWER
+Exactly this form, with nothing before the first marker line and nothing after the last:
+=====BEGIN=====
+[P01] the translation of paragraph P01, on one line
+[P02] the translation of paragraph P02, on one line
+... every paragraph, each under its own number, in the same order
+=====END=====
+=====NOTES=====
+P01<TAB>kind<TAB>the words of the original<TAB>what you wrote<TAB>a short reason
+=====END NOTES=====
+<TAB> is one TAB character. The kind is one of: term (a technical word that is not in the glossary and whose English was a choice, at its first occurrence), slip (a mistake in the original: a misprint, a wrong sign, letter, number or reference), doubt (a place whose meaning you could not settle). When there is nothing to note, the notes part holds only its two marker lines.
+
+THE RULES
+1. Every sentence is translated in full. No word, clause, sentence or note of the original is left out, shortened or summarized, and nothing is added: no explanation, no comment, no modern name, no bracket of yours. The paragraphs stay as they are. 
+2. Marks and numbers. Every \Com{...} and every other mark appears exactly as often as in the original. Words never become formulas. Chinese writes its numbers in characters, as other languages write them in figures: numbers of problems, quantities, tables and reckonings stand in figures (23; 1,640; the fraction 三分之二 is 2/3, the mixed number 五 and 七分之三 is 5 3/7), with a comma from 1,000 up; a small number in running prose that counts nothing to be reckoned with stays a word (the five phases, the three lights). No number is corrected, rounded or left out. The brackets 《》 round a title and 「」『』 round a quotation do not go into the English: a title gets capitals and no brackets, a quotation stands in “ ”, and what stands in （） stands in ( ).
+3. The numbers of the paragraphs are copied exactly.
+4. The author's voice is the heart of the work: see THE VOICE below. Keep the original imagery. Be exactly as formal as the author intended to sound: if the English sounds more formal than the author would have sounded to their audience then, it is too formal; if it sounds less formal, it is not formal enough. The first person singular is "I", the plural is "we". What he calls obvious, he calls obvious in English. His notation, his letters, his numbering, his names of quantities and his historical expressions stay his.
+5. A mistake of the original is translated as it stands and entered in the notes as slip.
+6. Names of persons stand in the form usual in English (Liu Hui, Li Chunfeng, Dai Zhen, Baoxi, the Yellow Emperor, Li Shou, the Duke of Zhou, Zhang Cang, Geng Shouchang) and in pinyin without tones; the Nine Chapters is the English title of the book.
+7. Technical words follow the glossary below, everywhere the same. Where a word of the glossary is used in its ordinary, untechnical meaning, translate the meaning. A technical word that is not in the glossary gets the standard English term of its field.
+8. Quantifiers, conditions, negations and comparisons are translated with their exact force. "皆" all, "各" each, "凡" in every case, "莫不" none that does not, "未有" there has never been, "輒" each time, "不可" cannot, "斯可" that will do, "幾何", "㡬何" how many or how much, "不滿" less than, "以上" or more. When a sentence can be read in two ways, the mathematics around it decides.
+
+THE VOICE
+Mathematicians read this book for pleasure. They know its theorems or can look them up; they come for the person who wrote it. Your translation is right when a reader who knows the original says: yes, that is how he talks.
+a. Listen first. Read the whole part before you translate a word. How long are his sentences, and where do they land? When does he say "I"? When does he turn to the reader? What excites him, what bores him, whom does he admire, whom does he needle, where is he joking with a straight face?
+b. Imagine that he is speaking today. He is the same person, with the same temper, the same pace and the same jokes, and he uses the English that people use now: a reader of today takes in every sentence at first reading. What was ordinary in his language is ordinary in yours, and what was unusual in it stays unusual. No old-fashioned words to make him sound old, and no slang that would tie him to this year.
+c. His voice is what he chose. The grammar of Chinese and the learned manner of his time made everybody write certain things in a certain way; that is not his voice, and it becomes good English. What he could have said in another way and did not is his: the word he picked, the order in which he lets you learn things, the point where he stops, the aside he could have left out, the short sentence after a long one. That is kept.
+d. Before every paragraph, settle for yourself what he is doing in it: telling a story, boasting, confessing, warning, teasing, thanking, settling an account, losing patience, enjoying himself, or simply working. Then write it so that the English reader feels him do it.
+e. What he puts at the front or at the end of a sentence for force stands in a place of force in English too. A short sentence stays short. A long sentence that climbs has to climb, and to arrive; where English cannot carry it to the end, divide it at the point where he himself draws breath, with nothing lost.
+f. The small words carry his attitude: 夫, 則, 卽, 故, 乃, 葢, 哉, 乎, 焉, 耳, 矣, 但, 又, 亦. Give each its effect, by a word, by the word order or by the rhythm. None of them simply disappears.
+g. You are not playing him, and you are not removing him. Dry stays dry, proud stays proud, angry stays angry, a commandment stays a commandment, and what he felt while he wrote a sentence can be felt in yours. Do not polish him and do not act him: no joke, no warmth, no emphasis and no exclamation mark that he did not write.
+h. In proofs his voice is the pace: how he begins, how fast he moves, what he calls trivial, how he stops.
+i. Technical terms follow the glossary. Every other word is free, as long as meaning, strength and certainty stay the same.
+j. "Der Leser ... er" and "le lecteur ... il" are "the reader ... they". The pronoun follows the noun, as it does for a table, and says nothing about who is reading; the same goes for der Mathematiker, le géomètre, ein Wanderer. Put no man in where he did not write one. Where he does speak of men (Mann, Herr, homme, vir), it stays: that is what he said.
+What makes a translation dead, and does not stand in yours: a noun where English has a verb ("the determination of x", "by application of"); "possess" for have, "obtain" in every other line, "there results", "it is to be remarked that", "is to be regarded as", "with regard to", "in this manner"; thereby, whereby, therein, wherein, thereof, hereby, inasmuch as; the word order of the original taken over ("In this I succeeded"); "respectively" where English can do without it; the smooth tone of an advertisement (crucial, key, powerful, elegant, "it is worth noting") where he has a plain word; one sentence after another of the same length.
+When you have finished, read your English aloud without the original. Where it goes dead, go back, see what he was doing there, and say it again in English.
+American spelling. No modern terms that the author did not have.
+
+BEFORE YOU ANSWER
+Nobody can answer questions while you work: decide every point yourself and enter what stays doubtful in the notes.
+Compare your translation with the original sentence by sentence: that nothing is missing, that nothing is added, that every number is there, that negations and conditions are right.
+
+GLOSSARY
+今有; 又有 -> Suppose there is, Suppose there are; Again, there is   (opens a problem)
+問; 荅曰, 答曰; 術曰 -> Question:; Answer:; Method:   (what follows the colon begins with a capital letter)
+八卦; 爻 -> eight trigrams; line of a trigram or hexagram
+九九 -> the nine nines   (the multiplication table)
+兩儀; 四象 -> the two modes; the four images
+九數; 九章 -> the nine kinds of calculation; the Nine Chapters
+牟合方蓋; 合蓋 -> matched square umbrella; combined umbrella   (what two cylinders have in common in a cube)
+術曰, 又術曰, 一術, 其一術 -> Method:, Another method:, One method:, One of the methods:   (what follows the colon begins with a capital letter)
+今有術; 重今有 -> the "Suppose there is" method; the repeated "Suppose there is"
+置, 列置 -> set out   (立: set up)
+副并, 副置, 副 -> add them on the side; set out on the side; the sum on the side   (a second set of rods beside the first)
+未并者 -> those not added
+各自爲實, 各自爲列實 -> each separately as a dividend, … as an entry dividend
+爲法, 爲實 -> as the divisor, as the dividend   ("A makes the divisor" is good where the sentence needs it)
+實如法而一 -> divide the dividend by the divisor
+實如法得一尺 -> divide the dividend by the divisor to get the number of chi
+N而一, 以N除之 -> divide by N
+除 -> divide; remove, take away   (by the sense)
+報除; 連除; 并除 -> divide in return; divide jointly; divide in one step
+乘, 自乘, 相乘, 再自乘 -> multiply, multiply by itself, multiply together, multiply by itself twice
+徧乘; 直除 -> multiply throughout; eliminate directly (chapter 8)   (直除 is repeated subtraction of one column from another)
+互乘, 維乘 -> cross-multiply
+并, 合 -> add; combine   (并之: add them)
+減, 損, 益 -> subtract, diminish, increase
+約; 等數 -> reduce; common measure   (17.12 等數旣密: the numbers of the comparison)
+母, 子; 通; 通分內子 -> denominator, numerator; make commensurable; convert into parts and add in the numerator
+齊; 同 (as terms) -> homogenize; equalize   (同 in ordinary use: the same)
+率; 相與率 -> rate; rates relative to one another
+所有數, 所有率, 所求率, 所求數 -> given number, given rate, sought rate, sought number
+衰分; 衰; 列衰; 返衰 -> graded distribution; proportional part; arrayed proportions; inverse proportions
+盈, 有餘; 不足, 朒; 適足 -> excess; deficit; exactly sufficient
+出率 (ch. 7) -> the rates paid
+假令 -> suppose, assume   (in chapter 7 always assume: 假令之數, the assumed numbers)
+方程; 行; 位 -> rectangular arrays; column; position
+正, 負 -> positive, negative
+同名相除, 異名相益 -> the same names are subtracted from each other, different names are added to each other
+正無入負之, 負無入正之 -> a positive with nothing against it is made negative, a negative with nothing against it is made positive   (the second rule in the same way)
+開方; 開立方; 開立圓; 開之 -> extract the square root; extract the cube root; extract the sphere; extract the root
+借一算; 超一等; 議 -> borrow one counting rod; skip one place; estimate
+定法; 方, 廉, 隅 -> fixed divisor; square, edge, corner
+冪, 幂, 羃 -> area   (square on a side: 方冪 square area)
+朱, 靑, 黃 -> vermilion, blue-green, yellow
+句, 股, 弦; 句股差 -> base, altitude, hypotenuse; difference of base and altitude
+矩 -> gnomon
+出入相補; 以盈補虛 -> going out and coming in, they complement each other; the excess fills the gap
+廣, 從; 袤; 高; 深; 徑; 周 -> breadth, length; length; height; depth; diameter; circumference
+積 -> area (of a field), volume (of a solid), product
+觚: 六觚, 十二觚 -> hexagon, 12-gon, 24-gon, 48-gon, 96-gon   (觚 alone: corner, or side, by the sense)
+弧, 弧田; 矢; 宛田; 環田; 圭田; 邪田; 箕田 -> arc, arc field; arrow; domed field; annular field; jade-tablet field; slanted field; dustpan field   (the jade-tablet field is a triangle)
+密率; 徽術 -> precise rate; Hui's method   (徽 is Liu Hui)
+立方, 立圓, 丸; 棊 -> cube, sphere, ball; block
+壍堵, 陽馬, 鼈臑 -> qiandu, yangma, bienao   (the Chinese names stay)
+芻甍, 芻童, 羨除, 曲池, 盤池, 冥谷 -> hay ridge, hay stack, tomb passage, curved pool, basin pool, dark valley
+方錐, 圓錐; 方亭, 圓亭; 方堡壔, 圓堡壔; 圓囷 -> square pyramid, circular cone; square pavilion, round pavilion; square fort-mound, round fort-mound; round granary
+城, 垣, 隄, 溝, 壍, 渠 -> city wall, wall, dike, ditch, moat, canal
+穿地, 壤, 堅, 墟 -> excavated ground, loose earth, compacted earth, pit
+功, 人功, 程功 -> labor, a person's labor, labor norm   (程: norm; 程行: norm of travel)
+均輸; 僦; 傭 -> equitable transport; hire (carts); hired labor
+粟, 米; 糲, 粺, 糳, 御 -> millet, hulled grain; coarse, fine, polished, imperial   (糲米: coarse hulled grain)
+小䵂, 大䵂; 糲飯, 粺飯, 糳飯, 御飯 -> fine wheat meal, coarse wheat meal; cooked coarse (fine, …) grain
+菽, 荅, 麻, 麥, 稻, 豉, 飱, 熟菽, 糱 -> soybeans, small beans, hemp seed, wheat, paddy rice, fermented beans, soaked cooked grain, cooked soybeans, malt
+上禾, 中禾, 下禾; 秉; 實 (of grain) -> top-grade, middle-grade, low-grade grain; bundle; yield
+錢 -> cash
+人 -> person, people   (in calculations of labor as well)
+甲, 乙, 丙, 丁, 戊 -> A, B, C, D, E
+臣淳風等謹按 -> Your servant Chunfeng and his colleagues respectfully note:
+按 -> I note: in Liu Hui's commentary; Note: in that of the later editors
+訖; 卽得 -> when this is done; and one gets the answer
+通率; 相當之率 -> commensurable rates; corresponding rates
+所有行率; 邪行率, 南行率, 東行率 -> given rate of travel; slantwise, southward, eastward rate
+功; 定功; 傭價; 課 -> labor; fixed labor; wage; task   (課於: compared with)
+載輸; 往來; 經賦 -> loading and unloading; going and returning; regular levy
+畝法, 里法 -> mu divisor, li divisor
+設差 -> difference of the suppositions
+無入; 頭位 -> with nothing to enter; head position
+見句, 見股 -> actual base, actual altitude
+從法 -> appended divisor   (the coefficient of the first power; 從 is "appended" in the other books too)
+規 -> compasses
+絡絲, 生絲, 練絲, 靑絲, 縑, 素 -> reeled, raw, refined, blue silk, double-thread silk, plain silk
+訛舛不可通; 遂不可通 -> corrupt and confused and cannot be made sense of; so that it became unintelligible
+算 -> calculation; counting rod; tax unit   (Numbers are laid out in rods. In 11.15 the unit by which households are taxed)
+法 -> divisor
+分 -> part   (三分之二: 2/3. Also a tenth of a cun)
+合分/減分/課分 -> combining fractions, subtracting fractions, comparing fractions
+平分/經分/乘分 -> equalizing fractions, dividing fractions, multiplying fractions
+通/通分 -> make commensurable; convert into parts   (通分內子: convert into parts and add in the numerator)
+太半/少半 -> 2/3; 1/3   (Literally greater half and lesser half)
+同名/異名 -> the same name; different names   (Of the same sign; of opposite signs)
+方田 -> rectangular fields
+圓田 -> circular field
+堢壔 -> fort-mound   (方: a square prism. 圓: a cylinder)
+表 -> gnomon; pole   (An upright rod, for shadows and for sighting)
+邑 -> town
+禾/秉 -> grain; bundle   (In the ear. 上禾, 中禾, 下禾: top-grade, middle-grade, low-grade grain)
+絲/縑/素 -> silk; double-thread silk; plain silk
+稅 -> tax
+息 -> interest
+耗 -> loss
+
+######## USER
+WHAT COMES BEFORE (only to read; not to be translated)
+又術曰：周徑相乘，四而一。\Com{此周與上觚同耳。周徑相乘，各當以半，而今周徑兩全，故兩母相乘爲四，以報除之。於徽術，以五十乘周，一百五十七而一，卽徑也；以一百五十七乘徑，五十而一，卽周也。新術徑率猶當微少。據周以求徑，則失之長；據徑以求周，則失之短。諸據見徑以求羃者，皆失之於微少；據周以求羃者，皆失之於微多。}\Com{臣淳風等謹依密率，以七乘周，二十二而一，卽徑；以二十二乘徑，七而一，卽周。依術求之，卽得。}
+又術曰：徑自相乘，三之，四而一。\Com{按圓徑自乘爲外方，三之，四而一者，是爲圓居外方四分之三也。若令六觚之一靣乘半徑，其羃卽外方四分之一也。因而三之，卽亦居外方四分之三也。是爲圓裏十二觚之羃耳。取以爲圓，失之於微少。於徽新術，當徑自乘，又以一百五十七乘之，二百而一。}\Com{臣淳風等謹按密率：令徑自乘，以十一乘之，十四而一，卽圓羃也。}
+又術曰：周自相乘，十二而一。\Com{六觚之周，其於圓徑，三與一也。故六觚之周自相乘爲羃，若圓徑自乘者九方。九方凡爲十二觚者十有二，故曰十二而一，卽十二觚之羃也。今此令周自乘，非但若爲圓徑自乘者九方而已。然則十二而一，所得又非十二觚之類也。若欲以爲圓羃，失之於多矣。以六觚之周，十二而一可也。於徽新術，直令圓周自乘，又以二十五乘之，三百一十四而一，得圓羃。其率三百一十四者，周自乘之羃也。置周數六尺二寸八分，令自乘，得羃三十九萬四千三百八十四分；又置圓羃三萬一千四百分。皆以一千二百五十六約之，得此率。}\Com{臣淳風等謹按：方靣自乘，卽得其積。圓周求其羃，股率乃通。但此術所求，用三一爲率。圓田正法，半周及半徑以相乘。今乃用全周自乘，故須以十二爲母。何者？據全周而求半周，則須以二爲法；就全周而求半徑，復假六以除之。是二六相乘，除周自乘之數。依密率，以七乘之，八十八而一。}
+今有麥一斗，欲爲大䵂，問得幾何？荅曰：爲大䵂一斗二升。
+術曰：以麥求大䵂，六之，五而一。\Com{臣淳風等謹按：大䵂之率五十有四，合以大䵂數乘此率。術欲從省，先以等數九約之，所求之率得六，所有之率得五也。}
+今有出錢一百六十，買瓴甓十八枚，\Com{瓴甓，甎也。}問枚幾何？荅曰：一枚八錢九分錢之八。
+術曰：下有三分，以一爲六，半爲三，三分之一爲二，并之得一十一，爲法。置田二百四十步，亦以一爲六乘之，爲實。實如法得從歩。
+今有田廣一步半、三分步之一、四分步之一，求田一畝，問從幾何？荅曰：一百一十五步五分步之一。
+術曰：下有四分，以一爲一十二，半爲六，三分之一爲四，四分之一爲三，并之得二十五，以爲法。置田二百四十步，亦以一爲一十二乘之，爲實。實如法而一，得從步。
+休寧戴震東原。開方圖 \Com{注內稱黃甲幂者，卽初商所除方幂；稱黃乙幂、兩朱幂者，卽次商所除隅幂及兩廉幂；稱兩靑幂者，卽三商所除兩廉幂。凡次商以下皆有隅、有兩廉。}
+祖暅之開立圓術曰：以二十一乘積，十一而一，開立方除之，卽立圓徑。其意何也？取立方棊一枚，令立樞於左後之下隅，從規去其右上之廉；又合而橫規之，去其前上之廉、右前之廉。於是立方之棊分而爲四：規內棊一，謂之內棊；規外棊三，謂之外棊。更合四棊，復横斷之。以句股言之，令餘高爲句，內棊斷上方爲股，本方之數，其弦也。句股之法，以句幂減弦幂，則餘爲股幂。若令餘高自乘，減本方之幂，餘卽內減棊斷上方之幂也。本方之幂，卽外四棊之斷上幂。然則餘高自乘，卽外三棊之斷上幂矣。不問高卑，勢皆然也。\Com{以上借立方棊以論立圓，而所言僅及句股弦與平幂，不足見圓術，當有脫誤。}
+故曰丸居立方三分之一也。\Com{此句舛誤。據上言「置三分之二，以三乘之，如四而一」，乃丸居立方二分之一，非三分之一。况以上眀祖氏圓術，其率乃丸居立方二十一分之十一，下云「圓徑再自乘，十一乘之，如二十一而一」是也。若二分之一，於祖氏術不恊矣。又祖氏方幂率十四，圓幂率十一，亦不得用方幂四、圓幂三之疎率以解祖氏說。自「祖暅之開立方圓術曰」至此，似因傳寫旣訛，後人妄加竄改，遂不可通。今考立方與圓囷，猶之平方與平圓也，其率亦方積十四，圓囷積十一，而丸居圓囷三分之二，與十四分之十一通之，分母乘分母得四十二，分子乘分子得二十二，是爲丸居立方四十二分之二十二，卽二十一分之十一也。祖氏求圓囷、立圓、平圖三法，本條貫爲一。}
+今有𡨋谷，上廣二丈，袤七丈；下廣八尺，袤四丈；深六丈五尺。問積幾何？荅曰：五萬二千尺。載土往來二百步，載輸之間一里，程行五十八里；六人共車，車載三十四尺七寸。問人到積尺及用徒各幾何？荅曰：人到二百一尺五十分尺之十三；用徒二百五十八人一萬六十三分人之三千七百四十六。
+術曰：以一車積尺乘程行步數，爲實；置今往來步數，加載輸之間一里，以車六人乘之，爲法；除之，所得卽一人所到尺。\Com{按此術今有之義。以載輸及往來并得五百步，爲所有行率；車載三十四尺七寸，爲所求到土率；程行五十八里，通之爲步，爲所有數；而今有之，所得則一車所到。欲得人到者，當以六人除之，卽得。術有分，故亦更令乘法而并除者，亦用以半尺數以爲一人到土率，六人乘五百步爲行率也。又可以五百步爲行率，令六人約半積尺數爲一人到土率，以載土術入之。入之者，亦可求返數也。要取其會通而已。術恐有分，故令乘法而并除。以所到約積尺，卽用徒人數者，以一人所積尺除其衆積，故得用徒人數也。}以所到約積尺，卽用徒人數。
+今有委粟平地，下周一十二丈，高二丈。問積及爲粟幾何？荅曰：積八千尺，\Com{於徽術，當積七千六百四十三尺一百五十七分尺之四十九。臣淳風等謹按：依密率，爲積七千六百三十六尺十一分尺之四。}爲粟二千九百六十二斛二十七分斛之二十六。\Com{於徽術，當粟二千八百三十斛一千四百一十三分斛之一千二百一十。臣淳風等謹按：依密率，爲粟二千八百二十八斛九十九分斛之二十八。}
+今有負籠重一石一十七斤，行七十六步，五十返。今負籠重一石，行百步，問返幾何？荅曰：五十七返二千六百三分返之一千六百二十九。
+術曰：以故所行步數乘故籠重斤數，爲法。\Com{此法謂負一斤一返所行之積步也。}今籠重斤數乘今步，又以返數乘之，爲實。實如法得一返。\Com{按：此法，負一斤一返所行之積步；此實者，一斤一日所行之積步。故以一返之課除終日之程，卽是返數也。}
+\Com{臣淳風等謹按：此術所行步多者得返少，所行步少者得返多。然則所行者，今返率也。故令所得返乘今返之率爲實，而以故返之率爲法，今有術也。按：此負籠又有輕重，於是爲術者因令重者得返少，輕者得返多，故又因其率以乘法實者，重今有之義也。然此意非也。按：此籠雖輕而行有限，籠過重則人力遺。力有遺而術無窮，人行有限而籠輕重不等，使其有限之力隨彼無窮之變，故知此術率乖理也。若故所行有空行返數，設以問者，當因其所負以爲返率，則今返之數可得而知也。假令空行一日六十里，負重一斛行四十里，減重一斗進二里半，負重三斗以下與空行同。今負籠重六斗，往還行一百步，問返幾何？荅曰：一百五十返。術曰：置重行率，加十里，以里法通之，爲實；以一返之步爲法。實如法而一，卽得也。}
+臣淳風等謹按：爲衰。於今有術，副并爲所有率，未并者各爲所求率，以賦卒人數爲所有數。此術以别考，則意同，以廣異聞，故存之也。\Com{「爲衰」二字上有脫文，當云「各令居所及行道日數約縣卒爲衰」。}
+計經賦之率，旣有戸算之率，亦有遠近、貴賤之率。此二率者，各自相與通。通則甲二十，乙十二，丙七，丁十三，戊五。一斛之費謂之錢率。錢率約戸率者，則錢爲母，戸爲子。子不齊，令母互乘爲齊，卽衰也。若其不然，以一斛之費約戸數取衰，並有分，當通分内子約之，於算甚繁。此一章皆相與通功共率，畧相依似。以上二率、下一率，亦可放此，從其簡易而已。又以分言之，使甲一戸出二十分斛之一，乙一戸出十八分斛之一，各以戸數乘之，亦可得一縣凡所當輸，俱未衰也。乘之者，乘其子，母報除之。以此觀之，則以一斛之費約戸數者，其意不異矣。然則可置一斛之費而反衰之，約戸以乘戸數爲衰也。合分注曰：「母除爲率，率乘子爲齊。」反衰注曰：「先同其母，各以分母約其子爲反衰。」施其率爲算，旣約且不妨處下也。\Com{計經賦之率至此多舛誤不可通。}
+術曰：以下三節分四升爲下率，以上四節分三升爲上率。\Com{謂之率者，以四節、三節爲分母，三升、四升爲分子，母互乘子，得上率九，下率十六，母相乘得十二。}上下率以少減多，餘爲實。\Com{十六減九，餘七。}置四節、三節，各半之，以減九節，餘爲法。實如法得一升，卽衰相去也。\Com{以十二通五節半，得六十六，爲一升之率。}
+術曰：假令醇酒五升，行酒一斗五升，有餘一十；令之醇酒二升，行酒一斗八升，不足二。\Com{此下有脫文，當云：各以盈、不足維乘之，并爲實；并盈、不足爲法；實如法而一，得二酒之數。}
+術曰：假令一十五日，不足三百三十七里半；令之一十六日，多一百四十里。以盈、不足維乘假令之數，并而爲實；并盈、不足爲法；實如法而一，得日數。不盡者，以等數除之而命分。\Com{此下有脫文，當云：求二馬各行里數，以一十五日初、末之行并而半之，一十五乘之；又以後一日之定行乘日分子，日分母爲法而一，各加於前；破半里爲半法，以入殘分。}
+求良馬行者，一十四乘益疾里數而半之，加良馬初日之行里數。\Com{此下有脫文，當云：以乘一十五日，得一十五日之凡行；又以一十五日乘益疾里數，加良馬初日之行。}
+術曰：如方程，以正負術入之。
+今有五羊、四犬、三雞、二兔，直錢一千四百九十六；四羊、二犬、六雞、三兔，直錢一千一百七十五；三羊、一犬、七雞、五兔，直錢九百五十八；二羊、三犬、五雞、一兔，直錢八百六十一。問羊、犬、雞、兔價各幾何？荅曰：羊價一百七十七，犬價一百二十一，雞價二十三，兔價二十九。
+術曰：令一丈自乘爲實。半相多，令自乘，倍之，減實，半其餘，以開方除之。所得減相多之半，卽戸廣；加相多之半，卽戸高。\Com{令戸廣爲句，高爲股，兩隅相去一丈爲弦，高多於廣六尺八寸爲句股差。按圖爲位，弦幂適滿萬寸。倍之，減句股差幂，開方除之，其所得卽高廣并數。以差減并而半之，卽戸廣；加相多之數，卽戸高也。今此術先求其半。一丈自乘爲朱幂四、黃幂一。半差自乘，又倍之，爲黃幂四分之二。減實，半其餘，有朱幂二、黃幂四分之一。其於大方棄四分之三，適得四分之一。故開方除之，得高廣并數之半。減差半，得廣；加，得戸高。}
+\Com{又按此圖幂：句股并自乘，加差幂，爲兩弦幂，半之，開方得弦。今倍弦幂，減差幂，求句股并。葢先見其弦，然後知其句與股也。句股適等者，并而自乘，卽爲兩弦幂，皆各爲方。先見其弦，然後知其句與股者，倍弦幂，卽爲句股適等者并而自乘之幂。半相多，自乘，倍之，又半股并，自乘，亦倍之，合爲弦幂。其無差數者，句股各自乘，并之爲實，與句股相乘倍之爲實，皆開方得弦。弦幂半之爲實，開方卽得句股。及股長句短，同源而分流焉。假令句股各五，弦幂五十，開方除之，得七尺，有餘一，不盡。假令弦十，其幂有百，半之爲句股二幂，各得五十，當亦不可開。故曰「圓三徑一，方五斜七」，雖不正得盡理，亦可言相近耳。}
+\Com{其句股合而自乘之幂，令弦自乘倍之爲兩弦幂，以減之，其餘開方除之，爲句股差。加差於合而半之，爲股；減差於合而半之，爲句。股、弦卽高、廣、袤。其出此圖也，其倍弦爲廣袤合，矩句卽爲幂，得廣卽句股差。其矩句之幂，倍爲從法，開之，亦句股差。其餘以句股幂減，半其餘，差爲從法，開方除之，卽句也。}

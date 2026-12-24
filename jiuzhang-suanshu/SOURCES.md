@@ -16,7 +16,7 @@ Chinese text: Sibu congkan photo-reprint of the Weiboxie edition (四部叢刊, 
 
 ## Comparison with the print (22 December 2026)
 
-Claude Opus 5.6 (Anthropic, effort extra high) compared the text by program with that of the *Siku quanshu* and looked up each of the 1,593 places where the two differ in the scans of the print. Claude Opus 5.6 (effort max) then read the whole English against the Chinese and set one wording for each term ([STYLE.md](STYLE.md)). Every correction is in [CORRECTIONS_20261222.tsv](CORRECTIONS_20261222.tsv).
+Claude Opus 5.6 (Anthropic, effort extra high) compared the text by program with that of the *Siku quanshu* and looked up each of the 1,593 places where the two differ in the scans of the print. Every correction is in [CORRECTIONS_20261222.tsv](CORRECTIONS_20261222.tsv); its rows on the English belong to the older translation. The English was translated anew on 24 December 2026; how, and with which words for the terms, is in [translation-20261224](translation-20261224/).
 
 - The print: *Sibu congkan*, volumes 390 to 392 ([scans on Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Sibu_Congkan)). In the list of corrections "390/092 c8" is volume 390, image 92, column 8 counted from the right (from 0 where a frame begins the page).
 - The *Siku quanshu*, Wenyuange copy, volume 797 ([scan](https://commons.wikimedia.org/wiki/File:%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0797%E5%86%8A.djvu)), for the comparison. Its readings were not taken into the text.

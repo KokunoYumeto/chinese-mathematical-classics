@@ -25,7 +25,8 @@
 % hold the character; otherwise bold is drawn with a thin stroke and the others in the running face.
 \newcommand\GlyphFace[1]{\def\GS@face{#1}}
 \newcommand\GS@char{\protect\GS@@char}
-\DeclareRobustCommand\GS@@char[1]{\ifmmode\text{\GS@set{#1}}\else\GS@set{#1}\fi}
+% the character is set outside the conditional, so that the look at what follows it sees the text and not \fi
+\DeclareRobustCommand\GS@@char[1]{\ifmmode\expandafter\@firstoftwo\else\expandafter\@secondoftwo\fi{\text{\GS@set{#1}}}{\GS@set{#1}}}
 \def\GS@bold{b}\def\GS@boldx{bx}
 \def\GS@italic{it}\def\GS@slanted{sl}\def\GS@sans{lmss}
 \newif\ifGS@stroke
@@ -68,7 +69,7 @@
 \GS@half2{FF08,300C,300E,3010,3014,3008,300A,201C,2018}
 \newcommand\GS@setglue{\GS@glue=0pt plus .0501em minus .0101em\relax}
 \newcommand\GS@before[1]{\GS@setglue
-  \ifnum\GS@class{#1}=1 \ifdim\lastskip=\z@\ifdim\gluestretch\lastskip>\z@\unskip\nobreak\hskip\GS@glue\fi\fi\fi
+  \ifnum\GS@class{#1}=1 \ifdim\lastskip=\z@\ifdim\gluestretch\lastskip>\z@\unskip\nobreak\hskip\GS@glue\fi\else\skip@\lastskip\unskip\nobreak\hskip\skip@\fi\fi
   % after Latin text or a formula a word space becomes the quarter space of the script
   \ifGS@keepspaces\else\ifdim\lastskip>.28em \ifdim\lastskip<.45em \unskip\hskip.22em plus .1em minus .06em\relax\fi\fi\fi
   \ifcsname GS@h@#1\endcsname\ifdim\lastskip=\z@\ifdim\gluestretch\lastskip>\z@\GS@close{\csname GS@h@#1\endcsname}\fi\fi\fi}
@@ -82,7 +83,15 @@
   \ifnum\GS@class{#1}=2 \nobreak\hskip\GS@glue\else\hskip\GS@glue\fi\ifGS@keepspaces\else\expandafter\GS@peek\fi}
 % a space or line end between two characters of the script is dropped; towards Latin text or mathematics it becomes a quarter space
 \newcommand\GS@peek{\futurelet\GS@next\GS@look}
-\newcommand\GS@look{\ifx\GS@next\@sptoken\expandafter\GS@eat\fi}
+% no line end between a character of the script and a comma, full stop or closing bracket of the Latin text
+\newcommand\GS@look{\ifx\GS@next\@sptoken\expandafter\GS@eat\else
+  \ifx\GS@next,\GS@keep\else\ifx\GS@next.\GS@keep\else\ifx\GS@next;\GS@keep\else\ifx\GS@next:\GS@keep\else
+  \ifx\GS@next)\GS@keep\else\ifx\GS@next]\GS@keep\else\ifx\GS@next?\GS@keep\else\ifx\GS@next!\GS@keep\else
+  \ifx\GS@next\egroup\ifGS@note\ifhmode\unskip\aftergroup\GS@later\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi\fi}
+% \NoteGroup stands at the start of a note in small print, {\NoteGroup ...}: the glue after its last character is put behind the group, where a closing sign can find it
+\newif\ifGS@note \newcommand\NoteGroup{\GS@notetrue}
+\newcommand\GS@later{\ifhmode\GS@setglue\hskip\GS@glue\fi}
+\newcommand\GS@keep{\unskip\nobreak\hskip\GS@glue}
 \@ifdefinable\GS@eat{}
 \begingroup\lccode`\~=`\ \lowercase{\endgroup\def\GS@spacetoken{ }}
 \expandafter\def\expandafter\GS@eat\GS@spacetoken{\futurelet\GS@next\GS@look@}

@@ -1,0 +1,37 @@
+passage	kind	English	proposed	reason
+1.9	unclear	To know what a hu is, the silk a silkworm spins is a hu.	If you want to know what a hu is: the silk a silkworm spins is a hu.	dangling opening, has to be read twice
+1.9	term	40 chi make 1 pi	40 chi make 1 bolt	匹 is bolt in all problems (5.5, 5.23, 6.7, 6.17)
+1.18	term	To find cooked coarse grain from millet grain	To find cooked coarse grain from millet	粟 is millet everywhere else
+4.16	unclear	add that to each of the entries that were not added	add that to each of the amounts not yet added together	adds to entries "not added": contradictory; 不并者
+5.1	term	Suppose there are 3 people, Jia, Yi, and Bing, who have cash. Jia says to Yi and Bing,	Suppose there are 3 people, A, B, and C, who have cash. A says to B and C,	甲乙丙 are A, B, C
+5.1	term	Yi in turn says to Jia and Bing,	B in turn says to A and C,	甲乙丙 are A, B, C
+5.1	term	Bing in turn says to Jia and Yi,	C in turn says to A and B,	甲乙丙 are A, B, C
+5.1	term	Answer: Jia 72, Yi 32, and Bing 4.	Answer: A 72, B 32, and C 4.	甲乙丙 are A, B, C
+5.2	term	Jia gives 270, Yi 210, and Bing 168.	A gives 270, B 210, and C 168.	甲乙丙 are A, B, C
+5.2	term	Jia gives 135, Yi 105, and Bing 84.	A gives 135, B 105, and C 84.	甲乙丙 are A, B, C
+5.2	term	set out 90 for Jia, 70 for Yi, and 56 for Bing	set out 90 for A, 70 for B, and 56 for C	甲乙丙 are A, B, C
+5.2	term	Subtract the new amounts for Jia and Yi from the earlier amount for Bing, the new amounts for Jia and Bing from the earlier amount for Yi, and the new amounts for Yi and Bing from the earlier amount for Jia.	Subtract the new amounts for A and B from the earlier amount for C, the new amounts for A and C from the earlier amount for B, and the new amounts for B and C from the earlier amount for A.	甲乙丙 are A, B, C
+5.4	term	Count 1 for each time the dividend holds the divisor	Divide each dividend by the divisor	glossary: 實如法而一, divide the dividend by the divisor
+5.8	term	Suppose there are 9 households, Jia, Yi, Bing, Ding, Wu, Ji, Geng, Xin, and Ren, paying tax together: Jia pays 35 hu, Yi pays 46 hu, Bing pays 57 hu, Ding pays 68 hu, Wu pays 79 hu, Ji pays 80 hu, Geng pays 100 hu, Xin pays 210 hu, and Ren pays 325 hu.	Suppose there are 9 households, A, B, C, D, E, F, G, H, and I, paying tax together: A pays 35 hu, B pays 46 hu, C pays 57 hu, D pays 68 hu, E pays 79 hu, F pays 80 hu, G pays 100 hu, H pays 210 hu, and I pays 325 hu.	甲 to 壬 are A to I
+5.8	term	Answer: Jia 28 hu, Yi 36 hu 8 dou, Bing 45 hu 6 dou, Ding 54 hu 4 dou, Wu 63 hu 2 dou, Ji 64 hu, Geng 80 hu, Xin 168 hu, and Ren 260 hu.	Answer: A 28 hu, B 36 hu 8 dou, C 45 hu 6 dou, D 54 hu 4 dou, E 63 hu 2 dou, F 64 hu, G 80 hu, H 168 hu, and I 260 hu.	甲 to 壬 are A to I
+5.9	term	Set out Jia's payment of 35 hu	Set out A's payment of 35 hu	甲 to 壬 are A to I
+5.9	term	Yi pays 46 hu	B pays 46 hu	甲 to 壬 are A to I
+5.9	term	Bing pays 57 hu	C pays 57 hu	甲 to 壬 are A to I
+5.9	term	Ding pays 68 hu	D pays 68 hu	甲 to 壬 are A to I
+5.9	term	Wu pays 79 hu	E pays 79 hu	甲 to 壬 are A to I
+5.9	term	Ji pays 80 hu	F pays 80 hu	甲 to 壬 are A to I
+5.9	term	Geng pays 100 hu	G pays 100 hu	甲 to 壬 are A to I
+5.9	term	Xin pays 210 hu	H pays 210 hu	甲 to 壬 are A to I
+5.9	term	Ren pays 325 hu	I pays 325 hu	甲 to 壬 are A to I
+5.13	term	the hu divisor of 1 chi 6 cun and 2 tenths of a cun	the hu divisor of 1 chi 6 cun 2 fen	written 1 chi 6 cun 2 fen in 3.18
+5.20	unclear	Suppose there are 98,766 adult men and, in every case, 25 adult men supply 1 soldier.	Suppose there are 98,766 adult men, and every 25 adult men supply 1 soldier.	凡 rendered word by word
+5.26	unclear	and in every case 9 dou of millet are exchanged for 1 hu of beans	and every 9 dou of millet is exchanged for 1 hu of beans	凡 rendered word by word
+6.30	meaning	Double the number of feet and subtract it from the number of heads.	Double the number of feet and subtract the number of heads from it.	減首: subtract the heads (92 - 76)
+6.31	term	Suppose there are 2 people, Jia and Yi, who have cash	Suppose there are 2 people, A and B, who have cash	甲乙 are A, B
+6.31	term	If Jia gets the middle half of Yi's cash, Jia can make up 48; if Yi gets the greater half of Jia's cash, Yi too makes up 48.	If A gets the middle half of B's cash, A can make up 48; if B gets the greater half of A's cash, B too makes up 48.	甲乙 are A, B
+6.31	term	How much cash did Jia and Yi each have to begin with? Answer: Jia had 36 cash and Yi had 24 cash.	How much cash did A and B each have to begin with? Answer: A had 36 cash and B had 24 cash.	甲乙 are A, B
+6.32	term	Set out 2 Jia, 1 Yi, and 96 cash on the right, and 2 Jia, 3 Yi, and 144 cash on the left.	Set out 2 A, 1 B, and 96 cash on the right, and 2 A, 3 B, and 144 cash on the left.	甲乙 are A, B
+6.32	term	with 4 Yi left in the middle	with 4 B left in the middle	甲乙 are A, B
+6.32	term	you get 24 cash for Yi	you get 24 cash for B	甲乙 are A, B
+6.32	term	take the 2 Jia at the upper right as the divisor	take the 2 A at the upper right as the divisor	甲乙 are A, B
+6.32	term	you get 36, which is Jia's cash	you get 36, which is A's cash	甲乙 are A, B

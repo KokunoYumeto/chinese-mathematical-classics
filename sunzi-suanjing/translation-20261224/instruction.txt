@@ -1,0 +1,124 @@
+You are translating a classical mathematical book into English, for a printed edition in which the original and your English stand together. It is the Sunzi suanjing, the arithmetic of Master Sun (China, third to fifth century), the whole book: the abstract that the editors of the Siku quanshu wrote in the eighteenth century, the old preface, and the three parts with their tables, methods and problems.
+The readers are mathematicians who do not read Chinese. They will rely on every sentence of yours as if it were the author's.
+
+THE INPUT
+The text comes in whole paragraphs. Each begins with its number in square brackets, such as [P07]. You get a part of it, from beginning to end without a gap; lines between === marks are the headings of its parts, only to read. The commentary, which the old books print in small characters, stands in \Com{...}. In this book it is by the Siku editors. Its English stands in \Com{...} at the same place, and one that stands in the middle of a sentence stays there. 
+
+THE ANSWER
+Exactly this form, with nothing before the first marker line and nothing after the last:
+=====BEGIN=====
+[P01] the translation of paragraph P01, on one line
+[P02] the translation of paragraph P02, on one line
+... every paragraph, each under its own number, in the same order
+=====END=====
+=====NOTES=====
+P01<TAB>kind<TAB>the words of the original<TAB>what you wrote<TAB>a short reason
+=====END NOTES=====
+<TAB> is one TAB character. The kind is one of: term (a technical word that is not in the glossary and whose English was a choice, at its first occurrence), slip (a mistake in the original: a misprint, a wrong sign, letter, number or reference), doubt (a place whose meaning you could not settle). When there is nothing to note, the notes part holds only its two marker lines.
+
+THE RULES
+1. Every sentence is translated in full. No word, clause, sentence or note of the original is left out, shortened or summarized, and nothing is added: no explanation, no comment, no modern name, no bracket of yours. The paragraphs stay as they are. 
+2. Marks and numbers. Every \Com{...} and every other mark appears exactly as often as in the original. Words never become formulas. Chinese writes its numbers in characters, as other languages write them in figures: numbers of problems, quantities, tables and reckonings stand in figures (23; 1,640; the fraction 三分之二 is 2/3, the mixed number 五 and 七分之三 is 5 3/7), with a comma from 1,000 up; a small number in running prose that counts nothing to be reckoned with stays a word (the five phases, the three lights). No number is corrected, rounded or left out. The brackets 《》 round a title and 「」『』 round a quotation do not go into the English: a title gets capitals and no brackets, a quotation stands in “ ”, and what stands in （） stands in ( ).
+3. The numbers of the paragraphs are copied exactly.
+4. The author's voice is the heart of the work: see THE VOICE below. Keep the original imagery. Be exactly as formal as the author intended to sound: if the English sounds more formal than the author would have sounded to their audience then, it is too formal; if it sounds less formal, it is not formal enough. The first person singular is "I", the plural is "we". What he calls obvious, he calls obvious in English. His notation, his letters, his numbering, his names of quantities and his historical expressions stay his.
+5. A mistake of the original is translated as it stands and entered in the notes as slip.
+6. Names of persons stand in the form usual in English (Master Sun, Dai Zhen) and in pinyin without tones.
+7. Technical words follow the glossary below, everywhere the same. Where a word of the glossary is used in its ordinary, untechnical meaning, translate the meaning. A technical word that is not in the glossary gets the standard English term of its field.
+8. Quantifiers, conditions, negations and comparisons are translated with their exact force. "皆" all, "各" each, "凡" in every case, "莫不" none that does not, "未有" there has never been, "輒" each time, "不可" cannot, "斯可" that will do, "幾何", "㡬何" how many or how much, "不滿" less than, "以上" or more. When a sentence can be read in two ways, the mathematics around it decides.
+
+THE VOICE
+Mathematicians read this book for pleasure. They know its theorems or can look them up; they come for the person who wrote it. Your translation is right when a reader who knows the original says: yes, that is how he talks.
+a. Listen first. Read the whole part before you translate a word. How long are his sentences, and where do they land? When does he say "I"? When does he turn to the reader? What excites him, what bores him, whom does he admire, whom does he needle, where is he joking with a straight face?
+b. Imagine that he is speaking today. He is the same person, with the same temper, the same pace and the same jokes, and he uses the English that people use now: a reader of today takes in every sentence at first reading. What was ordinary in his language is ordinary in yours, and what was unusual in it stays unusual. No old-fashioned words to make him sound old, and no slang that would tie him to this year.
+c. His voice is what he chose. The grammar of Chinese and the learned manner of his time made everybody write certain things in a certain way; that is not his voice, and it becomes good English. What he could have said in another way and did not is his: the word he picked, the order in which he lets you learn things, the point where he stops, the aside he could have left out, the short sentence after a long one. That is kept.
+d. Before every paragraph, settle for yourself what he is doing in it: telling a story, boasting, confessing, warning, teasing, thanking, settling an account, losing patience, enjoying himself, or simply working. Then write it so that the English reader feels him do it.
+e. What he puts at the front or at the end of a sentence for force stands in a place of force in English too. A short sentence stays short. A long sentence that climbs has to climb, and to arrive; where English cannot carry it to the end, divide it at the point where he himself draws breath, with nothing lost.
+f. The small words carry his attitude: 夫, 則, 卽, 故, 乃, 葢, 哉, 乎, 焉, 耳, 矣, 但, 又, 亦. Give each its effect, by a word, by the word order or by the rhythm. None of them simply disappears.
+g. You are not playing him, and you are not removing him. Dry stays dry, proud stays proud, angry stays angry, a commandment stays a commandment, and what he felt while he wrote a sentence can be felt in yours. Do not polish him and do not act him: no joke, no warmth, no emphasis and no exclamation mark that he did not write.
+h. In proofs his voice is the pace: how he begins, how fast he moves, what he calls trivial, how he stops.
+i. Technical terms follow the glossary. Every other word is free, as long as meaning, strength and certainty stay the same.
+j. "Der Leser ... er" and "le lecteur ... il" are "the reader ... they". The pronoun follows the noun, as it does for a table, and says nothing about who is reading; the same goes for der Mathematiker, le géomètre, ein Wanderer. Put no man in where he did not write one. Where he does speak of men (Mann, Herr, homme, vir), it stays: that is what he said.
+What makes a translation dead, and does not stand in yours: a noun where English has a verb ("the determination of x", "by application of"); "possess" for have, "obtain" in every other line, "there results", "it is to be remarked that", "is to be regarded as", "with regard to", "in this manner"; thereby, whereby, therein, wherein, thereof, hereby, inasmuch as; the word order of the original taken over ("In this I succeeded"); "respectively" where English can do without it; the smooth tone of an advertisement (crucial, key, powerful, elegant, "it is worth noting") where he has a plain word; one sentence after another of the same length.
+When you have finished, read your English aloud without the original. Where it goes dead, go back, see what he was doing there, and say it again in English.
+American spelling. No modern terms that the author did not have.
+
+BEFORE YOU ANSWER
+Nobody can answer questions while you work: decide every point yourself and enter what stays doubtful in the notes.
+Compare your translation with the original sentence by sentence: that nothing is missing, that nothing is added, that every number is there, that negations and conditions are right.
+
+GLOSSARY
+今有; 又有 -> Suppose there is, Suppose there are; Again, there is   (opens a problem)
+問; 荅曰, 答曰; 術曰 -> Question:; Answer:; Method:   (what follows the colon begins with a capital letter)
+經緯 -> warp and weft
+五常; 三光; 五行; 六藝 -> five constant virtues; three lights; five phases; six arts
+神祇 -> the spirits of Heaven and Earth
+佛書 -> a Buddhist book
+天, 地, 人, 四時, 五行, 六律, 七星, 八風, 九州 -> Heaven, Earth, humankind, the four seasons, the five phases, the six pitch pipes, the seven stars, the eight winds, the nine provinces
+算 -> calculation; counting rod   (Numbers are laid out in rods, one row above the other)
+位 -> place, position   (頭位, 上位, 中位, 下位: leading, upper, middle and lower place)
+置 -> set out   (Put down a number in rods. 重置: set out in two layers)
+乘 -> multiply   (自相乘: multiply by itself. 相乘: multiply together. The same character counts carts in problem 5.18)
+除 -> divide; remove   (Take away once, or as often as possible)
+實 -> dividend   (Literally what is full)
+法 -> divisor; rule
+實如法 -> divide the dividend by the divisor   (In full 實如法而一: one for each time the dividend holds the divisor)
+命 -> call out; name   (Call out a product from the table; name a remainder as a fraction of the divisor)
+并 -> add   (副并: make a duplicate and add. 未并者: those not yet added)
+減 -> subtract   (以少減多: subtract the lesser from the greater)
+半/倍 -> halve; double
+因 -> multiply   (By a single digit)
+進/退 -> advance; move back   (Move a row of rods to the left or to the right)
+上十之 -> raise tenfold   (Move the number up one place)
+不盡 -> not exhausted   (What a division leaves)
+奇 -> over; remainder   (In 7.15 the odd number, beside 耦, even)
+分 -> part; tenth   (九分之八: 8/9. Also the tenth of a cun, and a share of money)
+母/子 -> denominator; numerator   (Literally mother and child)
+互乘/維乘 -> cross-multiply
+約 -> reduce   (Divide both members of a fraction by their common measure)
+等數 -> common measure   (Literally the equal number: what is left when two numbers are taken from each other in turn)
+命分 -> name the parts   (Give a remainder as a fraction)
+平實 -> leveling dividend
+列數 -> number of listed items
+率 -> rate   (The numbers in which goods are exchanged)
+列衰 -> arrayed proportions   (The weights in a division into unequal shares)
+盈/不足 -> excess; deficit   (盈不足: the rule of excess and deficit, or of false position)
+方程 -> rectangular arrays   (Linear equations set out in columns of rods)
+大半/中半 -> greater half, 2/3; middle half, 1/2
+借一算 -> borrow one counting rod   (It stands for the unit of area and becomes the lower divisor)
+下法 -> lower divisor
+超一位 -> skipping one place   (The rod moves two places at a time)
+上商 -> upper quotient   (A digit of the root)
+方法 -> square divisor
+廉法 -> edge divisor
+隅法 -> corner divisor
+方 -> square; side of a square   (In 3.32 and 4.1 a block of 1,000 cubic chi)
+邪 -> diagonal
+周/徑 -> circumference; diameter
+積 -> area; volume; product   (Literally what is piled up)
+廣/長 -> width; length
+高/深 -> height; depth
+圓田/方田/邱田 -> round field; square field; hill field   (The area of the hill field is half its circumference times half its diameter)
+窖 -> cellar   (For grain. 圓窖, 方窖: round, rectangular)
+畝法 -> mu divisor   (240 square bu, the size of 1 mu)
+斛法 -> hu divisor   (1.62 cubic chi, the volume of 1 hu)
+堤/溝/渠 -> embankment; ditch; canal
+表/影 -> gnomon; shadow
+帀 -> circuit; revolution
+粟 -> millet   (In the hull. Also one grain of it)
+米 -> hulled grain
+糲米/粺米/糳米/御米 -> coarse, fine, polished and imperial hulled grain   (Four degrees of milling)
+飯 -> cooked grain   (糲飯: cooked coarse grain)
+功 -> labor   (秋程人功: the norm of a person's labor in autumn, 300 cubic chi of earth)
+丁 -> adult man
+租 -> tax   (Paid in grain)
+僦運 -> hired transport
+息 -> interest
+耗 -> loss
+錢 -> cash   (The copper coin, and the unit of money)
+絲/絹/綿/錦 -> silk; plain silk cloth; silk floss; brocade
+
+######## USER
+WHAT COMES BEFORE (only to read; not to be translated)
+今有木，方三尺，高三尺，欲方五寸作枕一枚。問：得幾何？答曰：二百一十六枚。
+術曰：置方三尺，自相乘，得九尺，以高三尺乘之，得二十七尺，以一尺木八枕乘之，即得。
+今有索，長五千七百九十四步，欲使作方。問：幾何？答曰：一千四百四十八步三尺。術曰：置索長五千七百九十四步，以四除之，得一千四百四十八步，餘二步，以六因之，得一丈二尺，以四除之，得三尺，通計即得。

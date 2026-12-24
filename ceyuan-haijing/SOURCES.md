@@ -18,12 +18,18 @@ Chinese text: Siku quanshu (四庫全書) edition, as transcribed on Chinese Wik
 
 ## Comparison with the print (22 December 2026)
 
-Claude Opus 5.6 (Anthropic, effort extra high) calculated the 1,459 expressions in counting rods from the text of each problem and compared them with the scans of the print, half leaf by half leaf. It put back the character 叀 in 341 places where the transcription has an empty box, and looked up in the print every place where a second electronic text differs. Claude Opus 5.6 (efforts max and extra high) then read the whole English against the Chinese and set one wording for each term ([STYLE.md](STYLE.md)). Every correction of a passage is in [CORRECTIONS_20261222.tsv](CORRECTIONS_20261222.tsv); recurring phrases were set by program after the wording in STYLE.md.
+Claude Opus 5.6 (Anthropic, effort extra high) calculated the 1,459 expressions in counting rods from the text of each problem and compared them with the scans of the print, half leaf by half leaf. It put back the character 叀 in 341 places where the transcription has an empty box, and looked up in the print every place where a second electronic text differs. Every correction of a passage is in [CORRECTIONS_20261222.tsv](CORRECTIONS_20261222.tsv); its rows on the English belong to the older translation. The English was translated anew on 24 December 2026; how, and with which words for the terms, is in [translation-20261224](translation-20261224/).
 
 - The print: *Siku quanshu*, Wenyuange copy, volume 798 ([scan on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0798%E5%86%8A.djvu)).
 - The diagram of the reader is drawn after the one of the print, in exact proportion.
 
 In 80 passages a figure, a stroke or a word of the print, or a note of the Siku editors, does not fit the calculation or the sense. The Chinese keeps them, the English marks them with "this edition", and the reader has a table of them with the calculation.
+
+Four lines of the transcription (1.11, 10.7, 19.9 and 25.16) are navigation of the website and no part of the work; they are left out since 24 December 2026.
+
+Four lines of the transcription (1.11, 10.7, 19.9 and 25.16) are navigation of the website and no part of the work; they are left out since 24 December 2026.
+
+Four lines of the transcription (1.11, 10.7, 19.9 and 25.16) are navigation of the website and no part of the work; they are left out since 24 December 2026.
 
 The sections below are the records of the second reading of November 2026. They describe the text and the typesetting as they were then; the XeLaTeX sources and the font subset they name are in the history of this repository.
 

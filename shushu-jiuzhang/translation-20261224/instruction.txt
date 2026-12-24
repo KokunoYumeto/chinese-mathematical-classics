@@ -1,0 +1,188 @@
+You are translating a classical mathematical book into English, for a printed edition in which the original and your English stand together. It is the Mathematical Treatise in Nine Sections of Qin Jiushao (1247), the whole book: his preface, nine rhymed pieces, one for each section, which are prose in your English, and 81 problems with their methods, workings and counting boards; before it stands the abstract that the editors of the Siku quanshu wrote in the eighteenth century.
+The readers are mathematicians who do not read Chinese. They will rely on every sentence of yours as if it were the author's.
+
+THE INPUT
+The text comes in whole paragraphs. Each begins with its number in square brackets, such as [P07]. You get a part of it, from beginning to end without a gap; lines between === marks are the headings of its parts, only to read. The commentary, which the old books print in small characters, stands in \Com{...}. In this book it is by the Siku editors, who write 按, "Note", and correct him; some short remarks are by Qin Jiushao himself. Its English stands in \Com{...} at the same place, and one that stands in the middle of a sentence stays there. An expression laid out in counting rods is written for you as a polynomial, {{T5: $x^{2}-680x+96{,}000$}}, where x is the celestial element: you read it, because the sentence runs through it, and in your answer you write only its mark {{T5}}, at the place where it belongs. A drawing of the counting board stands as {{B:a12}}: copy the mark at the same place. 
+
+THE ANSWER
+Exactly this form, with nothing before the first marker line and nothing after the last:
+=====BEGIN=====
+[P01] the translation of paragraph P01, on one line
+[P02] the translation of paragraph P02, on one line
+... every paragraph, each under its own number, in the same order
+=====END=====
+=====NOTES=====
+P01<TAB>kind<TAB>the words of the original<TAB>what you wrote<TAB>a short reason
+=====END NOTES=====
+<TAB> is one TAB character. The kind is one of: term (a technical word that is not in the glossary and whose English was a choice, at its first occurrence), slip (a mistake in the original: a misprint, a wrong sign, letter, number or reference), doubt (a place whose meaning you could not settle). When there is nothing to note, the notes part holds only its two marker lines.
+
+THE RULES
+1. Every sentence is translated in full. No word, clause, sentence or note of the original is left out, shortened or summarized, and nothing is added: no explanation, no comment, no modern name, no bracket of yours. The paragraphs stay as they are. 
+2. Marks and numbers. Every \Com{...} and every other mark appears exactly as often as in the original. Words never become formulas. Chinese writes its numbers in characters, as other languages write them in figures: numbers of problems, quantities, tables and reckonings stand in figures (23; 1,640; the fraction 三分之二 is 2/3, the mixed number 五 and 七分之三 is 5 3/7), with a comma from 1,000 up; a small number in running prose that counts nothing to be reckoned with stays a word (the five phases, the three lights). No number is corrected, rounded or left out. The brackets 《》 round a title and 「」『』 round a quotation do not go into the English: a title gets capitals and no brackets, a quotation stands in “ ”, and what stands in （） stands in ( ).
+3. The numbers of the paragraphs are copied exactly.
+4. The author's voice is the heart of the work: see THE VOICE below. Keep the original imagery. Be exactly as formal as the author intended to sound: if the English sounds more formal than the author would have sounded to their audience then, it is too formal; if it sounds less formal, it is not formal enough. The first person singular is "I", the plural is "we". What he calls obvious, he calls obvious in English. His notation, his letters, his numbering, his names of quantities and his historical expressions stay his.
+5. A mistake of the original is translated as it stands and entered in the notes as slip.
+6. Names of persons stand in the form usual in English (Qin Jiushao, Zhang Cang, Xu Shang, Ma Yannian, Geng Shouchang, Zheng Xuan, Zhang Heng, Liu Hong) and in pinyin without tones; the Nine Chapters is the English title of the older book.
+7. Technical words follow the glossary below, everywhere the same. Where a word of the glossary is used in its ordinary, untechnical meaning, translate the meaning. A technical word that is not in the glossary gets the standard English term of its field.
+8. Quantifiers, conditions, negations and comparisons are translated with their exact force. "皆" all, "各" each, "凡" in every case, "莫不" none that does not, "未有" there has never been, "輒" each time, "不可" cannot, "斯可" that will do, "幾何", "㡬何" how many or how much, "不滿" less than, "以上" or more. When a sentence can be read in two ways, the mathematics around it decides.
+
+THE VOICE
+Mathematicians read this book for pleasure. They know its theorems or can look them up; they come for the person who wrote it. Your translation is right when a reader who knows the original says: yes, that is how he talks.
+a. Listen first. Read the whole part before you translate a word. How long are his sentences, and where do they land? When does he say "I"? When does he turn to the reader? What excites him, what bores him, whom does he admire, whom does he needle, where is he joking with a straight face?
+b. Imagine that he is speaking today. He is the same person, with the same temper, the same pace and the same jokes, and he uses the English that people use now: a reader of today takes in every sentence at first reading. What was ordinary in his language is ordinary in yours, and what was unusual in it stays unusual. No old-fashioned words to make him sound old, and no slang that would tie him to this year.
+c. His voice is what he chose. The grammar of Chinese and the learned manner of his time made everybody write certain things in a certain way; that is not his voice, and it becomes good English. What he could have said in another way and did not is his: the word he picked, the order in which he lets you learn things, the point where he stops, the aside he could have left out, the short sentence after a long one. That is kept.
+d. Before every paragraph, settle for yourself what he is doing in it: telling a story, boasting, confessing, warning, teasing, thanking, settling an account, losing patience, enjoying himself, or simply working. Then write it so that the English reader feels him do it.
+e. What he puts at the front or at the end of a sentence for force stands in a place of force in English too. A short sentence stays short. A long sentence that climbs has to climb, and to arrive; where English cannot carry it to the end, divide it at the point where he himself draws breath, with nothing lost.
+f. The small words carry his attitude: 夫, 則, 卽, 故, 乃, 葢, 哉, 乎, 焉, 耳, 矣, 但, 又, 亦. Give each its effect, by a word, by the word order or by the rhythm. None of them simply disappears.
+g. You are not playing him, and you are not removing him. Dry stays dry, proud stays proud, angry stays angry, a commandment stays a commandment, and what he felt while he wrote a sentence can be felt in yours. Do not polish him and do not act him: no joke, no warmth, no emphasis and no exclamation mark that he did not write.
+h. In proofs his voice is the pace: how he begins, how fast he moves, what he calls trivial, how he stops.
+i. Technical terms follow the glossary. Every other word is free, as long as meaning, strength and certainty stay the same.
+j. "Der Leser ... er" and "le lecteur ... il" are "the reader ... they". The pronoun follows the noun, as it does for a table, and says nothing about who is reading; the same goes for der Mathematiker, le géomètre, ein Wanderer. Put no man in where he did not write one. Where he does speak of men (Mann, Herr, homme, vir), it stays: that is what he said.
+What makes a translation dead, and does not stand in yours: a noun where English has a verb ("the determination of x", "by application of"); "possess" for have, "obtain" in every other line, "there results", "it is to be remarked that", "is to be regarded as", "with regard to", "in this manner"; thereby, whereby, therein, wherein, thereof, hereby, inasmuch as; the word order of the original taken over ("In this I succeeded"); "respectively" where English can do without it; the smooth tone of an advertisement (crucial, key, powerful, elegant, "it is worth noting") where he has a plain word; one sentence after another of the same length.
+When you have finished, read your English aloud without the original. Where it goes dead, go back, see what he was doing there, and say it again in English.
+American spelling. No modern terms that the author did not have.
+
+BEFORE YOU ANSWER
+Nobody can answer questions while you work: decide every point yourself and enter what stays doubtful in the notes.
+Compare your translation with the original sentence by sentence: that nothing is missing, that nothing is added, that every number is there, that negations and conditions are right.
+
+GLOSSARY
+今有 -> Suppose there is
+六藝 -> the six arts
+太虛 (in his preface) -> the great void   (without an explanation)
+䇿, 策 -> counting stalk
+河圖; 洛書 -> River Chart; Luo Writing
+八卦; 九疇 -> eight trigrams; nine divisions
+皇極 -> August Ultimate
+聖; 聖人 -> the sages
+神明; 鬼神 -> the divine; ghosts and spirits   (in his preface: reach the divine and accord with nature and destiny)
+疇人; 府史 -> hereditary calendar-makers; clerks
+綴術; 三式; 太乙, 壬, 甲 -> threaded method; the three boards; Taiyi, Ren, Jia   (kinds of divination)
+内算; 外算 -> inner mathematics; outer mathematics
+太史 -> Astronomical Bureau
+亦無瞢焉 (end of his preface) -> I am not troubled by it   (a phrase of the Zuo Commentary, Duke Xiang, year 14)
+問 -> Question:   (what follows the colon begins with a capital letter)
+荅曰, 術曰, 草曰 -> Answer:, Method:, Working:   (what follows the colon begins with a capital letter)
+欲知, 欲求 -> one wishes to know, to find
+合問 -> This agrees with the question.
+按 (the label of the editors) -> Note:
+以 X 求之, Y 入之 -> Seek it by X, entering it by Y
+大衍, 大衍求一 -> the Great Extension; the Great Extension method of finding unity
+元數, 收數, 通數, 復數 -> original, collected, converted, repeated numbers   (the four kinds of 2.7)
+定數, 定母; 衍母; 衍數 -> definite number, definite modulus; extension modulus; extension number   (母 of a fraction: denominator)
+竒, 竒數; 乘率, 乘數, 因率, 因數 -> residue; multiplier   (餘: remainder)
+泛用, 定用, 正用; 用數 -> general, definite, correct use number; use number
+各總, 總數; 所求率 -> the totals, the total number; the rate sought
+滿衍母去之, 不滿 -> remove the extension modulus as often as it fits; what is left
+立天元一 -> set up one as the celestial element (in the Great Extension); set up the celestial element as … (in the algebra of the Siku editors)   (元 in that algebra: yuan)
+求等, 等數; 總等; 續等; 連環求等 -> seek the common measure; general common measure; continued common measure; seek the common measures in linked rings
+約奇弗約偶 -> reduce the odd, not the even
+復乘 -> multiply back
+約; 通; 通分内子 -> reduce; make commensurable, convert; convert into parts and add in the numerator   (以 N 約之 where it is a plain division: divide by N)
+置, 列; 副置; 立 -> set out; set out on the side (in duplicate); set up
+上, 副, 次, 下 (places) -> top, side, next, bottom
+商; 續商 -> quotient; continued quotient   (not "trial quotient"; 約商: estimated quotient)
+實; 法 -> dividend; divisor
+方, 上廉, 次廉, 二廉, 下廉, 隅 -> linear, upper edge, second edge, lower edge, corner coefficient   (從: appended; 益: augmenting; 虛: empty; 負: negative)
+開平方, 開立方, 開三乘方, 開九乘方 -> extract the square root, the cube root; root extraction of the third-, the ninth-multiplication power   (the degree is one higher)
+連枝, 同體, 玲瓏, 翻法, 換骨, 投胎 -> linked-branch, same-body, openwork, reversal method, change of bones, entering the womb
+生 (以商生隅); 入, 併入; 消, 相消 -> multiply (the corner coefficient by the quotient); enter into, add into; cancel
+進, 退, 超; 一變, 再變 -> advance, move back, skip; first change, second change
+除; 除實; 不盡; 如 N 而一 -> divide, take away (by the sense); subtract from the dividend; remainder; divide by N
+自乘, 自之; 冪 -> multiply by itself, or square; square (of a length), area   (the area of a figure: 積)
+斜, 小斜, 中斜, 大斜 -> oblique side; shortest, middle, longest oblique side   (in the pointed field shorter, longer)
+廣, 濶, 長, 袤, 高, 深, 厚 -> breadth, width, length, length, height, depth, thickness
+上廣, 下廣; 上徑, 下徑; 口徑, 底徑 -> upper, lower breadth; upper, lower diameter; mouth, base (bottom) diameter
+方面, 方; 圓徑; 圓率, 宻率 -> side of the square; diameter; circle rate, precise rate
+里法, 步法, 畝法, 斛法 -> li, bu, mu, hu conversion factor
+勾, 股, 弦; 重差; 表; 人目 -> base, altitude, hypotenuse; double differences; sighting pole; the eye
+甲乙丙丁戊己庚辛壬癸 -> A, B, C, D, E, F, G, H, J, K   (names of persons, places and numbers; not in dates (jiazi, bingwu))
+縣, 鄉, 郡, 州, 庫 with such a name -> county A, township A, commandery A, prefecture A, treasury A   (a capital only at the beginning of a sentence)
+仁, 義, 禮, 智, 信 (townships of chapter 8) -> Ren, Yi, Li, Zhi, Xin
+錢; 文; 貫; 足, 陌 -> cash; wen; guan; full cash; hundred rate
+㑹, 㑹子; 舊㑹, 新㑹 -> notes; old notes, new notes
+石, 斛, 斗, 升, 合, 勺; 匹(疋), 丈, 尺, 寸, 分, 釐, 毫; 頃, 畝, 角, 步; 斤, 兩, 錢 -> dan, hu, dou, sheng, ge, shao; pi, zhang, chi, cun, fen, li, hao; qing, mu, jiao, bu; jin, liang, qian   (in pinyin, no sign for the plural)
+米, 穀, 糯, 粳, 麴, 絹, 紬, 綿, 絮 -> rice, unhusked grain, glutinous, non-glutinous, starter, silk, pongee, silk floss, wadding
+和買, 和糴 -> "harmonious purchase"
+工, 功; 人夫; 程; 日 -> labor, workday; laborers; quota, norm; day
+力, 物力 -> assessment weight; property assessment   (tax capacity in chapter 5 where the board has it)
+氣, 朔, 閏; 冬至; 厯; 積年; 日法 -> qi, new moon, intercalation; winter solstice; calendar; accumulated years; day divisor   (qi is a solar term)
+氣骨, 朔骨, 閏骨; 斗分; 蔀率, 朔率, 紀率 -> qi-bone, new-moon bone, intercalary bone; dipper fraction; bu-cycle rate, new-moon rate, cycle rate
+圖 -> diagram   (A counting board as well as a drawing)
+少廣/衰分/均輸/商功/方程/勾股 -> Small Breadth; Graded Distribution; Equitable Transport; Assessing Works; Rectangular Arrays; Base and Altitude   (Chapters of the Nine Chapters. Qin names them for their methods: roots, unequal shares, transport, volumes, linear equations, right triangles)
+歸數 -> returned number   (The number at the lower left of the board for finding unity)
+甲子 -> jiazi   (The first day, or year, of the cycle of 60)
+入閏/元閏/閏縮 -> entering intercalation; epoch intercalation; intercalary contraction   (The time by which the solstice stands after a new moon, whole months taken away: for the years of the present epoch; for one epoch of 19,500 years; and what is still missing)
+從方/益方 -> appended linear coefficient; augmenting linear coefficient   (The coefficient of \(x\). 從 marks a coefficient as positive, 益 as negative)
+上亷/下亷 -> upper edge coefficient; lower edge coefficient   (Coefficients between those of \(x\) and of the highest power. If there are more, they are counted: 二亷, 三亷. The print writes 亷 for 廉)
+從隅/益隅 -> appended corner coefficient; augmenting corner coefficient   (The coefficient of the highest power)
+連枝/同休 -> linked-branch; same-body   (Root extraction when the corner coefficient is not 1. 休 is printed for 体. The dividend is multiplied by the corner coefficient, and the root divided by it)
+分母/分子 -> denominator; numerator   (Literally mother and child of the part)
+率 -> rate   (A number that stands in proportion to others)
+互乘/維乘 -> cross-multiply
+互換 -> mutual exchange   (A chain of the rule of three)
+如法而一 -> divide by the divisor
+反錐差/方錐差/蒺藜差 -> inverted-cone gradation; square-pyramid gradation; caltrop gradation   (The weights 3, 2, 1; 1, 4, 9; 1, 3, 6 in a division into unequal shares)
+錐行 -> awl formation   (Numbers set out in order of size)
+直減 -> subtract directly   (One column of a rectangular array from another)
+廣/闊/長/袤 -> breadth; width; length; length
+積 -> area; volume   (Literally what is piled up)
+尖田/蕉葉/環田/漂田 -> pointed field; banana-leaf field; ring field; washed-away field   (Two triangles on one base; two segments of a circle on one chord; a ring; a triangle of which water has taken a corner)
+圓率/宻率/周三徑一 -> circle rate; precise rate; circumference 3, diameter 1   (The precise rate is 22/7. In the ring of 23.6 the square of the circumference is ten times that of the diameter)
+工/功程 -> workday; work quota   (The work of one man in a day, and how much of it is set for him)
+度牒 -> ordination certificate   (Sold by the government; it freed its owner from taxes)
+本/息 -> principal; interest
+
+######## USER
+WHAT COMES BEFORE (only to read; not to be translated)
+術意謂揲二、楪三、楪四者，凡三度，復以三十三從頭數揲之，故曰「三變而成爻」；既卦有六爻，必有十八變，故曰「十有八變而成卦」。
+按：此條强援蓍卦牽附衍數，致本法反晦。今以本法列於前，則其弊自見矣。
+古厯會積
+滿衍母二十四萬六千五百一十升去之，不滿二萬四千六百升，為所求率，展為二百四十六石，為三人各分米。以兄弟三人因之，得七百三十八石，為共米。置分米二百四十六石，各以官斛八斗三升、安吉斛一石一斗、平江斛一石三斗五升約之：甲得二百九十六石，餘三斗二升；乙得二百二十三石，餘七斗；丙得一百八十二石，餘三斗。各為糶過及餘米。合問。
+數學九章卷一上
+法：列三數於上，以十為總等，徧約之，得甲三十、乙二十五、丙二十，即為元數。連環求等：以甲與乙約，得等數五\Com{竒}，約甲得六\Com{偶}；以甲與丙約，得等數二\Com{偶}，約甲得三\Com{竒}，為甲數徧約畢。次以乙與丙約，得等數五\Com{竒}，約丙得四\Com{偶}，為乙丙二數徧約畢。乃以總等十乗乙數，得二百五十。次求續等：以甲與乙與丙相約，俱無續等；以乙與丙約，得續等二\Com{偶}，約乙數得一百二十五\Com{竒}，復乗丙得八。則甲三、乙一百二十五、丙八，即為各定數也。以三定數連乗，得三千，為衍母，即所問彼處去此之里數。較舊術，算省而數亦確矣。
+數學九章卷一下
+舊法以斗分\Com{嵗餘分四千一百零八}為竒，日法為定，求得等數，一紀法六十乘之，以約氣骨，得數以乘數乘之，蔀數除之，餘數又以六千乘之為積年，名入元嵗。其術未密\Com{詳前}，故所得積年為九千一百八十，其數亦較逺也。{{B:a093}}
+次以蔀數\Com{即嵗實紀法滿一會年數}乘嵗率，得一百億三千四十八萬八千，滿朔率去之，餘二十三萬九千四百三十四，舊名氣元閏，為朔竒，朔率為朔定。依前法求得等數一，乗數六千二百五十一，蔀率四十九萬九千零六十七。次以前所得積年乗嵗率，滿朔率去之，餘二十七萬五千二百二十四，為前朔距至前分數，舊名入元閏。以嘉泰甲子氣骨、朔骨相減，得十六萬三千七百七十一，為後朔距至前分數，舊名閏骨。
+夫十一月朔常在冬至前退行，今前逺後近，是已退過一朔䇿，則於後閏骨内加一朔䇿，再減去入元閏，餘三十八萬七千六百一十四，為後朔前朔相差之分數，舊名閏縮。乃以等數約閏縮，仍得原數，以乘數乘之，滿蔀數去之，餘四千八百二十九，為會數。乃以一會年數\Com{即前蔀數}乗之，得七百八十四萬七千一百二十五，為朔積年，加入前積年，得七百八十四萬八千一百八十，為嘉泰甲子積年。{{B:a094}}{{B:a095}}
+求較以《大衍厯》晷景所差：乃置陽城大暑景長一尺九寸五分七十六杪，併陽城立秋景二尺五寸三分三十一杪，得四尺四寸九分七杪，以半之，得二尺二寸四分五十三杪半，為大暑後九日午中景。復併暑景一尺九寸五分七十六杪，得四尺二寸二十九杪半，以半之，得二尺一寸一十四杪太，為大暑後五日暑。以較今《開禧厯》當日景一尺四寸八分八十五杪半，差少六寸一分二十九杪少。合問。
+接：集中皆術在前，草次之，圖在後，此條之例不同。
+天池測雨
+按：此術以立天元一法明之。法：立天元一為池徑，即方邊；自之，得一平方，為方冪；倍之，得二平方，為斜冪，寄左。次倍斜至歩，加天元一，得一百五十二寸多一元，為方斜；自之，得二萬三千一百零四寸多三百零四元多一平方，亦為斜冪。與左相消，兩邊各減一平方，得二萬三千一百零四寸多三百零四元與一平方等。寸數為實，元數為較。
+或兩邊各半之，得一萬一千五百五十二寸多一百五十二元多半平方與一平方等，寸數為實，元數、半方數共為較。術中所用，葢次數也，然不如前數之便。至開方法，即有長方積、有長濶較、帶縱先求長之法也。
+尖田求積
+開三乗方，凡二十變，至此得環田積數。
+求實徑，但以虚徑减通徑，餘一步一十九分步之九，為環田實徑。
+均分梯田
+草曰：置矩本去目下五寸為法。以入目髙五尺併岸髙三丈，得三丈五尺，通為寸，得三百五十寸，减去五寸，餘三百四十五寸，乗沙際入矩端三十四寸，得一萬一千七百三十寸，為實。實如法五寸而一，得二千三百四十六寸，展為二十三丈四尺六寸，為水闊。合問。
+按：測望諸線皆合于人目之一㸃，其髙正當自人目計之。今减去人目距矩，自矩下計之，不得其理矣。
+表望方城
+置相輪本入第七鋦，減一，餘六，以乗鋦相去二尺五寸，得一百五十寸；又乗竿去塔六丈，得九萬寸，為實。實如前法三百寸而一，得三百寸，約為三丈，得相輪髙\Com{按不加入鋦即為相輪髙，誤}。以相輪髙三丈減塔髙一十一丈七尺，餘八丈七尺，為塔身髙\Com{按此數及塔心木數皆因上數而誤}。益三尺為剪截㔼卯，共得九丈，為塔心木長。合前問。
+按此皆大小形同式相求法也。人目去塔為總勾；人目上塔尖髙、塔身皆為總股髙；相輪髙為總股較；人目去竿為分小勾；人目上竿髙及相輪本入竿髙俱為分小股；相輪本入竿為小股較；竿去塔為分大勾。術以竿去塔分大勾與小勾股乗除，得大股數，加小股為總股，故塔尖髙數合；以大勾與小勾、小股較乗除，得大股較數，即為總股較，故相輪髙數少一小股較一丈五尺也。塔身髙、塔心木長皆本此數加減而得，故誤數相等。
+數學九章卷四下
+下等上田：苗米一斗四升五合三\Com{勺}一抄二撮，和買七寸五分七釐五毫六絲八忽，夏税五寸五分四釐三毫二絲\Com{按：多七忽}；中田：苗米一斗八合九勺八抄四撮，和買五寸六分八釐一毫七絲六忽，夏税四寸一分五釐七毫四絲\Com{按：多五忽}；下田：苗米七升二合六勺五抄六撮，和買三寸七分八釐七毫八絲四忽，夏税二寸七分七釐一毫六絲\Com{按：多四忽}。
+丙鄉上等上田：苗米三斗三合四勺八抄\Com{按：多一抄三撮}，和買一尺五寸八分二釐一毫，夏税一尺一寸五分七釐五毫\Com{按：少一毫六絲}。中田：苗米二斗七升三合一勺三抄二撮\Com{按：多一抄一撮}，和買一尺四寸二分三釐八毫九絲，夏税一尺四分一釐七毫五絲\Com{按：少一毫}。下田：苗米二斗四升二合七勺八抄四撮\Com{按：多一抄}，和買一尺二寸六分五釐六毫八絲，夏税九寸二分六釐\Com{按：少九絲}。
+中等上田：苗米二斗一升二合四勺三抄四撮\Com{按：多七撮}，和買一尺一寸七釐四毫七絲，夏税八寸一分二毫五絲\Com{按：多八絲}。中田：苗米一斗八升二合八抄八撮\Com{按：多八撮}，和買九寸四分九釐二毫六絲，夏税六寸九分四釐五毫\Com{按：少七絲}。下田：苗米一斗五升一合七勺四抄\Com{按：多六撮}，和買七寸九分一釐五絲，夏税五寸七分八釐七毫五絲\Com{按：少六絲}。
+術曰：以衰分求之。置上下户米，減，餘為實；列等數，減一，餘為法；除之，得抛差石數。以差累減上等米，各得諸等米。以各等户乗之，併之為總數。
+草曰：置上等户米五千石，減下等户二百石，餘四千八百石為實。以九等減一，餘八為法。除實，得六百石，為每等抛差。用減上等，餘四千四百石，為二等米。又減六百，得三千八百石，為三等米。又減六百，得三千二百石，為四等米。又減六百，得二千六百石，為五等米。又減六百，得二千石，為六等米。又減六百，得一千四百石，為七等米。又減六百，得八百石，為八等米。又減六百，得二百石，為九等米。又各乗户數，併之，得總認米石數二十三萬七千六百石，合問。
+均定合解\Com{按：原本此問無題，今増。}
+數圖{{B:b012}}
+草曰：置各郡銀絹，乗各價。甲郡銀三千二百兩，乙郡銀二千七百兩，郡銀四千兩，丁郡銀二千六百兩貫，於右行；甲郡銀兩價二貫二百足，乙郡銀兩價二貫三百足，丙郡銀兩價九貫三百新㑹，丁郡銀兩價五十一貫舊㑹，於左行，對乗之：甲得七千四十貫足，乙得六千二百一十貫足，丙得三萬七千二百貫新㑹，丁得十三萬二千六百貫舊㑹。又列置各郡絹：甲六萬四千匹，乙四萬九千二百匹，丙七萬三千六百匹，丁三萬二千三十五匹，於右行；各郡絹匹價：甲二貫足，乙二貫四百二十足，丙新㑹十貫三百，丁五十八貫舊㑹，於左行，亦對乗之：甲得一十二萬八千貫足，乙得一十一萬九千六十四貫足，丙得七十五萬八千八十貫新㑹，丁得一百八十五萬八千三十貫舊㑹。
+乃併各郡銀絹價：甲共一十三萬五千四十貫足，乙共一十二萬五千二百七十四貫足，丙共七十九萬五千二百八十貫新㑹，丁共一百九十九萬六百三十貫舊㑹。甲以舊㑹價五十四文展足錢，得二百五十萬七百四十貫七百四十文；乙以舊㑹價五十九文展足錢，得二百一十二萬三千二百八十八貫一百三十六文；丙係新㑹；丁係舊㑹。今甲、乙、丁俱以五除之，皆為新㑹：甲得五十萬一百四十八貫一百四十八文，乙得四十二萬四千六百五十七貫六百二十七文，丙得七十九萬五千二百八十貫文，丁得三十九萬八千一百二十六貫，各為合解錢。
+其色實餘盡，得一十分，為金色；其價除得五百三貫七百二十四文，為十分金毎兩價；不盡一貫五百九十文，與法求等，得七半，俱以約之，為五百三十七分文之二百一十二。
+《數學九章》卷六下
+西峻道上三角形立面。中底、下底併，與下停高相乗，得一百五十五萬五千二百寸，為倍西峻道下平堆形立面。上底、上停高相乗，得三十二萬一千寸，為倍東裏道上三角形立面。上底、下底併，與中停高、下停高併相乗，得二百六十萬零一千寸，為倍東裏道下平堆形立面。倂五數，共得五百九十七萬六千寸，比舊草所用需數大一百一十二萬五千六百寸。次求南北平道立面：先以上下濶俱加三道濶，得上外濶八百寸，下外濶一千八百寸。上下外濶相減，餘一千寸，以南道高乗之，得四十八萬寸，以臺高寸除之，得四百寸，為減率。以減下外濶，得一千四百寸，為南道上濶；與下外濶相併，以南道高乗之，得一百五十三萬六千寸，為倍南道至臺址平堆形立面。又以上下濶各加倍道濶，得北上外濶七百四十寸，北下外濶一千七百四十寸。北
+石率。以石率減共率，餘六億零九百五十五萬零四百寸，為甎率。以甎長、濶、厚連乗，得一百八十寸，為甎法；以石長、濶、厚連乗，得五千寸，為石法。以甎法除甎率，得三百三十八萬六千三百九十一片九分片之一，為共用甎數；以石法除石率，得六千五百九十四片，為共用石數。
+堂隍程築
+一、前共工、火頭、壕寨三分數通而併之，得二工又二十八萬分之七萬七千九百八十一；然後總併之，得一千三百二十七工又二十八萬分工之七萬七千九百八十一。其分子不及分母十之三，棄之，即以一千三百二十七工為定數。草中分子僅進一工，餘數及十之六，又進一工，故所得定工數亦同。
+一、共用石版二萬四千四百六十二觔，答數内差少九千三百六十二觔。一、共用甎一千二百一十二萬六千八百一十觔，答數内差多七萬零六百六十八觔。一、共用灰一千二百三十七萬一千四百三十觔，答數内差多六十一萬三千六十觔。右十餘條，皆依舊草正其舛訛；至立法之疎密，未暇論也。
+樓櫓功料
+三數又求等，得三十六，徧約之，得七十八平方少九十五元，與二十六萬八千二百寸等。乃以寸數為實，以元數為縱，以方數為隅，𨳩帶縱平方，得方邉為一分數，五尺九寸\Com{二五○五三二九}，即小港闊；減一尺，得四尺九寸\Com{二五○五三二九}，為小港底闊。六因一分數，得三丈五尺五寸\Com{五三○一九七三}，為大港闊；減一尺，得三丈四尺五寸\Com{五○三一九七三}，為大港底闊。二因一分數，得一丈一尺八寸\Com{五○一○六五八}，為同深。以此轉求共港容水數，乃與共土埂原積數相合。
+《數學九章》巻七下
+子部，天文算法類，算書之屬，《數學九章》
+草曰：置行數九為法，以單傔數一行用乘六十里為寔，寔如法而一，得六十，不盡六里。以里法三百六十歩通之，得二千一百六十歩，又為寔，仍如法九而一，得二百四十歩，為六里二百四十歩宿程。
+按：此草易見，舊有算式，今刪。
+移運均勞\Com{分郡縣郷科均}
+按：此術之意，以立天元一觧之。法：立天元一為米每石之價，以折牽米四石六斗零八合乘之，得四元\Com{六○八}，為共牽錢。應以每石牽錢八百除之，寄分母代除，得八百分元之四分\Com{六○八}，為共折給牙人米數。又以天元一乘之，得八百分平方之四分\Com{六○八}，為共牙錢。應以每石牙錢三十除之，寄分母代除，得三十分又八百分平方之四分\Com{六○八}，為共米數。又以天元一乗之，得三十分又八百分立方之四分\Com{六○八}，為共米價，與三百萬貫相等。兩邉各以三十乗之，又以八百乗之，得四立方\Com{六○八}，與七百二十億貫等。以立方數除兩邉，得一立方，與一百五十六億二千五百萬貫等。置貫數為寔，開立方，得二十五貫，為米每石價數。草中不除，開連枝立方，為除之不能盡者，便於用也。
+{{B:b096}}{{B:b097}}{{B:b098}}
+累收庫本

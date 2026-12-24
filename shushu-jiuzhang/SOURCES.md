@@ -24,13 +24,19 @@ Chinese text: Siku quanshu (四庫全書) edition, titled 數學九章 there, as
 
 ## Comparison with the print (22 December 2026)
 
-The transcription leaves out every counting board. Claude Opus 5.6 (Anthropic, effort extra high) read the 317 boards, 4,951 numbers in 842 frames, in the scans of the print and calculated 306 of them; the other 11 only repeat given numbers or names. It looked up in the print every place that the reading of November had marked as doubtful, put back what the transcription had left out, compared the rest of the text with a second electronic text, and made the drawings anew. Claude Opus 5.6 (efforts max and extra high) then read the whole English against the Chinese and set one wording for each term ([STYLE.md](STYLE.md)). Every correction of a passage is in [CORRECTIONS_20261222.tsv](CORRECTIONS_20261222.tsv); recurring phrases were set by program after the wording in STYLE.md. The boards are in [boards.jsonl](boards.jsonl), explained in [BOARDS.md](BOARDS.md).
+The transcription leaves out every counting board. Claude Opus 5.6 (Anthropic, effort extra high) read the 317 boards, 4,951 numbers in 842 frames, in the scans of the print and calculated 306 of them; the other 11 only repeat given numbers or names. It looked up in the print every place that the reading of November had marked as doubtful, put back what the transcription had left out, compared the rest of the text with a second electronic text, and made the drawings anew. Every correction of a passage is in [CORRECTIONS_20261222.tsv](CORRECTIONS_20261222.tsv); its rows on the English belong to the older translation. The English was translated anew on 24 December 2026; how, and with which words for the terms, is in [translation-20261224](translation-20261224/). The boards are in [boards.jsonl](boards.jsonl), explained in [BOARDS.md](BOARDS.md).
 
 - The print: *Siku quanshu*, Wenyuange copy, volume 797 ([scan on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0797%E5%86%8A.djvu)).
 
-In 355 passages a figure or a word of the print does not fit the calculation or the sense. The Chinese keeps them, the English marks them with "this edition", and the reader ends with a list of them.
+In 352 passages a figure or a word of the print does not fit the calculation or the sense. The Chinese keeps them, the English marks them with "this edition", and the reader ends with a list of them.
 
 The passages 12.1, 14.1, 26.1, 28.1 and 51.1 of the older data files continue the sentence of the passage before them and are now joined to it.
+
+The line 54.15 of the transcription is navigation of the website and no part of the work; it is left out since 24 December 2026.
+
+The line 54.15 of the transcription is navigation of the website and no part of the work; it is left out since 24 December 2026.
+
+The line 54.15 of the transcription is navigation of the website and no part of the work; it is left out since 24 December 2026.
 
 The sections below are the records of the second reading of November 2026. They describe the text and the typesetting as they were then; the XeLaTeX sources and the font subsets they name are in the history of this repository.
 

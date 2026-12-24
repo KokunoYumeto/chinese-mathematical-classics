@@ -29,7 +29,7 @@ pdfauthor={Qin Jiushao (about 1202–1261)},pdfdisplaydoctitle=true,pdfstartview
  \def\@oddfoot{\hfil{\normalfont\sffamily\small\color{Ink}\thepage}\hfil}\let\@evenfoot\@oddfoot}
 \makeatother
 \newcommand{\ZhSize}{\fontsize{12}{19.5}\selectfont\lineskiplimit=1pt \lineskip=4pt\relax}
-\newcommand{\zhsmall}{\fontsize{10.3}{19.5}\selectfont\color{black!75}}
+\newcommand{\zhsmall}{\fontsize{10.3}{19.5}\selectfont\color{black!75}\NoteGroup}
 \newcommand{\EnSize}{\fontsize{10.4}{13.6}\selectfont}
 % \notestrue in main.tex prints the translator's notes, \notesfalse leaves them out
 \newif\ifnotes\newcommand{\Note}[1]{\ifnotes\ {\zhsmall[Translator's note: #1]}\fi}
@@ -37,12 +37,13 @@ pdfauthor={Qin Jiushao (about 1202–1261)},pdfdisplaydoctitle=true,pdfstartview
 \newcommand{\Chapter}[5]{\clearpage\marks\ChapterMarks{\unexpanded{#5}}{\noindent\Drop{ch-#1}{1}{#4}{\fontsize{21}{27}\selectfont\color{Ink}\textbf{#2}\par}\nobreak\vskip 3pt\noindent{\LARGE\color{Ink}\raggedright #3\par}}\nobreak\vskip 7pt\Rule\nobreak\vskip 9pt\relax}
 \newcommand{\UnitMark}[2]{}
 \newcommand{\Unit}[4]{\par\addvspace{15pt plus 4pt minus 2pt}\Needspace{5\baselineskip}\noindent\UnitNo{#1}{#2}{\ZhSize\ignorespaces #3\par}\nobreak\vskip 4pt\noindent{\EnSize\ignorespaces #4\par}}
-\newcommand{\UnitHead}[4]{\par\addvspace{20pt plus 4pt minus 2pt}\Needspace{8\baselineskip}\noindent\UnitNo{#1}{#2}\ProblemMark\gdef\ProblemMark{}{\color{Ink}\fontsize{13}{19}\selectfont\textbf{#3}\quad{\large\itshape #4}\par}\nobreak}
+\newcommand{\UnitHead}[4]{\par\addvspace{20pt plus 4pt minus 2pt}\Needspace{8\baselineskip}\noindent\UnitNo{#1}{#2}\ProblemMark\gdef\ProblemMark{}{\color{Ink}\fontsize{13}{19}\selectfont\hyphenpenalty=10000 \textbf{#3}\quad{\large\itshape #4}\par}\nobreak}
+\newcommand{\UnitEnd}[4]{\par\nobreak\vskip 16pt plus 4pt minus 4pt\noindent\UnitNo{#1}{#2}\ProblemMark\gdef\ProblemMark{}{\color{Ink}\fontsize{13}{19}\selectfont\hyphenpenalty=10000 \textbf{#3}\quad{\large\itshape #4}\par}\nobreak}
 \newcommand{\UnitCont}[2]{\par\addvspace{9pt plus 3pt}\Needspace{4\baselineskip}\noindent{\ZhSize\ignorespaces #1\par}\nobreak\vskip 4pt\noindent{\EnSize\ignorespaces #2\par}}
 \newcommand{\UnitTag}[2]{\par\addvspace{13pt plus 4pt minus 2pt}\Needspace{4\baselineskip}\gdef\BoardTag{\UnitNo{#1}{#2}}}
 \newcommand{\BoardTag}{}
 \newcommand{\Problem}[2]{\gdef\ProblemMark{\Drop{pr-#1}{2}{#2}}}\newcommand{\ProblemMark}{}
-\newcommand{\Diagram}[2]{\par\nobreak\vskip 9pt plus 2pt\noindent\hbox to\linewidth{\hfil #1\hfil}\par\nobreak\vskip 5pt{\centering\small\color{Ink}#2\par}\vskip 4pt plus 2pt}
+\newcommand{\Diagram}[2]{\par\nobreak\vskip 9pt plus 2pt\noindent\hbox to\linewidth{\hfil #1\hfil}\par\nobreak\vskip 5pt{\centering\small\interlinepenalty10000\leavevmode\color{Ink}#2\par}\vskip 4pt plus 2pt}
 \newcommand{\Pinyin}[2]{\mbox{\pdfliteral direct{/Span<</ActualText<#1>>>BDC}#2\pdfliteral direct{EMC}}}
 \newcommand{\GlossHead}[1]{\par\addvspace{15pt}\Needspace{8\baselineskip}\noindent{\large\color{Ink}#1}\par\nobreak\vskip 5pt\Rule\nobreak\vskip 5pt}
 \newcommand{\GlossSep}{\hskip .5em plus .1em}

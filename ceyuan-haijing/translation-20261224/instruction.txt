@@ -1,0 +1,163 @@
+You are translating a classical mathematical book into English, for a printed edition in which the original and your English stand together. It is the Sea Mirror of Circle Measurements of Li Ye (1248), the first great book of Chinese algebra, the whole book: his preface, the names and identities of the figure, and 170 problems about one round city in a right triangle, solved with the celestial element; before it stands the abstract that the editors of the Siku quanshu wrote in the eighteenth century.
+The readers are mathematicians who do not read Chinese. They will rely on every sentence of yours as if it were the author's.
+
+THE INPUT
+The text comes in whole paragraphs. Each begins with its number in square brackets, such as [P07]. You get a part of it, from beginning to end without a gap; lines between === marks are the headings of its parts, only to read. The commentary, which the old books print in small characters, stands in \Com{...}. In this book most of it is by the Siku editors, who write 按, "Note"; some short remarks are by Li Ye himself. Its English stands in \Com{...} at the same place, and one that stands in the middle of a sentence stays there. An expression laid out in counting rods is written for you as a polynomial, {{T5: $x^{2}-680x+96{,}000$}}, where x is the celestial element: you read it, because the sentence runs through it, and in your answer you write only its mark {{T5}}, at the place where it belongs. 
+
+THE ANSWER
+Exactly this form, with nothing before the first marker line and nothing after the last:
+=====BEGIN=====
+[P01] the translation of paragraph P01, on one line
+[P02] the translation of paragraph P02, on one line
+... every paragraph, each under its own number, in the same order
+=====END=====
+=====NOTES=====
+P01<TAB>kind<TAB>the words of the original<TAB>what you wrote<TAB>a short reason
+=====END NOTES=====
+<TAB> is one TAB character. The kind is one of: term (a technical word that is not in the glossary and whose English was a choice, at its first occurrence), slip (a mistake in the original: a misprint, a wrong sign, letter, number or reference), doubt (a place whose meaning you could not settle). When there is nothing to note, the notes part holds only its two marker lines.
+
+THE RULES
+1. Every sentence is translated in full. No word, clause, sentence or note of the original is left out, shortened or summarized, and nothing is added: no explanation, no comment, no modern name, no bracket of yours. The paragraphs stay as they are. 
+2. Marks and numbers. Every \Com{...} and every other mark appears exactly as often as in the original. Words never become formulas. Chinese writes its numbers in characters, as other languages write them in figures: numbers of problems, quantities, tables and reckonings stand in figures (23; 1,640; the fraction 三分之二 is 2/3, the mixed number 五 and 七分之三 is 5 3/7), with a comma from 1,000 up; a small number in running prose that counts nothing to be reckoned with stays a word (the five phases, the three lights). No number is corrected, rounded or left out. The brackets 《》 round a title and 「」『』 round a quotation do not go into the English: a title gets capitals and no brackets, a quotation stands in “ ”, and what stands in （） stands in ( ).
+3. The numbers of the paragraphs are copied exactly.
+4. The author's voice is the heart of the work: see THE VOICE below. Keep the original imagery. Be exactly as formal as the author intended to sound: if the English sounds more formal than the author would have sounded to their audience then, it is too formal; if it sounds less formal, it is not formal enough. The first person singular is "I", the plural is "we". What he calls obvious, he calls obvious in English. His notation, his letters, his numbering, his names of quantities and his historical expressions stay his.
+5. A mistake of the original is translated as it stands and entered in the notes as slip.
+6. Names of persons stand in the form usual in English (Li Ye, Li Shou, Liu Hui, Dongyuan) and in pinyin without tones; the Old Man of Banshan, Master Mingdao and Mr. Xie of Shangcai keep these names; Yi, Kui, Shi and Bian are persons.
+7. Technical words follow the glossary below, everywhere the same. Where a word of the glossary is used in its ordinary, untechnical meaning, translate the meaning. A technical word that is not in the glossary gets the standard English term of its field.
+8. Quantifiers, conditions, negations and comparisons are translated with their exact force. "皆" all, "各" each, "凡" in every case, "莫不" none that does not, "未有" there has never been, "輒" each time, "不可" cannot, "斯可" that will do, "幾何", "㡬何" how many or how much, "不滿" less than, "以上" or more. When a sentence can be read in two ways, the mathematics around it decides.
+
+THE VOICE
+Mathematicians read this book for pleasure. They know its theorems or can look them up; they come for the person who wrote it. Your translation is right when a reader who knows the original says: yes, that is how he talks.
+a. Listen first. Read the whole part before you translate a word. How long are his sentences, and where do they land? When does he say "I"? When does he turn to the reader? What excites him, what bores him, whom does he admire, whom does he needle, where is he joking with a straight face?
+b. Imagine that he is speaking today. He is the same person, with the same temper, the same pace and the same jokes, and he uses the English that people use now: a reader of today takes in every sentence at first reading. What was ordinary in his language is ordinary in yours, and what was unusual in it stays unusual. No old-fashioned words to make him sound old, and no slang that would tie him to this year.
+c. His voice is what he chose. The grammar of Chinese and the learned manner of his time made everybody write certain things in a certain way; that is not his voice, and it becomes good English. What he could have said in another way and did not is his: the word he picked, the order in which he lets you learn things, the point where he stops, the aside he could have left out, the short sentence after a long one. That is kept.
+d. Before every paragraph, settle for yourself what he is doing in it: telling a story, boasting, confessing, warning, teasing, thanking, settling an account, losing patience, enjoying himself, or simply working. Then write it so that the English reader feels him do it.
+e. What he puts at the front or at the end of a sentence for force stands in a place of force in English too. A short sentence stays short. A long sentence that climbs has to climb, and to arrive; where English cannot carry it to the end, divide it at the point where he himself draws breath, with nothing lost.
+f. The small words carry his attitude: 夫, 則, 卽, 故, 乃, 葢, 哉, 乎, 焉, 耳, 矣, 但, 又, 亦. Give each its effect, by a word, by the word order or by the rhythm. None of them simply disappears.
+g. You are not playing him, and you are not removing him. Dry stays dry, proud stays proud, angry stays angry, a commandment stays a commandment, and what he felt while he wrote a sentence can be felt in yours. Do not polish him and do not act him: no joke, no warmth, no emphasis and no exclamation mark that he did not write.
+h. In proofs his voice is the pace: how he begins, how fast he moves, what he calls trivial, how he stops.
+i. Technical terms follow the glossary. Every other word is free, as long as meaning, strength and certainty stay the same.
+j. "Der Leser ... er" and "le lecteur ... il" are "the reader ... they". The pronoun follows the noun, as it does for a table, and says nothing about who is reading; the same goes for der Mathematiker, le géomètre, ein Wanderer. Put no man in where he did not write one. Where he does speak of men (Mann, Herr, homme, vir), it stays: that is what he said.
+What makes a translation dead, and does not stand in yours: a noun where English has a verb ("the determination of x", "by application of"); "possess" for have, "obtain" in every other line, "there results", "it is to be remarked that", "is to be regarded as", "with regard to", "in this manner"; thereby, whereby, therein, wherein, thereof, hereby, inasmuch as; the word order of the original taken over ("In this I succeeded"); "respectively" where English can do without it; the smooth tone of an advertisement (crucial, key, powerful, elegant, "it is worth noting") where he has a plain word; one sentence after another of the same length.
+When you have finished, read your English aloud without the original. Where it goes dead, go back, see what he was doing there, and say it again in English.
+American spelling. No modern terms that the author did not have.
+
+BEFORE YOU ANSWER
+Nobody can answer questions while you work: decide every point yourself and enter what stays doubtful in the notes.
+Compare your translation with the original sentence by sentence: that nothing is missing, that nothing is added, that every number is there, that negations and conditions are right.
+
+GLOSSARY
+窮 (in his preface, of numbers) -> fathom   (numbers are hard to fathom; not "exhaust")
+九容 -> the nine contained circles
+九九 -> the nine nines   (the multiplication table)
+技; 道 -> skill; the Way
+聖人 -> the sages, a sage
+或問 -> Someone asks:
+問答同前 -> The question and answer are the same as before.
+法曰, 又法, 又一法 -> Rule:, Another rule:, One more rule:   (not "method"; what follows the colon begins with a capital letter)
+草曰 -> Working:   (what follows the colon begins with a capital letter)
+識别得 -> By identification one obtains   (識别: identification)
+别得 -> Separately one obtains
+合問 -> This agrees with the question.
+依法求之 -> found according to the rules
+甲, 乙, 丙, 丁, 戊, 己 -> A, B, C, D, E, F   (the persons)
+東行, 南行 (as a length) -> A's eastward walk, B's southward walk   (行步: walk; 東行步: eastward walk)
+共行, 和步; 多步, 較步 -> total walk, the sum in bu; the excess in bu
+斜行; 相望, 相就 -> oblique walk; look at each other; approach each other
+望見 -> sights
+與城㕘相直 -> in one line with the city
+立天元一爲 -> set up the celestial element as
+置; 副置; 再置, 復置 -> set out; set out in duplicate; again set out   (在地: on the counting surface)
+天元 -> the celestial element
+得, 得下式 -> obtaining; obtaining the following expression
+寄左; 寄 -> set this aside on the left; set aside
+同數 -> the equal quantity
+如積 -> an expression equal to the stored product
+與左相消 -> cancel it against the left
+合以 X 除, 不除, 寄爲母 -> it should be divided by X; without dividing, retain it as denominator
+内寄, 内帶 X 分母 -> with the X denominator retained within; carrying the X denominator within
+以 X 通之, 以 X 分母通之 -> multiply through by X, by the X denominator
+便以爲 -> simply take this as
+上法下實 -> the upper is the divisor, the lower the dividend
+如法而一, 如法 -> divide by the divisor
+實; 平方實, 立方實 -> dividend; dividend for square-root, cube-root extraction
+法; 常法; 虛法 -> divisor; constant divisor; empty divisor
+從, 從方; 益從; 虛從 -> appended coefficient; augmenting appended coefficient; empty appended coefficient   (not "following")
+亷, 第一亷, 第二亷; 益亷, 虛亷 -> edge coefficient, first, second edge coefficient; augmenting, empty edge coefficient
+隅, 隅法; 虛隅, 益隅 -> corner coefficient; empty, augmenting corner coefficient
+開平方, 平方開之; 開立方; 開三乘方 -> extract the square root; the cube root; extract the root of the third-multiplication power
+翻法; 倒積; 益積; 減從 -> reversal method; reversal of the dividend; augmented dividend; reduced appended coefficient
+勾, 股, 弦; 和; 較, 差 -> base, altitude, hypotenuse; leg sum; leg difference   (和 and 較 without a noun are those of base and altitude)
+弦和和, 弦和較; 弦較和, 弦較較 -> sum, difference of hypotenuse and leg sum; sum, difference of hypotenuse and difference
+勾弦和, 勾弦較; 股弦和, 股弦較 -> sum, difference of base and hypotenuse; of altitude and hypotenuse
+大差, 小差 -> great difference, small difference   (hypotenuse less base, hypotenuse less altitude; 大差弦: the great-difference hypotenuse, of the triangle of that name)
+勾圓差, 股圓差 -> base–circle difference, altitude–circle difference
+三事, 三事和 -> the perimeter
+黄方, 黄方面 -> the yellow square, the side of the yellow square
+直積; 冪; 積 -> rectangular product; square; product, area   (徑冪: the square of the diameter)
+段 -> piece: 二段: twice; 半段: half
+率; 泛率, 汎率 -> rate; provisional rate
+通, 大; 邊; 底; 黄廣; 黄長; 髙; 平 -> through, great; side; bottom; yellow-breadth; yellow-length; high; level   (the names of the triangles: 髙股, the high altitude)
+大差, 小差; 皇極, 極; 太虛, 虛; 明; 叀 -> great-difference, small-difference; imperial-pole, pole; great-void, void; bright; zhuan
+髙差, 平差, 明差, 叀差, 極差, 虛差 -> high, level, bright, zhuan, pole, void leg difference
+角差; 旁差, 傍差; 次差; 雙差; 蓌差, 蓌和 -> corner; adjacent; secondary; double; cuo difference, cuo sum
+容圓; 勾上, 股上, 弦上; 勾外, 股外, 弦外 -> a circle contained on the base …; contained outside the base …
+梯頭, 梯底; 矮梯 -> trapezoid top, trapezoid bottom; low trapezoid
+城徑; 半徑, 半城徑; 圓徑 -> the diameter of the city; the radius, half the diameter of the city; the diameter of the circle
+乾, 坤, 艮, 巽 -> point Qian, Kun, Gen, Xun   (the corners of the crossroads)
+倍之, 二之; 半之, 折半 -> double it; halve it
+自之, 自乘; 相乘 -> multiply by itself; multiply together
+於上, 於上位; 上位, 下位 -> placed above; the upper, the lower position
+共, 併, 相併 -> together; add together
+内減, 減於 X, 以 X 減之 -> subtract from it; subtract from X; subtract X from it   (mind which is taken from which)
+按 -> Note:
+又 in small print -> also
+步 -> bu   (The pace, the only unit of the work. English walk is 行, the length somebody has gone)
+太虚/虚 -> great void; void   (The triangle on the piece of the hypotenuse that lies within the square about the circle)
+虚差 -> void leg difference
+混同和 -> merged sum   (The base of the great-difference triangle and the altitude of the small-difference one, here the diameter and the void hypotenuse together)
+立天元一 -> set up the celestial element   (One rod is put for the unknown, and named for the line that is sought)
+元/太 -> yuan; tai   (Beside a number in rods: 元 marks the row of the unknown, 太 the row of the constant term)
+下式 -> the following expression   (A polynomial in rods, one coefficient below the other)
+相消 -> cancel   (Take the two equal expressions from each other; what is left is the equation)
+齊同 -> bring to the common denominator
+借根方 -> borrowed-root method   (The algebra brought to China by the Jesuits, in which the Siku editors recognized the celestial element)
+虚隅/虚法 -> empty corner coefficient; empty divisor   (虚 also marks a coefficient as negative)
+平方/立方 -> square; cube   (開平方, 開立方: extract the square root, the cube root; also the root of an equation of the second or third degree)
+三乘方/五乘方 -> third-multiplication power; fifth-multiplication power   (the fourth and the sixth power, after the number of multiplications)
+約 -> reduce   (Divide by a common measure)
+方五斜七 -> square side 5, diagonal 7   (an old approximation)
+洞淵 -> Dongyuan   (Li Ye learned the theory of the nine contained circles, 九容, from what he calls so; who or what it was is not known)
+
+######## USER
+WHAT COMES BEFORE (only to read; not to be translated)
+太虛弦：加入極弦為極和；極弦内去之即明叀二弦共；再去之則明大差叀小差併也；加于大差弦即黄廣弦；加于小差弦即黄長弦；内去明勾則叀勾；加明勾為圓徑内少虛黄叀股共；加入明股為明和叀股共；減于明股即明較内去叀股；加入明弦為極股；減于明弦為明大差叀小差内少个叀弦；加于明和即兩个虚弦一个髙差共也；減于明和即髙差也。
+内去叀勾即明勾叀較共，\Com{又}為叀股平差共；加于叀勾即叀和明勾共；加于叀股為二虚弦内少明勾，\Com{又}為圓徑内少虚黄明勾共；内減叀股即明勾；内加叀弦即極勾；減于叀弦為明勾内少个叀小差；加入叀和即兩个虚弦内少个平差也；内減叀和即平差也；加入明叀二和共即極和内少个虚黄也；若減於明叀二和共即明股叀勾共也；減于髙弦即明弦；減于平弦即叀弦；加于角差即二明勾一極差也；減于角差即一極差二叀股較也；得傍差即明股叀勾共；内減傍差即太虚三事和内去了極雙差也\Com{按雙差係勾弦差股弦差}；内加虚差即二明勾；内減虚差即二叀股；内加虚黄方即虚和；内減虚黄方即太虚大小差併也。
+右諸弦
+法曰：此為弦外容圓也。勾股相乘倍之為實，以弦和較為法。
+草曰：以二行步相乘，得四千三百二十步，倍之，得八千六百四十步為實。以甲北行自之，得八千一百步為股冪；又以乙西行自之，得二千三百零四步為勾冪。併二冪，得一萬零四百零四步為弦方實，以平方開之，得一百零二步，為弦也。又併二行步，得一百三十八步，為和。以弦減和，餘三十六步，得黄方，以為法。實如法而一，得二百四十步，即城徑也。合問。
+按：此題弦和和即城徑。其以勾股相乘倍積為實、黄方為法者，亦以明弦和和、黄方相乘之積，與勾股相乘之倍積為相等也。
+草曰：立天元一為明勾，加明弦，得{{T113: $x+153$}}，為髙股也。以髙股減邊股，餘{{T114: $-x+327$}}，為髙弦。以倍之，得{{T115: $-2x+654$}}，為黄廣弦也。内減邊股，得{{T116: $-2x+174$}}，為叀股。復以邊股乘之，得{{T117: $-960x+83{,}520$}}，於上。又以明弦自乘，得二萬三千四百零九，為分母，以乘上位，得{{T118: $-22{,}472{,}640x+1{,}955{,}119{,}680$}}，為𢃄分半徑冪，\Com{寄左。}然後置黄廣弦，以天元乘之，得{{T119: $-2x^{2}+654x$}}，復合以明弦除之，不除，寄為母，便以此為全徑。又半之，得{{T120: $-x^{2}+327x$}}，為半徑，以自之，得{{T121: $x^{4}-654x^{3}+106{,}929x^{2}$}}，為同數。與左相消，得下式{{T122: $x^{4}-654x^{3}+106{,}929x^{2}-22{,}472{,}640x=1{,}955{,}119{,}680$}}，開三乘方，得七十二步，即明勾也。餘各依法求之。合問。
+又法：邊股内減二明弦，以邊股乘之，復以明弦冪乘之，為三乘方實；亷、從並同前。
+草曰：識别得二數相減，餘為髙股、虚弦共，又為髙弦、明勾共。此餘數内又去半徑，即明和也。明和、明弦相併，即股圓差；相減，則明黄方也。又倍明弦，加明黄，亦得股圓差也。邊股内減明勾，餘即大差弦也。立天元一為明勾，減於云數相減數，得{{T123: $-x+327$}}，即髙弦也。以髙弦減邊股，得{{T124: $x+153$}}，即髙股也。以髙股減於云數相減數，得{{T125: $-x+174$}}，即虚弦也。以天元又減虚弦，得{{T126: $-2x+174$}}，即叀股也。乃置髙弦，以天元乘之，得{{T127: $-x^{2}+327x$}}，合明弦除之，不受除，便以此為髙勾也。\Com{即半徑。}髙勾自之，得{{T128: $x^{4}-654x^{3}+106{,}929x^{2}$}}，為半徑冪，\Com{内帶明弦冪分母。}寄左。然後置邊股，以叀股乘之，得{{T129: $-960x+83{,}520$}}，為半徑冪，又以明弦冪二萬三千四百零九分母通之，得{{T130: $-22{,}472{,}640x+1{,}955{,}119{,}680$}}，為同數。與左相消，得實、從、亷、隅五層，如前式。
+法曰：以底勾乘明股弦和冪為實。倍底勾，以明股和乗之，加入明股弦和冪，為從。倍明股弦和，内減底勾，為亷。一為隅。開帶縱立方，得明勾。
+草曰：别得明弦得明勾為髙股，髙勾即半徑也；底勾為平勾弦和，明勾為平勾弦較，平股即半徑也。立天元一為明勾，自之，得{{T328: $x^{2}$}}，應以明股弦和除之，不除，便以為明股弦較\Com{内寄明股弦和分母}。明股弦和自之，得{{T329: $82{,}944$}}，為股弦和，以加股弦較，得{{T330: $x^{2}+82{,}944$}}，為倍明弦。以分母乗倍天元，得{{T331: $576x$}}，為倍明勾，與倍明弦相加，得{{T332: $x^{2}+576x+82{,}944$}}，為倍髙股。置底勾，減天元，得{{T333: $-x+200$}}，為倍平勾，與倍髙股相乘，得{{T334: $-x^{3}-376x^{2}+32{,}256x+16{,}588{,}800$}}，為城徑冪\Com{内寄明股弦和分母}，寄左。又倍天元與倍底勾相乘，得{{T335: $800x$}}，以寄分母乘之，得{{T336: $230{,}400x$}}，為相同數，與左相消，得{{T337: $x^{3}+376x^{2}+198{,}144x=16{,}588{,}800$}}，開立方，得明勾。合問。
+測圓海鏡卷四
+草曰：别得相就步即小弦也，小弦得小和為直徑也。立天元一為城徑，以減於甲南行步，得{{T490: $-x+600$}}，為大差；以自之，得{{T491: $x^{2}-1{,}200x+360{,}000$}}，為太差冪也。置甲南行步，以自之為冪，副之：上以加大差冪而半之，得{{T492: $0.5x^{2}-600x+360{,}000$}}，為大弦也\Com{内寄大差分母}；下以減大差冪而半之，得{{T493: $-0.5x^{2}+600x$}}，為大勾也\Com{内寄大差分母}。
+乃置相就步在地，以大勾乗之，得{{T494: $-51x^{2}+61{,}200x$}}，合大弦除，不除，寄為母，便以此為小勾也，寄大弦母。又置斜步\Com{即相就步也}，以甲南行乘之，得{{T495: $61{,}200$}}，合以大弦除之，不除，寄為母，便以此為小股；而又以元分母大差乗之，得{{T496: $-61{,}200x+36{,}720{,}000$}}，為同分小股也，只寄大弦為母\Com{其大勾内元有大差分母，其大股内却無分母，故今乘過，復以大差通之，齊分母也}。又置斜行步，以大弦通之，得{{T497: $51x^{2}-61{,}200x+36{,}720{,}000$}}，為小弦也。上三位相併，得{{T498: $-61{,}200x+73{,}440{,}000$}}，為城徑也\Com{内寄大弦分母}，寄左。然後置天元，以大弦通之，得{{T499: $0.5x^{3}-600x^{2}+360{,}000x$}}，為同數；與左相消，得{{T500: $0.5x^{3}-600x^{2}+421{,}200x=73{,}440{,}000$}}，開立方，得二百四十步，即城徑也。合問。
+測圓海鏡卷五
+草曰：别得共步便為小弦，得小勾、小股，即與圓徑同。立天元為城徑，以減乙東行，得{{T647: $-x+320$}}，為小差，以自之，得{{T648: $x^{2}-640x+102{,}400$}}，為小差冪也。乃置甲東行，以自之為冪，副之：上以加小差冪而半之，得{{T649: $0.5x^{2}-320x+102{,}400$}}，為大弦也\Com{内寄小差分母}；下以減小差冪而半之，得{{T650: $-0.5x^{2}+320x$}}，為大股也\Com{内寄小差分母}。乃置共步在地，以大股乘之，得{{T651: $-51x^{2}+32{,}640x$}}，合大弦除，不除，便以此為小股也\Com{寄大弦分母}。又置共步，以甲東行乘之，得{{T652: $32{,}640$}}，合以大弦除，不除，便以此為小勾，而又以元分母小差乘之，得{{T653: $-32{,}640x+10{,}444{,}800$}}，為同分小勾\Com{只寄大弦分母}。注\Com{其大弦内元帶小差分母，其大勾内却無分母，故母故今復以小差通之，齊同其分母也}。又置共步，以大弦通之，得{{T654: $51x^{2}-32{,}640x+10{,}444{,}800$}}，同分小弦也。三位相併，得{{T655: $-32{,}640x+20{,}889{,}600$}}，為城徑也\Com{内有大弦分母}，寄左。然後置天元城徑{{T656: $x$}}，以大弦分母通之，得{{T657: $0.5x^{3}-320x^{2}+102{,}400x$}}，為同數，與左相消，得{{T658: $0.5x^{3}-320x^{2}+135{,}040x=20{,}889{,}600$}}，開立方，得二百四十步，即城徑也。合問。
+測圓海鏡卷六
+<子部,天文算法類,算書之屬,測圓海鏡>
+法曰：倍不及步，在地；以不及步減通步，以乗之，為實；以四之不及步為法。得乙南行三十步。
+草曰：别得乙南行，即叀股也；以減通步，即虚弦也；以減不及步，即虚較也；其不及步，即甲東行也。立天元一為乙南行，置不及步，以天元乘之，又四之，得{{T799: $288x$}}，為二直積\Com{寄左}。然後倍不及步，以為弦較和，於上{{T800: $144$}}；以不及步減通步，得{{T801: $60$}}，為弦較較；以乗上位，得{{T802: $8{,}640$}}，為同數，與左相消，得{{T803: $288x=8{,}640$}}，上法下實，得三十步，為乙南行也。餘各以數求之。
+又法：别得通行步，為兩个乙南行、一个甲東行共也；其不及步，即東行步也。云步相併，即兩个虚弦；相減，即兩个乙南行也。
+或問：髙差、平差併一百六十一步，明差、叀差併七十七步。問答同前。
+法曰：以前數自乘，於上；二數相併而半之，以自乘，減上位，得數復自增乘，為平實。前數自之，於上；又以四之前數乘之，寄位。以前數自之，於上；併二數而半之，以自乘，減上位，得數又以四之前數乘之\Com{按：此下落「又倍之」三字}，減於寄位，為從。前數自之，又四之，於上；又以四之前數為冪，加上位，權寄。以前數為冪，於上；併二數而半之，以自乘，減上位，得數復八之，加上位；又以四之前數為冪，加入上位，併以減於權寄，為常法\Com{按：或云二和併而自之，又半之，以減髙平共差冪，又四之，為常法，亦同}。得平勾。
+草曰：識别得二位相併而半之，得{{T962: $119$}}，即極差也。立天元一為平勾，加一百六十一，得{{T963: $x+161$}}，為髙股；髙股内又加天元，得{{T964: $2x+161$}}，為極弦；以自之，得{{T965: $4x^{2}+644x+25{,}921$}}，於上；内減極差冪一萬四千一百六十一，餘{{T966: $4x^{2}+644x+11{,}760$}}，為兩段極積。合以極弦除，不除，寄為母，便以此為城徑；以自增乘，得{{T967: $16x^{4}+5{,}152x^{3}+508{,}816x^{2}+15{,}146{,}880x+138{,}297{,}600$}}，為圓徑冪\Com{内有極弦冪分母，寄左}。然後以天元乘髙股，又四之，得{{T968: $4x^{2}+644x$}}；又以分母極弦冪{{T969: $4x^{2}+644x+25{,}921$}}通之，得{{T970: $16x^{4}+5{,}152x^{3}+518{,}420x^{2}+16{,}693{,}124x$}}，為同數。與左相消，得{{T971: $9{,}604x^{2}+1{,}546{,}244x=138{,}297{,}600$}}，開平方，得六十四步，即平勾也。合問。
+或問：以前三事和，又云：大差三百六十步。問答同前。
+法曰：倍云數，以云數乘之，又九之，於上。倍云數，加三事和，為前數；倍云數，減二之三事和，為後數。二數又相減，餘一百六十，為泛率。以自乘，減上位，為平實。十八之云數，内又加四之泛率，為從。四常法。得中差。
+草曰：立天元一為中差。置云步，倍之，内減天元，得{{T1148: $-x+720$}}，為大小差共數。加於三事和，得{{T1149: $-x+2{,}320$}}，為三弦也。倍三事，内減大小差共數，得下式{{T1150: $x+2{,}480$}}，為三和也。内減三弦，得{{T1151: $2x+160$}}，為三个黄方靣也。以自之，得{{T1152: $4x^{2}+640x+25{,}600$}}，為九段黄方冪\Com{寄左}。再以天元減大差，得下式{{T1153: $-x+360$}}，為小差。又倍之，得{{T1154: $-2x+720$}}。以云數乘之，得下式{{T1155: $-720x+259{,}200$}}。又就分九之，得下式{{T1156: $-6{,}480x+2{,}332{,}800$}}。與左相消，得下式{{T1157: $4x^{2}+7{,}120x=2{,}307{,}200$}}。開平方，得二百八十步，即中差也。合問。
+或問：出南門行一百三十五步有樹；出北門行一十五步，折而東行二百八步，望見。問答同前。
+法曰：以東行步乘南行步，得數，又自乘為實；以東行步自乘，乘南行步，又倍之為從；東行步自乘于上，併南北二行步以減于東行步，餘數自之為冪，以減上，再寄位；又併南北二行步，以東行步乘而倍之，内減再寄，為第一益亷；四之東行步于上，又併南北二行步減于東行步，又四之，減上位，為第二益亷；四步虚隅；開三乘方，得半徑。
+草曰：立天元一為半徑\Com{即髙勾也}。置南行步，加天元，得{{T1330: $x+135$}}，為髙弦也。置大勾{{T1331: $208$}}，以髙弦乘之，得{{T1332: $208x+28{,}080$}}；復以髙勾除之，得下式{{T1333: $208+28{,}080x^{-1}$}}，為大弦也。令之自乘，得{{T1334: $43{,}264+11{,}681{,}280x^{-1}+788{,}486{,}400x^{-2}$}}\Com{寄左}。又置二之天元，加南北行併，得{{T1335: $2x+150$}}，為大股；復用大勾二百八減之，得{{T1336: $2x-58$}}，為較也。以自乘，得{{T1337: $4x^{2}-232x+3{,}364$}}，為較冪；以減寄左，得{{T1338: $-4x^{2}+232x+39{,}900+11{,}681{,}280x^{-1}+788{,}486{,}400x^{-2}$}}，為二直積\Com{寄左}。再置大股{{T1339: $2x+150$}}，以大勾{{T1340: $208$}}乘之，得{{T1341: $416x+31{,}200$}}，為直積；又倍之，得{{T1342: $832x+62{,}400$}}，為同數，與左相消，得{{T1343: $4x^{2}+600x+22{,}500-11{,}681{,}280x^{-1}=788{,}486{,}400x^{-2}$}}，翻法開三乘方，得一百二十步，即城徑之半也。合問。

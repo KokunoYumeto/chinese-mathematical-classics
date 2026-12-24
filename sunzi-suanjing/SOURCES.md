@@ -7,7 +7,7 @@ Chinese text: text as transcribed on Chinese Wikisource, with the Siku quanshu a
 
 ## Comparison with the print (22 December 2026)
 
-The whole text was compared with the printed pages by Claude Opus 5.6 (Anthropic, effort max), and corrected; every correction is in [CORRECTIONS_20261222.tsv](CORRECTIONS_20261222.tsv).
+The whole text was compared with the printed pages by Claude Opus 5.6 (Anthropic, effort max), and corrected; every correction is in [CORRECTIONS_20261222.tsv](CORRECTIONS_20261222.tsv), and its rows on the English belong to the older translation. The English was translated anew on 24 December 2026; how, and with which words for the terms, is in [translation-20261224](translation-20261224/).
 
 - *Siku quanshu*, Wenyuange copy, reprint, volume 797, pages 139 to 159 ([scan on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0797%E5%86%8A.djvu), pages 144 to 164 of the file). The text of this edition is that of this print, with its abstract, dated 1778, in place of the later version in the General Catalogue.
 - The Song print, made after the Imperial Library's edition of 1084 ([scan at the Internet Archive](https://archive.org/details/02094034.cn)), for doubtful places.

@@ -1,0 +1,63 @@
+passage	whence	before	after	reason
+1.9	reader: unclear	To know what a hu is, the silk a silkworm spins is a hu.	If you want to know what a hu is: the silk a silkworm spins is a hu.	dangling opening, has to be read twice
+1.9	reader: term	40 chi make 1 pi	40 chi make 1 bolt	匹 is bolt in all problems (5.5, 5.23, 6.7, 6.17)
+1.18	reader: term	To find cooked coarse grain from millet grain	To find cooked coarse grain from millet	粟 is millet everywhere else
+4.16	reader: unclear	add that to each of the entries that were not added	add that to each of the amounts not yet added together	adds to entries "not added": contradictory; 不并者
+5.1	reader: term	Suppose there are 3 people, Jia, Yi, and Bing, who have cash. Jia says to Yi and Bing,	Suppose there are 3 people, A, B, and C, who have cash. A says to B and C,	甲乙丙 are A, B, C
+5.1	reader: term	Yi in turn says to Jia and Bing,	B in turn says to A and C,	甲乙丙 are A, B, C
+5.1	reader: term	Bing in turn says to Jia and Yi,	C in turn says to A and B,	甲乙丙 are A, B, C
+5.1	reader: term	Answer: Jia 72, Yi 32, and Bing 4.	Answer: A 72, B 32, and C 4.	甲乙丙 are A, B, C
+5.2	reader: term	Jia gives 270, Yi 210, and Bing 168.	A gives 270, B 210, and C 168.	甲乙丙 are A, B, C
+5.2	reader: term	Jia gives 135, Yi 105, and Bing 84.	A gives 135, B 105, and C 84.	甲乙丙 are A, B, C
+5.2	reader: term	set out 90 for Jia, 70 for Yi, and 56 for Bing	set out 90 for A, 70 for B, and 56 for C	甲乙丙 are A, B, C
+5.2	reader: term	Subtract the new amounts for Jia and Yi from the earlier amount for Bing, the new amounts for Jia and Bing from the earlier amount for Yi, and the new amounts for Yi and Bing from the earlier amount for Jia.	Subtract the new amounts for A and B from the earlier amount for C, the new amounts for A and C from the earlier amount for B, and the new amounts for B and C from the earlier amount for A.	甲乙丙 are A, B, C
+5.4	reader: term	Count 1 for each time the dividend holds the divisor	Divide each dividend by the divisor	glossary: 實如法而一, divide the dividend by the divisor
+5.8	reader: term	Suppose there are 9 households, Jia, Yi, Bing, Ding, Wu, Ji, Geng, Xin, and Ren, paying tax together: Jia pays 35 hu, Yi pays 46 hu, Bing pays 57 hu, Ding pays 68 hu, Wu pays 79 hu, Ji pays 80 hu, Geng pays 100 hu, Xin pays 210 hu, and Ren pays 325 hu.	Suppose there are 9 households, A, B, C, D, E, F, G, H, and I, paying tax together: A pays 35 hu, B pays 46 hu, C pays 57 hu, D pays 68 hu, E pays 79 hu, F pays 80 hu, G pays 100 hu, H pays 210 hu, and I pays 325 hu.	甲 to 壬 are A to I
+5.8	reader: term	Answer: Jia 28 hu, Yi 36 hu 8 dou, Bing 45 hu 6 dou, Ding 54 hu 4 dou, Wu 63 hu 2 dou, Ji 64 hu, Geng 80 hu, Xin 168 hu, and Ren 260 hu.	Answer: A 28 hu, B 36 hu 8 dou, C 45 hu 6 dou, D 54 hu 4 dou, E 63 hu 2 dou, F 64 hu, G 80 hu, H 168 hu, and I 260 hu.	甲 to 壬 are A to I
+5.9	reader: term	Set out Jia's payment of 35 hu	Set out A's payment of 35 hu	甲 to 壬 are A to I
+5.9	reader: term	Yi pays 46 hu	B pays 46 hu	甲 to 壬 are A to I
+5.9	reader: term	Bing pays 57 hu	C pays 57 hu	甲 to 壬 are A to I
+5.9	reader: term	Ding pays 68 hu	D pays 68 hu	甲 to 壬 are A to I
+5.9	reader: term	Wu pays 79 hu	E pays 79 hu	甲 to 壬 are A to I
+5.9	reader: term	Ji pays 80 hu	F pays 80 hu	甲 to 壬 are A to I
+5.9	reader: term	Geng pays 100 hu	G pays 100 hu	甲 to 壬 are A to I
+5.9	reader: term	Xin pays 210 hu	H pays 210 hu	甲 to 壬 are A to I
+5.9	reader: term	Ren pays 325 hu	I pays 325 hu	甲 to 壬 are A to I
+5.13	reader: term	the hu divisor of 1 chi 6 cun and 2 tenths of a cun	the hu divisor of 1 chi 6 cun 2 fen	written 1 chi 6 cun 2 fen in 3.18
+5.20	reader: unclear	Suppose there are 98,766 adult men and, in every case, 25 adult men supply 1 soldier.	Suppose there are 98,766 adult men, and every 25 adult men supply 1 soldier.	凡 rendered word by word
+5.26	reader: unclear	and in every case 9 dou of millet are exchanged for 1 hu of beans	and every 9 dou of millet is exchanged for 1 hu of beans	凡 rendered word by word
+6.30	reader: meaning	Double the number of feet and subtract it from the number of heads.	Double the number of feet and subtract the number of heads from it.	減首: subtract the heads (92 - 76)
+6.31	reader: term	Suppose there are 2 people, Jia and Yi, who have cash	Suppose there are 2 people, A and B, who have cash	甲乙 are A, B
+6.31	reader: term	If Jia gets the middle half of Yi's cash, Jia can make up 48; if Yi gets the greater half of Jia's cash, Yi too makes up 48.	If A gets the middle half of B's cash, A can make up 48; if B gets the greater half of A's cash, B too makes up 48.	甲乙 are A, B
+6.31	reader: term	How much cash did Jia and Yi each have to begin with? Answer: Jia had 36 cash and Yi had 24 cash.	How much cash did A and B each have to begin with? Answer: A had 36 cash and B had 24 cash.	甲乙 are A, B
+6.32	reader: term	Set out 2 Jia, 1 Yi, and 96 cash on the right, and 2 Jia, 3 Yi, and 144 cash on the left.	Set out 2 A, 1 B, and 96 cash on the right, and 2 A, 3 B, and 144 cash on the left.	甲乙 are A, B
+6.32	reader: term	with 4 Yi left in the middle	with 4 B left in the middle	甲乙 are A, B
+6.32	reader: term	you get 24 cash for Yi	you get 24 cash for B	甲乙 are A, B
+6.32	reader: term	take the 2 Jia at the upper right as the divisor	take the 2 A at the upper right as the divisor	甲乙 are A, B
+6.32	reader: term	you get 36, which is Jia's cash	you get 36, which is A's cash	甲乙 are A, B
+1.23	further	The character upper was missing	The character “upper” was missing	as in 1.21
+1.1	further	The Arithmetic of Master Sun	The Mathematical Classic of Master Sun	算經 is Mathematical Classic in the four books, as on the cover
+1.3	further	The 《History of the Sui · Treatise on Classics and Books》 lists 《The Arithmetic of Master Sun》	The Treatise on Classics and Books in the 《Book of Sui》 lists 《The Mathematical Classic of Master Sun》	隋書 like 漢書, Book of Han; the title in good English
+1.3	further	The 《History of the Tang · Treatise on Arts and Letters》 lists	The Treatise on Arts and Letters in the 《Book of Tang》 lists	the same
+1.3	further	Zhen Luan’s 《The Arithmetic of Master Sun》	Zhen Luan’s 《Mathematical Classic of Master Sun》	the title
+1.3	further	《Arithmetic of the Zhou Gnomon》	《Mathematical Classic of the Zhou Gnomon》	the title, as in the Nine Chapters
+1.3	further	the 《History of the Sui》 quotes	the 《Book of Sui》 quotes	隋書
+1.3	further	Xiahou Yang’s 《Arithmetic》	Xiahou Yang’s 《Mathematical Classic》	算經
+1.3	further	the quotations in the 《History of the Sui》	the quotations in the 《Book of Sui》	隋書
+1.4	further	《Postscript to the Arithmetic of the Five Offices》	《Postscript to the Mathematical Classic of the Five Offices》	算經
+1.4	further	has a separate 《Arithmetic》 of his own	has a separate 《Mathematical Classic》 of his own	算經
+1.4	further	《Postscript to The Arithmetic of Master Sun》	《Postscript to the Mathematical Classic of Master Sun》	算經
+1.15	further	《Arithmetic of Xiahou Yang》	《Mathematical Classic of Xiahou Yang》	算經
+1.4	rule	often agrees with the headings Square Fields, Millet and Hulled Grain,	often agrees with the headings Rectangular Fields, Millet and Hulled Grain,	the names of the nine chapters as in the Nine Chapters
+1.4	rule	Millet and Hulled Grain, Graded Shares, Assessing Labor, Equitable Transport, and	Millet and Hulled Grain, Graded Distribution, Assessing Labor, Equitable Transport, and	the names of the nine chapters as in the Nine Chapters
+1.9	rule	duan, 40 chi make 1 bolt, 6 chi make 1 bu,	duan, 40 chi make 1 pi, 6 chi make 1 bu,	匹 is pi in the tables and in the other books
+1.10	rule	Measures of weight begin with the shu. 10 shu make 1 lei, 10 lei make 1 zhu, 24 zhu make 1 liang, 16 liang make 1 jin, 30 jin make 1 jun, and 4 jun make 1 shi.	Measures of weight begin with the shu. 10 shu make 1 lei, 10 lei make 1 zhu, 24 zhu make 1 liang, 16 liang make 1 jin, 30 jin make 1 jun, and 4 jun make 1 dan.	石 is dan in the tables and in the Nine Sections
+5.5	rule	in the grass: at 6 bolts apiece there was an excess of 6 bolts; at 7 bolts apiece there was a deficit of 7 bolts. Question: How many people and … Answer: 13 thieves and 84 bolts of plain silk cloth.	in the grass: at 6 pi apiece there was an excess of 6 pi; at 7 pi apiece there was a deficit of 7 pi. Question: How many people and … Answer: 13 thieves and 84 pi of plain silk cloth.	匹 is pi in the tables and in the other books
+5.6	rule	First set out the 6 bolts per person at the upper … and the excess of 6 bolts at the lower right; then set out the 7 bolts per person at the upper … and the deficit of 7 bolts at the lower left. Cross-multiply	First set out the 6 pi per person at the upper … and the excess of 6 pi at the lower right; then set out the 7 pi per person at the upper … and the deficit of 7 pi at the lower left. Cross-multiply	匹 is pi in the tables and in the other books
+5.8	rule	E, F, G, H, and I, paying tax together: A pays … H pays 210 hu, and I pays 325 hu. The 9 … hu, H 168 hu, and I 260 hu.	E, F, G, H, and J, paying tax together: A pays … H pays 210 hu, and J pays 325 hu. The 9 … hu, H 168 hu, and J 260 hu.	壬 is J, as in the Nine Sections: I reads as the pronoun
+5.9	rule	5 to get 168 hu. I pays 325 hu; multiply by	5 to get 168 hu. J pays 325 hu; multiply by	壬 is J, as in the Nine Sections: I reads as the pronoun
+5.22	rule	Suppose there are 78,732 bolts of plain silk cloth to be divided among 162 people. Question: How much does each person get? Answer: 486 bolts.	Suppose there are 78,732 pi of plain silk cloth to be divided among 162 people. Question: How much does each person get? Answer: 486 pi.	匹 is pi in the tables and in the other books
+5.23	rule	Method: Set out the 78,732 bolts of plain silk cloth as the dividend and take the 162 people as the divisor. Divide the dividend by the divisor, and that gives the answer.	Method: Set out the 78,732 pi of plain silk cloth as the dividend and take the 162 people as the divisor. Divide the dividend by the divisor, and that gives the answer.	匹 is pi in the tables and in the other books
+6.7	rule	plain silk cloth, with 1 bolt worth 3 hu 5 dou … does that buy? Answer: 36,117 bolts and 3 zhang 6 chi.	plain silk cloth, with 1 pi worth 3 hu 5 dou … does that buy? Answer: 36,117 pi and 3 zhang 6 chi.	匹 is pi in the tables and in the other books
+6.8	rule	divisor. Divide to get the bolts; multiply the remainder by 40,	divisor. Divide to get the pi; multiply the remainder by 40,	匹 is pi in the tables and in the other books
+6.17	rule	Suppose there is 1 bolt of brocade worth 18,000 cash. Question: How much is each zhang, chi, and cun worth? Answer: 4,500 cash per zhang, 450 cash per chi, and 45 cash per cun.	Suppose there is 1 pi of brocade worth 18,000 cash. Question: How much is each zhang, chi, and cun worth? Answer: 4,500 cash per zhang, 450 cash per chi, and 45 cash per cun.	匹 is pi in the tables and in the other books
