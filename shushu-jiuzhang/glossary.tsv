@@ -1,0 +1,82 @@
+number	Chinese	pinyin	English	remark	passages	works in English	group
+1	問	wèn	question	Each problem has a question with its answer 答曰, a method 術曰 and a working 草曰.	1.4, 1.10, 2.7, 2.8 …	Cullen 33	The parts of a problem
+2	術曰	shù yuē	method	The rule in words. It often opens with the names of older methods: 以少廣求之, seek it by Small Width; 連枝入之, entering it by the linked-branch method.	1.4, 2.7, 3.11, 4.4 …	Cullen 33	The parts of a problem
+3	草曰	cǎo yuē	working	The calculation in full, with its counting boards.	3.13, 4.8, 5.9, 6.7 …		The parts of a problem
+4	合問	hé wèn	this agrees with the question	Closes a working.	4.19, 6.3, 6.15, 9.8 …		The parts of a problem
+5	圖	tú	diagram	A counting board as well as a drawing.	1.8, 1.10, 1.13, 1.17 …		The parts of a problem
+6	少廣 / 衰分 / 均輸 / 商功 / 方程 / 勾股	shǎo guǎng, cuī fēn, jūn shū, shāng gōng, fāng chéng, gōu gǔ	Small Width; Sharing by Grades; Fair Transport; Assessing Labor; Measures Side by Side; Base and Altitude	Chapters of the Nine Chapters. Qin names them for their methods: roots, unequal shares, transport, volumes, linear equations, right triangles.	1.4, 1.5, 2.5, 10.4, 32.3 …	Wylie 171–173	The parts of a problem
+7	大衍	dà yǎn	the Great Extension	Qin’s method for finding a number from its remainders, after the Great Extension number 50 of the Book of Changes.	1.3, 1.4, 1.5, 1.8 …	Wylie 175, 177; Ho	The Great Extension
+8	大衍求一	dà yǎn qiú yī	the Great Extension method of finding unity	The part of it that finds the multiplier \(k\) with \(kg\equiv1\) for a residue \(g\) and its modulus.	2.4, 2.20, 2.22, 3.11 …	Wylie 176; Mikami 66, 68; Ho	The Great Extension
+9	元數	yuán shù	original number	A given divisor in whole numbers.	2.4, 2.7, 2.9, 2.10 …	Defined in 2.7; Wylie 177; Mikami 65; Ho	The Great Extension
+10	收數 / 通數 / 復數	shōu shù, tōng shù, fù shù	collected number; converted number; repeated number	Divisors with decimals, with fractions, and ending in zeros.	2.7, 2.11, 2.15 …	Defined in 2.7	The Great Extension
+11	求等 / 等數	qiú děng, děng shù	seek the common measure; common measure	By taking the smaller number from the larger in turn.	2.4, 2.9, 2.10, 2.15 …	Cullen 39	The Great Extension
+12	連環求等	lián huán qiú děng	seek the common measures in linked rings	Of every two of the numbers in turn.	2.9, 2.10, 2.16, 3.11 …	Defined in 2.10	The Great Extension
+13	總等 / 續等	zǒng děng, xù děng	general common measure; continued common measure	Of all the numbers together; of two numbers that have already been reduced.	2.10, 2.13, 2.14, 2.16 …	Defined in 2.10, 2.13	The Great Extension
+14	約竒弗約偶	yuē jī fú yuē ǒu	reduce the odd, not the even	One number of the two is divided by the common measure, so that the two become prime to each other.	2.9, 2.10, 2.16, 3.11 …	Defined in 2.10; Wylie 177	The Great Extension
+15	復乘	fù chéng	multiply back	What is taken out of one number is multiplied into the other.	2.10, 2.16, 4.4, 6.6 …	Defined in 2.10	The Great Extension
+16	定數 / 定母	dìng shù, dìng mǔ	definite number; definite modulus	The divisors when every two of them are prime to each other.	2.4, 2.5, 2.20, 3.11 …	Wylie 176, 177; Mikami 66; Ho	The Great Extension
+17	衍母	yǎn mǔ	extension modulus	The product \(M\) of the definite numbers.	2.4, 2.20, 2.21, 2.24 …	Wylie 176; Mikami 67; Ho	The Great Extension
+18	衍數	yǎn shù	extension number	\(M\) divided by one definite number.	2.4, 2.6, 2.20, 2.21 …	Wylie 176; Mikami 65; Ho	The Great Extension
+19	竒數	jī shù	residue	What an extension number leaves when its definite number is taken away as often as it fits.	2.4, 2.5, 2.21, 2.22 …	Wylie 176; Mikami 66; Ho	The Great Extension
+20	乘率 / 乘數	chéng \PinyinFEFF006C01DCl\leavevmode\rlap\raise.62ex\kern.04em\‘ü, chéng shù	multiplier	Times it, the residue leaves 1. In the calendar 因率, 因數.	2.4, 2.5, 2.20, 2.22 …	Wylie 176; Mikami 66, 67; Ho	The Great Extension
+21	歸數	guī shù	returned number	The number at the lower left of the board for finding unity.	3.30	Mikami 66; Ho	The Great Extension
+22	泛用 / 定用 / 正用	fàn yòng, dìng yòng, zhèng yòng	general, definite, correct use number	Extension number times multiplier; the same, adjusted where common factors had been taken out.	2.20, 2.24, 3.1 …	Defined in 2.24; Wylie 177, 178; Mikami 67; Ho	The Great Extension
+23	總數	zǒng shù	total number	The sum of the remainders times the use numbers.	1.3, 1.5, 2.4, 2.7 …	Wylie 178	The Great Extension
+24	滿衍母去之	mǎn yǎn mǔ qù zhī	remove the extension modulus as often as it fits	不滿: what is left.	3.1, 3.2, 3.11, 3.42 …	Wylie 176; Mikami 67	The Great Extension
+25	所求率	suǒ qiú \PinyinFEFF006C01DCl\leavevmode\rlap\raise.62ex\kern.04em\‘ü	the rate sought	The number that is left, the answer.	3.1, 4.17, 6.3, 6.15	Defined in 3.1	The Great Extension
+26	立天元一	lì tiān yuán yī	set up one as the celestial element; set up the celestial element	In the Great Extension the 1 that is put down at the start. In the algebra of the Siku editors, as in Li Ye’s Sea Mirror, the unknown.	1.5, 2.4, 2.5, 2.20 …	Defined in 2.5; Wylie 181; Mikami 65; Ho	The Great Extension
+27	積年	jī nián	accumulated years	The years since the epoch 上元, when solstice, new moon and the cycle of 60 days began together.	2.7, 4.1, 4.4, 4.18 …	Ho; Theobald calendar	The calendar
+28	冬至	dōng zhì	winter solstice		2.7, 4.1, 4.2, 4.8 …	Wylie 179; Theobald calendar	The calendar
+29	氣 / 朔 / 閏	qì, shuò, rùn	qi, solar term; new moon; intercalation	In these problems the qi is the winter solstice, and the intercalation the time from the new moon before it.	1.3, 1.4, 11.8 …	Wylie 180; Theobald calendar	The calendar
+30	甲子	jiǎ zǐ	jiazi	The first day, or year, of the cycle of 60.	2.7, 4.1, 4.4, 4.6 …	Wylie 179; Ho; Theobald calendar	The calendar
+31	日法	rì fǎ	day divisor	The number of parts into which a calendar divides the day.	5.1, 11.10, 11.11, 11.14 …	Theobald calendar	The calendar
+32	氣骨 / 朔骨 / 閏骨	qì gǔ, shuò gǔ, rùn gǔ	qi-bone; new-moon bone; intercalary bone	The time from the jiazi day to the solstice, from the jiazi day to the new moon, and from the new moon to the solstice.	11.3, 11.9, 11.10 …	Defined in 11.4, 11.10	The calendar
+33	斗分	dǒu fēn	Dipper fraction	The part of a day by which the year is longer than 365 days.	11.3, 11.4, 11.5, 11.7 …	Defined in 11.4	The calendar
+34	朔率 / 紀率 / 蔀率	shuò \PinyinFEFF006C01DCl\leavevmode\rlap\raise.62ex\kern.04em\‘ü, jì \PinyinFEFF006C01DCl\leavevmode\rlap\raise.62ex\kern.04em\‘ü, bù \PinyinFEFF006C01DCl\leavevmode\rlap\raise.62ex\kern.04em\‘ü	new-moon rate; cycle rate; bu-cycle rate	The parts in a month, 499,067; the parts in 60 days, 1,014,000; the day divisor 16,900 reduced by the common measure 52.	11.14, 11.15, 11.16 …	Defined in 11.16, 11.17, 12.3	The calendar
+35	入閏 / 元閏 / 閏縮	rù rùn, yuán rùn, rùn suō	entering intercalation; epoch intercalation; intercalary contraction	The time by which the solstice stands after a new moon, whole months taken away: for the years of the present epoch; for one epoch of 19,500 years; and what is still missing.	11.14, 11.15, 11.17 …	Defined in 11.16, 11.17	The calendar
+36	實	shí	dividend	The constant term. The editors print it as negative.	1.3, 1.4, 1.5, 1.8 …	Wylie 183, 184; Mikami 74; Ho	Equations and their roots
+37	法	fǎ	divisor		1.2, 1.3, 1.4, 1.5 …	Wylie 183; Cullen 27	Equations and their roots
+38	從方 / 益方	zòng fāng, yì fāng	appended linear coefficient; augmenting linear coefficient	The coefficient of \(x\). 從 marks a coefficient as positive, 益 as negative.	17.9, 17.12, 20.7, 20.8 …	Wylie 183, 184; Mikami 74	Equations and their roots
+39	上亷 / 下亷	shàng lián, xià lián	upper edge coefficient; lower edge coefficient	Coefficients between those of \(x\) and of the highest power. If there are more, they are counted: 二亷, 三亷. The print writes 亷 for 廉.	17.9, 17.12, 20.19, 20.20 …	Wylie 183, 184; Mikami 74	Equations and their roots
+40	從隅 / 益隅	zòng yú, yì yú	appended corner coefficient; augmenting corner coefficient	The coefficient of the highest power.	20.7, 20.8, 20.17, 20.19 …	Wylie 183, 184; Mikami 74	Equations and their roots
+41	商 / 續商	shāng, xù shāng	quotient; continued quotient	The root, digit by digit.	1.8, 1.15, 20.11, 20.21 …	Wylie 184	Equations and their roots
+42	開平方 / 開立方	kāi píng fāng, kāi lì fāng	extract the square root; extract the cube root	Also said of equations of the second and third degree.	16.9, 16.11, 62.15 …	Mikami 73, 74	Equations and their roots
+43	三乗方 / 九乗方	sān chéng fāng, jiǔ chéng fāng	third-multiplication power; ninth-multiplication power	\(x^4\) and \(x^{10}\), after the number of multiplications.	17.8, 17.9, 27.17, 27.24 …	Mikami 72, 74; Ho	Equations and their roots
+44	超 / 進 / 退	chāo, jìn, tuì	skip; advance; move back	The coefficients move on the board by as many places as their power asks when the next digit of the root is sought.	1.10, 13.11, 17.9 …	Mikami 75, 76	Equations and their roots
+45	生	shēng	multiply	以商生隅: multiply the corner coefficient by the quotient; the product goes into the coefficient above it.	1.8, 1.12, 1.18, 2.22 …	Mikami 75	Equations and their roots
+46	消	xiāo	cancel	Take a positive and a negative number from each other.	10.11, 11.17, 20.10, 20.13 …		Equations and their roots
+47	連枝 / 同休	lián zhī, tóng tǐ	linked-branch; same-body	Root extraction when the corner coefficient is not 1. 休 is printed for 体. The dividend is multiplied by the corner coefficient, and the root divided by it.	17.8, 19.2, 25.21, 26.3 …	Defined in 22.9, 25.21, 26.18	Equations and their roots
+48	玲瓏	líng lóng	openwork	Root extraction when only the even powers stand on the board and the places between are empty.	20.19, 23.11, 27.17, 27.20 …	Defined in 27.20; Wylie 184; Ho	Equations and their roots
+49	翻法	fān fǎ	reversal method	The dividend changes its sign after the first digit of the root.	20.17, 20.19, 20.27	Defined in 20.19	Equations and their roots
+50	投胎	tóu tāi	entering the womb	The dividend grows after the first digit, because the linear coefficient is negative.	20.7	Defined in 20.7	Equations and their roots
+51	不盡	bù jìn	remainder	What is left when the root or the quotient does not come out. 命之: name it as a fraction.	2.4, 2.21, 11.5, 11.9 …	Cullen 27	Equations and their roots
+52	列 / 置	liè, zhì	set out	Put numbers down in rods.	1.4, 1.8, 2.7, 2.20 …	Cullen 39	Words of calculation
+53	上 / 副 / 次 / 下	shàng, fù, cì, xià	top; side; next; bottom	Four places of a column.	1.5, 1.9, 2.5, 3.18 …		Words of calculation
+54	約	yuē	reduce	Divide by a common measure.	2.4, 2.9, 2.10, 2.13 …	Cullen 38	Words of calculation
+55	通 / 通分内子	tōng, tōng fēn nà zǐ	let pass into one another, convert; convert into parts and add in the numerator		1.5, 1.8, 2.13, 4.8 …	Chemla 35	Words of calculation
+56	分母 / 分子	fēn mǔ, fēn zǐ	denominator; numerator	Literally mother and child of the part.	2.7, 2.12, 2.14, 20.11 …	Cullen 27, 28	Words of calculation
+57	率	\PinyinFEFF006C01DCl\leavevmode\rlap\raise.62ex\kern.04em\‘ü	rate	A number that stands in proportion to others.	1.15, 2.20, 2.22, 2.24 …	Cullen 64	Words of calculation
+58	互乘 / 維乘	hù chéng, wéi chéng	cross-multiply		2.13, 2.14, 57.17 …	Cullen 83	Words of calculation
+59	互換	hù huàn	mutual exchange	A chain of the rule of three.	40.6, 57.5		Words of calculation
+60	自乘 / 自之	zì chéng, zì zhī	multiply by itself, square		17.2, 17.10, 20.7, 20.8 …	Cullen 26	Words of calculation
+61	冪	mì	square	Of a length. In a figure also the area.	16.9, 16.10, 16.11, 16.12 …	Mikami 24	Words of calculation
+62	如法而一	rú fǎ ér yī	divide by the divisor		16.14, 25.9, 27.2, 30.11 …	Cullen 27	Words of calculation
+63	反錐差 / 方錐差 / 蒺藜差	fǎn zhuī chā, fāng zhuī chā, jí lí chā	inverted-cone gradation; square-pyramid gradation; caltrop gradation	The weights 3, 2, 1; 1, 4, 9; 1, 3, 6 in a division into unequal shares.	42.8, 42.12, 42.13	Defined in 42.12	Words of calculation
+64	錐行	zhuī xíng	awl formation	Numbers set out in order of size.	7.9, 7.20, 32.3, 32.8 …	Defined in 7.9	Words of calculation
+65	直減	zhí jiǎn	subtract directly	One column of the measures side by side from another.	22.7, 64.7, 65.6, 65.8 …	Defined in 64.7	Words of calculation
+66	廣 / 闊 / 長 / 袤	guǎng, kuò, cháng, mào	breadth; width; length; length		1.3, 1.4, 1.13, 7.4 …	Cullen 92, 111	Figures, heights and distances
+67	高 / 深 / 厚	gāo, shēn, hòu	height; depth; thickness		1.3, 1.8, 1.19 …	Cullen 101	Figures, heights and distances
+68	大斜 / 中斜 / 小斜	dà xié, zhōng xié, xiǎo xié	longest, middle, shortest oblique side	Of a triangle. In a field with two points the longer and the shorter side.	20.16, 20.17, 21.1 …	Mikami 70	Figures, heights and distances
+69	積	jī	area; volume	Literally what is piled up.	1.3, 1.4, 1.10, 1.12 …	Cullen 92	Figures, heights and distances
+70	尖田 / 蕉葉 / 環田 / 漂田	jiān tián, jiāo yè, huán tián, piāo tián	pointed field; banana-leaf field; ring field; washed-away field	Two triangles on one base; two segments of a circle on one chord; a ring; a triangle of which water has taken a corner.	20.15, 22.1, 22.5, 23.4 …	Defined in 20.16, 22.1, 23.5, 22.6; Mikami 70, 71	Figures, heights and distances
+71	圓率 / 宻率 / 周三徑一	yuán \PinyinFEFF006C01DCl\leavevmode\rlap\raise.62ex\kern.04em\‘ü, mì \PinyinFEFF006C01DCl\leavevmode\rlap\raise.62ex\kern.04em\‘ü, zhōu sān jìng yī	circle rate; precise rate; circumference 3, diameter 1	The precise rate is 22/7. In the ring of 23.6 the square of the circumference is ten times that of the diameter.	18.1, 27.20, 56.16 …	Mikami 70; Ho	Figures, heights and distances
+72	表 / 人目	biǎo, rén mù	sighting pole; the eye		1.14, 8.4, 25.6, 25.9 …	Mikami 7	Figures, heights and distances
+73	重差	chóng chā	double differences	Heights and distances from two sightings, as in Liu Hui’s Sea Island.	1.14, 25.4, 25.9, 27.2 …	Defined in 25.4	Figures, heights and distances
+74	工 / 功程	gōng, gōng chéng	workday; work quota	The work of one person in a day, and how much of it is set.	8.5, 44.5, 44.6, 57.3 …	Cullen 61	Works, trade and tax
+75	物力 / 力	wù lì, lì	property assessment; assessment weight	The wealth by which labor and taxes are shared out.	1.3, 1.15, 8.1, 8.2 …	Defined in 8.1	Works, trade and tax
+76	和買 / 和糴	hé mǎi, hé dí	harmonious purchase	Silk and grain that the government buys at its own price; by Qin’s time a tax.	31.13, 32.2, 40.5, 60.14 …	Theobald hemai	Works, trade and tax
+77	舊㑹 / 新㑹	jiù huì, xīn huì	old notes; new notes	Paper money of an earlier and a later issue. A new note was worth five old ones.	40.10, 40.11, 40.16, 41.1 …	Defined in 40.11; Theobald huizi	Works, trade and tax
+78	貫 / 文	guàn, wén	guan; wen	A string of 1,000 cash; one cash.	1.2, 1.3, 1.17, 5.4 …	Theobald huizi	Works, trade and tax
+79	足 / 陌	zú, mò	full cash; hundred rate	Payments counted a smaller number of coins, often 77, as 100. Full cash counts 100 as 100.	1.5, 1.8, 5.4, 5.5 …	Defined in 5.5	Works, trade and tax
+80	度牒	dù dié	ordination certificate	Sold by the government; it freed its owner from taxes.	43.1, 43.3, 63.6, 63.8 …	Theobald dudie	Works, trade and tax
+81	本 / 息	běn, xī	principal; interest		1.4, 1.8, 2.7, 5.4 …	Cullen 58	Works, trade and tax

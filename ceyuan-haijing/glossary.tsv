@@ -1,0 +1,71 @@
+number	Chinese	pinyin	English	remark	passages	works in English	group
+1	或問	huò wèn	someone asks	Opens a problem. 問答同前: the question and answer are the same as before; it is always the diameter of the city that is asked.	6.6, 6.9, 6.12, 6.15 …	Chemla 1985, 23	The parts of a problem
+2	法曰	fǎ yuē	rule	How the coefficients of the equation are formed from the given lengths.	6.7, 6.10, 6.13, 6.16 …	Chemla 1985, 23, 24	The parts of a problem
+3	草曰	cǎo yuē	working	The calculation in full, as a rule with the celestial element. It ends in the equation and its root.	6.8, 6.11, 6.14, 6.17 …	Chemla 1985, 23	The parts of a problem
+4	又法	yòu fǎ	another rule		7.14, 8.11, 8.23, 8.32 …	Chemla 1985, 25	The parts of a problem
+5	識别得 / 别得	shí bié dé, bié dé	by identification one obtains; separately one obtains	Says which lines of the diagram the given lengths are. The relations come from the list in volume 1.	7.6, 7.14, 8.7, 8.24 …	Chemla 1985, 23	The parts of a problem
+6	合問	hé wèn	this agrees with the question	Closes a working.	6.8, 6.11, 6.14, 6.17 …		The parts of a problem
+7	步	bù	bu	The pace, the only unit of the work. English walk is 行, the length somebody has gone.	6.6, 6.8, 6.9, 6.11 …	Ho	The parts of a problem
+8	勾 / 股 / 弦	gōu, gǔ, xián	base; altitude; hypotenuse	Here the base always runs east and west, the altitude north and south.	1.3, 1.4, 2.2 …	Wylie 174; Mikami 21; Ho	Right triangles
+9	和 / 較	hé, jiào	sum; difference	Alone: of base and altitude, the leg sum and the leg difference. 差 is used for a difference as well.	2.4, 2.5, 2.6, 2.7 …	Wylie 174	Right triangles
+10	弦和和 / 弦和較	xián hé hé, xián hé jiào	sum, difference of hypotenuse and leg sum	\(c+(a+b)\) and \((a+b)-c\) for the base \(a\), the altitude \(b\) and the hypotenuse \(c\).	2.4, 2.5, 3.5, 6.30 …	Defined in 2.4	Right triangles
+11	弦較和 / 弦較較	xián jiào hé, xián jiào jiào	sum, difference of hypotenuse and leg difference	\(c+(b-a)\) and \(c-(b-a)\).	2.4, 2.5, 2.27, 2.29 …	Defined in 2.4	Right triangles
+12	大差 / 小差	dà chā, xiǎo chā	great difference; small difference	\(c-a\) and \(c-b\). Also the names of two of the fifteen triangles.	2.2, 2.11, 2.12, 2.18 …	Defined in 2.18	Right triangles
+13	勾圓差 / 股圓差	gōu yuán chā, gǔ yuán chā	base–circle difference; altitude–circle difference	Base and altitude less the diameter of the circle in the triangle. They equal the small and the great difference.	2.21, 2.25, 2.27, 3.2 …	Defined in 2.25	Right triangles
+14	黄方	huáng fāng	yellow square	Its side is \(a+b-c\), the diameter of the circle in the triangle.	3.5, 3.6, 3.7, 3.8 …	Defined in 3.5	Right triangles
+15	三事和	sān shì hé	perimeter	Literally the sum of the three things, base, altitude and hypotenuse.	2.25, 2.26, 2.27, 2.28 …	Ho	Right triangles
+16	直積	zhí jī	rectangular product	Base times altitude.	7.14, 17.22, 20.13, 20.20 …	Ho	Right triangles
+17	冪	mì	square	Of a number or of a line. In the Nine Chapters an area.	2.23, 6.7, 6.8, 6.10 …	Mikami 24	Right triangles
+18	率	\PinyinFEFF006C01DCl\leavevmode\rlap\raise.62ex\kern.04em\‘ü	rate	Numbers in the proportion of the lines: 勾率 the base rate, 股率 the altitude rate.	1.9, 2.1, 2.19, 5.4 …	Cullen 64	Right triangles
+19	容圓	róng yuán	contained circle	The circle in or on a triangle. Ten cases are treated at the beginning of volume 2; see the next appendix.	1.3, 6.7, 6.10, 6.13 …	Ho	Right triangles
+20	通 / 大	tōng, dà	through; great	The whole triangle. Each line is called by its triangle and its side: 通股, the through altitude. 大 is used from volume 2 on.	1.3, 1.9, 2.2, 2.4 …	Chemla 1985, 29; Ho	The names of the fifteen triangles
+21	邊 / 底	biān, dǐ	side; bottom	Cut from the great triangle by the two lines through the center of the circle. 邊股: the side altitude; 底勾: the bottom base.	2.2, 2.5, 2.6, 2.23 …	Chemla 1985, 29; Ho	The names of the fifteen triangles
+22	黄廣 / 黄長	huáng guǎng, huáng cháng	yellow-breadth; yellow-length	The base of the first and the altitude of the second equal the diameter.	2.2, 2.7, 2.8, 2.23 …	Chemla 1985, 29; Ho	The names of the fifteen triangles
+23	髙 / 平	gāo, píng	high; level	Each stands for two equal triangles, 上 upper and 下 lower. The base of the first and the altitude of the second equal the radius.	1.10, 2.2, 2.9, 2.10 …	Chemla 1985, 29; Ho	The names of the fifteen triangles
+24	皇極 / 極	huáng jí, jí	imperial pole; pole	The triangle with its right angle at the center of the circle.	2.2, 2.13, 2.21, 2.22 …	Chemla 1985, 29; Ho	The names of the fifteen triangles
+25	太虚 / 虚	tài xū, xū	great void; void	The triangle on the piece of the hypotenuse that lies within the square about the circle.	2.2, 2.14, 2.19, 2.21 …	Chemla 1985, 29; Ho	The names of the fifteen triangles
+26	明 / 叀	míng, zhuān	bright; zhuan	The triangles on the two pieces of the hypotenuse next to that, on the south and on the east of the city. The sense of 叀 is not settled, and it is left untranslated.	1.4, 1.5, 2.2, 2.16 …	Chemla 1985, 29; Ho	The names of the fifteen triangles
+27	角差	jiǎo chā	corner difference	The high altitude less the level base. 逺差, far difference, is the same.	2.21, 2.22, 3.20, 3.22 …	Defined in 2.21	Named sums and differences of sides
+28	次差	cì chā	secondary difference	The bright and the zhuan leg difference together. 近差, near difference, is the same.	2.21, 2.22, 3.14, 4.12 …	Defined in 2.21	Named sums and differences of sides
+29	旁差 / 傍差	bàng chā	adjacent difference	The difference of the bright and the zhuan leg difference.	2.22, 3.20, 4.10, 4.11 …	Defined in 2.22	Named sums and differences of sides
+30	虚差	xū chā	void leg difference		2.21, 2.22, 3.14, 3.22 …	Defined in 2.21	Named sums and differences of sides
+31	蓌差 / 蓌和	cuò chā, cuò hé	cuo difference; cuo sum	Difference and sum of the adjacent difference and the void leg difference. The word is only a name.	2.22, 4.12	Defined in 2.22	Named sums and differences of sides
+32	雙差	shuāng chā	double difference	Great and small difference of one triangle together.	2.22, 3.22, 4.11, 4.20 …	Defined in 3.22	Named sums and differences of sides
+33	混同和	hùn tóng hé	merged sum	The base of the great-difference triangle and the altitude of the small-difference one, here the diameter and the void hypotenuse together.	2.21	Defined in 2.21	Named sums and differences of sides
+34	天元	tiān yuán	celestial element	The unknown. Also rendered celestial monad, heavenly or celestial source.	1.3, 1.4, 1.5, 7.13 …	Wylie 181; Mikami 81; Ho	The celestial element
+35	立天元一	lì tiān yuán yī	set up the celestial element	One rod is put for the unknown, and named for the line that is sought.	1.3, 1.4, 1.5, 7.13 …	Wylie 181; Mikami 81	The celestial element
+36	元 / 太	yuán, tài	yuan; tai	Beside a number in rods: 元 marks the row of the unknown, 太 the row of the constant term.	1.3, 1.4, 2.2, 2.14 …	Wylie 182; Mikami 81, 82; Ho	The celestial element
+37	下式	xià shì	the following expression	A polynomial in rods, one coefficient below the other.	7.13, 7.14, 8.22, 8.24 …	Wylie 182; Chemla 1985, 23	The celestial element
+38	寄左	jì zuǒ	set aside on the left	Said of the first of two expressions for the same quantity.	7.13, 7.14, 8.10, 8.12 …	Wylie 183	The celestial element
+39	同數	tóng shù	equal quantity	The second expression for that quantity.	7.14, 8.12, 8.18, 8.22 …	Wylie 183; Chemla 1985, 23, 24	The celestial element
+40	如積	rú jī	expression equal to the stored product		9.9, 9.12	Wylie 183	The celestial element
+41	相消	xiāng xiāo	cancel	Take the two equal expressions from each other; what is left is the equation.	7.13, 7.14, 8.10, 8.12 …	Wylie 183; Chemla 1985, 24	The celestial element
+42	不除	bù chú	without dividing	A division that is put off: the divisor is retained as denominator, 寄為母, and carried along, 内寄, 内帶.	8.19, 9.19, 10.5, 11.18 …	Ho	The celestial element
+43	分母	fēn mǔ	denominator	Literally the mother of the part.	8.18, 8.22, 8.27, 9.1 …	Cullen 27, 28	The celestial element
+44	通之	tōng zhī	multiply through by the denominator	So that both expressions have the same one.	9.9, 9.21, 11.18, 11.25 …	Chemla 2020, 35	The celestial element
+45	齊同	qí tóng	bring to the common denominator		18.14, 19.7	Chemla 2020, 27, 28	The celestial element
+46	借根方	jiè gēn fāng	borrowed-root method	The algebra brought to China by the Jesuits, in which the Siku editors recognized the celestial element.	1.5, 7.16	Ho	The celestial element
+47	實	shí	dividend	The constant term.	6.7, 6.8, 6.10, 6.11 …	Wylie 183; Mikami 74; Ho	Equations and their roots
+48	法	fǎ	divisor	The coefficient of \(x\) in an equation of the first degree. 上法下實: the upper number is the divisor, the lower the dividend.	1.2, 1.3, 1.4, 1.5 …	Wylie 183; Cullen 27	Equations and their roots
+49	從 / 從方	zòng, zòng fāng	appended coefficient	The coefficient of \(x\).	1.9, 7.12, 8.9, 8.14 …	Wylie 183; Ho	Equations and their roots
+50	亷	lián	edge coefficient	A coefficient between those of \(x\) and of the highest power. 第一亷, 第二亷: first, second edge coefficient. The print writes 亷 for 廉.	8.17, 8.21, 9.18, 9.20 …	Wylie 183; Mikami 74; Ho	Equations and their roots
+51	隅 / 隅法	yú, yú fǎ	corner coefficient	The coefficient of the highest power.	8.8, 8.13, 8.17, 8.29 …	Wylie 183; Ho	Equations and their roots
+52	常法	cháng fǎ	constant divisor	The same coefficient.	7.12, 8.9, 8.11, 8.21 …	Ho	Equations and their roots
+53	益從 / 益隅	yì zòng, yì yú	augmenting appended coefficient; augmenting corner coefficient	益 marks a coefficient as negative.	9.4, 9.26, 11.19, 14.6 …	Ho	Equations and their roots
+54	虚隅 / 虚法	xū yú, xū fǎ	empty corner coefficient; empty divisor	虚 also marks a coefficient as negative.	8.23, 9.26, 17.9, 18.10 …	Ho	Equations and their roots
+55	平方 / 立方	píng fāng, lì fāng	square; cube	開平方, 開立方: extract the square root, the cube root; also the root of an equation of the second or third degree.	6.8, 6.11, 8.18, 8.22 …	Wylie 186; Ho	Equations and their roots
+56	三乘方 / 五乘方	sān chéng fāng, wǔ chéng fāng	third-multiplication power; fifth-multiplication power	\(x^4\) and \(x^6\), after the number of multiplications.	9.6, 9.18, 21.1, 21.3 …	Ho	Equations and their roots
+57	翻法	fān fǎ	reversal method	While the root is extracted the constant term changes its sign.	11.25, 11.27, 14.34, 15.6 …		Equations and their roots
+58	益積	yì jī	augmented dividend	The constant term grows in the first step of the extraction, because the coefficient of \(x\) is negative.	20.7, 20.9, 20.11, 20.23 …		Equations and their roots
+59	倒積	dào jī	reversal of the dividend		24.7, 28.28		Equations and their roots
+60	置	zhì	set out	Put a number down in rods.	4.12, 4.14, 6.8, 6.11 …	Cullen 39	Words of calculation
+61	副置	fù zhì	set out in duplicate		4.12, 4.14, 8.24, 8.27 …	Cullen 50	Words of calculation
+62	上位 / 下位	shàng wèi, xià wèi	upper position; lower position	Two places on the counting surface, where numbers wait.	8.22, 8.24, 9.9, 9.12 …		Words of calculation
+63	併 / 共	bìng, gòng	add together; together		2.21, 2.22, 2.23, 2.25 …	Cullen 25	Words of calculation
+64	相乘 / 自之	xiāng chéng, zì zhī	multiply together; multiply by itself		2.23, 6.8, 6.10, 6.11 …	Cullen 26	Words of calculation
+65	除	chú	divide		6.14, 6.17, 6.20, 6.38 …	Cullen 26	Words of calculation
+66	約	yuē	reduce	Divide by a common measure.	5.18, 7.15, 25.2, 25.3 …	Cullen 38	Words of calculation
+67	泛率	fàn \PinyinFEFF006C01DCl\leavevmode\rlap\raise.62ex\kern.04em\‘ü	provisional rate	A number formed for use in a rule.	10.1, 12.33, 21.1, 23.6 …		Words of calculation
+68	矮梯	ǎi tī	low trapezoid	With its top 梯頭 and its bottom 梯底. Half of it has the square of the radius as its area.	6.40, 7.3, 9.9, 12.10	Defined in 6.40	Words of calculation
+69	方五斜七	fāng wǔ xié qī	square side 5, diagonal 7	The old approximation of \(\sqrt2\).	7.8, 7.10	Defined in 7.10	Words of calculation
+70	洞淵	Dòng yuān	Dongyuan	Li Ye learned the theory of the nine contained circles, 九容, from what he calls so; who or what it was is not known.	1.9, 31.3, 31.5	Wylie 182; Mikami 80	Words of calculation
