@@ -22,7 +22,7 @@ Each work has a folder. Zhu Shijie's was typed from the print itself, and its fi
 
 - `units-diplomatic.jsonl` and, with the translator's notes, `units.jsonl`: one passage a line, with its identifier, section, Wikisource page and revision, the punctuated Chinese and the English;
 - `translation-20261224/`: how the English was made: the instruction for the translator with the glossary, the translation as the model returned it, the findings of the readers, every change that was made and why, a test of how closely the reading was done, and the explanations of some words of the prefaces in the old books (`old-readers.tsv`);
-- `glossary.tsv`: the glossary of the reader as a table: Chinese, pinyin, English, remark, passages, works in English; `glossary_works.tsv` names these works;
+- `glossary.tsv`: the glossary of the reader as a table: Chinese, pinyin, English, remark, passages, works in English; `glossary_works.tsv` names these works; `quotations.tsv` (Zhu Shijie; for the prefaces of the others `jiuzhang-suanshu/translation-20261224/old-readers.tsv`): what the old books say about the words that carry a history, with English;
 - `CORRECTIONS_20261222.tsv`: every correction of the Chinese against the print, with the reason. Its rows on the English belong to the older translation;
 - `second-pass-20261129/`: the records of the reading of November 2026, with the calculations for all problems. They too belong to the older translation;
 - `SOURCES.md`: the pages and revisions used, and the prints;

@@ -4,7 +4,7 @@ GPT-6.2 Sol (OpenAI, reasoning effort max) translated the whole book, with its p
 
 | File | Content |
 |---|---|
-| `instruction.txt` | What the translator was told: the prompt for old works of 24 December 2026 with what the old Chinese books say about the loaded words, and the glossary of this book. |
+| `instruction.txt` | What the translator was told: the prompt for old works of 24 December 2026 with what the old Chinese books say about the loaded words, and the glossary of this book. As tables with English: `../quotations.tsv` and `../glossary.tsv`. |
 | `english-as-returned.jsonl` | The translation as the model gave it, one paragraph a line. `\Com{...}` marks what stands in small print, `{{T1}}` an expression in counting rods, `{{B1}}` a counting board. |
 | `changes.tsv` | The 204 paragraphs that were changed, before and after, with the reasons. |
 | `notes-of-the-translator.tsv` | 147 remarks of the translator: doubts, terms, and places where the text seemed wrong. Some of them were mistaken. |
