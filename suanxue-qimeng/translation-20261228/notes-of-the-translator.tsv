@@ -1,0 +1,148 @@
+part	paragraph	kind	Chinese	English	remark
+qimeng_01	P0003	doubt	超徑等接	skipping and going straight, matching and joining places	The phrase appears to concern positions on the rod board, but the exact operations meant are uncertain.
+qimeng_01	P0003	term	天元如積開方	using the celestial element to extract a root to fit a given product	An expression in the unknown is equated to a known product before the root is found.
+qimeng_01	P0003	slip	柘	柘	The Shuowen uses 䄷 for the weight of 120 jin, not 柘.
+qimeng_01	P0005	term	清朝	the pure court	Qing means “pure” and is also the name of Ruan’s dynasty. Zhao is praising the court of his own day.
+qimeng_01	P0005	term	旣望	the day after the full moon	The conventional name for the 16th day of the lunar month.
+qimeng_01	P0009	doubt	老子曰	Laozi says	The received Laozi has a parallel in chapter 42, but not this quotation.
+qimeng_01	P0009	slip	重羌	Double Qiang	The title should be 重差, Double Differences, the work later known as Sea Island.
+qimeng_01	P0009	term	租庸調	the grain tax, the labor dues, and the textile levy	The traditional levies were paid in grain, labor or its equivalent, and textiles.
+qimeng_01	P0010	doubt	盈朏	excess and shortfall	朏 means the first light of the new moon. The usual arithmetical pairing is 盈朒, “excess and shortfall.”
+qimeng_01	P0011	slip	亢鎮	Kangzhen	亢 is printed for 元. Ruan quotes the style correctly as 元鎮, Yuanzhen, in P0005.
+qimeng_01	P0013	term	六觚	the one that starts with a hexagon	Liu Hui starts from a regular hexagon inscribed in a circle and doubles the number of sides to approximate the circle.
+qimeng_01	P0014	term	仝南道	Jeonnam	This was then the name of the province of Jeolla, not the modern province of South Jeolla. The signature uses 仝 for 全.
+qimeng_01	P0037	term	三一三十一	three one, three, one below	The rhyme encodes 10 divided by 3: put down 3 and add the remainder, 1, in the next lower place.
+qimeng_01	P0037	slip	四一二十一	four one, two, one below	10 divided by 4 leaves 2, not 1. Read 四一二十二.
+qimeng_01	P0043	term	萬萬曰億，萬萬億曰兆	10,000 times 10,000 is called a yi; 10,000 times 10,000 yi is called a zhao	Starting with yi, each new rank is 100,000,000 times the preceding one.
+qimeng_01	P0043	term	阿僧祗、那由他	asamkhya, nayuta	These number names come from Buddhist usage.
+qimeng_01	P0045	term	絲、忽	si, hu	These decimal names evoke a thread and a silkworm filament. This hu, 忽, is distinct from the capacity unit 斛.
+qimeng_01	P0045	term	沙、塵、埃、渺、漠、糢糊、逡廵、須臾、瞬息、彈指、刹那、六德、虛、空、淸、淨	sha, chen, ai, miao, mo, mohu, qunxun, xuyu, shunxi, tanzhi, chana, liude, xu, kong, qing, jing	The names move from sand, dust, and motes through fading traces and blurs to a hesitation, a moment, a blink, a finger snap, and an instant, then to the Six Virtues, void, emptiness, clarity, and purity.
+qimeng_01	P0060	slip	冲之宻率	Zu Chongzhi’s Close Rate	The 22/7 given in P0061 is Zu’s rough rate. His close rate was 355/113.
+qimeng_01	P0086	term	碩	dan	Here the dan measures capacity and equals 10 dou. It is not the dan of 120 jin in P0051.
+qimeng_01	P0107	term	答入	add in	答 is used here for 搭, to put in an additional amount.
+qimeng_02	P0155	doubt	法實相停九十餘	when divisor and dividend balance, put down nine and leave a remainder in the tens	The rule seems to concern matching leading digits; the wording about the remainder is uncertain.
+qimeng_02	P0155	doubt	穿韜	chuantao	Literally “piercing the sheath”; it is unclear which procedure this refers to.
+qimeng_02	P0185	term	附餘	extra	The amount added to the standard weight of salt per yin.
+qimeng_02	P0227	slip	三十五文	35 wen	The method uses 25 wen, which gives the stated answer of 43 guan 70 wen.
+qimeng_02	P0229	slip	幾何日	how many days	The question asks for days, but the answer and both methods reckon in months.
+qimeng_02	P0240	term	香	aromatics	The cargo is described as fragrant goods without any particular kind being named.
+qimeng_03	P0253	term	中統、至元	Zhongtong and Zhiyuan notes	These were Yuan paper currencies. A guan in Zhiyuan notes counted as 5 guan in Zhongtong notes.
+qimeng_03	P0261	term	換花	in exchange for dye flowers	The gauze surrendered pays for the flowers used to dye the rest red, probably safflower.
+qimeng_03	P0261	term	匹法	the divisor for a pi	This is the length assigned to a pi of cloth. This problem uses 32 chi; Gate 8, problem 14 uses 38 chi.
+qimeng_03	P0276	slip	石下	the lower stone entry	石, “stone,” is printed for 右, “right.” The lower right entry is 900 before it is doubled.
+qimeng_03	P0279	doubt	步軍多如馬軍太半	the foot soldiers outnumber the horsemen by the greater half	The wording can suggest 2/3 of the horsemen, but the calculation takes the excess as 2/3 of the foot soldiers, making them 3 times as numerous as the horsemen.
+qimeng_03	P0280	slip	左上、左中、左下	the upper left; the middle left; the lower left	The products belong in the right column. The left column still holds 6, 7, and 9.
+qimeng_03	P0314	term	二箇四分半	2.45	箇 counts whole units here: 2 whole units and 4 1/2 tenths.
+qimeng_03	P0315	term	實徑	actual width	For this ring field, 徑 is the distance between the inner and outer circles along a radius, not the diameter of either circle.
+qimeng_03	P0331	term	圓法	circle divisor	With the circumference taken as 3 times the diameter, dividing its square by 12 gives the area.
+qimeng_03	P0337	slip	列米	Lay out the hulled grain	The method calls the grain 米, though the question gives 粟, millet. The calculation uses the quantity given in the question.
+qimeng_04	P0346	term	一分二厘半	1 fen 2 1/2 li	Fen and li mark tenths and hundredths of the unit in use: a yin here and a dan in P0377.
+qimeng_04	P0348	doubt	而今有之	but I have included it here as well	今有之 may instead be an abbreviated reference to the “suppose there is” rule of proportion, 今有之術.
+qimeng_04	P0359	doubt	金輕五兩七錢半	the gold side is now 5 liang 7 1/2 qian lighter	The comparison is not stated. The answer and method take this to be the loss on the gold side, not the gap between the sides after the swap.
+qimeng_04	P0367	term	醮燈	lamps for an offering rite	A jiao is an offering rite, typically Daoist.
+qimeng_04	P0368	term	乘法	multiplier	Here this is the product of the two denominators, used to clear them.
+qimeng_04	P0369	term	節	sections	The hollow compartments between the joints of the bamboo, not the joints themselves.
+qimeng_04	P0370	slip	得一升	to get 1 sheng	The dividend is 5 and the divisor is 27, so the step is 5/27 sheng, as the rest of the calculation assumes.
+qimeng_04	P0374	term	匹法	pi standard	The length of a pi for the cloth in question. It serves as the divisor when converting a length back to pi.
+qimeng_04	P0375	slip	一千四百二十八丈	1,428 zhang	The conversion and the products that follow require 1,428 chi, not zhang.
+qimeng_04	P0379	term	虛加	add a notional	The amount is added only for the calculation, so B’s and C’s shares can be treated as equal before division.
+qimeng_04	P0380	doubt	相合查鹽	a joint claim on salt	查 suggests checking or reckoning. The amounts function as claims against a shortage, but the text does not specify how the salt was checked or claimed.
+qimeng_05	P0390	term	鄉	township	A local division of a county.
+qimeng_05	P0391	slip	一十億八千七百萬八千	1,087,008,000	The product in dan is 108,700,800. The printed number is ten times as large and gives the intended result only if read in dou.
+qimeng_05	P0391	term	戶分數	weighted household counts	Each household count is multiplied by its grade's share rate, scaled to a whole number.
+qimeng_05	P0392	slip	一十億八千七百萬八千	1,087,008,000	The same factor-of-ten discrepancy recurs in the working: the printed dividend gives 260, not 26, when divided by 4,180,800.
+qimeng_05	P0394	term	積	volume	The text uses chi for volumes and intermediate areas as well as lengths. In an area result, cun marks tenths of the area unit, not square cun.
+qimeng_05	P0409	term	圓法十二	the circle divisor, 12	When the circumference is taken as 3 times the diameter, a circle's area is its circumference squared divided by 12.
+qimeng_05	P0418	term	半徽周	half the circumference in Liu Hui's rate	Liu Hui's rate gives 157 parts of circumference to 50 of diameter; halving both gives 78 1/2 to 25.
+qimeng_05	P0419	term	宻周	the circumference in the close rate	The circumference is 22 in the close rate, for a diameter of 7.
+qimeng_05	P0432	slip	五億七千六百	500,007,600	萬 is missing after 六百. The product of 100,000 and 5,760 is 576,000,000.
+qimeng_05	P0444	term	通分	bringing fractions to a common denominator	Expresses the fractions in parts of the same size without changing their values.
+qimeng_05	P0444	term	列實	its own dividend	Each unadded entry is scaled by the number of entries so it can be compared with the leveling dividend.
+qimeng_06	P0452	term	列實	separate dividend	An individual numerator set out before the sum is taken as the leveling dividend.
+qimeng_06	P0456	slip	右行	the diagram	The denominator column on the left is labeled “right column”; the label should read 左行, “left column.”
+qimeng_06	P0465	term	圓法	divisor for round bundles	The fixed divisor in the rule for counting arrows in a round bundle.
+qimeng_06	P0475	term	寸下分	the fraction below a cubic cun	Fen, li, and hao here are decimal parts of a cubic cun, not cubes of the corresponding length units.
+qimeng_06	P0489	term	張三位	writing it in 3 places	Set down a full copy of the number in each place.
+qimeng_06	P0494	term	所出率	contribution rates	The stated payments per person or, in the horse problem, per group.
+qimeng_06	P0502	term	課於	Check this against	Compare the trial total with the stated total to find the excess or shortfall.
+qimeng_06	P0503	term	務	wine shop	Here 務 refers to a wine-selling office where the traveler replenishes the wine.
+qimeng_06	P0504	slip	減二㪷四升	subtract 2 dou 4 sheng	The subtraction should be 3 dou 4 sheng, as stated in the problem. That is what leaves 2 dou 6 sheng after doubling 3 dou.
+qimeng_07	P0521	slip	亦以中行直減之	then likewise subtract the middle column directly from it	The stated result comes from adding the signed columns, as in the preceding step.
+qimeng_07	P0523	slip	餘羅正四十一，絹負六十，錢正四萬	leaving positive 41 for gauze, negative 60 for plain silk, and positive 40,000 for the money	The stated subtraction gives the equivalent column with all three signs reversed.
+qimeng_07	P0523	slip	以右行二度直減左行	subtract the right column directly from the left column twice	Clearing the twill place requires adding the right column twice, since the twill entries have opposite signs.
+qimeng_07	P0530	term	命上商	Use the quotient above	The trial digit above the dividend is used to multiply the current square divisor before subtraction.
+qimeng_07	P0534	term	報除	Go back and divide by this	Divide the root already found for the numerator by the root just found for the denominator.
+qimeng_07	P0536	slip	列全步	Lay out the whole number of bu	The problem gives the volume in chi, not bu.
+qimeng_07	P0538	slip	列全步	Lay out the whole number of bu	The problem gives the product in chi, not bu.
+qimeng_07	P0544	slip	2052+92x-x^2	the expression whose root is to be extracted	With the other signs as shown in the supplied rod expression, the constant must be −2,052.
+qimeng_07	P0544	term	真積	the actual area	This contrasts with the notional area worked out in terms of the celestial element.
+qimeng_07	P0546	term	增乘起	Multiply out the product	Multiply the two rod expressions term by term and combine like powers.
+qimeng_07	P0548	slip	1176+25x+x^2	the expression whose root is to be extracted	With the other signs as shown in the supplied rod expression, the constant must be −1,176.
+qimeng_07	P0554	term	就分	to clear the fraction	Scale the expression to account for the denominator before comparing the quantities.
+qimeng_07	P0557	term	較平差	the difference between that difference and the breadth	The working takes the breadth minus the length–breadth difference.
+qimeng_07	P0561	term	容邊	inscribed	The corners of the square lie on the circle, so its sides are chords of the four arcs.
+qimeng_07	P0563	term	四角徑	the distance from each of the 4 corners to the pond along the diagonal	Each distance covers only the part of the diagonal outside the pond, not the entire diagonal.
+qimeng_08	P0566	slip	爲小積	the small area	The negative squared term in the printed rod expression T2 should be shifted 2 places; see P0631.
+qimeng_08	P0566	term	大長、大平、大積	large length, large breadth, large area	These are the actual sides and area of the rectangle, in contrast to the small sides formed by division and their product.
+qimeng_08	P0568	slip	得開方式	the expression whose root is to be extracted	The coefficient of the first power in T3 should be negative; see P0633.
+qimeng_08	P0570	slip	以減較步	Subtract it from the difference	The difference must instead be subtracted from the celestial element; see P0635.
+qimeng_08	P0570	slip	爲直積	the rectangle’s area	The coefficient of the first power in T3 should be −17, not +17; see P0635.
+qimeng_08	P0572	term	三乘方飜法開之	third-multiplication root extraction with the reversal method	The name counts multiplications. Here the root to be found is that of a fourth-degree equation.
+qimeng_08	P0572	term	廉	edge coefficient	In this square-root extraction, the edge is the coefficient of the squared unknown.
+qimeng_08	P0576	slip	又加差羃，得式	Add the square of the difference to get this expression	The squared term in T4 should have coefficient +4, not −4; see P0637.
+qimeng_08	P0578	slip	又列較步，減中方面	Now lay out the difference in bu and subtract the side of the middle square	Luo corrects 步 to 以: it is the unknown difference that must be subtracted from the middle side; see P0639.
+qimeng_08	P0582	term	外周	outer circumference	This is the circle’s ordinary circumference; there is no separate inner circumference here.
+qimeng_08	P0590	term	四乘方開之	fourth-multiplication root extraction	This finds the root of a fifth-degree equation, named for the 4 multiplications used to form the fifth power.
+qimeng_08	P0591	term	立方面	edge of the cube	This is the side of one of the cube’s square faces.
+qimeng_08	P0591	term	共積	combined measure	Here the area of the square and the volumes of the solids are added directly.
+qimeng_08	P0594	slip	得開方式	the expression whose root is to be extracted	The constant in T12 should be −1,995,264, not +1,995,264.
+qimeng_08	P0596	term	周一百五十七	the circumference number, 157	In Liu Hui’s method, 157 is the circumference corresponding to a diameter of 50.
+qimeng_08	P0599	term	表	sighting post	An upright marker used to establish a line of sight.
+qimeng_08	P0599	slip	五丈	5 zhang	The commentary corrects zhang to bu; the method uses a post height of 5 bu.
+qimeng_08	P0600	term	相多	the excess	The difference between the distances walked back from the 2 posts.
+qimeng_08	P0601	term	窺穴	sighting hole	An opening that fixes the observer’s eye at a given height.
+qimeng_08	P0605	slip	守仝南道 仝州府尹	Governing Dongnam Province; prefect of Dongju	Luo corrects both occurrences of 仝, Dong, to 全, Jeon.
+qimeng_08	P0605	term	陪臣	the vassal state’s minister	Yu Bo served the king of Joseon, himself a vassal in Ming court protocol.
+qimeng_08	P0607	slip	重羌	Double Qiang	羌 is a misprint for 差.
+qimeng_08	P0607	term	重差	Double Differences	A surveying method that uses differences between observations from different positions.
+qimeng_08	P0607	slip	亢鎮	Kangzhen	亢 is a misprint for 元; Zhao Cheng’s style is Yuanzhen.
+qimeng_08	P0609	slip	四一二十一	Four one, two with one left	The rhyme divides ten by four, giving two with two left.
+qimeng_08	P0611	slip	䐉	䐉	The context calls for the commodity 腦, borneol.
+qimeng_08	P0611	term	切	fanqie spellings	The first character of each pair supplies the initial sound, and the second supplies the rest of the syllable, including the tone.
+qimeng_08	P0613	slip	石下	below the stone	石 is misprinted for 右; the position is the lower right.
+qimeng_08	P0615	slip	左	left	All 3 occurrences in the quoted rule should be “right.”
+qimeng_08	P0619	slip	𦟛	𦟛	The intended character is 牖, “window,” written with 片 on the left.
+qimeng_08	P0621	slip	益小	add to the small	The earlier note has 益少, “add to the lesser.”
+qimeng_08	P0627	slip	以減云數	subtract it from the number you are told	The number you are told is what you subtract, not what you subtract from.
+qimeng_08	P0627	term	本數	the number you subtract from	The minuend in Luo’s explanation.
+qimeng_08	P0629	slip	以十六乘之，減云數	Multiply it by 16 and subtract the number you are told	The misplaced 以 belongs after 乘之; the product is what you subtract.
+qimeng_08	P0629	term	減數	the number you subtract	The subtrahend, as distinct from 本數, the minuend.
+qimeng_08	P0633	term	方	square coefficient	In this quadratic rod layout, “square” names the coefficient of the first power, not of the square.
+qimeng_08	P0641	slip	交換	Exchange	The correction calls for taking one away from each group, not exchanging them.
+qimeng_09	P0645	slip	二十	20	Luo’s calculation immediately below gives 30 for the divisor.
+qimeng_09	P0650	term	二箇四分半	2.45	Here 分 denotes tenths: 2 whole units and 4 1/2 tenths.
+qimeng_09	P0650	slip	一十七又七分之一	17 1/7	This is the value implicit in the printed rule. For a square with diagonal 7, the exact sum is 7 + 7√2, about 16.90.
+qimeng_09	P0653	slip	二數	the 2 numbers	Three terms are listed, and the stated total includes all three.
+qimeng_09	P0656	term	守全南道觀察使	serving as Governor of Jeonnam	Jeonnam was then a name for Jeolla Province, not the modern province of South Jeolla.
+qimeng_09	P0657	term	明筭科	examination in mathematics	This was a named examination track for recruiting officials.
+qimeng_09	P0658	term	丁未	dingwei	A year name in the 60-year cycle. The dingwei year here is 1247; counting both 1247 and 1299 gives the stated 53 years.
+qimeng_09	P0659	term	秝法	calendrical calculation	Here 秝 stands for 曆, the calendar.
+qimeng_09	P0661	term	歸數	the number you return by	The examples make ten when the current digit meets the divisor.
+qimeng_09	P0662	term	弦和較、句較和、股較較	hypotenuse–sum difference, base–difference sum, altitude–difference difference	The labels are translated literally. Luo identifies all three with the sum of the legs minus the hypotenuse.
+qimeng_09	P0662	term	折差	scale the shares	The second digit gives the fraction retained: for “two and eight,” the rate is 8/10.
+qimeng_09	P0662	term	重差	double differences	A surveying method that compares observations made from separate positions.
+qimeng_09	P0662	doubt	夕桀	xijie	The sense of the old name is uncertain. The text reports Qian’s proposed identification with cross-multiplication.
+qimeng_09	P0663	term	穿韜	threading and sheathing	The translation keeps the imagery of the name, which Luo explains as using substitutes for multiplication and division.
+qimeng_09	P0663	term	假令率	trial rates	Rates posited for an excess-and-shortfall calculation.
+qimeng_09	P0663	term	穿除	threading division	The name in Yang’s book retains the same “threading” image.
+qimeng_09	P0663	term	飛歸	flying returns	A quick form of return division that Luo classes under threading and sheathing.
+qimeng_09	P0663	term	雁翅椉	goose-wing multiplication	The translation preserves the name’s image; Luo compares the operation to cross-multiplication.
+qimeng_09	P0664	term	版心	center strip of the block	The strip corresponds to the fold in the printed sheet.
+qimeng_09	P0664	term	魚尾	fishtail	A fishtail-shaped marker in the center strip.
+qimeng_09	P0664	term	蝴蝶裝	butterfly-bound	In this binding the printed halves of a folded sheet face each other when the book is open.
+qimeng_09	P0664	term	影刊	facsimile	The new printing reproduces the earlier block layout.
+qimeng_09	P0665	doubt	躹蜚垂輙	躹蜚垂輙	The sense of the phrase is uncertain. Luo quotes it to show that the two written forms occur in the text.
+qimeng_09	P0665	term	田黎切	pronounced with the initial of 田 and the final and tone of 黎	This is a fanqie pronunciation spelling, using two characters to indicate a single syllable.
+qimeng_09	P0666	slip	五丈	5 zhang	As Luo notes, both source texts read 3 zhang.
+qimeng_09	P0666	slip	丈當作步	zhang should be bu	The Joseon note changes the unit, but it is the numeral that was copied incorrectly.
+qimeng_09	P0668	term	旣朢	the day after the full moon	The conventional date is the 16th day of the lunar month.

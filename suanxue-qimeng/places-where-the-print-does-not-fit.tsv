@@ -1,0 +1,35 @@
+passage	print	needed	why	in Luo Shilin's list
+R.3	柘	䄷	The character of the Shuowen for the weight dan is written with 禾, grain, and not with 木, wood.	
+Z.1	重羌	重差, double differences	The name of the method in the Nine Chapters.	yes
+Z.3	趙城亢鎮	元鎮, Yuanzhen	Zhao Cheng's style; the preface to the Jade Mirror has it so.	yes
+K.2	仝南道, 仝州	全, twice	Jeonju in Jeolla.	yes
+E.2	四一二十一	四一二十二	10 by 4 is 2, with 2 left over.	yes
+5.27	䐉, fat	腦, borneol	The question speaks of 片腦.	yes
+6.4	錢數, the coins	銀數, the silver	One has silver in this problem and coins in 6.2.	
+7.2	35	25	Method and answer are for 25.	
+7.3	幾何日, how many days	月, months	The interest and the answer go by the month.	
+8.13	石下, stone below	右下, right below	The numbers stand in the right column.	yes
+8.15	左, left, three times	右, right	The number of dou stand on the right.	yes
+9.14	the line in the drawing	across the field	The width is meant; the line runs along the length.	yes
+10.9	列米, the hulled grain	粟, the millet	The question has millet.	
+12.4	交換, exchange	各減, take away from each	Exchanging one would make the difference twice as large.	yes
+13.2	1428 zhang	1428 chi	$54times26+24=1428$	
+15.5	五億七千六百	五億七千六百萬	$100000times5760=576000000$	
+16.1	𦟛	牖, window	Doors and windows are meant.	yes
+16.5	小, small	少, few	Take from the more and add to the fewer.	yes
+16.7	右行 beside both columns	左行, left column	The column with 13 and 18 is the left one.	
+18.7	2 dou 4 sheng	3 dou 4 sheng	He drinks 3 dou 4 sheng at every blossom: $60-34=26$.	
+20.4	全步, whole bu	全尺, whole chi	The question counts in chi.	
+20.5	全步, whole bu	全尺, whole chi	The same.	
+20.8	2052	$-2052$	$-2052+92x-x^2=0$ for $x=38$	yes
+20.10	1176	$-1176$	$-1176+25x+x^2=0$ for $x=24$	yes
+20.11	以減云數	內減云數	30 is taken from the sum, not the other way round.	yes
+20.14	以 before 十六	以 before 減	The product is taken from 1512.	yes
+20.19	the $-1$ under the 5 of 425	under the 4	425 is 4.25, and the ones stand under the ones.	yes
+20.20	3.75	$-3.75$	$-1-3.75x+x^2=0$ for $x=4$	yes
+20.21	以減較步	內減較步	The difference is taken from the side.	yes
+20.21	17	$-17$	$x(x-17)=-17x+x^2$	yes
+20.24	$-4$	4	$4(129-x)^2=66564-1032x+4x^2$	yes
+20.25	步, bu	以, with it	The difference is the unknown and has no number yet.	yes
+20.33	1995264	$-1995264$	$86368-2081632=-1995264$	
+Y.1	五丈, 5 zhang; 丈當作步	三丈, 3 zhang	3 zhang are the 5 bu of the method; zhang is right.	yes

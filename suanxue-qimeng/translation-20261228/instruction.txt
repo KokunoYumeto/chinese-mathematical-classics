@@ -1,0 +1,354 @@
+Translate these passages from an old Chinese book of mathematics into English. In every passage somebody is talking, to people who know what the talk is about. Read it until you see what is going on, and then say it in English in one go, the way they would say it today.
+
+Be aware that a lot of translations of these old works have a strange history behind them. You are trying to get across to the modern reader, in modern terms, what the author actually meant to say, while honoring the symbolism, the terminology, the culture and everything else that was particular to the author and the life they had. None of that is erased. Choose words that mean to the modern reader, or at least clearly show the modern reader, what the author was actually saying, with the connotations the author intended, even where a traditional translation has it differently.
+
+THE BOOK
+This is the Introduction to Mathematical Studies (算學啓蒙) of Zhu Shijie, printed at Yangzhou in 1299: twenty chapters, which he calls gates, with 259 problems, for people who begin, from the multiplication table to equations with an unknown. Each gate of the first volume opens with a verse that says how the method goes. The book was lost in China; Korea had kept it. The text is that of the print of 1839. In front stand the preface of the old statesman and scholar Ruan Yuan (1839), who tells how the book came back, the preface of Zhao Cheng (1299), and the one that Kim Sijin, governor of Jeolla, wrote for the Korean print of 1660; at the end two problems of Yang Hui that Kim had added, and the notes on mistakes, the explanations and the afterword of Luo Shilin, who edited the book and argues with other scholars about old words and methods.
+
+THE GLOSSARY
+What the words say, in Chinese: from the books these authors quote, from the commentators and the old dictionaries. The English is yours. The meaning goes into your sentence as far as English carries it; what is only explanation goes into the notes.
+一；數
+  道生一，一生二，二生三，三生萬物。（《老子》42）
+
+成於九
+  易變而為一，一變而為七，七變而為九。九變者，究也，乃復變而為一。（《列子·天瑞》）
+
+三數；十等
+  黃帝為法，數有十等，及其用也，乃有三焉。十等者，億、兆、京、垓、秭、壤、溝、澗、正、載；三等者，謂上、中、下也。（徐岳《數術記遺》）
+
+九數之流九章是已
+  周公制禮而有九數，九數之流，則《九章》是矣。（劉徽《九章算術注》序）
+
+六藝
+  三曰六藝：禮、樂、射、御、書、數。（《周禮·大司徒》）
+
+敎國子；九數
+  養國子以道，乃教之六藝：一曰五禮，二曰六樂，三曰五射，四曰五馭，五曰六書，六曰九數。（《周禮·保氏》）
+
+賔賢能
+  以鄉三物教萬民而賓興之（《周禮·大司徒》）
+
+靡有孑遺
+  周餘黎民、靡有孑遺。（《詩經·雲漢》）
+
+陰陽之消長
+  日往則月來，月往則日來，日月相推而明生焉；寒往則暑來，暑往則寒來，寒暑相推而歲成焉。（周易·繫辭下）
+
+變通
+  變通者，趣時者也。（周易·繫辭下）
+
+隱微
+  探賾索隱，鉤深致遠（周易·繫辭上）
+
+拔茅連茹
+  拔茅茹，以其彙，征吉。（《周易·泰》初九）
+  茅之為物，拔其根而相牽引者也。茹，相牽引之貌也。（王弼 (226–249) 注）
+
+啓蒙
+  匪我求童蒙，童蒙求我。（《周易·蒙》）
+
+豕亥；魚豕
+  夫己與三相近，豕與亥相似。（《呂氏春秋·察傳》）
+  書三寫，魚成魯（葛洪《抱朴子·遐覽》）
+
+游藝；游秇；游蓺
+  依於仁，游於藝。（《論語·述而》）
+
+赤水遺珍
+  黃帝遊乎赤水之北，登乎崐崘之丘，而南望，還歸，遺其玄珠。（《莊子·天地》）
+
+濫觴
+  其源可以濫觴（《荀子·子道》）
+
+重句；測海
+  度高者重表，測深者累矩，孤離者三望，離而又旁求者四望。（劉徽《九章算術注》序）
+
+解；庫務
+  江北人謂「以物質錢」爲「解庫」，江南人謂爲「質庫」。（吳曾《能改齋漫錄》卷二）
+
+折變
+  其入有常物，而一時所輸則變而取之，使其直輕重相當，謂之「折變」。（《宋史·食貨志》）
+
+舶司；市舶司
+  提舉市舶司，掌蕃貨海舶征榷貿易之事，以來遠人，通遠物。（《宋史·職官志》）
+
+乳頭
+  城上極是尖狹，有不及一尺濶者，其上不能容立一人，及無乳頭，㝷於城上裏邊用鍬钁直削向下三尺，以代乳頭。（《守城錄》卷三）
+
+無人
+  鄰位無算可入，故云：正無入者仍為正，負無入者仍為負。古本誤刻無人者，非。（楊輝《詳解九章算法》）
+
+TECHNICAL WORDS
+What the author himself says about them, and the English that our edition uses for them.
+
+-- The book and its problems
+門 -> gate   (A class of problems. The book has twenty.)
+  計三卷共二十門（朱世傑）
+啓蒙 -> introduction   (Literally taking off the covers from those who are still in the dark: teaching beginners.)
+總括 -> the Essentials   (The tables and rules in front of the first gate.)
+今有；今欲；今要 -> suppose there is; suppose you want to   (Opens a problem.)
+只云 -> all you are told is   (Brings the conditions of a problem. 云數, 只云數: the number you are told.)
+答曰 -> answer
+術曰；又術曰 -> method; another method   (The rule in words.)
+草曰 -> working   (The calculation in full, in 13.10. 細草 are detailed workings.)
+合問；合前問 -> this agrees with the question; this agrees with the question above   (Closes a method.)
+  乘之合問（朱世傑）
+依圖布筭 -> lay out the rods as in the diagram   (圖 is a counting board as well as a drawing.)
+-- Quick reckoning
+因 -> multiply by one digit
+  此法從來向上因　但言十者過其身（朱世傑）
+乘 -> multiply   (By a number of several digits.)
+縱橫 -> upright and lying   (Units, hundreds and ten thousands are laid with upright rods, tens and thousands with lying ones.)
+釋九數 -> the table of nines   (The multiplication table, up to nine times nine.)
+呼如；言十 -> when the rhyme says “makes”; when it says “ten”   (一一如一: one one makes one, a product of one digit. 二五一十: two fives ten, a product of two.)
+  言十之時就位加但遇呼如身下列（朱世傑）
+身；本位 -> the body; its own place   (The number that is being multiplied or divided, as it stands on the board.)
+身外加 -> adding outside the body   (Multiplying by a number that begins with 1: the number stays, and what the other digits give is added behind it.)
+留頭乘 -> multiplying with the head held back   (The second digit of the multiplier comes first and the head, its first digit, last.)
+  留頭乘法別規模　起首先從次位呼（朱世傑）
+隔位；破身 -> a place farther on; break up the body
+身外減 -> taking away outside the body   (Dividing by a number that begins with 1, the reverse of adding outside the body.)
+  減法根源必要知　卽同求一一般推（朱世傑）
+求一 -> making it one   (An older way to divide: both numbers are doubled or halved until the divisor begins with 1.)
+  卽同求一一般推（朱世傑）
+九歸 -> the nine returns   (Dividing by a single digit with the division rhymes.)
+  一歸如一進　見一進成十（朱世傑）
+歸除 -> return and take away   (Dividing by a number of several digits: the first digit by the rhymes, and what the others give is taken away.)
+逢；進 -> meet; move up   (逢三進成十: when you meet three, move up and make ten.)
+  二一添作五（朱世傑）
+添作；添一倍；下加；隨身下 -> fill it up to; add as much again; add below; goes down beside the body   (What the rhymes tell to do on the board. 二一添作五: 1 in the place of the tens, divided by 2, is filled up to 5.)
+商除 -> division by trial   (The old way: every digit of the quotient is estimated.)
+斤下留法；留數 -> how to keep what is below the jin; the kept number   (The liang are kept as decimals of the jin of 16 liang: 12 liang are 0.75 jin.)
+  斤下帶兩者當以十六約之今則就省以此代之也（朱世傑）
+還源 -> going back to the source   (Undoing a calculation. Gate 4 undoes gate 2, gate 5 undoes gates 1 and 3, and the second half of gate 17 the first.)
+-- Calculating with rods
+筭 -> counting rod; calculation   (The book writes 筭 and, in its title, 算 in the same sense.)
+列；置 -> lay out; set out   (Put a number down in rods.)
+  術曰列豆八十四斛於上（朱世傑）
+副置 -> set out twice, side by side
+副併 -> add up on the side   (未併者: those not yet added.)
+上位；下位 -> the upper place; the lower place
+寄位 -> leave it in its place   (A number that waits.)
+實 -> dividend   (Literally what is full. In an equation the constant term.)
+  置積爲實及方廉隅同加異減開之（朱世傑）
+法 -> divisor; method, standard
+如法而一；實如法而一 -> divide by the divisor; divide the dividend by the divisor   (One for each time the dividend holds the divisor.)
+上法下實 -> the upper number is the divisor, the lower the dividend
+除 -> divide; take away
+不滿法 -> what does not fill the divisor   (The remainder of a division.)
+不盡 -> what is left over
+命之；命分 -> name it; name the parts   (Give a remainder as a fraction of the divisor.)
+併 -> add together
+減；內減；反減 -> subtract; take away from it; take it in turn from
+自乘；自之 -> multiply by itself   (再自乘: twice multiplied by itself, the cube.)
+身外加六；身外減六 -> add six outside the body; take away six outside the body   (Multiply by 16, divide by 16: from jin to liang and back.)
+-- Fractions
+之分 -> fractions   (After the words of a fraction, 三分之二, of three parts two.)
+分母；分子 -> denominator; numerator   (Literally the mother and the child of the parts.)
+齊同 -> bringing into step and making the same   (The denominators are made the same, and every numerator keeps in step with its own.)
+互乘 -> cross-multiply
+通分內子 -> convert into parts and add in the numerator   (Also for units: 通兩內子, convert into liang and add the liang.)
+等數；約法 -> common measure; the divisor that reduces
+課分；平分；經分；重有分；乘分；約分 -> comparing, leveling, sharing, doubled, multiplying, reducing fractions   (The rules of the first chapter of the Nine Chapters.)
+平實 -> leveling dividend
+中半；少半；太半；弱半；强半 -> half; the lesser half, 1/3; the greater half, 2/3; the weak half, 1/4; the strong half, 3/4   (In 19.3 多半 and 少半 mean more by half and less by half.)
+-- Money, trade and taxes
+貫；文 -> guan; wen   (A string of 1,000 coins; one coin.)
+銀；錢 -> silver; qian   (Silver is weighed: 1 liang has 10 qian of 10 fen. After a number of liang 錢 is this weight; elsewhere it is money.)
+鋌；課銀 -> ingot; tax silver   (An ingot has 50 liang.)
+直；價錢 -> is worth; price
+糴 -> buy grain
+異乘同除 -> multiply by the unlike, divide by the like   (The rule of three. In 6.3 the silk that you have is multiplied by the silver, the other kind, and divided by the silk of the first sentence, its own kind.)
+只有 -> now you have only   (The number for which the answer is asked.)
+倒；換；易；博；對；準；折 -> change for; exchange; barter; match; count as; convert into   (Ways of saying that one thing goes for another.)
+庫務 -> pawnshop and tax office   (In the north a shop that lent money on pledges was called 解庫, says Wu Zeng (12th century). 務 is the tax office of 7.7.)
+解稅 -> pledges and taxes   (The heading joins the two: problems 7.1 to 7.5 are about loans, 7.6 to 7.11 about taxes.)
+典 -> raise on a pledge
+本錢；元錢 -> principal; the money put in
+利；月利；息錢 -> interest; monthly interest; profit
+稅務；稅 -> tax office; tax
+舶司 -> the shipping office   (It took a share of the goods that came by sea, an eighth in 7.8 and 3 parts of 40 in 7.9. In full 市舶司.)
+客；貼與 -> merchant; pay back in addition   (The office keeps a round amount and gives money for what is too much.)
+納；支 -> pay in; pay out
+耗 -> allowance for loss   (Taken with the tax grain for what is spoiled in storage. 正粮: the tax grain itself.)
+引 -> yin   (A certificate for salt or tea and the load that it allows: 405 jin of salt in 5.19, 400 in 11.4.)
+鹽丁；夫匠；馬軍；步軍；水軍 -> salt worker; laborers and craftsmen; horsemen; foot soldiers; sailors
+脚錢 -> carriage   (Money for transport.)
+折變 -> conversion   (Taking something else of the same worth in place of what is due: so the History of Song explains the word.)
+互差 -> at unlike rates
+足色金；八分金 -> gold of full color; gold of eight parts   (Color, 色, is fineness: pure gold and gold with 8 parts in 10.)
+雙據互換 -> exchange on two grounds   (The rule of three with two conditions at once, workers and days.)
+貴賤反率 -> dear and cheap, and the rate turned round   (Two prices that differ by 1 and use up the money exactly. The rate is turned round when a coin buys several pieces.)
+貴率；賤率 -> the dear rate; the cheap rate
+-- Sharing
+甲；乙；丙；丁 -> A, B, C, D   (The names of persons and things in the problems: the first of the ten stems. 戊, 己, 庚, 辛, and 壬 are E, F, G, H, and J.)
+差分 -> sharing by grades   (In the Nine Chapters 衰分.)
+求差分和 -> find the difference, divide the sum   (What are the parts, when their sum and a difference are known?)
+均配 -> allot in proportion
+分率；分數 -> the rates of the shares
+折半差分；四六差分；二八差分 -> sharing by halves; by four and six; by two and eight   (Every share is a half, 6/10 or 8/10 of the one before. In 13.10 also 九一, 9/10, and 三七, 7/10.)
+抛差 -> the differences thrown out   (13.9: they are taken off, and the rest is shared equally.)
+差實 -> the dividend of the difference
+衰相去 -> the step from grade to grade
+-- Fields
+形段 -> shapes and pieces
+畒法 -> mu divisor   (240 square bu make 1 mu.)
+方田；直田 -> square field; rectangular field
+勾股田 -> base-and-altitude field   (A right triangle.)
+梯田；停闊；停濶 -> ladder field; the level width   (A trapezoid; the mean of its two widths.)
+圭田 -> jade-tablet field   (A triangle with two equal sides.)
+圓田 -> round field
+𬏉田；窊田 -> domed field; hollow field   (Both are reckoned like a round field. The Nine Chapters write 宛田. Luo Shilin discusses the character in his afterword.)
+弧田；矢闊；弦長 -> bow field; the arrow; the string   (A segment of a circle, its height, its chord.)
+錢田 -> coin field   (A circle with a square hole.)
+三斜田；大斜；中斜；小斜；中股長 -> field with three slanting sides; the long, the middle, the short slant; the altitude inside   (A triangle.)
+梭田 -> shuttle field   (A rhombus, like a weaver's shuttle.)
+方五斜七 -> side 5, slant 7   (The diagonal of a square of side 5 is nearly 7. In 9.15 the octagon is reckoned from it.)
+環田 -> ring field
+古法；徽術；宻率 -> the old method; Liu Hui's method; the close rate   (The circumference for diameter 1: 3, 157/50 and 22/7.)
+-- Stores, earthworks, and buildings
+倉；囤 -> granary; bin   (The granary has four straight walls, the bin is round.)
+斛法 -> hu divisor   (2.5 cubic chi make 1 hu.)
+平地聚粟；倚壁聚粟；內角聚粟 -> millet heaped on level ground; against a wall; in an inner corner   (A cone, half a cone, a quarter of a cone.)
+商功 -> assessing labor   (The title of the fifth of the Nine Chapters.)
+穿地；堅；壤 -> dug ground; packed earth; loose earth   (4 of ground give 3 packed and 5 loose.)
+袤 -> length   (Of a wall or a canal.)
+程；人功；定功；徒 -> norm; a man's labor; the labor that counts; laborers   (The norm depends on the season; a part is taken off for carrying away the earth.)
+方堡壔；圓堡壔 -> square fort; round fort   (A square prism and a cylinder.)
+方亭臺；圓亭臺；方臺；圓臺 -> square pavilion terrace; round pavilion terrace; square terrace; round terrace   (A truncated pyramid and a truncated cone.)
+方錐；圓錐 -> square pyramid; circular cone
+乳頭 -> merlon   (One of the teeth of the battlements. By a report in the Yongle Encyclopedia each took a little over 4.5 chi of the wall; here it is 14 chi for three.)
+水門；旱門 -> water gate; land gate
+-- Heaps
+堆積 -> heaps
+茭草 -> hay   (Bundles of fodder stacked in rows, each with one bundle less.)
+底子；每面 -> the bottom row; on each side
+圓箭；方箭；心箭 -> arrows in a round bundle; in a square bundle; the arrow in the middle   (Round about one arrow come 6, 12, 18; in the square bundle 4, 12, 20 or 1, 8, 16.)
+三角垜；四角垜 -> three-cornered pile; four-cornered pile   (Fruit in layers, triangles or squares.)
+立圓；圓毬 -> sphere; ball   (The sphere is reckoned as 9/16 of the cube round it.)
+虛積；虛實 -> the hollow volume; hollow and solid together
+-- Excess and shortfall; measures side by side
+盈；剩；有餘 -> excess; left over; too much
+不足；少 -> shortfall; short
+適足 -> exactly enough
+維乘 -> cross-multiply
+假令；令之 -> suppose; let it be   (The numbers that are tried.)
+方程 -> measures side by side   (Linear equations, set out in columns of rods.)
+行 -> column
+正；負 -> positive; negative   (Red and black rods; in the print a stroke goes through a negative number.)
+  正無人負之　負無人正之（朱世傑）
+同名；異名 -> the same name; different names   (Of the same sign, of opposite signs.)
+  其同名相減　則異名相加（朱世傑）
+無人；毋人 -> has nobody across from it   (There is an empty place in the other column. Zhu explains it as 無對, having no counterpart, and says that 入, enter, is a wrong reading. So Yang Hui had written in 1261, and Dai Zhen in his edition of the Nine Chapters.)
+同減異加；異減同加 -> subtract the same, add the different; subtract the different, add the same
+遍乘；遍因 -> multiply all through   (Every number of the column.)
+直減 -> subtract directly   (One column from the other.)
+空 -> empty
+-- Roots and the celestial element
+開方釋鎖 -> extracting roots, opening the lock   (釋鎖, undoing a lock, is an old name for finding a root digit by digit.)
+羃 -> square, power   (A number multiplied by itself; 立方羃, a cube. In the Nine Chapters the word means area.)
+  長平相乘曰積　自相乘之曰羃（朱世傑）
+方面 -> the side of the square
+平方；立方；三乘方；四乘方 -> square; cube; third-multiplication power; fourth-multiplication power   (The last two are the fourth and the fifth power, called after the number of multiplications.)
+借一筭 -> borrow one rod   (It stands below the number and tells by its steps how many digits the root has.)
+超一位；超二位 -> skip one place; skip two places
+上商 -> set up the quotient   (A digit of the root, set above the number.)
+方法；廉法；隅法 -> square divisor; edge divisor; corner divisor
+退 -> move back
+從方；從廉 -> appended square; appended edge   (The coefficients of the first and of the second power.)
+天元 -> celestial element   (The unknown. 立天元一爲…: let the celestial element be … One rod is put below the place of the constant.)
+太極 -> the Great Ultimate   (The place of the constant term; Mikami calls it the great extreme. Below it follow the unknown, its square, and so on.)
+段 -> piece   (四段直積: four pieces of the rectangle, four times its area.)
+寄左 -> set it aside on the left   (The first of two expressions for the same quantity.)
+再寄 -> set it aside again
+相消 -> cancel against each other   (Take one expression from the other; what is left is the equation.)
+開方式；開方數式 -> the expression whose root is to be extracted   (The equation, all on one side.)
+飜法；翻法 -> reversal method   (While the root is found, the constant term changes its sign.)
+長；平；闊 -> length; breadth; width   (長 and 平 are the two sides of a rectangle.)
+  長平相併曰和　長平相減曰較（朱世傑）
+和；較；差 -> sum; difference; difference
+直積 -> area of the rectangle
+小長；小平；小積 -> the small length; the small breadth; the small area   (Length divided by breadth, breadth divided by length, and their product, 1.)
+  平除長爲小長　長除平爲小平（朱世傑）
+股；弦 -> altitude; hypotenuse   (The longer leg and the long side of a right triangle. The shorter leg, 句 or 勾, is the base.)
+弦和和 -> the sum of hypotenuse and leg sum
+-- Luo Shilin's words
+識誤 -> notes on mistakes   (In the text the places have a small triangle.)
+坿釋 -> added explanations
+案 -> note   (Opens a remark of his. The author's own remarks begin with 按.)
+當作 -> should be
+上層；中層；下層 -> the upper, the middle, the lower row   (Of an expression in rods.)
+-- Goods
+羅；綾；錦 -> gauze; twill; brocade   (Silks. 大羅: wide gauze.)
+絹；紬；苧絲 -> plain silk; pongee; satin
+絲；綿子 -> silk thread; silk floss
+布；麻布；木綿 -> cloth; hemp cloth; cotton cloth
+粟；黍；稻 -> millet; broomcorn millet; rice in the husk
+米；粳米；糯米；細米；糙米；糲米；御米 -> hulled grain, rice; ordinary rice; sticky rice; fine rice; brown rice; coarse hulled grain; imperial hulled grain
+麥；麵；荳；粉 -> wheat; flour; beans; starch   (菉荳: mung beans.)
+香油；菜油；芝麻 -> sesame oil; rapeseed oil; sesame
+木香；沈香；降眞；白檀；檀香；乳香 -> costus root; aloeswood; lakawood; white sandalwood; sandalwood; frankincense
+片腦 -> borneol   (Flakes of a resin like camphor.)
+胡椒；丁香；茴香；官桂；桂花 -> pepper; cloves; fennel; cassia bark; osmanthus flowers
+甘草；陳皮；人叄；梔子 -> licorice; dried tangerine peel; ginseng; gardenia fruit
+銀朱；水銀；漆 -> vermilion; mercury; lacquer
+蜜；蠟 -> honey; wax
+裹；褁 -> parcel   (Of 2 jin 4 liang.)
+腿裙；胖襖 -> leg skirts; padded jackets   (The leg skirts of a horseman's armor hang down over his thighs; the jackets are for foot soldiers.)
+-- The twenty gates
+縱橫因法門 -> Gate 1. Multiplying by One Digit, with Rods Upright and Lying
+身外加法門 -> Gate 2. Adding Outside the Body
+留頭乘法門 -> Gate 3. Multiplying with the Head Held Back
+身外減法門 -> Gate 4. Taking Away Outside the Body
+九歸除法門 -> Gate 5. The Nine Returns and Division
+異乘同除門 -> Gate 6. Multiply by the Unlike, Divide by the Like
+庫務解稅門 -> Gate 7. Pawnshop and Tax Office: Pledges and Taxes
+折變互差門 -> Gate 8. Conversion at Unlike Rates
+田畒形段門 -> Gate 9. Fields, Their Shapes and Pieces
+倉囤積粟門 -> Gate 10. Grain Stored in Granaries and Bins
+雙據互換門 -> Gate 11. Exchange on Two Grounds
+求差分和門 -> Gate 12. Find the Difference, Divide the Sum
+差分均配門 -> Gate 13. Sharing by Grades and Allotting in Proportion
+商功修築門 -> Gate 14. Assessing Labor for Building
+貴賤反率門 -> Gate 15. Dear and Cheap, and the Rate Turned Round
+之分齊同門 -> Gate 16. Fractions, Brought into Step and Made the Same
+堆積還源門 -> Gate 17. Heaps, and Back to the Source
+盈不足術門 -> Gate 18. Excess and Shortfall
+方程正負門 -> Gate 19. Measures Side by Side, Positive and Negative
+開方釋鎖門 -> Gate 20. Extracting Roots, Opening the Lock
+
+Titles: 四元玉鑑, 玉鑑: Jade Mirror of the Four Unknowns, Jade Mirror; 九章: Nine Chapters; 孫子筭經: Master Sun’s Mathematical Classic; 測圜海鏡, 海鏡: Sea Mirror of Circle Measurements, Sea Mirror; 益古演段, 演段: Old Mathematics in Expanded Sections, Expanded Sections; 詳明: Detailed and Clear Methods, a Chinese arithmetic of 1373; 數學九章, 秦書: Nine Sections, Qin’s book; 楊輝筭法, 楊書: Yang Hui’s Methods of Calculation, Yang’s book; 海島筭經: Sea Island; 說文: Shuowen
+
+Two examples. The Duke of Lu has just beaten a much bigger state, and asks the man who told him when to strike how it was done:
+
+既克，公問其故。對曰：「夫戰，勇氣也。一鼓作氣，再而衰，三而竭。彼竭我盈，故克之。夫大國，難測也，懼有伏焉。吾視其轍亂，望其旗靡，故逐之。」
+
+When they had won, the duke asked him for the reason. "Fighting is a matter of nerve," he said. "The first roll of the drums gets it up, at the second it is sinking, at the third it is gone. Theirs was gone and ours was at its height, and so we beat them. But a big state is hard to see through, and I was afraid that they had men lying in wait. I looked at their wheel tracks, and they ran all over the place. I looked out at their flags, and they were drooping. So we went after them."
+
+A monk is talking with the Chan master Zhaozhou:
+
+問：「如何是道？」師曰：「牆外底。」曰：「不問這個。」師曰：「你問那個？」曰：「大道。」師曰：「大道透長安。」
+
+A monk asked, "What is the way?" The master said, "It's on the other side of the wall." "That's not the one I'm asking about." "Which one are you asking about?" "The great way." The master said, "The great way goes straight through to Chang'an."
+
+HOW EXACT
+The readers rely on every sentence of yours as if it were the author's. Every sentence is translated in full: nothing left out, nothing shortened, nothing added, no explanation, no bracket of yours; what needs explaining goes into the notes. Quantifiers, conditions, negations and comparisons keep their exact force (皆 all, 各 each, 凡 in every case, 莫不 none that does not, 不可 cannot, 不滿 less than). A mistake of the original is translated as it stands and entered in the notes as slip. Where he says nothing but a rule for calculating, it is a plain rule in English too: "Method: ..." with short imperatives.
+Numbers stand in figures (23; 1,640; 2/3; 5 3/7), with a comma from 1,000 up; a small number in running prose that counts nothing stays a word. Units stay in pinyin: bu, chi, cun, fen, li, hao, zhang, mu, qing, hu, dou, sheng, ge, shao, chao, cuo, gui, jin, liang, qian, zhu, lei, shu, dan (碩 and 石), jun, cheng (秤), pi, duan, guan, wen, yin (引). 今有 at the beginning of a problem is "Suppose there is", 問 "Question:", 荅曰 or 答曰 "Answer:", 術曰 "Method:".
+Everything in \Com{...} is small print in the old books, that is, commentary. Your English of it stands in \Com{...} at the same place. Every \Com{...} and every mark like {{B3: right column: 3 三兩, 5 五兩; left column: 4 四盞, 3 三甌}}, a board of rods (write {{B3}}), or {{T5: $x^2$}}, a number in rods (write {{T5}}), appears exactly as often as in the original, at the place where it belongs. 《》 becomes a title with capitals and no brackets, 「」 becomes “ ”. In the tables of the Essentials wide spaces divide the entries; divide yours with semicolons. The rhymes of the multiplication and the division table stay rhymes, in words: one two makes two; three four twelve; two one, fill it up to five; meet two, move up and make ten. The four lines of the verse at the head of a gate are divided by “ / ” in your English; they need no rhyme.
+
+THE INPUT
+The text comes in whole paragraphs. Each begins with its number in square brackets, such as [P02], and with the author and the place in round brackets, which you do not translate.
+
+THE ANSWER
+Exactly this form, with nothing before the first marker line and nothing after the last:
+=====BEGIN=====
+[P01] the translation of paragraph P01, on one line
+[P02] the translation of paragraph P02, on one line
+... every paragraph, each under its own number, in the same order
+=====END=====
+=====NOTES=====
+P01<TAB>kind<TAB>the words of the original<TAB>what you wrote<TAB>a short reason
+=====END NOTES=====
+<TAB> is one TAB character. The kind is one of: term (a technical word that is not in the glossary and whose English was a choice, at its first occurrence), slip (a mistake in the original: a misprint, a wrong sign, letter, number or reference), doubt (a place whose meaning you could not settle). When there is nothing to note, the notes part holds only its two marker lines.
+
+Numbers written in words stand in words. Names stand in the form usual in English (Zhu Shijie, or Zhu Songting where the text has 松庭; Zhao Cheng, styled Yuanzhen 元鎮; Luo Shilin, styled Mingxiang 茗香; Yang Hui; Qin Jiushao; Li Ye; Liu Hui; Li Chunfeng; Zu Chongzhi; Wang Xiaotong; Laozi; the Yellow Emperor; the Duke of Zhou; Zu Yi 祖頤 and Mo Ruo 莫若, who wrote prefaces to the Jade Mirror; Yan Jian 硯堅; Jiang Zhou 蔣周; Li Qian 李受益; Guo Shoujing 郭邢臺; Liu Yi 中山劉先生; Shi Zhongrong 史仲榮; Gu Yingxiang 顧箬溪; Wu Jing 吳信民; Cheng Dawei; Xing Yunlu; Li Ji 李籍; Mei Wending 梅徵君; Mei Juecheng 梅文穆公; Dai Zhen 東原戴氏; Qian Daxin 錢曉徵; Sheng Yi 盛德璋太僕儀; Grand Secretary Ruan 阮相國, who is Ruan Yuan. Korean names in their Korean form: Kim Sijin 金始振, Jeong Yang 鄭瀁, Gyeong Seonjing 慶善徵, Im Jun 任濬, Yu Bo 柳溥, Yi Dan 李旦, Joseon 朝鮮, Jeonju 全州, Geumgu 金溝, Daeheung 大興). A mistake of the original is translated as it stands and entered in the notes as slip. American spelling.

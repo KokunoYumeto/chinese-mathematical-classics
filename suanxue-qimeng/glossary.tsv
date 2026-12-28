@@ -1,0 +1,185 @@
+number	Chinese	pinyin	English	remark	passages	works in English	group
+1	門	mén	gate	A class of problems. The book has twenty.	R.3, R.6, Z.2, C.1 …	Defined in C.1	The book and its problems
+2	啓蒙	qǐ méng	introduction	Literally taking off the covers from those who are still in the dark: teaching beginners.	Z.2, K.1, C.5, E.19 …		The book and its problems
+3	總括	zǒng kuò	the Essentials	The tables and rules in front of the first gate.	E.19		The book and its problems
+4	今有 / 今欲 / 今要	jīn yǒu, jīn yù, jīn yào	suppose there is; suppose you want to	Opens a problem.	R.3, 11.6, 14.5 …	Cullen 44	The book and its problems
+5	只云	zhǐ yún	all you are told is	Brings the conditions of a problem. 云數, 只云數: the number you are told.	4.4, 7.4, 7.5, 8.1 …		The book and its problems
+6	答曰	dá yuē	answer		1.1, 1.2, 1.3, 1.4 …	Cullen 33	The book and its problems
+7	術曰 / 又術曰	shù yuē, yòu shù yuē	method; another method	The rule in words.	R.3, 1.8, 7.3, 8.2 …	Cullen 33	The book and its problems
+8	草曰	cǎo yuē	working	The calculation in full, in 13.10. 細草 are detailed workings.	13.10		The book and its problems
+9	合問 / 合前問	hé wèn, hé qián wèn	this agrees with the question; this agrees with the question above	Closes a method.	1.8, 2.4, 2.11, 3.7 …		The book and its problems
+10	依圖布筭	yī tú bù suàn	lay out the rods as in the diagram	圖 is a counting board as well as a drawing.	12.8, 12.9, 16.2, 16.3 …		The book and its problems
+11	因	yīn	multiply by one digit		R.2, C.2, 1.0, 1.8 …	Defined in 1.0	Quick reckoning
+12	乘	chéng	multiply	By a number of several digits.	R.3, C.2, E.7, E.17 …	Cullen 26	Quick reckoning
+13	縱橫	zòng héng	upright and lying	Units, hundreds and ten thousands are laid with upright rods, tens and thousands with lying ones.	C.2, E.4, 1.0, 20.8	Defined in E.4; Mikami 27	Quick reckoning
+14	釋九數	shì jiǔ shù	the table of nines	The multiplication table, up to nine times nine.	E.1, 5.0	Defined in E.1	Quick reckoning
+15	呼如 / 言十	hū rú, yán shí	when the rhyme says “makes”; when it says “ten”	一一如一: one one makes one, a product of one digit. 二五一十: two fives ten, a product of two.	E.4, 1.0, 2.0, 3.0 …	Defined in 1.0	Quick reckoning
+16	身 / 本位	shēn, běn wèi	the body; its own place	The number that is being multiplied or divided, as it stands on the board.	C.2, E.2, 1.0, 4.0 …	Defined in 1.0	Quick reckoning
+17	身外加	shēn wài jiā	adding outside the body	Multiplying by a number that begins with 1: the number stays, and what the other digits give is added behind it.	C.2, E.7, 2.11, 3.4 …	Defined in 2.0	Quick reckoning
+18	留頭乘	liú tóu chéng	multiplying with the head held back	The second digit of the multiplier comes first and the head, its first digit, last.	C.2, 3.0	Defined in 3.0	Quick reckoning
+19	隔位 / 破身	gé wèi, pò shēn	a place farther on; break up the body		3.0	Defined in 3.0	Quick reckoning
+20	身外減	shēn wài jiǎn	taking away outside the body	Dividing by a number that begins with 1, the reverse of adding outside the body.	C.2, E.7, 4.11, 8.3	Defined in 4.0	Quick reckoning
+21	求一	qiú yī	making it one	An older way to divide: both numbers are doubled or halved until the divisor begins with 1.	4.0, 4.11, 5.0, L.8	Defined in 4.0, 4.11	Quick reckoning
+22	九歸	jiǔ guī	the nine returns	Dividing by a single digit with the division rhymes.	C.2, E.2, M.3, M.4 …	Defined in E.2; Mikami 89	Quick reckoning
+23	歸除	guī chú	return and take away	Dividing by a number of several digits: the first digit by the rhymes, and what the others give is taken away.	C.2, E.2, M.3, M.4 …	Defined in 5.0	Quick reckoning
+24	逢 / 進	féng, jìn	meet; move up	逢三進成十: when you meet three, move up and make ten.	R.3, E.2, 5.0, Y.1 …	Defined in E.2	Quick reckoning
+25	添作 / 添一倍 / 下加 / 隨身下	tiān zuò, tiān yí bèi, xià jiā, suí shēn xià	fill it up to; add as much again; add below; goes down beside the body	What the rhymes tell to do on the board. 二一添作五: 1 in the place of the tens, divided by 2, is filled up to 5.	E.2, L.6	Defined in E.2	Quick reckoning
+26	商除	shāng chú	division by trial	The old way: every digit of the quotient is estimated.	E.2, 20.1, 20.2	Defined in E.2	Quick reckoning
+27	斤下留法 / 留數	jīn xià liú fǎ, liú shù	how to keep what is below the jin; the kept number	The liang are kept as decimals of the jin of 16 liang: 12 liang are 0.75 jin.	E.3, 3.9, 3.10 …	Defined in E.3	Quick reckoning
+28	還源	huán yuán	going back to the source	Undoing a calculation. Gate 4 undoes gate 2, gate 5 undoes gates 1 and 3, and the second half of gate 17 the first.	R.3, C.4, 3.20, 11.5 …	Defined in 11.5	Quick reckoning
+29	筭	suàn	counting rod; calculation	The book writes 筭 and, in its title, 算 in the same sense.	R.1, R.3, R.4, R.5 …	Mikami 27	Calculating with rods
+30	列 / 置	liè, zhì	lay out; set out	Put a number down in rods.	R.3, R.4, Z.2, E.18 …	Cullen 39	Calculating with rods
+31	副置	fù zhì	set out twice, side by side		8.5, 8.11, 9.15, 12.4 …	Cullen 50	Calculating with rods
+32	副併	fù bìng	add up on the side	未併者: those not yet added.	13.8, 16.1, 16.5	Cullen 50	Calculating with rods
+33	上位 / 下位	shàng wèi, xià wèi	the upper place; the lower place		6.7, 6.8, 8.5, 9.15 …		Calculating with rods
+34	寄位	jì wèi	leave it in its place	A number that waits.	9.11, 9.12, 14.3, 14.5 …		Calculating with rods
+35	實	shí	dividend	Literally what is full. In an equation the constant term.	R.3, K.1, E.18, 4.11 …	Cullen 27; Wylie 183; Mikami 74	Calculating with rods
+36	法	fǎ	divisor; method, standard		R.4, Z.1, Z.2, K.1 …	Cullen 27; Wylie 183	Calculating with rods
+37	如法而一 / 實如法而一	rú fǎ ér yī, shí rú fǎ ér yī	divide by the divisor; divide the dividend by the divisor	One for each time the dividend holds the divisor.	5.9, 5.11, 5.12, 5.13 …	Cullen 27	Calculating with rods
+38	上法下實	shàng fǎ xià shí	the upper number is the divisor, the lower the dividend		19.1, 19.2, 19.3, 19.4 …		Calculating with rods
+39	除	chú	divide; take away		R.3, C.2, E.2, E.7 …	Cullen 26	Calculating with rods
+40	不滿法	bù mǎn fǎ	what does not fill the divisor	The remainder of a division.	5.14, 5.19, 6.7, 7.11 …		Calculating with rods
+41	不盡	bú jìn	what is left over		15.2, 15.3, 15.4, 15.5 …	Cullen 27	Calculating with rods
+42	命之 / 命分	mìng zhī, mìng fēn	name it; name the parts	Give a remainder as a fraction of the divisor.	5.14, 5.19, 7.11, 20.4 …	Cullen 27	Calculating with rods
+43	併	bìng	add together		E.17, 5.19, 7.6, 8.4 …	Cullen 25	Calculating with rods
+44	減 / 內減 / 反減	jiǎn, nèi jiǎn, fǎn jiǎn	subtract; take away from it; take it in turn from		C.2, 7.5, 8.9 …	Cullen 26	Calculating with rods
+45	自乘 / 自之	zì chéng, zì zhī	multiply by itself	再自乘: twice multiplied by itself, the cube.	9.1, 9.7, 17.14, 19.9 …	Cullen 26	Calculating with rods
+46	身外加六 / 身外減六	shēn wài jiā liù, shēn wài jiǎn liù	add six outside the body; take away six outside the body	Multiply by 16, divide by 16: from jin to liang and back.	E.7, 3.4 …	Defined in E.7	Calculating with rods
+47	之分	zhī fēn	fractions	After the words of a fraction, 三分之二, of three parts two.	C.4, 12.9, 16.1, M.8 …	Defined in 16.1	Fractions
+48	分母 / 分子	fēn mǔ, fēn zǐ	denominator; numerator	Literally the mother and the child of the parts.	8.13, 8.14, 16.1, 16.7 …	Cullen 27, 28	Fractions
+49	齊同	qí tóng	bringing into step and making the same	The denominators are made the same, and every numerator keeps in step with its own.	C.4, M.8, M.9	Defined in 16.1; Chemla 27, 28	Fractions
+50	互乘	hù chéng	cross-multiply		8.13, 8.14, 8.15, 12.8 …	Cullen 83	Fractions
+51	通分內子	tōng fēn nà zǐ	convert into parts and add in the numerator	Also for units: 通兩內子, convert into liang and add the liang.	8.15, 9.16, 11.6, 13.8 …	Chemla 35	Fractions
+52	等數 / 約法	děng shù, yuē fǎ	common measure; the divisor that reduces		13.9, 16.1, 18.1, 18.2 …	Defined in 16.1; Cullen 39	Fractions
+53	課分 / 平分 / 經分 / 重有分 / 乘分 / 約分	kè fēn, píng fēn, jīng fēn, chóng yǒu fēn, chéng fēn, yuē fēn	comparing, leveling, sharing, doubled, multiplying, reducing fractions	The rules of the first chapter of the Nine Chapters.	16.1, L.2	Defined in 16.1; Mikami 11	Fractions
+54	平實	píng shí	leveling dividend		16.1, 16.5		Fractions
+55	中半 / 少半 / 太半 / 弱半 / 强半	zhōng bàn, shǎo bàn, tài bàn, ruò bàn, qiáng bàn	half; the lesser half, 1/3; the greater half, 2/3; the weak half, 1/4; the strong half, 3/4	In 19.3 多半 and 少半 mean more by half and less by half.	E.15, 8.15, 14.9, 19.5, 20.16 …	Defined in E.15	Fractions
+56	貫 / 文	guàn, wén	guan; wen	A string of 1,000 coins; one coin.	R.2, R.3, Z.2, 1.2 …		Money, trade and taxes
+57	銀 / 錢	yín, qián	silver; qian	Silver is weighed: 1 liang has 10 qian of 10 fen. After a number of liang 錢 is this weight; elsewhere it is money.	E.7, 1.1, 1.4, 3.6 …		Money, trade and taxes
+58	鋌 / 課銀	dìng, kè yín	ingot; tax silver	An ingot has 50 liang.	1.4, 5.4 …	Defined in 1.4, 5.4	Money, trade and taxes
+59	直 / 價錢	zhí, jià qián	is worth; price		1.1, 1.2, 3.6, 3.16 …		Money, trade and taxes
+60	糴	dí	buy grain		4.1, 5.1, 5.9, 5.25 …		Money, trade and taxes
+61	異乘同除	yì chéng tóng chú	multiply by the unlike, divide by the like	The rule of three. In 6.3 the silk that you have is multiplied by the silver, the other kind, and divided by the silk of the first sentence, its own kind.	C.2, 12.8	Defined in 6.3	Money, trade and taxes
+62	只有	zhǐ yǒu	now you have only	The number for which the answer is asked.	6.1, 6.2, 6.3, 6.4 …		Money, trade and taxes
+63	倒 / 換 / 易 / 博 / 對 / 準 / 折	dǎo, huàn, yì, bó, duì, zhǔn, zhé	change for; exchange; barter; match; count as; convert into	Ways of saying that one thing goes for another.	R.3, R.6, Z.1, Z.2, C.3 …		Money, trade and taxes
+64	庫務	kù wù	pawnshop and tax office	In the north a shop that lent money on pledges was called 解庫, says Wu Zeng (12th century). 務 is the tax office of 7.7.	R.6, C.2, X.1		Money, trade and taxes
+65	解稅	jiè shuì	pledges and taxes	The heading joins the two: problems 7.1 to 7.5 are about loans, 7.6 to 7.11 about taxes.	R.6, C.2, X.1		Money, trade and taxes
+66	典	diǎn	raise on a pledge		7.1, 7.2, L.7		Money, trade and taxes
+67	本錢 / 元錢	běn qián, yuán qián	principal; the money put in		7.1, 7.2, 13.1 …	Cullen 58	Money, trade and taxes
+68	利 / 月利 / 息錢	lì, yuè lì, xī qián	interest; monthly interest; profit		7.1, 7.2, 13.1 …	Cullen 58	Money, trade and taxes
+69	稅務 / 稅	shuì wù, shuì	tax office; tax		R.6, C.2, 7.7 …	Cullen 46	Money, trade and taxes
+70	舶司	bó sī	the shipping office	It took a share of the goods that came by sea, an eighth in 7.8 and 3 parts of 40 in 7.9. In full 市舶司.	R.6, 7.8, 7.9, 7.10	Defined in 7.8, 7.9, 7.10	Money, trade and taxes
+71	客 / 貼與	kè, tiē yǔ	merchant; pay back in addition	The office keeps a round amount and gives money for what is too much.	7.7, 7.8, 7.9 …	Defined in 7.8	Money, trade and taxes
+72	納 / 支	nà, zhī	pay in; pay out		2.4, 2.8, 2.10, 4.4 …		Money, trade and taxes
+73	耗	hào	allowance for loss	Taken with the tax grain for what is spoiled in storage. 正粮: the tax grain itself.	Z.1, 7.6	Defined in 7.6; Cullen 52	Money, trade and taxes
+74	引	yǐn	yin	A certificate for salt or tea and the load that it allows: 405 jin of salt in 5.19, 400 in 11.4.	R.3, 3.17, 3.20, 4.3 …		Money, trade and taxes
+75	鹽丁 / 夫匠 / 馬軍 / 步軍 / 水軍	yán dīng, fū jiàng, mǎ jūn, bù jūn, shuǐ jūn	salt worker; laborers and craftsmen; horsemen; foot soldiers; sailors		K.2, 2.10, 8.14, 8.15, 11.4		Money, trade and taxes
+76	脚錢	jiǎo qián	carriage	Money for transport.	8.7, 11.5		Money, trade and taxes
+77	折變	zhé biàn	conversion	Taking something else of the same worth in place of what is due: so the History of Song explains the word.	R.6, C.2, M.5, M.6 …		Money, trade and taxes
+78	互差	hù chā	at unlike rates		R.6, C.2, M.5, M.6 …		Money, trade and taxes
+79	足色金 / 八分金	zú sè jīn, bā fēn jīn	gold of full color; gold of eight parts	Color, 色, is fineness: pure gold and gold with 8 parts in 10.	8.9, 8.10	Defined in 8.9	Money, trade and taxes
+80	雙據互換	shuāng jù hù huàn	exchange on two grounds	The rule of three with two conditions at once, workers and days.	C.3, 11.5, L.8	Defined in 11.5	Money, trade and taxes
+81	貴賤反率	guì jiàn fǎn \PinyinFEFF006C01DCl\leavevmode\rlap\raise.62ex\kern.04em\‘ü	dear and cheap, and the rate turned round	Two prices that differ by 1 and use up the money exactly. The rate is turned round when a coin buys several pieces.	C.3, L.8	Defined in 15.1	Money, trade and taxes
+82	貴率 / 賤率	guì \PinyinFEFF006C01DCl\leavevmode\rlap\raise.62ex\kern.04em\‘ü, jiàn \PinyinFEFF006C01DCl\leavevmode\rlap\raise.62ex\kern.04em\‘ü	the dear rate; the cheap rate		15.1, 15.2	Defined in 15.1	Money, trade and taxes
+83	甲 / 乙 / 丙 / 丁	jiǎ, yǐ, bǐng, dīng	A, B, C, D	The names of persons and things in the problems: the first of the ten stems. 戊, 己, 庚, 辛, and 壬 are E, F, G, H, and J.	K.1, K.3, 13.1, 13.2 …		Sharing
+84	差分	chā fēn	sharing by grades	In the Nine Chapters 衰分.	C.3, 13.6, 13.7, 13.8 …	Cullen 45	Sharing
+85	求差分和	qiú chā fēn hé	find the difference, divide the sum	What are the parts, when their sum and a difference are known?	C.3, M.19	Defined in 12.1	Sharing
+86	均配	jūn pèi	allot in proportion		C.3, X.7, L.7		Sharing
+87	分率 / 分數	fēn \PinyinFEFF006C01DCl\leavevmode\rlap\raise.62ex\kern.04em\‘ü, fēn shù	the rates of the shares		8.10, 13.3, 13.4, 13.6 …		Sharing
+88	折半差分 / 四六差分 / 二八差分	zhé bàn chā fēn, sì liù chā fēn, èr bā chā fēn	sharing by halves; by four and six; by two and eight	Every share is a half, 6/10 or 8/10 of the one before. In 13.10 also 九一, 9/10, and 三七, 7/10.	13.6, 13.7, 13.8 …	Defined in 13.6, 13.7, 13.8	Sharing
+89	抛差	pāo chā	the differences thrown out	13.9: they are taken off, and the rest is shared equally.	13.9	Defined in 13.9	Sharing
+90	差實	chā shí	the dividend of the difference		12.7, 12.9	Defined in 12.9	Sharing
+91	衰相去	cuī xiāng qù	the step from grade to grade		12.9	Defined in 12.9	Sharing
+92	形段	xíng duàn	shapes and pieces		R.3, C.3, M.7, X.6 …		Fields
+93	畒法	mǔ fǎ	mu divisor	240 square bu make 1 mu.	E.11, 9.1, 9.2, 9.3 …	Defined in E.11; Cullen 28	Fields
+94	方田 / 直田	fāng tián, zhí tián	square field; rectangular field		9.1, 9.2, 9.12, 19.8 …	Mikami 10	Fields
+95	勾股田	gōu gǔ tián	base-and-altitude field	A right triangle.	9.3	Mikami 21	Fields
+96	梯田 / 停闊 / 停濶	tī tián, tíng kuò	ladder field; the level width	A trapezoid; the mean of its two widths.	9.4, 14.3 …	Defined in 9.4, 14.3	Fields
+97	圭田	guī tián	jade-tablet field	A triangle with two equal sides.	9.5	Mikami 10	Fields
+98	圓田	yuán tián	round field		9.6, 9.7, 9.8, 9.9 …	Mikami 10	Fields
+99	𬏉田 / 窊田	wǎn tián, wā tián	domed field; hollow field	Both are reckoned like a round field. The Nine Chapters write 宛田. Luo Shilin discusses the character in his afterword.	R.3, 9.9 …	Defined in 9.9; Mikami 11	Fields
+100	弧田 / 矢闊 / 弦長	hú tián, shǐ kuò, xián cháng	bow field; the arrow; the string	A segment of a circle, its height, its chord.	9.10	Mikami 11	Fields
+101	錢田	qián tián	coin field	A circle with a square hole.	9.11		Fields
+102	三斜田 / 大斜 / 中斜 / 小斜 / 中股長	sān xié tián, dà xié, zhōng xié, xiǎo xié, zhōng gǔ cháng	field with three slanting sides; the long, the middle, the short slant; the altitude inside	A triangle.	9.13	Mikami 70	Fields
+103	梭田	suō tián	shuttle field	A rhombus, like a weaver’s shuttle.	9.14, M.7, L.9		Fields
+104	方五斜七	fāng wǔ xié qī	side 5, slant 7	The diagonal of a square of side 5 is nearly 7. In 9.15 the octagon is reckoned from it.	R.3, 9.15, X.6	Defined in 9.15	Fields
+105	環田	huán tián	ring field		9.16	Mikami 70	Fields
+106	古法 / 徽術 / 宻率	gǔ fǎ, huī shù, mì \PinyinFEFF006C01DCl\leavevmode\rlap\raise.62ex\kern.04em\‘ü	the old method; Liu Hui’s method; the close rate	The circumference for diameter 1: 3, 157/50 and 22/7.	E.2, E.14, 9.16 …	Defined in E.12, E.13, E.14; Mikami 70	Fields
+107	倉 / 囤	cāng, dùn	granary; bin	The granary has four straight walls, the bin is round.	C.3, 7.6, 10.6, 10.8 …	Defined in 10.1, 10.6	Stores, earthworks, and buildings
+108	斛法	hú fǎ	hu divisor	2.5 cubic chi make 1 hu.	10.1, 10.2, 10.3, 10.4 …	Defined in 10.1	Stores, earthworks, and buildings
+109	平地聚粟 / 倚壁聚粟 / 內角聚粟	píng dì jù sù, yǐ bì jù sù, nèi jiǎo jù sù	millet heaped on level ground; against a wall; in an inner corner	A cone, half a cone, a quarter of a cone.	10.2, 10.4, 10.5		Stores, earthworks, and buildings
+110	商功	shāng gōng	assessing labor	The title of the fifth of the Nine Chapters.	R.3, C.3	Wylie 171–173	Stores, earthworks, and buildings
+111	穿地 / 堅 / 壤	chuān dì, jiān, rǎng	dug ground; packed earth; loose earth	4 of ground give 3 packed and 5 loose.	E.5, 14.1, L.3	Defined in 14.1	Stores, earthworks, and buildings
+112	袤	mào	length	Of a wall or a canal.	14.2, 14.3, 14.4, 14.5 …		Stores, earthworks, and buildings
+113	程 / 人功 / 定功 / 徒	chéng, rén gōng, dìng gōng, tú	norm; a man’s labor; the labor that counts; laborers	The norm depends on the season; a part is taken off for carrying away the earth.	R.3, 14.5, 14.6 …	Defined in 14.5; Cullen 61	Stores, earthworks, and buildings
+114	方堡壔 / 圓堡壔	fāng bǎo dǎo, yuán bǎo dǎo	square fort; round fort	A square prism and a cylinder.	14.7, 14.8		Stores, earthworks, and buildings
+115	方亭臺 / 圓亭臺 / 方臺 / 圓臺	fāng tíng tái, yuán tíng tái, fāng tái, yuán tái	square pavilion terrace; round pavilion terrace; square terrace; round terrace	A truncated pyramid and a truncated cone.	14.9, 14.10, 20.28, 20.29	Wagner 1979 3; Cullen 101	Stores, earthworks, and buildings
+116	方錐 / 圓錐	fāng zhuī, yuán zhuī	square pyramid; circular cone		14.11, 14.12, 20.30, 20.31	Wagner 1979 3; Cullen 100	Stores, earthworks, and buildings
+117	乳頭	rǔ tóu	merlon	One of the teeth of the battlements. By a report in the Yongle Encyclopedia each took a little over 4.5 chi of the wall; here it is 14 chi for three.	14.13	Defined in 14.13	Stores, earthworks, and buildings
+118	水門 / 旱門	shuǐ mén, hàn mén	water gate; land gate		14.13		Stores, earthworks, and buildings
+119	堆積	duī jī	heaps		R.3, C.4		Heaps
+120	茭草	jiāo cǎo	hay	Bundles of fodder stacked in rows, each with one bundle less.	17.1, 17.8		Heaps
+121	底子 / 每面	dǐ zǐ, měi miàn	the bottom row; on each side		9.15, 17.1, 17.4, 17.5 …		Heaps
+122	圓箭 / 方箭 / 心箭	yuán jiàn, fāng jiàn, xīn jiàn	arrows in a round bundle; in a square bundle; the arrow in the middle	Round about one arrow come 6, 12, 18; in the square bundle 4, 12, 20 or 1, 8, 16.	17.2, 17.3 …	Defined in 17.2, 17.3	Heaps
+123	三角垜 / 四角垜	sān jiǎo duǒ, sì jiǎo duǒ	three-cornered pile; four-cornered pile	Fruit in layers, triangles or squares.	17.4, 17.5, 17.11, 17.12	Defined in 17.4, 17.5	Heaps
+124	立圓 / 圓毬	lì yuán, yuán qiú	sphere; ball	The sphere is reckoned as 9/16 of the cube round it.	17.6, 17.13, 20.32 …	Defined in 17.6; Wagner 1978 6	Heaps
+125	虛積 / 虛實	xū jī, xū shí	the hollow volume; hollow and solid together		17.7, 20.8	Defined in 17.7	Heaps
+126	盈 / 剩 / 有餘	yíng, shèng, yǒu yú	excess; left over; too much		R.3, 18.1, 18.6 …	Cullen 81; Mikami 16	Excess and shortfall; measures side by side
+127	不足 / 少	bù zú, shǎo	shortfall; short		R.3, K.1, C.4, E.15 …	Cullen 81; Mikami 16	Excess and shortfall; measures side by side
+128	適足	shì zú	exactly enough		18.3, 19.7	Mikami 17	Excess and shortfall; measures side by side
+129	維乘	wéi chéng	cross-multiply		18.1, 18.2, 18.4, 18.5 …	Cullen 83; Mikami 16	Excess and shortfall; measures side by side
+130	假令 / 令之	jiǎ lìng, lìng zhī	suppose; let it be	The numbers that are tried.	18.6, 18.7, 18.8 …		Excess and shortfall; measures side by side
+131	方程	fāng chéng	measures side by side	Linear equations, set out in columns of rods.	R.3, Z.2, C.4, 19.8 …	Cullen 7; Mikami 18	Excess and shortfall; measures side by side
+132	行	háng	column		R.2, R.3, R.5, 8.13 …	Mikami 18	Excess and shortfall; measures side by side
+133	正 / 負	zhèng, fù	positive; negative	Red and black rods; in the print a stroke goes through a negative number.	R.3, R.5, Z.2, C.4 …	Defined in E.16; Mikami 89	Excess and shortfall; measures side by side
+134	同名 / 異名	tóng míng, yì míng	the same name; different names	Of the same sign, of opposite signs.	E.15, E.16, E.17	Defined in E.16; Mikami 21	Excess and shortfall; measures side by side
+135	無人 / 毋人	wú rén, wú rén	has nobody across from it	There is an empty place in the other column. Zhu explains it as 無對, having no counterpart, and says that 入, enter, is a wrong reading. So Yang Hui had written in 1261, and Dai Zhen in his edition of the Nine Chapters.	E.16, 19.3, 19.6 …	Defined in E.16; Horng 2–7	Excess and shortfall; measures side by side
+136	同減異加 / 異減同加	tóng jiǎn yì jiā, yì jiǎn tóng jiā	subtract the same, add the different; subtract the different, add the same		19.1, 19.2, 19.3, 19.6 …	Defined in E.16; Horng 7	Excess and shortfall; measures side by side
+137	遍乘 / 遍因	biàn chéng, biàn yīn	multiply all through	Every number of the column.	19.1, 19.2, 19.5, 19.6 …	Mikami 18	Excess and shortfall; measures side by side
+138	直減	zhí jiǎn	subtract directly; clear directly with	One column from the other.	19.1, 19.2, 19.3, 19.4 …		Excess and shortfall; measures side by side
+139	空	kōng	empty		E.6, 18.7, 19.1, 19.2 …		Excess and shortfall; measures side by side
+140	開方釋鎖	kāi fāng shì suǒ	extracting roots, opening the lock	釋鎖, undoing a lock, is an old name for finding a root digit by digit.	C.4, M.10, M.11, M.12 …		Roots and the celestial element
+141	羃	mì	square, power	A number multiplied by itself; 立方羃, a cube. In the Nine Chapters the word means area.	R.3, E.17, 19.8, 19.9 …	Defined in E.17	Roots and the celestial element
+142	方面	fāng miàn	the side of the square		20.1, 20.2, 20.3, 20.4 …		Roots and the celestial element
+143	平方 / 立方 / 三乘方 / 四乘方	píng fāng, lì fāng, sān chéng fāng, sì chéng fāng	square; cube; third-multiplication power; fourth-multiplication power	The last two are the fourth and the fifth power, called after the number of multiplications.	10.9, 17.11, 20.5, 20.31 …	Wylie 186; Mikami 72	Roots and the celestial element
+144	借一筭	jiè yī suàn	borrow one rod	It stands below the number and tells by its steps how many digits the root has.	20.1, 20.2	Defined in 20.1; Mikami 13	Roots and the celestial element
+145	超一位 / 超二位	chāo yī wèi, chāo èr wèi	skip one place; skip two places		20.1, 20.2, M.14	Defined in 20.1, 20.2; Mikami 75	Roots and the celestial element
+146	上商	shàng shāng	set up the quotient	A digit of the root, set above the number.	20.1, 20.2	Defined in 20.1; Mikami 29	Roots and the celestial element
+147	方法 / 廉法 / 隅法	fāng fǎ, lián fǎ, yú fǎ	square divisor; edge divisor; corner divisor		E.18, 10.9, 17.11 …	Defined in 20.1, 20.2; Mikami 30, 31	Roots and the celestial element
+148	退	tuì	move back		E.3, 20.1, 20.2, Y.1 …	Mikami 75	Roots and the celestial element
+149	從方 / 從廉	zòng fāng, zòng lián	appended square; appended edge	The coefficients of the first and of the second power.	17.8, 17.9, 17.11, 17.12 …	Wylie 183	Roots and the celestial element
+150	天元	tiān yuán	celestial element	The unknown. 立天元一爲…: let the celestial element be … One rod is put below the place of the constant.	R.3, Z.2, 19.9, 20.8 …	Wylie 181; Mikami 81	Roots and the celestial element
+151	太極	tài jí	the Great Ultimate	The place of the constant term; Mikami calls it the great extreme. Below it follow the unknown, its square, and so on.	20.8	Defined in 20.8; Mikami 91	Roots and the celestial element
+152	段	duàn	piece	四段直積: four pieces of the rectangle, four times its area.	R.3, C.3, E.17, 9.1 …		Roots and the celestial element
+153	寄左	jì zuǒ	set it aside on the left	The first of two expressions for the same quantity.	19.6, 20.8, 20.9, 20.10 …	Wylie 183	Roots and the celestial element
+154	再寄	zài jì	set it aside again		20.12, 20.13, 20.17, 20.18 …		Roots and the celestial element
+155	相消	xiāng xiāo	cancel against each other	Take one expression from the other; what is left is the equation.	19.9, 20.8, 20.9, 20.10 …	Wylie 183	Roots and the celestial element
+156	開方式 / 開方數式	kāi fāng shì, kāi fāng shù shì	the expression whose root is to be extracted	The equation, all on one side.	19.9, 20.8, 20.18, 20.24 …		Roots and the celestial element
+157	飜法 / 翻法	fān fǎ	reversal method	While the root is found, the constant term changes its sign.	20.13, 20.15, 20.27 …		Roots and the celestial element
+158	長 / 平 / 闊	cháng, píng, kuò	length; breadth; width	長 and 平 are the two sides of a rectangle.	R.3, E.11, E.17 …	Defined in E.17	Roots and the celestial element
+159	和 / 較 / 差	hé, jiào, chā	sum; difference; difference		R.3, R.6, K.1 …	Defined in E.17; Wylie 174	Roots and the celestial element
+160	直積	zhí jī	area of the rectangle		20.8, 20.19, 20.20, 20.21 …		Roots and the celestial element
+161	小長 / 小平 / 小積	xiǎo cháng, xiǎo píng, xiǎo jī	the small length; the small breadth; the small area	Length divided by breadth, breadth divided by length, and their product, 1.	R.3, E.17, 20.19 …	Defined in E.17	Roots and the celestial element
+162	股 / 弦	gǔ, xián	altitude; hypotenuse	The longer leg and the long side of a right triangle. The shorter leg, 句 or 勾, is the base.	9.3, 9.10, 9.13, 19.8 …	Mikami 21	Roots and the celestial element
+163	弦和和	xián hé hé	the sum of hypotenuse and leg sum		19.8	Defined in 19.8	Roots and the celestial element
+164	識誤	zhì wù	notes on mistakes	In the text the places have a small triangle.	M.0		Luo Shilin’s words
+165	坿釋	fù shì	added explanations		X.0		Luo Shilin’s words
+166	案	àn	note	Opens a remark of his. The author’s own remarks begin with 按.	R.3, M.1, M.2, M.3 …		Luo Shilin’s words
+167	當作	dāng zuò	should be		1.0, Y.1, M.2, M.4 …		Luo Shilin’s words
+168	上層 / 中層 / 下層	shàng céng, zhōng céng, xià céng	the upper, the middle, the lower row	Of an expression in rods.	M.10, M.14, M.17 …		Luo Shilin’s words
+169	羅 / 綾 / 錦	luó, líng, jǐn	gauze; twill; brocade	Silks. 大羅: wide gauze.	R.1, 4.2, 6.7 …		Goods
+170	絹 / 紬 / 苧絲	juàn, chóu, zhù sī	plain silk; pongee; satin		1.5, 4.9, 5.21 …		Goods
+171	絲 / 綿子	sī, mián zǐ	silk thread; silk floss		E.6, E.10, 3.4 …		Goods
+172	布 / 麻布 / 木綿	bù, má bù, mù mián	cloth; hemp cloth; cotton cloth		R.1, 2.11, 4.10 …		Goods
+173	粟 / 黍 / 稻	sù, shǔ, dào	millet; broomcorn millet; rice in the husk		C.3, E.9, 3.20 …	Cullen 30	Goods
+174	米 / 粳米 / 糯米 / 細米 / 糙米 / 糲米 / 御米	mǐ, jīng mǐ, nuò mǐ, xì mǐ, cāo mǐ, lì mǐ, yù mǐ	hulled grain, rice; ordinary rice; sticky rice; fine rice; brown rice; coarse hulled grain; imperial hulled grain		Z.1, 3.8, 3.15, 5.16, 8.12 …	Cullen 30, 31	Goods
+175	麥 / 麵 / 荳 / 粉	mài, miàn, dòu, fěn	wheat; flour; beans; starch	菉荳: mung beans.	3.10, 3.11, 5.18, 5.20 …		Goods
+176	香油 / 菜油 / 芝麻	xiāng yóu, cài yóu, zhī má	sesame oil; rapeseed oil; sesame		3.9, 5.17, 8.1 …		Goods
+177	木香 / 沈香 / 降眞 / 白檀 / 檀香 / 乳香	mù xiāng, chén xiāng, jiàng zhēn, bái tán, tán xiāng, rǔ xiāng	costus root; aloeswood; lakawood; white sandalwood; sandalwood; frankincense		2.5, 3.3, 3.13, 3.16, 15.1 …		Goods
+178	片腦	piàn nǎo	borneol	Flakes of a resin like camphor.	3.6, 5.14, 5.27		Goods
+179	胡椒 / 丁香 / 茴香 / 官桂 / 桂花	hú jiāo, dīng xiāng, huí xiāng, guān guì, guì huā	pepper; cloves; fennel; cassia bark; osmanthus flowers		3.2, 3.5, 3.7, 5.12, 15.6 …		Goods
+180	甘草 / 陳皮 / 人叄 / 梔子	gān cǎo, chén pí, rén shēn, zhī zǐ	licorice; dried tangerine peel; ginseng; gardenia fruit		3.12, 4.5, 5.13, 5.26 …		Goods
+181	銀朱 / 水銀 / 漆	yín zhū, shuǐ yín, qī	vermilion; mercury; lacquer		5.11, 5.15, 15.3		Goods
+182	蜜 / 蠟	mì, là	honey; wax		2.6, 3.17, 5.10, 12.2 …		Goods
+183	裹 / 褁	guǒ	parcel	Of 2 jin 4 liang.	3.7, 5.15	Defined in 3.7	Goods
+184	腿裙 / 胖襖	tuǐ qún, pàng ǎo	leg skirts; padded jackets	The leg skirts of a horseman’s armor hang down over his thighs; the jackets are for foot soldiers.	8.14		Goods

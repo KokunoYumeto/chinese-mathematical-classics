@@ -1,0 +1,61 @@
+half-leaf	column	reading of the first reader	print	how it was settled
+A005	6	氏	氐	scan
+A005	7	氏	氐	scan
+A005	10	䄷	柘	scan: 木 at the left; 䄷 is meant
+A012	8	尢専	尤専	尤 is meant, cut without its dot
+A013	9	子遺	孑遺	孑 is meant, cut alike
+A050	7	大氏	大氐	cut like 氏; 大氐 is meant
+A052	8	垂轍	垂輙	the book quoted, Heguanzi, has 輙
+A052	8	字轍	字輙	the same
+A054	6	欻	𤕟	scan: 爻 and 疋, an old form of 疏
+A055	8	㪤	斁	scan and sense
+B095	1	(九分七分/{9;7})	{9 九分;7 七分}	form
+B095	7	(之五之三/{5;3})	{5 之五;3 之三}	form
+B095	8	(七分四分/{7;4})	{7 七分;4 四分}	form
+B113	3	(十二兩盈/{12;15})	{12 十二兩;15 盈}	form
+B113	4	(十六兩不足/{16;57})	{16 十六兩;57 不足}	form
+B130	2	{4 甲分;3 母強;1 半弱;592? 半絲}	{4 甲分母;3 強半;1 弱半;148 絲}	rods and labels read again on the enlarged picture
+B130	3	{1 弱半;4? 乙分;3 母強;512? 半絲}	{1 弱半;4 乙分母;3 強半;128 絲}	the same
+B130	4	{3 強半;1 弱半;4 丙分;528? 母絲}	{3 強半;1 弱半;4 丙分母;132 絲}	the same
+B111	3	1740? 盈	1740 盈	enlarged
+B146	2	-900?	-900	enlarged
+B151	5	-348432?	-348432	enlarged
+B153	3	;25?}	;25}	enlarged
+B154	3	375?	375	enlarged: positive in both prints, marked by Luo
+B155	7	17?	17	enlarged: positive in both prints, marked by Luo
+B159	3	;4?}	;-4}	enlarged: negative in both prints, marked by Luo
+B163	3	-15340920?	-15340920	enlarged
+B164	4	207936?	207936	enlarged
+B165	8	-765?	-765	enlarged
+B174	1	1995264?	1995264	enlarged: without the stroke of a negative number in both prints, not marked by Luo
+B177	1	-120366432?	-120366432	enlarged
+B143	3	-2052	2052	enlarged: positive in both prints, marked by Luo
+B145	5	-1176	1176	enlarged: positive in both prints, marked by Luo
+B123	2	1219?	1219	enlarged
+B123	3	1268?	1268	enlarged
+B123	4	1263?	1263	enlarged
+B176	3		也{<}也{-3;1}自之又周一百五十七	order of the box
+B176	5		三千六百{25434;-16956;2826}又列古圓周(卽立/方面)自之	order of the box
+B176	6		段徽圓積{<}爲十二段積以三百乘	order of the box
+B176	9		爲三千六百段立方積{673434;339444;59826;5625}寄左列	order of the box
+B176	10		{0;0;0;3600}五位併之得{<}積通分	order of the box
+A110	1	之十百	之七百	scan
+B069	7	之五□□	之五十七	damaged in the Peking copy; the Kyoto copy has it, and the calculation gives it
+B150	2	分之十	分之七	the Kyoto copy has 七, the calculation needs it; in the Peking copy the foot of the character runs into the frame
+B165	3	加八一尺	加入一尺	the Kyoto copy has 入; the second reader too
+A003	4	守全南	守仝南	both prints have 仝 with Luo's mark; his note 1 says it should be 全
+A003	5	全州府	仝州府	the same
+A006	2	畹田之畹	𬏉田之𬏉	both prints have 田 with 完; Luo's afterword speaks of this character
+A014	4	城元鎮	城亢鎮	both prints have 亢 with Luo's mark; his note 2 says it should be 元
+A028	10	趙城元鎮	趙城亢鎮	Luo quotes the print
+A028	10	案元當	案亢當	the same
+A029	5	易腦幾何	易䐉幾何	Luo quotes the print: 月 with 甾
+A029	5	集韻腦	集韻䐉	the same
+A093	5	易腦	易䐉	both prints have 䐉 with Luo's mark
+B007	1	畹田	𬏉田	both prints have 田 with 完
+B007	7	畹田宛田	𬏉田窊田	both prints have 𬏉 and 窊 (穴 with 瓜), a hollow field
+B093	2	戶牖也	戶𦟛也	both prints have 𦟛 with Luo's mark
+A051	8	假或作徦	假或作𪝒	the second character is 亻 with 段 in both prints
+A033	10	交換一隻而秤之 (案)	交換一隻而秤之 案交換應作各減	the print of 1839 breaks off after 案; the rest from the reprint of 1871 (Kyoto)
+A034	7	五之爲實以二	五之爲實以三	the middle stroke is worn in the Peking copy; the Kyoto copy has 三, and Luo himself reckons 30
+A039	9	)二數相并	)三數相并	traces of the middle stroke in the Peking copy; the Kyoto copy has 三, and there are three numbers
