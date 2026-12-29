@@ -16,7 +16,7 @@ number	Chinese	pinyin	English	remark	passages	works in English	group
 15	三事和	sān shì hé	perimeter	Literally the sum of the three things, base, altitude and hypotenuse.	2.25, 2.26, 2.27, 2.28 …	Ho	Right triangles
 16	直積	zhí jī	rectangular product	Base times altitude.	7.14, 17.22, 20.13, 20.20 …	Ho	Right triangles
 17	冪	mì	square	Of a number or of a line. In the Nine Chapters an area.	2.23, 6.7, 6.8, 6.10 …	Mikami 24	Right triangles
-18	率	\PinyinFEFF006C01DCl\leavevmode\rlap\raise.62ex\kern.04em\‘ü	rate	Numbers in the proportion of the lines: 勾率 the base rate, 股率 the altitude rate.	1.9, 2.1, 2.19, 5.4 …	Cullen 64	Right triangles
+18	率	lǜ	rate	Numbers in the proportion of the lines: 勾率 the base rate, 股率 the altitude rate.	1.9, 2.1, 2.19, 5.4 …	Cullen 64	Right triangles
 19	容圓	róng yuán	contained circle	The circle in or on a triangle. Ten cases are treated at the beginning of volume 2; see the next appendix.	1.3, 6.7, 6.10, 6.13 …	Ho	Right triangles
 20	通 / 大	tōng, dà	through; great	The whole triangle. Each line is called by its triangle and its side: 通股, the through altitude. 大 is used from volume 2 on.	1.3, 1.9, 2.2, 2.4 …	Chemla 1985, 29; Ho	The names of the fifteen triangles
 21	邊 / 底	biān, dǐ	side; bottom	Cut from the great triangle by the two lines through the center of the circle. 邊股: the side altitude; 底勾: the bottom base.	2.2, 2.5, 2.6, 2.23 …	Chemla 1985, 29; Ho	The names of the fifteen triangles
@@ -65,7 +65,7 @@ number	Chinese	pinyin	English	remark	passages	works in English	group
 64	相乘 / 自之	xiāng chéng, zì zhī	multiply together; multiply by itself		2.23, 6.8, 6.10, 6.11 …	Cullen 26	Words of calculation
 65	除	chú	divide		6.14, 6.17, 6.20, 6.38 …	Cullen 26	Words of calculation
 66	約	yuē	reduce	Divide by a common measure.	5.18, 7.15, 25.2, 25.3 …	Cullen 38	Words of calculation
-67	泛率	fàn \PinyinFEFF006C01DCl\leavevmode\rlap\raise.62ex\kern.04em\‘ü	provisional rate	A number formed for use in a rule.	10.1, 12.33, 21.1, 23.6 …		Words of calculation
+67	泛率	fàn lǜ	provisional rate	A number formed for use in a rule.	10.1, 12.33, 21.1, 23.6 …		Words of calculation
 68	矮梯	ǎi tī	low trapezoid	With its top 梯頭 and its bottom 梯底. Half of it has the square of the radius as its area.	6.40, 7.3, 9.9, 12.10	Defined in 6.40	Words of calculation
 69	方五斜七	fāng wǔ xié qī	square side 5, diagonal 7	The old approximation of \(\sqrt2\).	7.8, 7.10	Defined in 7.10	Words of calculation
 70	洞淵	Dòng yuān	Dongyuan	Li Ye learned the theory of the nine contained circles, 九容, from what he calls so; who or what it was is not known.	1.9, 31.3, 31.5	Wylie 182; Mikami 80	Words of calculation

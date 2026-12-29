@@ -21,9 +21,9 @@ number	Chinese	pinyin	English	remark	passages	works in English	group
 20	互乘 / 維乘	hù chéng, wéi chéng	cross-multiply		3.16, 3.19, 29.7, 29.8 …	Cullen 83; Mikami 16	Fractions and proportions
 21	通 / 通分	tōng, tōng fēn	let pass into one another; convert into parts	The numbers are open to one another. 通分內子: convert into parts and add in the numerator.	1.2, 1.3, 7.4, 10.5 …	Chemla 35	Fractions and proportions
 22	齊 / 同	qí, tóng	bring into step; make the same	To add fractions, the denominators are made the same, and each numerator keeps in step with its own. 同 is also simply the same.	1.3, 1.7, 3.16, 3.19 …	Chemla 27, 28; Cullen 42	Fractions and proportions
-23	率	\PinyinFEFF006C01DCl\leavevmode\rlap\raise.62ex\kern.04em\‘ü	rate	A number that stands in proportion to others.	1.6, 1.7, 3.16, 4.8 …	Cullen 64	Fractions and proportions
-24	所有數 / 所有率	suǒ yǒu shù, suǒ yǒu \PinyinFEFF006C01DCl\leavevmode\rlap\raise.62ex\kern.04em\‘ü	given number; given rate	Literally the number, the rate of what one has.	8.5, 8.6, 8.10, 9.12 …	Mikami 11	Fractions and proportions
-25	所求率	suǒ qiú \PinyinFEFF006C01DCl\leavevmode\rlap\raise.62ex\kern.04em\‘ü	sought rate		8.5, 8.6, 8.10, 9.12 …	Mikami 11	Fractions and proportions
+23	率	lǜ	rate	A number that stands in proportion to others.	1.6, 1.7, 3.16, 4.8 …	Cullen 64	Fractions and proportions
+24	所有數 / 所有率	suǒ yǒu shù, suǒ yǒu lǜ	given number; given rate	Literally the number, the rate of what one has.	8.5, 8.6, 8.10, 9.12 …	Mikami 11	Fractions and proportions
+25	所求率	suǒ qiú lǜ	sought rate		8.5, 8.6, 8.10, 9.12 …	Mikami 11	Fractions and proportions
 26	衰分	cuī fēn	sharing by grades		2.5, 11.5, 11.6, 12.4 …	Cullen 45; Mikami 12	Fractions and proportions
 27	衰 / 列衰	cuī, liè cuī	grade; the row of grades	The weights in a division into unequal shares.	2.5, 11.5, 11.6, 11.8 …	Cullen 50; Mikami 12	Fractions and proportions
 28	返衰	fǎn cuī	inverse proportions		12.3, 12.4, 12.7, 12.9	Mikami 12	Fractions and proportions
@@ -55,7 +55,7 @@ number	Chinese	pinyin	English	remark	passages	works in English	group
 54	環田	huán tián	annular field		7.1, 7.2, 20.9	Mikami 11	Fields
 55	觚	gū	side or corner of a polygon	六觚: 6-gon.	5.9, 5.10, 5.11, 5.12 …	Mikami 48; Giles 6221	Fields
 56	羃 / 幂	mì	area		3.5, 5.9, 7.11, 7.12 …	Mikami 24	Fields
-57	密率	mì \PinyinFEFF006C01DCl\leavevmode\rlap\raise.62ex\kern.04em\‘ü	precise rate	22/7 for the circumference. 徽術, Hui’s method, takes 157/50.	5.7, 5.8, 5.9, 6.2 …	Wagner 1978 6	Fields
+57	密率	mì lǜ	precise rate	22/7 for the circumference. 徽術, Hui’s method, takes 157/50.	5.7, 5.8, 5.9, 6.2 …	Wagner 1978 6	Fields
 58	袤	mào	length		15.12, 15.15, 16.12, 16.16 …	Cullen 92	Solids and earthworks
 59	高 / 深	gāo, shēn	height; depth		1.6, 1.7, 1.8, 5.14 …	Mikami 15	Solids and earthworks
 60	積	jī	volume; area	Literally what is piled up.	3.5, 3.6, 3.9, 4.8 …	Wagner 1978 6	Solids and earthworks
