@@ -30,7 +30,7 @@ pdfauthor={Li Ye (1192–1279)},pdfdisplaydoctitle=true,pdfstartview=FitH,linkco
 \makeatother
 \newcommand{\ZhSize}{\fontsize{12}{19.5}\selectfont\lineskiplimit=1pt \lineskip=4pt\relax}
 \newcommand{\zhsmall}{\fontsize{10.3}{19.5}\selectfont\color{black!75}\NoteGroup}
-\newcommand{\EnSize}{\fontsize{10.4}{13.6}\selectfont}
+\newcommand{\EnSize}{\fontsize{10.7}{15.4}\selectfont}
 % \notestrue in main.tex prints the translator's notes, \notesfalse leaves them out
 \newif\ifnotes\newcommand{\Note}[1]{\ifnotes\ {\zhsmall[Translator's note: #1]}\fi}
 \newcommand{\UnitNo}[2]{\leavevmode\AtKey{u-#1}\llap{\normalfont\sffamily\scriptsize\color{Ochre}#2\hskip 8pt}}
@@ -68,7 +68,7 @@ pdfauthor={Li Ye (1192–1279)},pdfdisplaydoctitle=true,pdfstartview=FitH,linkco
 \newcommand{\Rods}[1]{\mbox{\RodPlace=0\relax\@tfor\Rod@d:=#1\do{\advance\RodPlace1\relax}\@tfor\Rod@d:=#1\do{\advance\RodPlace-1\relax\ifodd\RodPlace\RodFlat{\Rod@d}\else\RodUp{\Rod@d}\fi}}}
 \makeatother
 \setlength\parindent{0pt}\setlength\emergencystretch{4em}
-\widowpenalty=3000 \clubpenalty=3000 \raggedbottom
+\widowpenalty=10000 \clubpenalty=10000 \raggedbottom
 % ---- counting-rod expressions. \Tian{1;-680元;96000}: the rows from the highest power down; 元 or 太 beside its row; a stroke through the last digit that is not 0
 % makes the row negative; a point stands after the units of a fraction. The digits are drawn once and used as forms; copied text gives the figures.
 \newdimen\TU \TU=1.4pt
