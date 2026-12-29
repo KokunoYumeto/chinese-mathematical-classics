@@ -63,6 +63,12 @@ All of this was done under the coordination of Floris Alderliefste, who takes re
 
 **The older English** was made by Claude Opus 5.5 (effort max) in October 2026, read against the Chinese and corrected by GPT-6 Astra (OpenAI, ChatGPT Pro mode) on 28 and 29 November, and corrected again by Claude Opus 5.6 on 22 December. It kept close to the Chinese and read stiffly. It is in the history of this repository, last in [the version of 23 December](https://github.com/KokunoYumeto/chinese-mathematical-classics/tree/12be7cb).
 
+## The word list, and an invitation to check it
+
+Each book has a list of its technical words, chosen before the translation: `glossary.tsv` in its folder. It does not stand alone: [the Chinese words of all our books side by side](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/glossaries/side-by-side/chinese.md) shows where the same word occurs in several of them, what each has for it, and why, where they differ.
+
+Nobody behind these editions is an expert on the language. They were made by a person who checks whether things make sense, and by AI models that know something about the language and about the mathematics. If you know better, please tell us in an [issue](https://github.com/KokunoYumeto/chinese-mathematical-classics/issues): a word that is wrong or should be chosen differently, a mistake, a better way to do this. One line is enough.
+
 ## Rights
 
 The works are in the public domain, and a faithful transcription creates no new rights in them; that of the volunteers of Wikisource is credited page by page in each `SOURCES.md`. The punctuation, the division into passages, the English translation, the glossary and the typesetting are dedicated to the public domain under [CC0 1.0](LICENSE). The outlines of the Chinese characters in `reader/glyphs.tex` come from Noto Serif CJK and, for a few rare characters, from Jigmo (CC0). The data of Noto Serif CJK remain under the SIL Open Font License 1.1, whose full text stands at the top of each of these files, and are not covered by this dedication.
