@@ -2,6 +2,8 @@
 
 Five works of Chinese mathematics, whole, in Chinese and English: the Chinese text with modern punctuation, the commentary in small type, and the English under each passage (a problem with its answer, a method, a piece of commentary). The English was made anew in December 2026. It says in the words of today what the author says and keeps his images.
 
+**For the phone:** [*The Nine Chapters on the Mathematical Art*](https://kokunoyumeto.github.io/mathematical-classics-epub/#jiuzhang) · [*The Mathematical Classic of Master Sun*](https://kokunoyumeto.github.io/mathematical-classics-epub/#sunzi) · [*Mathematical Treatise in Nine Sections*](https://kokunoyumeto.github.io/mathematical-classics-epub/#shushu) · [*Sea Mirror of Circle Measurements*](https://kokunoyumeto.github.io/mathematical-classics-epub/#ceyuan) · [*Introduction to Mathematical Studies*](https://kokunoyumeto.github.io/mathematical-classics-epub/#qimeng) (each to read, and to be read aloud) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 | Work | Base text | Reader |
 |---|---|---|
 | 九章算術 *The Nine Chapters on the Mathematical Art*, with the commentary of Liu Hui and the annotations of Li Chunfeng and others | Sibu congkan photo-reprint of the Weiboxie edition | [jiuzhang-suanshu-zh-en.pdf](jiuzhang-suanshu-zh-en.pdf), 190 pages, with the diagrams, a Chinese–English glossary, the measures and rates, and a table of the 52 passages where the print does not fit the calculation · [with the translator's notes](jiuzhang-suanshu-zh-en-notes.pdf), 192 pages · on Hexagon: [2612.05854](https://hexagonmath.org/abs/2612.05854) |
