@@ -1,0 +1,19 @@
+% One of the short works: the English with the original, notes and glossary at the back. Compile with pdfLaTeX, three times.
+\pdfminorversion=7
+\documentclass[11pt]{article}
+\usepackage[a4paper,left=41mm,right=41mm,top=26mm,bottom=26mm,headheight=16pt,headsep=14pt,footskip=28pt]{geometry}
+\input{preamble}
+\renewcommand{\ENtitle}{Zu Chongzhi, \emph{A New Reckoning of the Heavens}}
+\begin{document}
+\pagestyle{nila}
+\input{front}
+\input{contents}
+\restoregeometry
+\input{body}
+\WideText
+\input{notes}
+\input{words}
+\Ptitle{original}{The Chinese text}{THE ORIGINAL}{The Chinese text}{}{原文}\Full{The numbers are those of the passages. A click on one leads to the English.}\input{original}
+\input{readings}
+\input{backmatter}
+\end{document}
