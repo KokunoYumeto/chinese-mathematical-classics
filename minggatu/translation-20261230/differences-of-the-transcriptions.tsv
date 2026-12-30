@@ -1,0 +1,205 @@
+no	page	line	before	Claude Opus 5.6	Claude Sonnet 5.6	after	which is right (1 or 2), or the reading of the page	remark
+1	M005	6	周行是	∅	?		1	
+2	M006	1	割	圜	圓	古法也	1	
+3	M006	6	率圜周	羃	冪	五方周	1	
+4	M006	7	謂以徑	羃	冪	進位爲	1	
+5	M006	8	方爲	圜	圓	周率同	1	
+6	M007	1	/之率	兹	玆	據隋志	1	
+7	M011	6	道光	己	已	亥孟秋	1	
+8	M032	2	條次置	?	∅	第三條	2	
+9	M045	8	只用加	二	一	/次減	1	
+10	M048	2	五九三	(	∅	二/)	1	
+11	M048	2	三(二	/)	∅	爲	1	
+12	M054	10		F: 1-4 | triangle with dotted altitude, two dotted arcs and two dotted sines at the base angles | 甲 己 丁 丙 庚 辛 戊 乙	F: 1-4 | triangle with perpendicular and dotted arcs | 甲 乙 丙 丁 戊 己 庚 辛		1	
+13	M056	9		F: 6-8 | triangle with dotted altitude, two dotted arcs and two dotted sines at the base angles | 甲 己 丁 丙 庚 辛 戊 乙	F: 6-8 | triangle with perpendicular and dotted arcs | 甲 乙 丙 丁 戊 己 庚 辛		1	
+14	M059	9		F: 4-8 | eighth of a sphere with ecliptic and equator arcs, radii from the centre, sines and a dotted line | 戊 丁 庚 乙 丙 壬 己 辛 癸 甲	F: 4-8 | spherical triangle figure with arcs and radii | 戊 丁 庚 乙 壬 丙 己 辛 癸 甲		1	
+15	M061	1	八二三	∅	?	黃道正	1	
+16	M063	5	餘九七	一	∅	一一一	2	
+17	M065	9		F: 1-5 | circle with two diameters, arcs from the left to a point inside, a dotted line from the centre to the top | 子 戊 乙 壬 辛 癸 甲 丁 庚 丙 己	F: 1-5 | circle with great-circle arcs and radii | 子 戊 乙 壬 辛 癸 甲 丁 庚 丙 己		1	
+18	M066	9		C: 4-8	C: 5-8		2	
+19	M066	10		F: 1-4 | spherical figure with arcs, radii, sines and dotted lines | 子 戊 丁 辰 寅 辛 壬 丑 卯	F: 1-4 | sector of a sphere with arcs, chords and dotted lines | 子 戊 丁 寅 丑 辛 壬 壬 卯		1	
+20	M068	9		C: 1-4	C: 1-3		1	
+21	M068	10		F: 5-8 | spherical figure with arcs, radii, sines and dotted lines | 子 乙 辰 寅 辛 癸 甲 午 未 卯 庚	F: 4-8 | sector of a sphere with arcs, chords and dotted lines | 子 乙 辰 丑 辛 癸 甲 午 未 卯 庚		1	
+22	M072	7	三分三	?	∅	十五	2	
+23	M073	9		F: 4-8 | circle with diameters, chords, arcs and dotted perpendiculars | 丑 戊 乙 戌 酉 壬 甲 辛 卯 癸 申 丁 午 未 庚 辰 巳 寅 丙 子 己	F: 4-8 | circle with arcs, chords and dotted projection lines | 丑 戊 甲 戌 酉 乙 辛 壬 卯 癸 申 丁 午 未 庚 辰 巳 丙 寅 子 己		1	
+24	M074	1	一九六	三	二?	爲總弧	1	
+25	M075	2	酉與/	戌	戊	辛等)	1	
+26	M075	4	七	∅	一?	(一二	1	
+27	M075	4	七(	一	∅	二/)	1	
+28	N002	7	作者脗	?	∅	合遂以	2	
+29	N006	9		F: 1-8 | circular sector with centre below, chord, half chords and dotted auxiliary triangles | 丑 丙 戊 寅 巳 辰 子 己 癸 丁 乙 庚 辛 卯 午 未 壬 甲	F: 1-8 | circle arc with chords, radii and dotted construction lines | 壬 丙 戊 己 寅 辰 子 巳 癸 丁 庚 辛 乙 午 卯 未 壬 甲		1	
+30	N016	5	一率之	一	二	以下少	1	
+31	N016	7		分十	□□	三率之	1	
+32	N027	9		F: 1-7 | circular sector with centre below, chord, half chords and lines from the top of the arc to the chord and to the line 乙壬 | 丙 丁 乙 甲 壬 酉 申 庚 戌 辛 坎 艮 亥 乾	F: 1-7 | circle arc with chords, radii and lines from the apex to points on the lower lines | 丙 丁 乙 亥 艮 坎 乾 庚 戌 辛 申 酉 壬 甲		1	
+33	N037	9		F: 1-8 | circular sector with centre below, chord and half chords, the half chord 乙丙 prolonged to 震 and the chord prolonged to 巽, dotted triangle at the left | 震 丙 巽 丁 乙 壬 甲	F: 1-8 | circle arc with chords and an extended line forming triangles | 震 丙 巽 丁 乙 壬 甲		1	
+34	N038	7	股之數	尚	尙	未知	1	
+35	N038	9		F: 1-8 | square divided by four vertical and four horizontal lines near its middle | 震 心 斗 室 乙 房 虛 胃 氐 女 壁 兌 箕 危 婁 角 離 尾 牛 奎 亢 坤	F: 1-8 | large square divided by parallel lines into nested gnomons | 震 心 斗? 室? 乙 房 虛 胃 箕 危 室 角 氐 女 壁 兌 離 尾 牛 婁? 亢 坤		1	
+36	N040	4	/兌)	尚	尙	小一女	1	
+37	N041	5	/兌)	尚	尙	小一壁	1	
+38	N048	9		F: 1-5 | sector of a circle with its chord, the chords of the parts of the arc and small triangles | 丙 丁 乙 戊 己 庚 辛 壬 子 寅 丑 癸 甲	F: 1-5 | circular sector with arc trisected and chords from the center and points | 甲 乙 丙 丁 戊 己 庚 辛 壬 癸 子 丑 寅		1	
+39	N050	1	子寅併	尙	尚	多一寅	1	
+40	N053	9		F: 1-5 | sector of a circle with its chord, the chords of the three parts of the arc and small triangles | 丙 丁 乙 戊 庚 壬 辛 己 甲	F: 1-5 | circular sector with arc trisected and chords | 甲 乙 丙 丁 戊 己 庚 辛 壬		1	
+41	N055	9		F: 1-6 | sector of a circle with its chord, the chords of the four parts of the arc and small triangles | 丁 丙 乙 戊 己 庚 壬 辛 甲	F: 1-6 | circular sector with arc divided into four and chords | 甲 乙 丙 丁 戊 己 庚 辛 壬		1	
+42	N058	9		F: 3-8 | sector of a circle with its chord, the chords of the five parts of the arc and small triangles | 丁 戊 丙 己 乙 庚 寅 丑 壬 子 癸 辛 甲	F: 3-8 | circular sector with arc divided into five and chords | 甲 乙 丙 丁 戊 己 庚 辛 壬 癸 子 丑 寅		1	
+43	N060	1	或壬子	尙	尚	多一辛	1	
+44	N062	9		F: 1-8 | sector of a circle with its chord, an arc of ten parts with the chords of the single and the double parts | 戊 丙 乙 丁 甲	F: 1-8 | circular sector with arc divided into many small chords | 甲 乙 丙 丁 戊		1	
+45	N063	1	亦得)	蓋	葢	以二分	1	
+46	N068	9		F: 3-8 | sector of a circle with its chord, the arc divided into ten parts with their chords, the first part divided again | 戊 丙 乙 丁 甲	F: 3-8 | circular sector with arc divided into many small chords | 甲 乙 丙 丁 戊		1	
+47	N071	4	三	二	∅	二二二	2	
+48	N073	7	得一	〇	∅	〇〇〇	1	
+49	N079	8	率共數	(	〇	一/〇	1	
+50	N079	8	數(一	/〇)	∅	徧乘	1	
+51	N082	8	(七	∅	一	一六分	2	
+52	N083	6	六率三	二	三	七	1	
+53	N085	3	率三三	〇	∅	〇〇〇	2	
+54	N085	3	五六六	〇	∅	〇〇〇	2	
+55	N085	3	〇〇〇	〇	∅	分多十	2	
+56	N085	4	〇〇〇	〇	∅	分卽得	1	
+57	N085	5	〇〇〇	〇	∅	分多十	1	
+58	N085	6	八四四	〇	∅	〇〇〇	2	
+59	N085	6	〇〇〇	〇	∅	分多十	2	
+60	N088	5	與前同	茲	兹	不復詳	1	
+61	N099	7	率之一	∅	|	/六六	1	
+62	N101	6	一焉葢	累	緊		1	
+63	N103	8	數(一	六	∅	六六六	1	
+64	N104	1	三三三	三	∅	一二/	1	
+65	N104	1	二/五	〇	∅	〇〇〇	1	
+66	N107	4	/四三	一	二?	截去末	1	
+67	N108	9		C: 4-8	C: 4-7		1	
+68	N109	2	四十三	∅	?	分(五	1	
+69	N120	1	與前同	茲	兹	具算式	1	
+70	N120	7	數多寡	逈	迥	殊則得	2	
+71	N120	8	不盡者	茲	兹	畧舉數	1	
+72	N125	5	率全數	橫	横	列七/	1	
+73	N125	8	多寡迥	?	∅	異試/	2	
+74	N132	4	右第一	?	∅	條四	2	
+75	N134	4	悉仿此	∅	次	)次	1	
+76	N134	4	仿此)	次	∅		1	
+77	N140	2	六八二	一?	二	五	3	一
+78	N141	7	爲六率	橫	横	列于上	1	
+79	N142	1	二二五	橫	横	列于下	1	
+80	N142	5	悉仿此	∅	則	)則	1	
+81	N142	5	仿此)	則	∅		1	
+82	N144	9		F: 3-7 | circular sector with its sine, and a dotted arc and dotted radius of the circle of half the size | 乙 丁 庚 己 丙 戊 甲	F: 3-7 | quarter-circle sector with sine line and dotted arc | 甲 乙 丙 丁 戊 己 庚		1	
+83	Q003	9		F: 1-4 | circular sector of two part-arcs with chords, sines and dotted parallels | 乙 丙 子 辛 丑 戊 庚 壬 丁 寅? 癸 己 甲	F: 1-4 | sector with radii, chords, dotted perpendiculars | 乙 丙 子 辛 癸 戊 壬 庚 丁 寅? □ 己 甲		1	
+84	Q004	2	同式)	∅		庚壬與	1	
+85	Q007	5		(	∅	之/二	1	
+86	Q007	5	(之	/	∅	二)與	1	
+87	Q007	5	之/二	)	∅	與前法	1	
+88	Q008	9		F: 3-8 | circular sector of three part-arcs with chords, versed sines and dotted parallels | 乙 丙 己 丑 寅 癸 丁 辰 午 卯 辛 子 戊 庚 巳 壬 甲	F: 3-8 | sector with chords, radii, dotted perpendiculars and arc | 乙 丙 己 丑 寅 癸 丁 辰 午 卯 辛 子 戊 庚 己 壬 甲		1	
+89	Q009	7	行作辰	巳	己	線丁子	2	
+90	Q011	3	仿此)	∅		得數亦	2	
+91	Q011	8	與/庚	巳	己	等)爲	2	
+92	Q012	1	庚壬/	巳	己	併)相	2	
+93	Q012	3	戊庚壬	巳	己	併取其	2	
+94	Q013	9		F: 3-8 | circular sector of four part-arcs with chords, versed sines and dotted parallels | 乙 丙 丁 庚 壬 卯 辰 巳 丑 戊 未 戌 酉 午 癸 寅 己 辛 申 子 甲	F: 3-8 | sector with chords, radii and dotted perpendiculars | 乙 丙 丁 庚 壬 辰 丑 卯 巳 戊 酉 午 未 戌 癸 寅 己 辛 申 子 甲		1	
+95	Q017	4	寅線於	巳	己	丁寅卯	2	
+96	Q017	5	戊寅卯	巳	己	與丁戊	2	
+97	Q017	6	丑申與	巳	己		2	
+98	Q017	9		F: 1-5 | circular sector with centre at lower right, arc on the left, radii, perpendiculars, chords and dotted auxiliary lines | 乙 己 丙 庚 丁 壬 癸 戊 辛 未 子 午 申 辰 丑 卯 巳 寅 甲	F: 1-5 | circle sector with chords and perpendiculars, dotted lines | 乙 己 丙 庚 丁 戊 辛 壬 癸 申 辰 丑 卯 午 己 未 子 寅 甲		1	
+99	Q018	6	(卯/	巳	己	)以減	2	
+100	Q019	1	(丁/	巳	己	)爲第	2	
+101	Q019	1	申/及	巳	己	午皆等	2	
+102	Q020	9		F: 5-8 | circular sector with centre at lower right, arc on the left, radii, and perpendiculars from the upper end of the arc | 乙 丙 己 戊 庚 丁 辛 甲	F: 5-8 | quarter arc with radii and perpendiculars | 乙 丙 己 戊 庚 丁 辛 甲		1	
+103	Q023	10		F: 2-5 | circular sector with centre at lower right, arc on the left (its first part dotted), radii and a perpendicular | 丙 乙 戊 己 丁 庚 甲	F: 2-5 | quarter arc with two radii and a perpendicular | 丙 戊 乙 己 丁 庚 甲		1	
+104	Q040	2	第三率	二?	一		2	
+105	Q047	8	(一	∅	萬	/萬)	1	
+106	Q047	8	(一/	萬	∅	)乘之	1	
+107	Q048	1	(五	〇	○	/〇〇	1	
+108	Q048	1	五〇/	〇〇	○○	)二歸	1	
+109	Q048	1	二/五	〇〇	○○	)爲法	1	
+110	Q048	1	二分(	〇〇	○○	一二/	1	
+111	Q048	1	/不盡		)	解)	2	
+112	Q048	1	盡 解	)	∅		2	
+113	Q048	4	二分(	〇〇〇〇	○○○○	/一二	1	
+114	Q048	6	六六六	六	∅	/五〇	1	
+115	Q048	6	六/五	〇	○	截去末	1	
+116	Q048	7	二分(	〇〇〇〇〇	○○○○○	/〇一	1	
+117	Q048	7	〇〇/	〇	○	一二不	1	
+118	Q049	1	六/五	〇〇〇	○○○	)	1	
+119	Q049	3	一一一	〇	○	五五/	1	
+120	Q049	3	/五六	〇〇〇	○○○	)二歸	1	
+121	Q049	3	/七八	〇〇〇	○○○	)爲	1	
+122	Q049	4	十分(	〇	○	一二/	1	
+123	Q049	4	不盡)	∅		次置千	1	
+124	Q049	5	六六五	〇	○	/〇〇	1	
+125	Q049	5	五〇/	〇〇〇	○○○	截去後	1	
+126	Q049	6	一一一	〇	○	五五/	1	
+127	Q049	6	七位)	∅		二歸之	1	
+128	Q049	7	十分(	〇〇〇	○○○	一/二	1	
+129	Q049	7	不盡)	∅		次置萬	1	
+130	Q049	8	六/五	〇〇	○○	截去後	1	
+131	Q050	1	一一一	〇	○	/五五	1	
+132	Q050	2	十分(	〇〇〇〇〇	○○○○○	/一二	1	
+133	Q050	5	一一一	〇	○	五五/	1	
+134	Q050	5	/五六	〇〇〇	○○○	)以三	1	
+135	Q050	6	一一一	〇	○	五五五	1	
+136	Q050	6	五六/	〇〇〇	○○○	截去後	1	
+137	Q050	7	數(	三	二	九六二	1	
+138	Q050	7	六二七	〇〇	○○	/三五	1	
+139	Q050	7	三/五	〇	○	一七)	1	
+140	Q050	8	六分(	〇	○	五/不	1	
+141	Q050	8	一一一	〇	○	五五/	1	
+142	Q051	1	一一一	〇	○	五五五	1	
+143	Q051	2	九八四	〇	○	/九九	1	
+144	Q051	2	九九二	〇	○	)	1	
+145	Q051	3	六分(	〇〇〇	○○○	/五不	1	
+146	Q051	4	(	□	∅	一一一	2	
+147	Q051	4	一一一	〇	○	五五/	1	
+148	Q051	4	五五/	五?	九	截去後	2	
+149	Q051	4	一/一	〇	○	五五五	1	
+150	Q051	4	五五截	)	∅		1	
+151	Q051	5	(去後	二	∅	/十位	1	
+152	Q051	6	二六七	〇	○	)爲法	1	
+153	Q051	7	六分(	〇〇〇〇	○○○○	/〇五	1	
+154	Q051	7	〇〇/	〇	○	五不盡	1	
+155	Q052	2	六二七	〇〇	○○	三/五	1	
+156	Q052	2	/五七	〇	○	截去後	1	
+157	Q052	3	六二七	〇〇	○○	三/五	1	
+158	Q052	3	/五七	〇	○	截去後	1	
+159	Q052	7	八一八	〇	○	七七六	1	
+160	Q052	7	七六/	〇	○	截去後	1	
+161	Q052	7	(四四	〇	○	九〇/	1	
+162	Q052	7	四〇九	〇	○	/三八	1	
+163	Q052	7	三八八	〇	○	)爲	1	
+164	Q052	8	十分(	〇〇	○○	一/四	1	
+165	Q053	2	九五/	〇	○	截去後	1	
+166	Q053	3	(四四	〇	○	九一/	1	
+167	Q053	3	十分(	〇〇〇〇	○○○○	/一四	1	
+168	Q053	7	九位)	∅		爲實置	1	
+169	Q054	2	八一八	〇	○	七七六	1	
+170	Q054	2	七六/	〇	○	三截去	1	
+171	Q054	3	八一八	〇	○	/七七	1	
+172	Q054	3	七七六	〇	○	三)	1	
+173	Q054	5	三三六	〇	○	三八九	1	
+174	Q054	5	六八/	〇	○	一九)	1	
+175	Q054	6	二分(	〇〇	○○	三/三	1	
+176	Q054	7	三九五	〇	○	/五五	1	
+177	Q054	8	三九五	〇	○	五/五	1	
+178	Q054	8	/一一	一	∅	七)	1	
+179	Q055	1	六六八	〇	○	五/五	1	
+180	Q055	2	二分(	〇〇〇〇	○○○○	/三三	1	
+181	Q056	4	後二十	∅	二	/四位	2	
+182	Q057	8	(六〇	三?	一	二五/	2	
+183	Q058	4	〇一一	?	∅	/不盡	2	
+184	Q063	4	詳于前	茲	兹	惟列	1	
+185	Q076	9		F: 3-7 | sector of a circle with centre 甲, arc 乙丙丁, chord 乙丁, and radius 甲丙 cutting the chord at 戊 | 乙 丙 戊 丁 甲	F: 3-7 | circular sector with chord and radius through the midpoint of the arc | 乙 丙 戊 丁 甲		1	
+186	Q078	9		F: 1-5 | quadrant with centre 甲, arc 乙丙丁, radius 甲丙, perpendiculars 丙己 and 丙戊 | 乙 己 丙 丁 戊 甲	F: 1-5 | quadrant with sine, cosine and radius lines | 乙 丙 己 丁 戊 甲		1	
+187	Q080	9		F: 2-6 | quadrant with centre 甲 and arc 乙庚丁辛丙, sines and cosines of three arcs, chord 庚辛 and small squares near 丁 | 乙 庚 癸 丁 卯 己 午 子 酉 未 戌 辛 辰 申 巳 寅 丙 丑 戊 壬 甲	F: 2-6 | quadrant with borrowed arc, sine and cosine lines and small squares | 乙 癸 庚 卯 丁 己 午 子 酉 未 戌 辛 巳 寅 辰 申 丙 丑 戊 壬 甲		1	
+188	Q081	4	較庚辛	巳	己	爲半正	1	
+189	Q081	5	之丁卯	巳	己	辰亦爲	1	
+190	Q081	8	試自午	點	㸃	與庚壬	1	
+191	Q081	8	線自未	點	㸃	與辛寅	1	
+192	Q082	1	午戌未	巳	己	申戌酉	1	
+193	Q083	9		F: 4-8 | quadrant with centre 甲 and arc 乙丙子丁戊, chord 丙丁, sines and cosines of the arcs 丁戊 and 丙戊, radii to 丙 and 丁 | 乙 壬 丙 子 丁 癸 庚 戊 己 辛 甲	F: 4-8 | quadrant with two points on the arc, their sines, cosines and radii | 乙 壬 丙 子 丁 庚 癸 戊 己 辛 甲		1	
+194	Q084	9		F: 5-8 | quadrant with centre 甲 and arc 乙丁丙戊, chord 丁丙, sines and cosines of the arcs 丁戊 and 丙戊, radii to 丁 and 丙 | 乙 庚? 壬 丁 丙 戊 辛? 己 甲	F: 5-8 | quadrant with two arc points, chord, sines, cosines and radii | 乙 丁 庚 丙 壬 戊 辛 己 甲		3	F: 5-8 | quadrant with centre 甲 and arc 乙丁丙戊, chord 丁丙, sines and cosines of the arcs 丁戊 and 丙戊, radii to 丁 and 丙 | 乙 庚 壬 丁 丙 戊 辛 己 甲
+195	Q087	2	則是書	剏	刱	始于乾	1	
+196	Q087	6	亞國傅	清	淸	臣先生	1	
+197	Q087	8	紹承師	盋	葢	其著述	1	
+198	Q089	3	未鬯厥	旨	㫖	且秪能	1	
+199	Q089	5	積招差	譔	誤	割圜連	1	
+200	Q090	1	中法此	蓋	葢	本吾鄉	1	
+201	Q090	4	自明季	寢	寖	疏禮失	2	
+202	Q090	7	人所獨	剏	刱	且彼之	1	
+203	Q091	5	率別	剏	刱	乘除諸	1	
+204	Q092	2	六五五	八	九	四一一	2	

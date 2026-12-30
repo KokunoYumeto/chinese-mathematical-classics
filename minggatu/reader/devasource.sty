@@ -1,0 +1,30 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{devasource}[2026/12/28 Devanagari in pdfLaTeX, drawn from outlines in the source]
+\RequirePackage{glyphsource}
+% Devanagari is typed as ordinary text. The letters are collected into syllables. Every syllable was shaped beforehand with HarfBuzz
+% (file sa-glyphs.tex) and is set as one small form that carries its Unicode text, so the page can be searched and copied.
+% At the end of a line a word may be divided between two syllables; at least two of them stay on each side.
+\newcommand\DvB[1]{\DeclareUnicodeCharacter{#1}{\DV@base{#1}}}    % consonants and vowels: they begin a syllable
+\newcommand\DvM[1]{\DeclareUnicodeCharacter{#1}{\DV@mark{#1}}}    % signs that belong to the letter before them
+\newcommand\DvH[1]{\DeclareUnicodeCharacter{#1}{\DV@halt{#1}}}    % the virama: the next consonant belongs to the same syllable
+\newcommand\DvS[1]{\DeclareUnicodeCharacter{#1}{\DV@single{#1}}}  % digits and strokes: each by itself, never divided
+\newcommand\DV@base{\protect\DV@@base}\newcommand\DV@mark{\protect\DV@@mark}\newcommand\DV@halt{\protect\DV@@halt}\newcommand\DV@single{\protect\DV@@single}
+\newcount\DV@n              % syllables of this word that are set already
+\let\DV@cur\@empty          % the syllable that is being collected
+\let\DV@old\@empty          % the one before it, complete and not yet set
+\newif\ifDV@open
+\DeclareRobustCommand\DV@@base[1]{\leavevmode
+  \ifDV@open\DV@openfalse\edef\DV@cur{\DV@cur#1}\else\ifx\DV@cur\@empty\else\DV@shift\fi\def\DV@cur{#1}\fi\futurelet\DV@next\DV@look}
+\DeclareRobustCommand\DV@@mark[1]{\leavevmode\DV@openfalse\edef\DV@cur{\DV@cur#1}\futurelet\DV@next\DV@look}
+\DeclareRobustCommand\DV@@halt[1]{\leavevmode\DV@opentrue\edef\DV@cur{\DV@cur#1}\futurelet\DV@next\DV@look}
+\DeclareRobustCommand\DV@@single[1]{\leavevmode\DV@end\DV@set{#1}}
+\GS@do{E0}                  % the first byte of every Devanagari letter
+\newcommand\DV@look{\expandafter\ifx\csname GS@leadE0\endcsname\DV@next\else\DV@end\fi}
+\newcommand\DV@shift{\ifx\DV@old\@empty\else\DV@put\fi\let\DV@old\DV@cur}
+\newcommand\DV@hyphen{\char`\-}
+\newcommand\DV@put{\ifnum\DV@n>\@ne\discretionary{\DV@hyphen}{}{}\fi\DV@set{\DV@old}\advance\DV@n\@ne}
+\newcommand\DV@end{\ifx\DV@cur\@empty\else\ifx\DV@old\@empty\else\DV@put\fi\DV@set{\DV@cur}\let\DV@old\@empty\let\DV@cur\@empty\DV@n\z@\DV@openfalse\fi}
+\newcommand\DV@set[1]{\xdef\GS@key{GS@w@SA@\f@size @\ifx\f@series\GS@boldx b\else\ifx\f@series\GS@bold b\fi\fi @#1}%
+  \ifcsname\GS@key\endcsname\else\ifcsname GS@a@SA@#1\endcsname\begingroup\GlyphFace{SA}\expandafter\expandafter\expandafter\GS@makeword\csname GS@a@SA@#1\endcsname\endgroup
+    \else\PackageError{devasource}{Syllable #1 has no outline}{Run deva_tex.py on the text again.}\expandafter\gdef\csname\GS@key\endcsname{?}\fi\fi\csname\GS@key\endcsname}
+\endinput

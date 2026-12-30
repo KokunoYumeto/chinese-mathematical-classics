@@ -1,0 +1,37 @@
+first passage	last passage	heading	Chinese heading	guide
+1	1	Chen Jixin’s preface, 1774	陳際新序	Minggatu’s pupil tells how the dying master entrusted the unfinished book to his son and his pupils, and how they completed it.
+2	2	Ruan Yuan’s preface, 1840	阮元序	The senior scholar of his time welcomes the book in print. He sets the rules of the Europeans against the ancient Chinese methods.
+3	5	Cen Jiankong’s preface, 1839	岑建功序	Cen Jiankong, who had the book printed, gives a short history of the value of the circumference, from 3 to the many-figured numbers of his own day. Then he tells how the manuscript came to him and was printed.
+6	8	Table of contents	目錄	The titles of the four Books: the rules, their use, and the explanations for the chord and for the versed sine.
+9	10	The circumference from the diameter	圜徑求周	The first of the nine series. Each entry is calculated from the one before it, and the sum is the circumference.
+11	14	The sine, versed sine, chord, and sagitta from the arc	弧背求正弦 正矢 通弦 矢	Four series that lead from the arc to its straight lines. Here the reader learns what the terms of a continued proportion are.
+15	19	The arc from the chord, sine, versed sine, and sagitta	通弦 正弦 正矢 矢求弧背	Four series for the way back. All entries are added; for the versed sine and the sagitta a square root comes at the end.
+20	22	Shorter ways for large arcs	餘弧求正弦正矢 借弧求弦求弧背	For a large arc the series become slow. The complementary arc, or an arc of 30, 45, or 60 degrees with known lines, makes the calculation short again.
+23	29a	Sine and cosine of a given angle	角度求八線	Two angles, 43°21′50″ and its complement, are worked out to seven figures, each in several ways. The results agree.
+29b	31	Two problems on a plane triangle	直線三角形邊角相求	First two angles and a side are given, then two sides and the angle between them. The second problem takes its numbers from the first, so that the answer can be checked.
+32	34a	The place of the Sun on the equator	弧線三角形邊角相求（一）	From the place of the Sun in the ecliptic follow its distance from the equator and its place on it, by a right-angled triangle on the sphere.
+34b	38	The place of Venus, by a perpendicular arc	弧線三角形邊角相求（二）	An oblique triangle on the sphere is cut into two right-angled ones. One root in the calculation is wrong, and the longitude comes out ten seconds too small.
+39	41	The place of Venus, from three sides	弧線三角形邊角相求（三）	The same triangle once more, now with its three sides given. The angle follows from a rule that is today called the law of cosines.
+42	42	How the explanation was found	弧矢弦相求圖解	Chen Jixin tells the way of thirty years: from arcs of two and three parts to arcs of ten thousand parts, and from these to Jartoux’s rules.
+43	50a	The chord of two parts, first way	二分全弧通弦率數	The chord of the double arc is written as a series in the chord of the single arc. For this a quadratic equation is solved by a series, and the numbers 1, 1, 2, 5, 14, 42, 132 appear.
+50b	53a	The chord of two parts, second way	二分全弧通弦率數又法	Another figure leads to another equation of the same form, and to the same numbers.
+53b	57a	The chord of two parts, third way	二分全弧通弦率數三法	A square root is extracted from an expression with an unknown, in the way in which one extracts it from a number.
+57b	61a	Three, four, and five parts	三分 四分 五分全弧通弦率數	From the chords of fewer parts follow those of more. For three and five parts the endless series disappear, and an exact expression with two or three terms is left.
+61b	63	Ten parts	十分全弧通弦率數	Five times two: one expression is put into the other. The chord of ten parts is the building stone of all that follow.
+64	69	A hundred parts	百分全弧通弦率數	The chord of ten parts is put into itself. First its powers are calculated, then they are multiplied by its coefficients and added in eight steps.
+70	73	A thousand and ten thousand parts	千分 萬分全弧通弦率數	The same calculation twice more, set out in tables. The numbers grow to fifty-two figures.
+74	80	From the chords of many parts to the arc	弧背求通弦率數法解	What becomes of the numbers when the parts grow smaller and smaller? In the chords of 100, 1,000, and 10,000 parts the same divisors 24, 80, 168 appear, with an ever smaller remainder. So the series for the chord is found.
+81	89a	The series turned around: the arc from the chord	通弦求弧背法解	The series is inverted term by term, with Cen Jiankong’s hints for the fractions. Out of large numerators come the squares of the odd numbers.
+89b	90	From the chord to the sine	弧背正弦相求法解	A circle of half the size shows why the rules for the sine are those for the chord without the division by 4.
+91	92	The versed sine of two parts	二分全弧正矢率數	The work of Book 3 is done again for the versed sine. It is easier here, because no endless series occurs.
+93	96	Three, four, and five parts	三分 四分 五分全弧正矢率數	Each figure is unfolded over a line, and each expression follows from the two before it in four steps.
+97	97	Ten parts	十分全弧正矢率數	Twice five parts, calculated in two tables.
+98	101	A hundred parts	百分全弧正矢率數	The powers of the versed sine of ten parts fill several pages; the addition in eight steps follows.
+102	105	A thousand and ten thousand parts	千分 萬分全弧正矢率數	Tables with numbers of up to fifty-four figures. A zero that is lost in the print runs through several of them.
+106	110	From the versed sines of many parts to the arc	弧背求正矢率數法解	The same passage to the limit as in Book 3. The divisors are now 12, 30, 56, 90, and so on, the products of two neighboring numbers.
+111	116a	The series turned around: the arc from the versed sine	正矢求弧背法解	Twice the versed sine is a series of the square of the arc. It is inverted in tables, and a square root at the end gives the arc. The large numerators give way to the squares 1, 4, 9, and so on.
+116b	116b	From the versed sine to the sagitta	弧背矢相求法解	The sagitta is the versed sine of half the arc. One more division by 4 in the rules takes this into account.
+117	118a	The complementary arc	弧矢弦正餘互用法解	A figure of the quarter circle shows how the lines of an arc and of its complement exchange places.
+118b	119	Borrowing an arc of 45 degrees	借弧求正弦餘弦法解	Two arcs, one above and one below 45 degrees, are treated in a single figure of squares and half squares.
+120	121	The arc from a borrowed sine and cosine	借正弦餘弦求弧背法解	The differences of the sines and of the cosines are the legs of a right triangle; its hypotenuse is the chord of the arc between.
+122	125	Luo Shilin’s postscript, 1839	羅士琳跋	The mathematician who arranged the calculations for the print tells of the author and his circle, weighs European and Chinese methods, and reports five errors that the book helped him to find in the printed tables of logarithms.

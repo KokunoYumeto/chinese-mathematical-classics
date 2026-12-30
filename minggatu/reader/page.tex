@@ -1,0 +1,36 @@
+% The page of this book (29 December 2026): the English in one column, without footnotes; the Sanskrit whole, after it; notes and formulas at the back.
+% A small label at the right of a paragraph leads to its notes and formulas; the number of the page of the print, at the left, leads from the English to the Sanskrit and back.
+\makeatletter
+\Bothfalse\newif\ifWithSa\newif\ifSan
+\renewcommand{\ENset}{\normalfont\fontsize{11.4}{16.4}\selectfont\parindent=0pt\parskip=0pt\tolerance=900\emergencystretch=1.8em\relax}
+\renewcommand{\SAset}{\normalfont\fontsize{12}{18.8}\selectfont\parindent=0pt\parskip=0pt\tolerance=3000\emergencystretch=1.6em\hyphenpenalty=20\exhyphenpenalty=5000\spaceskip=.31em plus .2em minus .09em\relax}
+\setlength{\RowGap}{8pt}\widowpenalty=10000\clubpenalty=10000\displaywidowpenalty=10000
+\newcommand{\WideText}{\newgeometry{left=27mm,right=27mm,top=25mm,bottom=25mm,headheight=16pt,headsep=14pt,footskip=28pt}}
+\renewcommand{\RowC}[2]{\ifSan#2\else#1\fi\vskip\RowGap}
+\newcommand{\InBar}[1]{\vskip 6pt{\color{Ochre}\Barred{#1}}\vskip 13pt}
+\newcommand{\VerseSa}[3]{{\SAset\fontsize{#1}{#2}\selectfont\color{Ink}\raggedright\hyphenpenalty=5000\interlinepenalty=10000\noindent\strut#3\strut\par}}
+\renewcommand{\VerseA}[2]{\needspace{6\baselineskip}\ifSan\InBar{\VerseSa{13.6}{21}{#2}}\else\InBar{{\let\PrSa\@gobbletwo\VerseSa{13.4}{20.6}{#2}}\nobreak\vskip 4pt{\ENset\fontsize{13}{18}\selectfont\color{Ink}\interlinepenalty=10000\noindent\strut#1\strut\par}}\fi}
+\renewcommand{\VerseQ}[2]{\ifSan{\SAset\leftskip=8mm\rightskip=0pt plus 3em\hyphenpenalty=3000\interlinepenalty=300\noindent\strut#2\strut\par}\else{\ENset\leftskip=8mm\rightskip=4mm\interlinepenalty=300\noindent\strut#1\strut\par}\fi\vskip\RowGap}
+\renewcommand{\HeadGap}[2]{\vskip #1pt\needspace{#2\baselineskip}}
+\renewcommand{\HeadB}[6]{\par\clearpage\ifSan\Drop{s-#1}{1}{#2}\SAhead{\fontsize{21}{31}\selectfont\color{Ink}#5}\SAhead{\fontsize{12.6}{19}\selectfont#6}\else\Drop{#1}{0}{#2}\ENhead{\fontsize{21}{26}\selectfont\color{Ink}#3}\vskip 3pt\ENhead{\itshape#4}\fi\vskip 6pt\Rule\vskip 12pt}
+\renewcommand{\HeadC}[6]{\HeadGap{20}{10}\ifSan\SAhead{\Drop{s-#1}{2}{#2}{\fontsize{11}{15}\selectfont\color{Ochre}#5}\\\fontsize{15}{22}\selectfont\color{Ink}#6}\else\ENhead{\Drop{#1}{1}{#2}{\sffamily\fontsize{9.4}{12}\selectfont\color{Ochre}#3}\\*[1pt]\fontsize{14}{18}\selectfont\bfseries\color{Ink}#4}\fi\nobreak\vskip\RowGap}
+\renewcommand{\HeadD}[1]{\ifSan\else\HeadGap{8}{6}\ENhead{\itshape\color{Sea}#1}\nobreak\vskip\RowGap\fi}
+% what stands beside the lines: at the left the page of the print, at the right the notes and formulas of the paragraph
+\newcommand{\Beside}[1]{\vadjust{\vbox to 0pt{\vss\hbox to\hsize{#1}\kern\dp\strutbox}}}
+\renewcommand{\PrEn}[2]{\leavevmode\AtKey{en#1}\Beside{\llap{\normalfont\sffamily\scriptsize\ifWithSa\hyperlink{sa#1}{\color{Ochre}#2}\else\color{Ochre}#2\fi\hskip 3mm\hskip\PrOut}\hfil}}
+\renewcommand{\PrSa}[2]{\leavevmode\AtKey{sa#1}\Beside{\llap{\normalfont\fontsize{9}{10}\selectfont\hyperlink{en#1}{\color{Ochre}\SN{#2}}\hskip 3mm\hskip\PrOut}\hfil}}
+\newcommand{\Label}[2]{\hyperlink{#1}{\color{Faint}#2}}
+% {anchor}{first note}{last}{first formula}{last}; 0: none
+\newcommand{\Mk}[5]{\leavevmode\AtKey{#1}\Beside{\hfil\rlap{\hskip 3.5mm\normalfont\sffamily\fontsize{7.4}{9}\selectfont\ifnum#2>0 \Label{nt#2}{\ifnum#2=#3 note #2\else notes #2--#3\fi}\ifnum#4>0 \enspace\fi\fi\ifnum#4>0 \Label{ft#4}{\ifnum#4=#5 formula #4\else formulas #4--#5\fi}\fi}}}
+% the notes and the formulas at the back
+\newcommand{\NtHead}[3]{\par\addvspace{14pt}\needspace{6\baselineskip}\ENhead{{\sffamily\fontsize{9.4}{12}\selectfont\Go{#1}{#2}}\enspace\bfseries\color{Ink}#3}\nobreak\vskip 5pt}
+\newcommand{\AtNum}[2]{\noindent\llap{\AtKey{#1}\normalfont\sffamily\scriptsize\color{Ochre}#2\hskip 3mm}}
+\newcommand{\OnPage}[1]{\unskip\nobreak\hskip .5em plus .1em{\sffamily\fontsize{8}{10}\selectfont\hyperlink{#1}{\color{Faint}p.\,\PageFor{#1}}}}
+\newcommand{\Nt}[4]{\par{\ENset\fontsize{10.4}{14.4}\selectfont\AtNum{nt#1}{#1}\ifx\relax#3\relax\else{\bfseries\color{Ink}#3}\hskip .5em plus .3em\relax\fi\emergencystretch=4em\relax#4\OnPage{#2}\par}\vskip 4pt}
+\newcommand{\Ft}[5]{\par\needspace{3\baselineskip}{\ENset\lineskiplimit=2.5pt\lineskip=5pt\fontsize{11}{17}\selectfont\AtNum{ft#1}{#1}\emergencystretch=6em\relax#5{\everymath{\displaystyle}#3}\nobreak\par\nobreak\vskip 1pt\fontsize{10.4}{14.4}\selectfont\noindent#4\OnPage{#2}\par}\vskip 8pt}
+% the readings: one to a line, in two columns: {place}, then {what stands here}{what the manuscripts have}
+\renewcommand{\RdList}[1]{\begingroup\setlength{\columnsep}{9mm}\begin{multicols}{2}\raggedcolumns\SAset\fontsize{10.6}{16}\selectfont\raggedright\hyphenpenalty=300\emergencystretch=3em\leftskip=6mm#1\par\end{multicols}\endgroup}
+\renewcommand{\RdP}[1]{\par\noindent\llap{\hbox to 6mm{\normalfont\sffamily\scriptsize\color{Ochre}#1\hss}}}
+\renewcommand{\Rd}[2]{\leavevmode{\color{Ink}#1}\hskip .35em\relax{\normalfont\small\color{Ochre}]}\hskip .35em plus .1em\relax{\color{Dim}#2}}
+\renewcommand{\RdSep}{\par}
+\makeatother

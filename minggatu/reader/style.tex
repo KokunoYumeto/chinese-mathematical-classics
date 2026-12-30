@@ -1,0 +1,99 @@
+% Nilakantha on the Aryabhatiya: the look of the book. Two columns, Sanskrit at the left, English at the right, each with its own numerals and headings.
+\makeatletter
+\definecolor{Ink}{HTML}{14323F}\definecolor{Sea}{HTML}{1F5A75}\definecolor{Ochre}{HTML}{8A5A14}\definecolor{Faint}{HTML}{6B7A80}\definecolor{Hairline}{HTML}{B9C4C8}\definecolor{Dim}{HTML}{4F5D63}
+\hypersetup{linkcolor=Sea,urlcolor=Sea,citecolor=Sea}
+% room for a heading and what follows it; the package itself puts a penalty of -100 here, at which nearly every page would end
+\renewcommand{\needspace}[1]{\par\penalty0\begingroup\setlength{\dimen@}{#1}\dimen@ii\pagegoal\advance\dimen@ii-\pagetotal\ifdim\dimen@>\dimen@ii\ifdim\dimen@ii>\z@\vfil\fi\break\fi\endgroup}
+\newif\ifBoth\Bothtrue
+% letters that the fonts build from parts, with their Unicode values
+\newcommand{\Uni}[2]{\ifmmode\text{\Real{#1}{#2}}\else\Real{#1}{#2}\fi}
+\newcommand{\Real}[2]{\leavevmode\pdfliteral page{/Span<</ActualText<FEFF#1>>>BDC}#2\pdfliteral page{EMC}}
+\newcommand{\DotB}[1]{\setbox0\hbox{#1}\rlap{\hbox to\wd0{\hss\raisebox{-.52ex}{.}\hss}}#1}
+\newcommand{\BrB}[1]{\setbox0\hbox{#1}\rlap{\hbox to\wd0{\hss\raisebox{-1.45ex}{\u{}}\hss}}#1}
+\newcommand{\Fr}[2]{\ensuremath{\tfrac{#1}{#2}}}
+% Sanskrit in an English line; Sanskrit digits
+\newcount\Sc@cnt\newdimen\Sc@dim
+\newcommand{\ScaleText}[1]{\Sc@dim=#1\dimexpr\f@size\p@\relax\Sc@dim=2\Sc@dim\Sc@cnt=\numexpr\Sc@dim/65536\relax\Sc@dim=.5\dimexpr\Sc@cnt\p@\relax\fontsize{\strip@pt\Sc@dim}{\f@baselineskip}\selectfont}
+\newcommand{\SA}[1]{{\ScaleText{1.08}#1}}
+\@namedef{SN@0}{०}\@namedef{SN@1}{१}\@namedef{SN@2}{२}\@namedef{SN@3}{३}\@namedef{SN@4}{४}\@namedef{SN@5}{५}\@namedef{SN@6}{६}\@namedef{SN@7}{७}\@namedef{SN@8}{८}\@namedef{SN@9}{९}
+\def\SN@do#1{\ifx#1\SN@end\else\ifcsname SN@#1\endcsname\csname SN@#1\endcsname\else#1\fi\expandafter\SN@do\fi}\let\SN@end\relax
+\newcommand{\SN}[1]{\begingroup\edef\SN@s{#1}\expandafter\SN@do\SN@s\SN@end\endgroup}
+% links
+\newcommand{\AtKey}[1]{\Hy@raisedlink{\hypertarget{#1}{}}\zref@labelbyprops{#1}{abspage}}
+\newcommand{\PageFor}[1]{\zref@extractdefault{#1}{abspage}{0}}
+\newcommand{\Go}[2]{\hyperlink{#1}{\textcolor{Sea}{#2}}}
+\newcommand{\Drop}[3]{\AtKey{#1}\bookmark[dest=#1,level=#2]{#3}}
+\newcommand{\Rule}{{\color{Hairline}\hrule height .48pt}}
+% paragraphs
+\newcommand{\ENset}{\normalfont\fontsize{10}{12.6}\selectfont\parindent=0pt\parskip=0pt\tolerance=700\emergencystretch=1.6em\relax}
+\newcommand{\SAset}{\normalfont\fontsize{10.4}{15.7}\selectfont\parindent=0pt\parskip=0pt\tolerance=3000\emergencystretch=1.2em\hyphenpenalty=20\exhyphenpenalty=5000\spaceskip=.31em plus .2em minus .09em\relax}
+\newcommand{\Dn}{\unskip\nobreak\hskip.2em\relax ।}\newcommand{\DDn}{\unskip\nobreak\hskip.2em\relax ॥}
+\newcommand{\ENpar}[1]{{\ENset\noindent\strut#1\strut\par}}
+\newcommand{\SApar}[1]{{\SAset\noindent\strut#1\strut\par}}
+\newcommand{\ENhead}[1]{{\ENset\interlinepenalty=10000\raggedright\hyphenpenalty=10000\noindent\strut#1\strut\par}}
+\newcommand{\SAhead}[1]{{\SAset\interlinepenalty=10000\raggedright\hyphenpenalty=5000\noindent\strut#1\strut\par}}
+\newlength{\RowGap}\setlength{\RowGap}{4.5pt}
+\newcommand{\RowC}[2]{\ifBoth#2\vskip\RowGap\switchcolumn#1\vskip\RowGap\switchcolumn*\else#1\vskip\RowGap\fi}      % anything set by itself: {English}{Sanskrit}
+\newcommand{\Row}[2]{\RowC{\ENpar{#1}}{\SApar{#2}}}
+% a verse of Aryabhata: larger, in color, with a line at its side; a verse that is quoted: set in from the left
+\newcommand{\PrOut}{0mm}
+\newcommand{\Barred}[1]{\begingroup\def\PrOut{3.9mm}\setbox0\vbox{\advance\hsize-3.4mm\linewidth\hsize#1}\hbox{\vrule width 1.1pt\hskip 2.8mm\box0}\par\endgroup}
+\newcommand{\VerseA}[2]{\RowC{\vskip 2pt{\color{Ochre}\Barred{{\ENset\fontsize{11}{14}\selectfont\color{Ink}\interlinepenalty=10000\noindent\strut#1\strut\par}}}\vskip 3pt}{\vskip 2pt{\color{Ochre}\Barred{{\SAset\fontsize{12}{18}\selectfont\color{Ink}\raggedright\hyphenpenalty=5000\interlinepenalty=10000\noindent\strut#2\strut\par}}}\vskip 3pt}}
+% the same with a note: {English with the mark}{Sanskrit}{the note}
+\newcommand{\VerseN}[3]{\RowC{\vskip 2pt{\color{Ochre}\Barred{{\ENset\fontsize{11}{14}\selectfont\color{Ink}\interlinepenalty=10000\noindent\strut#1\strut\par}}}#3\vskip 3pt}{\vskip 2pt{\color{Ochre}\Barred{{\SAset\fontsize{12}{18}\selectfont\color{Ink}\raggedright\hyphenpenalty=5000\interlinepenalty=10000\noindent\strut#2\strut\par}}}\vskip 3pt}}
+\newcommand{\Src}[1]{{\fontsize{8.4}{11}\selectfont\color{Dim}(#1)}}\newcommand{\Ours}{\raisebox{.5ex}{\normalfont\tiny$\circ$}}
+\newcommand{\VerseQ}[2]{\RowC{{\ENset\fontsize{9.6}{12.3}\selectfont\leftskip=4.5mm\interlinepenalty=300\noindent\strut#1\strut\par}}{{\SAset\fontsize{10.2}{15.6}\selectfont\leftskip=3.6mm\rightskip=0pt plus 3em\hyphenpenalty=3000\interlinepenalty=300\noindent\strut#2\strut\par}}}
+% headings: {key}{outline}{English}{English title}{Sanskrit}{Sanskrit title}
+\newif\ifInCol
+\newcommand{\HeadB}[6]{\ifInCol\end{paracol}\fi\par\clearpage\Drop{#1}{0}{#2}\ifBoth\begin{paracol}{2}\global\InColtrue\fi
+  \RowC{\ENhead{\fontsize{18}{22}\selectfont\color{Ink}#3}\vskip 2pt\ENhead{\fontsize{11}{14}\selectfont\itshape#4}}{\SAhead{\fontsize{20}{29}\selectfont\color{Ink}#5}\SAhead{\fontsize{12}{18}\selectfont#6}}\ifBoth\end{paracol}\fi\Rule\vskip 10pt\ifBoth\begin{paracol}{2}\fi}
+\newcommand{\HeadC}[6]{\HeadGap{13}{11}\RowC{\ENhead{\Drop{#1}{1}{#2}{\sffamily\footnotesize\color{Ochre}#3}\\\fontsize{12.5}{15.5}\selectfont\bfseries\color{Ink}#4}\nobreak}{\SAhead{{\fontsize{9.6}{13}\selectfont\color{Ochre}#5}\\\fontsize{13.4}{19}\selectfont\color{Ink}#6}\nobreak}}
+\newcommand{\HeadD}[1]{\HeadGap{4}{6}\RowC{\ENhead{\itshape\color{Sea}#1}\nobreak}{}}
+\newcommand{\HeadGap}[2]{\RowC{\vskip #1pt\needspace{#2\baselineskip}}{\vskip #1pt\needspace{#2\baselineskip}}}
+% the pages of the print in the margin
+\newcommand{\PrEn}[2]{\leavevmode\AtKey{en#1}\ifBoth\else\vadjust{\vbox to 0pt{\vss\hbox to\hsize{\llap{\normalfont\sffamily\scriptsize\color{Ochre}#2\hskip 2.6mm\hskip\PrOut}\hfil}\kern\dp\strutbox}}\fi}
+\newcommand{\PrSa}[2]{\leavevmode\AtKey{sa#1}\vadjust{\vbox to 0pt{\vss\hbox to\hsize{\llap{\normalfont\fontsize{8.4}{9}\selectfont\color{Ochre}\SN{#2}\hskip 2.2mm\hskip\PrOut}\hfil}\kern\dp\strutbox}}}
+% the sentences that a paragraph holds, small at its end
+\newcommand{\Sent}[1]{\unskip\nobreak\hfil\penalty50\hskip .7em\hbox{}\nobreak\hfil{\sffamily\fontsize{5.6}{6}\selectfont\color{Faint}#1}\parfillskip=0pt\finalhyphendemerits=0}
+% head and foot
+\newcommand{\Chapters}{}\newcommand{\AddChapter}[3]{\g@addto@macro\Chapters{\Ch@try{#1}{#2}{#3}}}
+\newcommand{\CurEn}{}\newcommand{\CurSa}{}\newcount\Ch@p
+\newcommand{\Ch@try}[3]{\Ch@p=\PageFor{#1}\relax\ifnum\Ch@p>0 \ifnum\Ch@p>\value{page}\else\def\CurEn{#2}\def\CurSa{#3}\fi\fi}
+\newcommand{\ENtitle}{Nīlakaṇṭha on the \emph{Āryabhaṭīya}}
+\def\ps@nila{\def\@oddhead{\vbox{\hbox to\textwidth{\normalfont\Chapters\ifBoth\hbox to 0pt{\fontsize{9.4}{11}\selectfont\color{Ink}\Go{contents}{आर्यभटीयभाष्यम्}\ifx\CurSa\@empty\else\enspace\textcolor{Hairline}{/}\enspace\CurSa\fi\hss}\hfil\hbox to 0pt{\hss\footnotesize\color{Ink}\ifx\CurEn\@empty\else\CurEn\enspace\textcolor{Hairline}{/}\enspace\fi\Go{contents}{\ENtitle}}\else\hbox to 0pt{\footnotesize\color{Ink}\Go{contents}{\ENtitle}\ifx\CurEn\@empty\else\enspace\textcolor{Hairline}{/}\enspace\CurEn\fi\hss}\hfil\fi}\kern4pt\Rule}}\let\@evenhead\@oddhead\def\@oddfoot{\hbox to\textwidth{\hfil\normalfont\small\color{Ink}\ifBoth{\fontsize{10}{12}\selectfont\SN{\thepage}}\quad\textcolor{Hairline}{\textperiodcentered}\quad\fi\thepage\hfil}}\let\@evenfoot\@oddfoot}
+% pages before and after the text: a title over both columns, contents, text over the whole width in two columns, lists
+\newcommand{\Series}[1]{{\sffamily\small\bfseries\color{Ochre}\textls[97]{#1}}}
+\newcommand{\Twin}{\ifBoth\begin{paracol}{2}\fi}\newcommand{\EndTwin}{\ifBoth\end{paracol}\fi}
+\newcommand{\Ptitle}[6]{\clearpage\Twin\RowC{\ENhead{\Drop{#1}{0}{#2}\Series{#3}}\vskip 5pt\ENhead{\fontsize{19}{23}\selectfont\color{Ink}#4}}{\SAhead{\fontsize{10.5}{15}\selectfont\color{Ochre}#5}\SAhead{\fontsize{19}{29}\selectfont\color{Ink}#6}}\EndTwin\vskip 1pt\Rule\vskip 11pt}
+\newcommand{\Sub}[1]{\par\addvspace{10pt}\needspace{5\baselineskip}\ENhead{\fontsize{11.5}{14.5}\selectfont\bfseries\color{Ink}#1}\nobreak\vskip 3pt}
+\newcommand{\TwoCol}[1]{\begingroup\setlength{\columnsep}{8mm}\begin{multicols}{2}\ENset\parskip=5pt plus 1pt\relax #1\par\end{multicols}\endgroup}
+\newcommand{\P@r}[1]{\noindent #1\par}\newcommand{\Par}{\P@r}
+\newcommand{\CRow}[5]{\par\vskip\dimexpr#5pt\ifBoth\else-.3pt\fi\relax\noindent\hbox to\textwidth{\ifBoth\vtop{\hsize=74mm\SAset\fontsize{10}{14.1}\selectfont\leftskip=#2mm\rightskip=9mm plus 1.5em\parfillskip=-9mm\hyphenpenalty=5000\noindent\strut#4\nobreak\hskip 1.2em plus 1fil\Go{#1}{\SN{\PageFor{#1}}}\strut\par}\hfil\fi\vtop{\ifBoth\hsize=88mm\fi\ENset\ifBoth\fontsize{9.5}{11.9}\else\fontsize{9.3}{10.2}\fi\selectfont\leftskip=#2mm\rightskip=9mm plus 1.5em\parfillskip=-9mm\hyphenpenalty=10000\noindent\strut#3\nobreak\hskip 1.2em plus 1fil\Go{#1}{\PageFor{#1}}\strut\par}}\vskip 1.2pt}
+% a place in the print: chapter, page (leads to the page in this book)
+\newcommand{\ToPr}[2]{\ifBoth\Go{sa#1}{#2}\else\Go{en#1}{#2}\fi}
+% glossary: {Sanskrit}{Roman letters}{English}{remark}
+\newcommand{\GRow}[4]{\par{\color{Hairline}\hrule height .25pt}\nobreak\vskip 1.5pt\noindent\hbox to\textwidth{\vtop{\hsize=.27\textwidth\SAset\fontsize{10.2}{14.4}\selectfont\raggedright\hyphenpenalty=5000\noindent\strut#1\strut\par}\hfil\vtop{\hsize=.20\textwidth\ENset\fontsize{8.8}{11.4}\selectfont\raggedright\hyphenpenalty=5000\noindent\strut\emph{#2}\strut\par}\hfil\vtop{\hsize=.23\textwidth\ENset\fontsize{9.4}{11.7}\selectfont\raggedright\hyphenpenalty=10000\noindent\strut#3\strut\par}\hfil\vtop{\hsize=.25\textwidth\ENset\fontsize{8.5}{10.8}\selectfont\raggedright\noindent\strut#4\strut\par}}\vskip 1.2pt}
+\newcommand{\GGroup}[1]{\par\addvspace{11pt}\needspace{6\baselineskip}\ENhead{\fontsize{11.5}{14.5}\selectfont\bfseries\color{Ink}#1}\nobreak\vskip 3pt}
+% a word of his world: {Sanskrit}{in Latin letters}{the English of this edition}{what it is about}, then the quotations and what is to be said about them
+\newcommand{\Wd}[4]{\par\addvspace{9pt}\needspace{6\baselineskip}{\color{Hairline}\hrule height .25pt}\nobreak\vskip 3pt\noindent\begingroup\raggedright\hyphenpenalty=5000{\SAset\fontsize{11}{15}\selectfont\color{Ink}#1}\enspace{\ENset\fontsize{9.6}{13}\selectfont\itshape\color{Dim}#2}\par\nobreak\vskip .5pt\noindent{\ENset\fontsize{10.4}{13.2}\selectfont\color{Ink}\textbf{#3}\enspace\fontsize{9.4}{12.4}\selectfont\color{Dim}#4}\par\endgroup\nobreak\vskip 3pt}
+\newcommand{\Wnote}[1]{\par\noindent{\ENset\fontsize{9.2}{11.8}\selectfont\color{Dim}#1\par}\vskip 3pt}
+\newcommand{\GPart}[1]{\par\addvspace{20pt}\needspace{9\baselineskip}\Rule\nobreak\vskip 7pt\ENhead{\fontsize{13.5}{17}\selectfont\color{Ink}#1}\nobreak\vskip 4pt}
+\newcommand{\Quo}[4]{\par\noindent\hbox to\textwidth{\vtop{\hsize=.45\textwidth\SAset\fontsize{10.2}{15}\selectfont\hyphenpenalty=300\noindent\strut#1 {\fontsize{8.6}{12}\selectfont\color{Dim}#2}\strut\par}\hfil\vtop{\hsize=.50\textwidth\ENset\fontsize{9.6}{12.1}\selectfont\noindent\strut#3 {\fontsize{8.4}{11}\selectfont\color{Dim}#4}\strut\par}}\vskip 3pt}
+% a book that is quoted: {name}{what it is}{places}
+\newcommand{\Bk}[3]{\par{\color{Hairline}\hrule height .25pt}\nobreak\vskip 1.5pt\noindent\hbox to\textwidth{\vtop{\hsize=.30\textwidth\ENset\fontsize{9.6}{12}\selectfont\raggedright\noindent\strut#1\strut\par}\hfil\vtop{\hsize=.66\textwidth\ENset\fontsize{9.4}{12}\selectfont\noindent\strut#2 #3\strut\par}}\vskip 1.2pt}
+% the readings, one after the other: {place}{what stands here}{what the manuscripts have}
+\newcommand{\RdP}[1]{{\normalfont\sffamily\scriptsize\color{Ochre}#1}~}
+\newcommand{\Rd}[2]{#1\hskip .2em\relax{\normalfont\small\color{Ochre}]}\hskip .2em plus .1em\relax#2}
+\newcommand{\RdSep}{\hskip .3em plus .2em minus .1em{\normalfont\color{Sea}\textbullet}\hskip .3em plus .2em minus .1em\relax}
+\newcommand{\RdList}[1]{\begingroup\SAset\fontsize{9.4}{14.2}\selectfont\hyphenpenalty=50\tolerance=6000\emergencystretch=2em\noindent#1\par\endgroup}
+\newcommand{\Said}[1]{\par\begingroup\ENset\leftskip=5mm\rightskip=5mm\noindent#1\par\endgroup\vskip 5pt}
+\newcommand{\Full}[1]{\par\begingroup\ENset\noindent#1\par\endgroup\vskip 5pt}
+\newcommand{\Lit}[1]{\par\begingroup\ENset\fontsize{9.4}{11.9}\selectfont\hangindent=5mm\hangafter=1\noindent#1\par\endgroup\vskip 2.5pt}
+\newcommand{\Old}[4]{\par\needspace{4\baselineskip}\noindent\hbox to\textwidth{\vtop{\hsize=.055\textwidth\ENset\noindent\strut{\sffamily\footnotesize\color{Ochre}#1}\strut\par}\hfil\vtop{\hsize=.45\textwidth\ENset\fontsize{9.4}{11.9}\selectfont\noindent\strut#2 {\fontsize{8.2}{10.5}\selectfont\color{Dim}#3}\strut\par}\hfil\vtop{\hsize=.45\textwidth\ENset\fontsize{9.4}{11.9}\selectfont\noindent\strut#4\strut\par}}\vskip 2.5pt{\color{Hairline}\hrule height .25pt}\vskip 2.5pt}
+% notes stand in the English column
+\newcommand{\Note}[1]{\footnote{\leftskip=0pt\rightskip=0pt\emergencystretch=3em\relax#1}}
+\providecommand{\Vulg}[2]{\ensuremath{\tfrac{#1}{#2}}}
+\newcommand{\NoteSep}{\textsuperscript{,}}
+\usepackage{perpage}\MakePerPage{footnote}
+\renewcommand{\footnotesize}{\@setfontsize\footnotesize{8.3}{10.2}}
+\makeatother

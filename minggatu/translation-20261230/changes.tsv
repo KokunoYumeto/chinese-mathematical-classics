@@ -1,0 +1,1118 @@
+unit	field	old	new	why
+P061	en (final.json only)	one always subtracts the expression lying three steps back	one always goes back and subtracts the expression with three places in between	final.json was behind translation.tsv and notes.tsv
+P004	en	a circumference of 3 times the diameter plus 10 parts in 70 is short, and a circumference of 3 times the diameter plus 10 parts in 71 is in excess;	the circumference falls short of 3 times the diameter plus 10 parts in 70, and exceeds 3 times the diameter plus 10 parts in 71;	No slip in the print: 朒 and 盈 are said of the circumference, and 3 + 10/71 < π < 3 + 10/70.
+P021	en	find the arc length as before as the cosine of the given arc	find the arc length as before as the complementary arc of the given arc	The Chinese stays as printed; the English gives what is right (see the note). 餘弦 for 餘弧.
+P028	en	from this difference chord find its sine and versed sine	from this difference arc find its sine and versed sine	The Chinese stays as printed; the English gives what is right (see the note). 較弦 for 較弧.
+P031	en	17,453 \Com{.3}	1,745 \Com{.33}	The Chinese stays as printed; the English gives what is right (see the note). One degree on a circle of radius 100,000 is 1,745.33; 48,868.8 / 1,745.33 = 28.0.
+P031	en	gives 72 degrees as angle 甲	gives 74 degrees as angle 甲	The Chinese stays as printed; the English gives what is right (see the note). 180 - 62 - 44 = 74.
+P033	en	find the base, 58,954,936, as	find the base, 5,895,493.6, as	The Chinese stays as printed; the English gives what is right (see the note). The square root of 6,427,876² - 2,561,395² is 5,895,493.66.
+P034	zh	相減餘九七一一一【小註：九】爲股	相減餘九七一一一一【小註：九】爲股	Our typing error: column 5 of M063 has four 一, not three.
+P034	en	leaving 97,111 \Com{.9} as altitude	leaving 972,111 \Com{.9} as altitude	The Chinese stays as printed; the English gives what is right (see the note). 7,071,067.8 - 6,098,955.9 = 972,111.9.
+P034	en	palace You, 07 degrees 54 minutes 55 seconds	palace You, 07 degrees 34 minutes 55 seconds	The Chinese stays as printed; the English gives what is right (see the note). 37°34′55″ + 90° = 4 palaces 7°34′55″.
+P035	en	as 11,751,883 \Com{.3}	as 1,175,188 \Com{.33}	The Chinese stays as printed; the English gives what is right (see the note). 6°44′ on a circle of radius 10,000,000 is 1,175,188.36; the calculation on M066 goes with .33.
+P038	en	palace Wu, 15 degrees 23 minutes 35 and a half seconds	palace Wu, 15 degrees 23 minutes 25 and a half seconds	The Chinese stays as printed; the English gives what is right (see the note). 23′25½″ stands one column earlier.
+P050	en	angle 辛丙戌 being a 辛-angle, angles 庚丙戌 and 辛丙乾 are both 辛-angles	angle 辛丙戌 being the half-angle, angles 庚丙戌 and 辛丙乾 are both half-angles	The Chinese stays as printed; the English gives what is right (see the note). 辛角 for 半角.
+P050	en	⟨N026⟩ 132 parts, which is	⟨N026⟩ which is	One form for all fractions. The number stands now before the turn of the page.
+P050	en	minus 1 part in 4ths	minus 1/(4·16)	One form for all fractions.
+P051	en	\Com{戌辛} as equal to 1/4 of the primary fourth term ⟨N031⟩ \Com{戌辛}	\Com{戌亥} as equal to 1/4 of the primary fourth term ⟨N031⟩ \Com{戌亥}	The Chinese stays as printed; the English gives what is right (see the note). 戌辛 for 戌亥, twice.
+P051	en	⟨N029⟩ of 16ths of the secondary sixth term	⟨N029⟩ of the counterpart sixth term	One form for all fractions.
+P051	en	gives 1/2 of 1/4 \Com{that is, 1/8} of	gives 1/(2·4) \Com{that is, 1/8} of	One form for all fractions.
+P053	en	1/4 of the secondary four-fourth term	1/4 of the counterpart fourth term	The Chinese stays as printed; the English gives what is right (see the note). 又四四率 for 又四率.
+P054	en	the square of the base, two third terms, as dividend	the square of the base, one third term, as dividend	The Chinese stays as printed; the English gives what is right (see the note). 二三率 for 一三率.
+P060	en	subtracting minus from plus adds them together and the result remains minus	subtracting plus from minus adds them together and the result remains minus	No slip in the print: 多減少 is "with plus diminish minus". -2 - 8 = -10 in the 4th term.
+P068	zh	少十六率二九七一一六分	少十六率二九七一六分	Our typing error: the picture of N082 has 二九七一六.
+P068	en	minus 297,116 parts of the 16th term	minus 29,716 parts of the 16th term	The number as printed; ten times it is 297,160 on N080.
+P069	zh	少八率三三〇〇〇〇〇分	少八率三三〇〇〇〇〇〇分	Our typing error: the picture of N085 has one zero more.
+P069	zh	多十率四九五六六〇〇〇〇分	多十率四九五六六〇〇〇〇〇分	Our typing error: the picture of N085 has one zero more.
+P069	zh	少十二率四五〇三四四四〇〇〇〇分	少十二率四五〇三四四四〇〇〇〇〇分	Our typing error: the picture of N085 has one zero more.
+P069	zh	多十二率九九八八四四〇〇〇〇〇分	多十二率九九八八四四〇〇〇〇〇〇分	Our typing error: the picture of N085 has one zero more.
+P069	zh	少十四率一三四五二一四六四〇〇〇〇〇分	少十四率一三四五二一四六四〇〇〇〇〇〇分	Our typing error: the picture of N085 has one zero more.
+P069	en	minus 3,300,000 parts	minus 33,000,000 parts	The number as printed on N085.
+P069	en	plus 495,660,000 parts	plus 4,956,600,000 parts	The number as printed on N085.
+P069	en	minus 45,034,440,000 parts	minus 450,344,400,000 parts	The number as printed on N085.
+P069	en	plus 99,884,400,000 parts	plus 998,844,000,000 parts	The number as printed on N085.
+P069	en	minus 13,452,146,400,000 parts	minus 134,521,464,000,000 parts	The number as printed on N085.
+P074	en	for the 100-part arc taking 100 as the 1st term, and for	for the 100-part arc taking 100 as the 2nd term, and for	The Chinese stays as printed; the English gives what is right (see the note). 一率 for 二率.
+P076	en	3,163,502, truncating the last 4 places	31,635,002, truncating the last 4 places	The Chinese stays as printed; the English gives what is right (see the note). 316,350,028,500 without its last four figures is 31,635,002.
+P076	en	as 1/80 of 1/24 \Com{	as 1/24, and 1/80 of that: 1/(24·80) \Com{	One form for all fractions.
+P086	en	at each of the respective terms on the right	beneath the respective terms on the right	The Chinese stays as printed; the English gives what is right (see the note). 各率之一 for 各率之下.
+P093	zh	作辰己線	作辰巳線	己 and 巳 are cut alike; we type the one that is meant (NOTATION.md, rule 11). In the figure on Q008 the foot of the line is 巳, beside 壬; 己 lies under 丙.
+P093	en	draw the line 辰己 parallel	draw the line 辰巳 parallel	Follows the Chinese.
+P093	en	the 5th term, namely, under twice-repeated denominator 2,	the 5th term, namely	One form for all fractions.
+P094	zh	丁辰與庚己等	丁辰與庚巳等	己 and 巳 are cut alike; the point on 戊壬 in the figure on Q008 is 巳: 戊庚 + 庚巳 + 巳壬 = 戊壬.
+P094	zh	【小註：戊庚壬己併】相加	【小註：戊庚壬巳併】相加	己 and 巳 are cut alike; the point on 戊壬 in the figure on Q008 is 巳: 戊庚 + 庚巳 + 巳壬 = 戊壬.
+P094	zh	後加戊庚壬己併	後加戊庚壬巳併	己 and 巳 are cut alike; the point on 戊壬 in the figure on Q008 is 巳: 戊庚 + 庚巳 + 巳壬 = 戊壬.
+P094	en	丁辰, which equals 庚己}	丁辰, which equals 庚巳}	Follows the Chinese.
+P094	en	\Com{the sum of 戊庚 and 壬己}; adding	\Com{the sum of 戊庚 and 壬巳}; adding	Follows the Chinese.
+P094	en	adds the sum of 戊庚 and 壬己 in order	adds the sum of 戊庚 and 壬巳 in order	Follows the Chinese.
+P094	en	gives 2 of the 3rd term under twice-repeated operation	gives 2/2 of the 3rd term	The Chinese stays as printed; the English gives what is right (see the note). 二次 for 二分.
+P094	en	⟨Q011⟩ 8 parts of the 5th term minus	⟨Q011⟩ 8/2² of the 5th term minus	One form for all fractions.
+P096	zh	截辰寅線於己丁寅卯	截辰寅線於巳丁寅卯	己 and 巳 are cut alike; the point on the line 辰寅 in the figure on Q017 is 巳, while 己 lies on the arc.
+P096	zh	寅卯己與丁戊辛	寅卯巳與丁戊辛	己 and 巳 are cut alike; the point on the line 辰寅 in the figure on Q017 is 巳, while 己 lies on the arc.
+P096	zh	丑申與己午等	丑申與巳午等	己 and 巳 are cut alike; the point on the line 辰寅 in the figure on Q017 is 巳, while 己 lies on the arc.
+P096	zh	【小註：卯己】	【小註：卯巳】	己 and 巳 are cut alike; the point on the line 辰寅 in the figure on Q017 is 巳, while 己 lies on the arc.
+P096	zh	【小註：丁己】	【小註：丁巳】	己 and 巳 are cut alike; the point on the line 辰寅 in the figure on Q017 is 巳, while 己 lies on the arc.
+P096	zh	丑申及己午皆等	丑申及巳午皆等	己 and 巳 are cut alike; the point on the line 辰寅 in the figure on Q017 is 巳, while 己 lies on the arc.
+P096	en	cutting the line 辰寅 at 己;	cutting the line 辰寅 at 巳;	Follows the Chinese.
+P096	en	寅卯己 and 丁戊辛	寅卯巳 and 丁戊辛	Follows the Chinese.
+P096	en	equals 己午 \Com{	equals 巳午 \Com{	Follows the Chinese.
+P096	en	\Com{卯己}	\Com{卯巳}	Follows the Chinese.
+P096	en	\Com{丁己}	\Com{丁巳}	Follows the Chinese.
+P096	en	both 丑申 and 己午}	both 丑申 and 巳午}	Follows the Chinese.
+P096	en	plus 16 parts of the 12th term	plus 16 parts of the 11th term	The Chinese stays as printed; the English gives what is right (see the note). 十二率 for 十一率.
+P096	en	the denominator of the 11th term is five-times-repeated denominator 2, and for every subsequent term the denominator adds one further factor of 2	the denominator of the 11th term is 2⁵, and for every subsequent term the denominator has one more factor 2	One form for all fractions.
+P101	en	and the 10-part whole arc as the 100-part whole arc	and the 1,000-part whole arc as the 100-part whole arc	The Chinese stays as printed; the English gives what is right (see the note). 十分全弧 for 千分全弧.
+P103	en	is 1/1 of the 3rd term	is 1/2 of the 3rd term	The Chinese stays as printed; the English gives what is right (see the note). 一分之一 for 二分之一.
+P107	en	1,111,110,559, truncating the last 12 places	11,111,110,555, truncating the last 12 places	The Chinese stays as printed; the English gives what is right (see the note). The coefficient is 11,111,110,555,555,560,000,000.
+P108	en	8,971,911,192, truncating 5 places	8,791,911,192, truncating 5 places	The Chinese stays as printed; the English gives what is right (see the note). The coefficient is 879,191,119,206,400.
+P108	en	88,183,395,055, truncating the last 24 places	88,183,395,061, truncating the last 24 places	The Chinese stays as printed; the English gives what is right (see the note). The coefficient is 88,183,395,061,730,802,469,063,492,064,000,000.
+P108	en	88,183,395,055, truncating the last 32 places	88,183,395,061, truncating the last 32 places	The Chinese stays as printed; the English gives what is right (see the note). The same number times 100,000,000.
+P109	zh	截去後二十二四位】二歸	截去後二十四位】二歸	Our typing error: Q056 has 後二十四位; the next 二 is the worn 二 of 二歸.
+P109	en	truncating the last twenty-two-four places	truncating the last 24 places	Follows the print.
+P109	zh	【小註：六〇一二五三八〇八】	【小註：六〇三二五三八〇八】	Our misreading: on Q057 the top and the bottom stroke of a worn 三 are left. 1,206,507,617 / 2 = 603,253,808.
+P109	en	\Com{601,253,808}	\Com{603,253,808}	Follows the corrected reading.
+P112	en	multiply by 1,001 and divide by 5.	multiply by 1,001 and divide by 15.	The Chinese stays as printed; the English gives what is right (see the note). (132·182)/(12·30) = 1,001/15.
+P115	en	for its 9th term apply 14th-term and divide by 3	for its 9th term multiply by 14 and divide by 3	The Chinese stays as printed; the English gives what is right (see the note). 十四率三除 for 十四乘三除.
+P059	en	甲乙丙 and 丁丙庚	甲乙丙 and 乙丙庚	The Chinese stays as printed; the English gives what is right (see the note). 丁丙庚 for 乙丙庚.
+P063	en	plus 1,920 parts of the twelfth term	plus 1,920 parts of the fourteenth term	The Chinese stays as printed; the English gives what is right (see the note). 5 × 384 = 1,920 belongs to the fourteenth term.
+P065	zh	少十四率一一七三三二二二二八〇分	少十四率一一七三三二二二二二八〇分	Our typing error: the picture of N071 has five 二.
+P065	en	minus 11,733,222,280 parts of the 14th term	minus 117,332,222,280 parts of the 14th term	The number as printed.
+P067	en	obtaining 10,000,000,000,000 of the 16th term	obtaining 1,000,000,000,000,000 of the 16th term	The Chinese stays as printed; the English gives what is right (see the note). 一十兆 for 一千兆.
+P088	en	18,261,468,215 parts of the 16th term	18,261,468,225 parts of the 16th term	The Chinese stays as printed; the English gives what is right (see the note). 108,056,025 × 169 = 18,261,468,225.
+P046	en	because the denominator 16ths of the fifth term is multiplied by itself, it becomes twofold 16ths, that is, two 16ths are written above the ninth term; threefold, fourfold, and fivefold all follow this pattern	because the denominator 16 of the fifth term is multiplied by itself, it becomes 16², that is, two 16s are written above the ninth term; 16³, 16⁴ and 16⁵ all follow this pattern	One form for all fractions.
+P049	en	and minus, in 4ths of sixfold 16ths of the sixteenth term,	and minus 132/(4·16⁶) of the sixteenth term,	One form for all fractions. The number 132 stands across the turn of the page.
+P052	en	3 parts in 4ths of threefold ⟨N033⟩ 16ths of the	3/(4·16³) ⟨N033⟩ of the	One form for all fractions.
+P052	en	4 parts in 4ths ⟨N034⟩ of sixfold 16ths of the	4/(4·16⁶) ⟨N034⟩ of the	One form for all fractions.
+P056	en	multiplying 4ths by 4ths of 16ths gives twofold 16ths, and dividing further by 4 gives 4ths of twofold 16ths	multiplying 1/4 by 1/(4·16) gives 1/16², and dividing further by 4 gives 1/(4·16²)	One form for all fractions.
+P056	en	multiplying 4ths of 16ths by itself gives threefold 16ths, and dividing further by 4 gives 4ths of threefold 16ths	multiplying 1/(4·16) by itself gives 1/16³, and dividing further by 4 gives 1/(4·16³)	One form for all fractions.
+P082	en	⟨N122⟩ parts times 80 parts against 168 parts times 288 parts	⟨N122⟩·80 against 168·288	One form for all fractions.
+P082	en	comparing 24 parts times 80 parts against 28⟨N123⟩8 parts times 440 parts	comparing 24·80 against 28⟨N123⟩8·440	One form for all fractions.
+P082	en	comparing 24 parts times 80 parts times 168 parts against 288 parts times 440 parts times 624 parts	comparing 24·80·168 against 288·440·624	One form for all fractions.
+P092	en	namely 2 parts of the 5th term, each part being 1/2 of 1/2 \Com{	namely 2/2² of the 5th term \Com{	One form for all fractions.
+P092	en	minus, under twice-repeated denominator 2, of the 5th term, ⟨Q007⟩ 2, which	minus 2/2² of the 5th term, ⟨Q007⟩ which	One form for all fractions.
+P092	en	4 of the 5th term under denominators 2 and 4 \Com{which equals 2 of the 5th term under denominators 2 and 2}	4/(2·4) of the 5th term \Com{which equals 2/2² of the 5th term}	One form for all fractions.
+P095	en	minus, under three-times-repeated denominator 2, of the 7th term, 2⟨Q015⟩4, plus	minus 2⟨Q015⟩4/2³ of the 7th term, plus	One form for all fractions.
+P095	en	minus, under four-times-repeated ⟨Q016⟩ denominator 2, 8 of the 9th term	minus ⟨Q016⟩ 8/2⁴ of the 9th term	One form for all fractions.
+P044	en	secondary second term	counterpart second term	One word for the terms with 又.
+P044	en	secondary third term	counterpart third term	One word for the terms with 又.
+P044	en	secondary fifth term	counterpart fifth term	One word for the terms with 又.
+P044	en	secondary third term	counterpart third term	One word for the terms with 又.
+P044	en	secondary third term	counterpart third term	One word for the terms with 又.
+P044	en	secondary fifth term	counterpart fifth term	One word for the terms with 又.
+P044	en	secondary third term	counterpart third term	One word for the terms with 又.
+P044	en	secondary fifth term	counterpart fifth term	One word for the terms with 又.
+P045	en	secondary second term	counterpart second term	One word for the terms with 又.
+P045	en	secondary second term	counterpart second term	One word for the terms with 又.
+P045	en	secondary third term	counterpart third term	One word for the terms with 又.
+P045	en	secondary third term	counterpart third term	One word for the terms with 又.
+P045	en	secondary third term	counterpart third term	One word for the terms with 又.
+P045	en	secondary fifth term	counterpart fifth term	One word for the terms with 又.
+P045	en	secondary third term	counterpart third term	One word for the terms with 又.
+P045	en	secondary fifth term	counterpart fifth term	One word for the terms with 又.
+P045	en	secondary third term	counterpart third term	One word for the terms with 又.
+P045	en	secondary fifth term	counterpart fifth term	One word for the terms with 又.
+P046	en	1 part in twofold 16ths	1/16²	One form for all fractions.
+P046	en	1 part in twofold 16ths	1/16²	One form for all fractions.
+P046	en	2 parts in twofold 16ths	2/16²	One form for all fractions.
+P046	en	1 part in threefold 16ths	1/16³	One form for all fractions.
+P046	en	16 parts in twofold 16ths	16/16²	One form for all fractions.
+P046	en	1 part in twofold 16ths	1/16²	One form for all fractions.
+P046	en	32 parts in threefold 16ths	32/16³	One form for all fractions.
+P046	en	1 part in threefold 16ths	1/16³	One form for all fractions.
+P046	en	16 parts in threefold 16ths	16/16³	One form for all fractions.
+P046	en	2 parts in threefold 16ths	2/16³	One form for all fractions.
+P046	en	1 part in fourfold 16ths	1/16⁴	One form for all fractions.
+P046	en	16 parts in twofold 16ths	16/16²	One form for all fractions.
+P046	en	48 parts in threefold 16ths	48/16³	One form for all fractions.
+P046	en	3 parts in threefold 16ths	3/16³	One form for all fractions.
+P046	en	1 part in fourfold 16ths	1/16⁴	One form for all fractions.
+P046	en	secondary third term	counterpart third term	One word for the terms with 又.
+P046	en	secondary fifth term	counterpart fifth term	One word for the terms with 又.
+P046	en	secondary third term	counterpart third term	One word for the terms with 又.
+P046	en	secondary fifth term	counterpart fifth term	One word for the terms with 又.
+P046	en	secondary first term	counterpart first term	One word for the terms with 又.
+P046	en	secondary third term	counterpart third term	One word for the terms with 又.
+P046	en	secondary fifth term	counterpart fifth term	One word for the terms with 又.
+P047	en	1 part in twofold 16ths	1/16²	One form for all fractions.
+P047	en	3 parts in threefold 16ths	3/16³	One form for all fractions.
+P047	en	3 parts in fourfold 16ths	3/16⁴	One form for all fractions.
+P047	en	1 part in fivefold 16ths	1/16⁵	One form for all fractions.
+P047	en	1 part in twofold 16ths	1/16²	One form for all fractions.
+P047	en	16 parts in threefold 16ths	16/16³	One form for all fractions.
+P047	en	48 parts in fourfold 16ths	48/16⁴	One form for all fractions.
+P047	en	48 parts in fivefold 16ths	48/16⁵	One form for all fractions.
+P047	en	1 part in fivefold 16ths	1/16⁵	One form for all fractions.
+P047	en	16 parts in fourfold 16ths	16/16⁴	One form for all fractions.
+P047	en	48 parts in fivefold 16ths	48/16⁵	One form for all fractions.
+P047	en	3 parts in fivefold 16ths	3/16⁵	One form for all fractions.
+P047	en	16 parts in threefold 16ths	16/16³	One form for all fractions.
+P047	en	64 parts in fourfold 16ths	64/16⁴	One form for all fractions.
+P047	en	96 parts in fivefold 16ths	96/16⁵	One form for all fractions.
+P047	en	4 parts in fivefold 16ths	4/16⁵	One form for all fractions.
+P047	en	1 part in twofold 16ths	1/16²	One form for all fractions.
+P047	en	1 part in twofold 16ths	1/16²	One form for all fractions.
+P048	en	1 part in threefold 16ths	1/16³	One form for all fractions.
+P048	en	4 parts in fourfold 16ths	4/16⁴	One form for all fractions.
+P048	en	6 parts in fivefold 16ths	6/16⁵	One form for all fractions.
+P048	en	4 parts in sixfold 16ths	4/16⁶	One form for all fractions.
+P048	en	1 part in threefold 16ths	1/16³	One form for all fractions.
+P048	en	1 part in fourfold 16ths	1/16⁴	One form for all fractions.
+P048	en	5 parts in fivefold 16ths	5/16⁵	One form for all fractions.
+P048	en	10 parts in sixfold 16ths	10/16⁶	One form for all fractions.
+P048	en	1 part in fourfold 16ths	1/16⁴	One form for all fractions.
+P048	en	1 part in fivefold 16ths	1/16⁵	One form for all fractions.
+P048	en	6 parts in sixfold 16ths	6/16⁶	One form for all fractions.
+P048	en	1 part in fivefold 16ths	1/16⁵	One form for all fractions.
+P048	en	1 part in sixfold 16ths	1/16⁶	One form for all fractions.
+P049	en	2 parts in 4ths of twofold 16ths	2/(4·16²)	One form for all fractions.
+P049	en	5 parts in 4ths of threefold 16ths	5/(4·16³)	One form for all fractions.
+P049	en	14 parts in 4ths of fourfold 16ths	14/(4·16⁴)	One form for all fractions.
+P049	en	42 parts in 4ths of fivefold 16ths	42/(4·16⁵)	One form for all fractions.
+P049	en	1 part in 4ths of 16ths	1/(4·16)	One form for all fractions.
+P049	en	secondary third term	counterpart third term	One word for the terms with 又.
+P050	en	1 part in 4ths of 16ths	1/(4·16)	One form for all fractions.
+P050	en	1 part in 4ths of 16ths	1/(4·16)	One form for all fractions.
+P050	en	1/2 of 1/4	1/(2·4)	One form for all fractions.
+P050	en	secondary third term	counterpart third term	One word for the terms with 又.
+P050	en	secondary fourth term	counterpart fourth term	One word for the terms with 又.
+P050	en	secondary fourth term	counterpart fourth term	One word for the terms with 又.
+P050	en	secondary sixth term	counterpart sixth term	One word for the terms with 又.
+P050	en	secondary fourth term	counterpart fourth term	One word for the terms with 又.
+P050	en	secondary sixth term	counterpart sixth term	One word for the terms with 又.
+P050	en	secondary fourth term	counterpart fourth term	One word for the terms with 又.
+P051	en	1 part in 4ths of 16ths	1/(4·16)	One form for all fractions.
+P051	en	1 part in 4ths of 16ths	1/(4·16)	One form for all fractions.
+P051	en	1 part in 4ths of 16ths	1/(4·16)	One form for all fractions.
+P051	en	1 part in 4ths of 16ths	1/(4·16)	One form for all fractions.
+P051	en	4 parts in 4ths of 16ths	4/(4·16)	One form for all fractions.
+P051	en	2 parts in twofold 16ths	2/16²	One form for all fractions.
+P051	en	1 part in threefold 16ths	1/16³	One form for all fractions.
+P051	en	1/2 of 1/4	1/(2·4)	One form for all fractions.
+P051	en	secondary third term	counterpart third term	One word for the terms with 又.
+P051	en	secondary fourth term	counterpart fourth term	One word for the terms with 又.
+P051	en	secondary fourth term	counterpart fourth term	One word for the terms with 又.
+P051	en	secondary fourth term	counterpart fourth term	One word for the terms with 又.
+P051	en	secondary sixth term	counterpart sixth term	One word for the terms with 又.
+P051	en	secondary fourth term	counterpart fourth term	One word for the terms with 又.
+P051	en	secondary sixth term	counterpart sixth term	One word for the terms with 又.
+P051	en	secondary fourth term	counterpart fourth term	One word for the terms with 又.
+P051	en	secondary sixth term	counterpart sixth term	One word for the terms with 又.
+P051	en	secondary fourth term	counterpart fourth term	One word for the terms with 又.
+P051	en	secondary sixth term	counterpart sixth term	One word for the terms with 又.
+P052	en	2 parts in 4ths of twofold 16ths	2/(4·16²)	One form for all fractions.
+P052	en	1 part in 4ths of threefold 16ths	1/(4·16³)	One form for all fractions.
+P052	en	1 part in 4ths of twofold 16ths	1/(4·16²)	One form for all fractions.
+P052	en	3 parts in 4ths of fourfold 16ths	3/(4·16⁴)	One form for all fractions.
+P052	en	1 part in 4ths of fivefold 16ths	1/(4·16⁵)	One form for all fractions.
+P052	en	1 part in 4ths of twofold 16ths	1/(4·16²)	One form for all fractions.
+P052	en	1 part in 4ths of threefold 16ths	1/(4·16³)	One form for all fractions.
+P052	en	4 parts in 4ths of fourfold 16ths	4/(4·16⁴)	One form for all fractions.
+P052	en	6 parts in 4ths of fivefold 16ths	6/(4·16⁵)	One form for all fractions.
+P052	en	1 part in 4ths of threefold 16ths	1/(4·16³)	One form for all fractions.
+P052	en	1 part in 4ths of 16ths	1/(4·16)	One form for all fractions.
+P052	en	1 part in 4ths of 16ths	1/(4·16)	One form for all fractions.
+P053	en	2 parts in 4ths of twofold 16ths	2/(4·16²)	One form for all fractions.
+P053	en	5 parts in 4ths of threefold 16ths	5/(4·16³)	One form for all fractions.
+P053	en	14 parts in 4ths of fourfold 16ths	14/(4·16⁴)	One form for all fractions.
+P053	en	42 parts in 4ths of fivefold 16ths	42/(4·16⁵)	One form for all fractions.
+P053	en	132 parts in 4ths of sixfold 16ths	132/(4·16⁶)	One form for all fractions.
+P053	en	1 part in 4ths of 16ths	1/(4·16)	One form for all fractions.
+P054	en	1 part in 4ths of 16ths	1/(4·16)	One form for all fractions.
+P055	en	2 parts in 4ths of twofold 16ths	2/(4·16²)	One form for all fractions.
+P055	en	1 part in 4ths of threefold 16ths	1/(4·16³)	One form for all fractions.
+P055	en	1 part in 4ths of 16ths	1/(4·16)	One form for all fractions.
+P055	en	1 part in 4ths of 16ths	1/(4·16)	One form for all fractions.
+P055	en	1 part in 4ths of 16ths	1/(4·16)	One form for all fractions.
+P055	en	1 part in 4ths of 16ths	1/(4·16)	One form for all fractions.
+P055	en	1 part in 4ths of 16ths	1/(4·16)	One form for all fractions.
+P056	en	2 parts in 4ths of twofold 16ths	2/(4·16²)	One form for all fractions.
+P056	en	1 part in 4ths of threefold 16ths	1/(4·16³)	One form for all fractions.
+P056	en	4 parts in 4ths of threefold 16ths	4/(4·16³)	One form for all fractions.
+P056	en	6 parts in 4ths of fourfold 16ths	6/(4·16⁴)	One form for all fractions.
+P056	en	6 parts in 4ths of fivefold 16ths	6/(4·16⁵)	One form for all fractions.
+P056	en	4 parts in 4ths of sixfold 16ths	4/(4·16⁶)	One form for all fractions.
+P066	en	1/4 of 1/16	1/(4·16)	One form for all fractions.
+P066	en	1/4 of 1/16 of 1/16	1/(4·16²)	One form for all fractions.
+P067	en	1/4 of three-times-repeated 1/16	1/(4·16³)	One form for all fractions.
+P067	en	1/4 of four-times-repeated 1/16	1/(4·16⁴)	One form for all fractions.
+P067	en	1/4 of five-times-repeated 1/16	1/(4·16⁵)	One form for all fractions.
+P067	en	1/4 of six-times-repeated 1/16	1/(4·16⁶)	One form for all fractions.
+P076	en	1/24 and then 1/80 of one part	1/24, and 1/80 of that: 1/(24·80)	One form for all fractions.
+P076	en	1/24, then 1/80 of one part, and then 1/168 of one part	1/24, 1/80 of that, and 1/168 of that: 1/(24·80·168)	One form for all fractions.
+P076	en	1/24 and then 1/80 of one part	1/24, and 1/80 of that: 1/(24·80)	One form for all fractions.
+P076	en	1/24, then 1/80 of one part, and then 1/168 of one part	1/24, 1/80 of that, and 1/168 of that: 1/(24·80·168)	One form for all fractions.
+P077	en	1/24, then 1/80 of one part, then 1/168 of one part, and then 1/288 of one part	1/24, 1/80 of that, 1/168 of that, and 1/288 of that: 1/(24·80·168·288)	One form for all fractions.
+P078	en	1/24, then 1/80 of one part, then 1/168 of one part, then 1/288 of one part, and then 1/440 of one part	1/24, 1/80 of that, 1/168 of that, 1/288 of that, and 1/440 of that: 1/(24·80·168·288·440)	One form for all fractions.
+P078	en	1/24, then 1/80 of one part, then 1/168 of one part, then 1/288 of one part, then 1/440 of one part, and then 1/624 of one part	1/24, 1/80 of that, 1/168 of that, 1/288 of that, 1/440 of that, and 1/624 of that: 1/(24·80·168·288·440·624)	One form for all fractions.
+P079	en	1/24, then 1/80 of one part, then 1/168 of one part, then 1/288 of one part, ⟨N115⟩ then 1/440 of one part, then 1/624 of one part, and then 1/840 of one part	1/24, 1/80 of that, 1/168 of that, 1/288 of that, ⟨N115⟩ 1/440 of that, 1/624 of that, and 1/840 of that: 1/(24·80·168·288·440·624·840)	One form for all fractions.
+P081	en	1/24 of 1/24	1/24²	One form for all fractions.
+P081	en	1/24 of 1/80	1/(24·80)	One form for all fractions.
+P081	en	1/24 of 1/80 of 1/24 of 1/80	1/(24·80·24·80)	One form for all fractions.
+P082	en	1/24 of 1/80 of 1/168	1/(24·80·168)	One form for all fractions.
+P082	en	1/24 of 1/80	1/(24·80)	One form for all fractions.
+P082	en	1/24 of 1/80 of 1/168 of 1/24 of 1/80	1/(24·80·168·24·80)	One form for all fractions.
+P082	en	1/24 of 1/80 of 1/168 of 1/24 of 1/80 of 1/168	1/(24·80·168·24·80·168)	One form for all fractions.
+P092	en	2 of the 5th term under twice-repeated denominator 2	2/2² of the 5th term	One form for all fractions.
+P093	en	4 of the 5th term under twice-repeated denominator 2	4/2² of the 5th term	One form for all fractions.
+P094	en	4 of the 7th term under three-times-repeated denominator 2	4/2³ of the 7th term	One form for all fractions.
+P094	en	12 of the 5th term under twice-repeated denominator 2	12/2² of the 5th term	One form for all fractions.
+P094	en	4 of the 7th term under three-times-repeated denominator 2	4/2³ of the 7th term	One form for all fractions.
+P094	en	12 of the 5th term under twice-repeated denominator 2	12/2² of the 5th term	One form for all fractions.
+P094	en	4 of the 7th term under three-times-repeated denominator 2	4/2³ of the 7th term	One form for all fractions.
+P094	en	12 of the 5th term under twice-repeated denominator 2	12/2² of the 5th term	One form for all fractions.
+P094	en	4 of the 7th term under three-times-repeated denominator 2	4/2³ of the 7th term	One form for all fractions.
+P095	en	24 of the 5th term under twice-repeated denominator 2	24/2² of the 5th term	One form for all fractions.
+P095	en	8 of the 7th term under three-times-repeated denominator 2	8/2³ of the 7th term	One form for all fractions.
+P095	en	18 of the 5th term under twice-repeated denominator 2	18/2² of the 5th term	One form for all fractions.
+P095	en	8 of the 9th term under four-times-repeated denominator 2	8/2⁴ of the 9th term	One form for all fractions.
+P095	en	42 of the 5th term under twice-repeated denominator 2	42/2² of the 5th term	One form for all fractions.
+P095	en	32 of the 7th term under three-times-repeated denominator 2	32/2³ of the 7th term	One form for all fractions.
+P095	en	8 of the 9th term under four-times-repeated denominator 2	8/2⁴ of the 9th term	One form for all fractions.
+P095	en	2 of the 5th term under twice-repeated denominator 2	2/2² of the 5th term	One form for all fractions.
+P095	en	40 of the 5th term under twice-repeated denominator 2	40/2² of the 5th term	One form for all fractions.
+P095	en	32 of the 7th term under three-times-repeated denominator 2	32/2³ of the 7th term	One form for all fractions.
+P095	en	8 of the 9th term under four-times-repeated denominator 2	8/2⁴ of the 9th term	One form for all fractions.
+P095	en	40 of the 5th term under twice-repeated denominator 2	40/2² of the 5th term	One form for all fractions.
+P095	en	32 of the 7th term under three-times-repeated denominator 2	32/2³ of the 7th term	One form for all fractions.
+P106	en	1/2 and then 1/12 of one part	1/2, and 1/12 of that: 1/(2·12)	One form for all fractions.
+P107	en	1/2, then 1/12 of one part, and then 1/30 of one part	1/2, 1/12 of that, and 1/30 of that: 1/(2·12·30)	One form for all fractions.
+P107	en	1/2, then 1/12 of one part, then ⟨Q052⟩ 1/30 of one part, and then 1/56 of one part	1/2, 1/12 of that, ⟨Q052⟩ 1/30 of that, and 1/56 of that: 1/(2·12·30·56)	One form for all fractions.
+P108	en	1/2, then 1/12 of one part, then 1/30 of one part, then 1/56 of one part, and then 1/90 of one part	1/2, 1/12 of that, 1/30 of that, 1/56 of that, and 1/90 of that: 1/(2·12·30·56·90)	One form for all fractions.
+P108	en	1/2, then 1/12 of one part, then 1/30 of one part, then 1/56 of one part, then 1/90 of one part, and then 1/132 of one part	1/2, 1/12 of that, 1/30 of that, 1/56 of that, 1/90 of that, and 1/132 of that: 1/(2·12·30·56·90·132)	One form for all fractions.
+P109	en	1/2, then 1/12 of one part, then 1/30 of one part, then 1/56 of one part, then 1/90 of one part, then 1/132 of one part, and then 1/182 of one part	1/2, 1/12 of that, 1/30 of that, 1/56 of that, 1/90 of that, 1/132 of that, and 1/182 of that: 1/(2·12·30·56·90·132·182)	One form for all fractions.
+P110	en	1/2, then 1/12 of one part, then 1/30 of one part, then 1/56 of one part, then 1/90 of one part, then 1/132 of one part, then 1/182 of one part, and then 1/240 of one part	1/2, 1/12 of that, 1/30 of that, 1/56 of that, 1/90 of that, 1/132 of that, 1/182 of that, and 1/240 of that: 1/(2·12·30·56·90·132·182·240)	One form for all fractions.
+P072	table N093 zh	一〇九九九八七〇〇〇〇〇九九〇〇〇〇〇〇〇〇少	一〇九九九八九〇〇〇〇〇九九〇〇〇〇〇〇〇〇少	Our own error, not the woodblock: the 7th figure is a 九 whose left stroke is worn.
+P072	table N093 en	-1,099,987,000,009,900,000,000	-1,099,989,000,009,900,000,000	Follows the corrected reading.
+P072	table N094 zh	一七六三五二〇二八五六六八四〇七五五五九七五〇〇〇〇〇〇〇〇〇〇〇	一七六三五二〇二八五六六八四〇七五五五五七五〇〇〇〇〇〇〇〇〇〇〇	Our own error, not the woodblock: the 20th figure is a damaged 五, not 九.
+P072	table N094 zh (2 places)	一七六三六六六九四八八五三九六三六六八四〇七五五五五五七五〇〇〇多	一七六三六六六九四八八五三九六三六六八四〇七五五五五五五七五〇〇〇多	Our own error, not the woodblock: the picture has six 五, we typed five.
+P072	table N094 zh (2 places)	一七九三六六九九四八八五三九六三六六八四〇七五五五五五七五〇〇〇多	一七六三六六六九四八八五三九六三六六八四〇七五五五五五五七五〇〇〇多	Our own error, not the woodblock: the picture has 六 in the 3rd and 7th place and six 五.
+P072	table N094 en	176,352,028,566,840,755,597,500,000,000,000	176,352,028,566,840,755,557,500,000,000,000	Follows the corrected reading.
+P072	table N094 en (2 places)	+17,636,669,488,539,636,684,075,555,575,000	+176,366,694,885,396,366,840,755,555,575,000	Follows the picture.
+P072	table N094 en (2 places)	+17,936,699,488,539,636,684,075,555,575,000	+176,366,694,885,396,366,840,755,555,575,000	Follows the picture.
+P071	table N090 en	| Entry 6 | -4,609,025,	| Entry 6 | +4,609,025,	The Chinese stays as printed; the English gives what is right (see the note). Entry 5 less a minus number is plus.
+P073	table N096 en	| Add (10th term) | -29,561,326,	| Add (10th term) | +29,561,326,	The Chinese stays as printed; the English gives what is right (see the note). Entry 5 is the sum with a plus number.
+P073	table N097 zh	一六二一〇三三九七六八〇六一九四一四九四九七三	一六二一〇三三九七六八〇六一九四一四五四九七三	Our own error, not the woodblock: the 19th figure is a damaged 五 (top stroke gone), as in the row of Entry 4 above; it was read as 九. Calculation: 5.
+P073	table N097 en	-162,103,397,680,619,414,949,730	-162,103,397,680,619,414,549,730	Follows the corrected reading.
+P073	table N097 en	| Subtract (12th term) | -162,098,	| Subtract (12th term) | +162,098,	The Chinese stays as printed; the English gives what is right (see the note). Entry 6 is Entry 5 less a plus number.
+P099	table Q026 en	-339,223,300,000,000	-339,223,500,000,000	The Chinese stays as printed; the English gives what is right (see the note). 1,650 × 205,590,000,000 = 339,223,500,000,000.
+P100	table Q029 en	| 0 | 100 | -1,650 | -10,560 |	| 0 | 100 | -1,650 | +10,560 |	The Chinese stays as printed; the English gives what is right (see the note). The 7th-term number is plus.
+P100	table Q029 en (2 places)	| 0 | 100 | -165 |	| 0 | 100 | -1,650 |	The Chinese stays as printed; the English gives what is right (see the note). The 5th-term number is -1,650.
+P100	table Q030 en	| -72,800 | 51,200 |	| -72,800 | +51,200 |	The Chinese stays as printed; the English gives what is right (see the note). The sign 多 is missing.
+P101	table Q032 en	| Entry 1 | +6,406,400 | +7,280,000 |	| Entry 1 | +6,406,400 | -7,280,000 |	The Chinese stays as printed; the English gives what is right (see the note). 100 × (-72,800).
+P101	table Q033 en	+14,549,383,384,926,960,000	+14,549,383,384,936,960,000	The Chinese stays as printed; the English gives what is right (see the note). Sum of the two rows above.
+P102	table Q035 en (8 places)	100,000 (printed; expected 1,000,000)	1,000,000	The Chinese stays as printed; the English gives what is right (see the note). 1,000 × 1,000.
+P102	table Q036 en	-69,513,048,000,000 (printed; expected -695,130,480,000,000)	-695,130,480,000,000	The Chinese stays as printed; the English gives what is right (see the note). 16,665,000 × 41,712,000.
+P102	table Q036 en	+69,513,688,640,000 (from row 2 shift; exact +695,131,120,640,000)	+695,131,120,640,000	The Chinese stays as printed; the English gives what is right (see the note). The print carries on the missing zero of the second row.
+P102	table Q036 en	+12,588,772,517,488,640,000 (from row 2 shift; exact +12,589,398,134,920,640,000)	+12,589,398,134,920,640,000	The Chinese stays as printed; the English gives what is right (see the note). The print carries on the missing zero of the second row.
+P102	table Q036 en	+26,166,411,128,717,488,640,000 (from row 2 shift; exact +26,166,411,754,334,920,640,000)	+26,166,411,754,334,920,640,000	The Chinese stays as printed; the English gives what is right (see the note). The print carries on the missing zero of the second row.
+P102	table Q036 en (4 places)	+8,818,077,603,192,717,488,640,000 (from row 2 shift; exact +8,818,077,603,818,334,920,640,000)	+8,818,077,603,818,334,920,640,000	The Chinese stays as printed; the English gives what is right (see the note). The print carries on the missing zero of the second row.
+P103	table Q039 en	+627,547,479,455,452,559,864,743,310,800,000 (printed plus; expected -627,547,479,455,452,559,864,743,310,800,000)	-627,547,479,455,452,559,864,743,310,800,000	The Chinese stays as printed; the English gives what is right (see the note). A minus number less a plus number.
+P104	table Q041 en	-1,666,665,000,000,000 (printed minus; expected +1,666,665,000,000,000)	+1,666,665,000,000,000	The Chinese stays as printed; the English gives what is right (see the note). 10,000 × 166,666,500,000.
+P104	table Q043 en	+88,180,776,031,927,174,886,400,000,000,000,000	+88,180,776,038,183,349,206,400,000,000,000,000	The Chinese stays as printed; the English gives what is right (see the note). The print goes on with the wrong number of Q036.
+P104	table Q043 en (4 places)	+88,183,395,055,474,628,149,063,492,064,000,000	+88,183,395,061,730,802,469,063,492,064,000,000	The Chinese stays as printed; the English gives what is right (see the note). The print goes on with the wrong number of Q036.
+P105	table Q044 en	-7,274,914,022,633,991,928,128,000,000,000,000,000	-7,274,914,023,150,126,309,528,000,000,000,000,000	The Chinese stays as printed; the English gives what is right (see the note). The print goes on with the wrong number of Q036.
+P105	table Q044 en	-7,274,995,605,002,674,244,410,300,192,400,000,000	-7,274,995,605,518,808,625,810,300,192,400,000,000	The Chinese stays as printed; the English gives what is right (see the note). The print goes on with the wrong number of Q036.
+P105	table Q044 en	+136,603,896,240,579,385,791,924,000,000,000,000,000,000 (printed 1366...; expected +133,603,896,240,579,385,791,924,000,000,000,000,000,000)	+133,603,896,240,579,385,791,924,000,000,000,000,000,000	The Chinese stays as printed; the English gives what is right (see the note). The third figure is 六 for 三.
+P105	table Q044 en (3 places)	-133,611,171,236,184,388,466,168,410,300,192,400,000,000	-133,611,171,236,184,904,600,549,810,300,192,400,000,000	The Chinese stays as printed; the English gives what is right (see the note). The print goes on with the wrong number of Q036.
+P105	table Q045 en	+286,631,612,491,779,281,968,243,200,000,000,000,000	+286,631,612,512,114,976,595,403,200,000,000,000,000	The Chinese stays as printed; the English gives what is right (see the note). The print goes on with the wrong number of Q036.
+P105	table Q045 en	+286,633,209,697,337,567,936,686,914,209,600,000,000	+286,633,209,717,673,262,563,846,914,209,600,000,000	The Chinese stays as printed; the English gives what is right (see the note). The print goes on with the wrong number of Q036.
+P105	table Q045 en	-13,226,785,727,817,359,192,400,476,000,000,000,000,000,000 (printed ...9192400476...; expected -13,226,785,727,817,359,193,400,476,000,000,000,000,000,000)	-13,226,785,727,817,359,193,400,476,000,000,000,000,000,000	The Chinese stays as printed; the English gives what is right (see the note). The 20th figure is 二 for 三.
+P105	table Q045 en	+13,227,072,361,027,056,530,968,412,686,914,209,600,000,000	+13,227,072,361,027,076,866,663,039,846,914,209,600,000,000	The Chinese stays as printed; the English gives what is right (see the note). The print goes on with the wrong number of Q036.
+P105	table Q045 en (2 places)	+146,825,410,039,739,845,665,361,178,012,686,914,209,600,000,000	+146,825,410,039,739,845,685,696,872,639,846,914,209,600,000,000	The Chinese stays as printed; the English gives what is right (see the note). The print goes on with the wrong number of Q036.
+P105	table Q046 en	-7,185,432,580,155,593,827,412,025,600,000,000,000,000	-7,185,432,580,665,379,755,920,805,600,000,000,000,000	The Chinese stays as printed; the English gives what is right (see the note). The print goes on with the wrong number of Q036.
+P105	table Q046 en	-7,185,454,664,762,866,538,110,390,510,031,080,000,000	-7,185,454,665,272,652,466,619,170,510,031,080,000,000	The Chinese stays as printed; the English gives what is right (see the note). The print goes on with the wrong number of Q036.
+P105	table Q046 en	-630,263,525,385,161,928,432,070,791,790,510,031,080,000,000	-630,263,525,385,162,438,217,999,300,570,510,031,080,000,000	The Chinese stays as printed; the English gives what is right (see the note). The print goes on with the wrong number of Q036.
+P105	table Q046 en	-16,957,437,396,257,638,711,248,321,279,591,790,510,031,080,000,000	-16,957,437,396,257,638,711,758,107,208,100,570,510,031,080,000,000	The Chinese stays as printed; the English gives what is right (see the note). The print goes on with the wrong number of Q036.
+P105	table Q046 en	-122,354,448,412,740,771,844,309,895,754,387,591,790,510,031,080,000,000	-122,354,448,412,740,771,844,310,405,540,316,100,570,510,031,080,000,000	The Chinese stays as printed; the English gives what is right (see the note). The print goes on with the wrong number of Q036.
+P112	table Q067 zh	（一二、三〇、一二）九率	（一二、一二、三〇）九率	Our own error, not the woodblock: the denominators over the term stand in this order in the picture (the product is the same).
+P112	table Q067 zh	（一二、三〇、一二、三〇、五六）十三率	（一二、三〇、五六、一二、三〇）十三率	Our own error, not the woodblock: the denominators over the term stand in this order in the picture (the product is the same).
+P112	table Q067 zh	（一二、三〇、一二、三〇、五六、九〇）十五率	（一二、三〇、五六、九〇、一二、三〇）十五率	Our own error, not the woodblock: the denominators over the term stand in this order in the picture (the product is the same).
+P112	table Q067 zh	（一二、三〇、一二、三〇、五六、九〇、一三二）十七率	（一二、三〇、五六、九〇、一三二、一二、三〇）十七率	Our own error, not the woodblock: the denominators over the term stand in this order in the picture (the product is the same).
+P112	table Q067 en	(denom. 12*30*12) 9th	(denom. 12*12*30) 9th	Follows the order in the picture.
+P112	table Q067 en	(denom. 12*30*12*30*56) 13th	(denom. 12*30*56*12*30) 13th	Follows the order in the picture.
+P112	table Q067 en	(denom. 12*30*12*30*56*90) 15th	(denom. 12*30*56*90*12*30) 15th	Follows the order in the picture.
+P112	table Q067 en	(denom. 12*30*12*30*56*90*132) 17th	(denom. 12*30*56*90*132*12*30) 17th	Follows the order in the picture.
+P113	table Q068 zh	（一二、三〇、五六、一二）十一率	（一二、一二、三〇、五六）十一率	Our own error, not the woodblock: the denominators over the term stand in this order in the picture (the product is the same).
+P113	table Q068 zh	（一二、三〇、五六、一二、三〇）十三率	（一二、三〇、一二、三〇、五六）十三率	Our own error, not the woodblock: the denominators over the term stand in this order in the picture (the product is the same).
+P113	table Q068 zh	（一二、五六、一二、三〇、五六、九〇）十七率	（一二、三〇、五六、九〇、一二、三〇、五六）十七率	Our own error, not the woodblock: the picture has seven denominators, none is missing.
+P113	table Q068 en	(denom. 12*30*56*12) 11th	(denom. 12*12*30*56) 11th	Follows the order in the picture.
+P113	table Q068 en	(denom. 12*30*56*12*30) 13th	(denom. 12*30*12*30*56) 13th	Follows the order in the picture.
+P113	table Q068 en	(denom. 12*56*12*30*56*90; printed omitting 30, expected 12*30*56*12*30*56*90) 17th	(denom. 12*30*56*90*12*30*56) 17th	Follows the order in the picture.
+P113	table Q068 en	+985 1/2 (printed; expected +685 1/2)	+685 1/2	The Chinese stays as printed; the English gives what is right (see the note). 九 for 六; Q064 has 685 1/2.
+P113	table Q069 zh	（一二、三〇、五六、九〇、一二）十三率	（一二、一二、三〇、五六、九〇）十三率	Our own error, not the woodblock: the denominators over the term stand in this order in the picture (the product is the same).
+P113	table Q069 zh	（一二、三〇、五六、九〇、一二、三〇）十五率	（一二、三〇、一二、三〇、五六、九〇）十五率	Our own error, not the woodblock: the denominators over the term stand in this order in the picture (the product is the same).
+P113	table Q069 zh	（一二、五六、一二、三〇、五六、九〇）十七率	（一二、三〇、五六、一二、三〇、五六、九〇）十七率	Our own error, not the woodblock: the picture has seven denominators, none is missing.
+P113	table Q069 en	(denom. 12*30*56*90*12) 13th	(denom. 12*12*30*56*90) 13th	Follows the order in the picture.
+P113	table Q069 en	(denom. 12*30*56*90*12*30) 15th	(denom. 12*30*12*30*56*90) 15th	Follows the order in the picture.
+P113	table Q069 en	(denom. 12*56*12*30*56*90; printed stack, expected 12*30*56*90*12*30*56) 17th	(denom. 12*30*56*12*30*56*90) 17th	Follows the order in the picture.
+P113	table Q069 en	576 (printed without minus; expected -576)	-576	The Chinese stays as printed; the English gives what is right (see the note). The sign 少 is missing.
+P113	table Q070 zh	（一二、三〇、五六、九〇、一三二、一二）十五率	（一二、一二、三〇、五六、九〇、一三二）十五率	Our own error, not the woodblock: the denominators over the term stand in this order in the picture (the product is the same).
+P113	table Q070 zh	（一二、三〇、五六、九〇、一三二、一二、三〇）十七率	（一二、三〇、一二、三〇、五六、九〇、一三二）十七率	Our own error, not the woodblock: the denominators over the term stand in this order in the picture (the product is the same).
+P113	table Q070 en	(denom. 12*30*56*90*132*12) 15th	(denom. 12*12*30*56*90*132) 15th	Follows the order in the picture.
+P113	table Q070 en	(denom. 12*30*56*90*132*12*30) 17th	(denom. 12*30*12*30*56*90*132) 17th	Follows the order in the picture.
+P114	table Q071 zh	（一二、三〇、五六、九〇、一三二、一八二、一二）十七率	（一二、一二、三〇、五六、九〇、一三二、一八二）十七率	Our own error, not the woodblock: the denominators over the term stand in this order in the picture (the product is the same).
+P114	table Q071 en	(denom. 12*30*56*90*132*182*12) 17th	(denom. 12*12*30*56*90*132*182) 17th	Follows the order in the picture.
+P114	table Q072 en (3 places)	+567 (printed; expected +576)	+576	The Chinese stays as printed; the English gives what is right (see the note). 六七 for 七六.
+P114	table Q072 en	Add | == 1 (extraneous; expected blank) |	Add | == — |	The Chinese stays as printed; the English gives what is right (see the note). The 一 belongs to nothing.
+P114	table Q072 en	+51,840 (printed; expected +518,400)	+518,400	The Chinese stays as printed; the English gives what is right (see the note). One 〇 is missing.
+P084	table N130 zh	| 三率一 | 二四 五率 二少 | 又三率一 |	| 三率一 | （二四）五率 二少 | 又三率一 |	二四 stands small above 五率: it is the divisor.
+P084	table N130 en	| Leading proportional | Second-column term (divisor: 24) | Auxiliary root proportional |	| First column | Second column: 1/24 of each term | Counterpart series |	Heads as the text names the columns; 又 is "counterpart"; the double line is an equals sign.
+P084	table N130 en	| 3rd term: 1 | 5th term (divisor 24): -2 | Also 3rd term: 1 |	| 3rd term: 1 | 5th term: -2 | Counterpart 3rd term: 1 |	Heads as the text names the columns; 又 is "counterpart"; the double line is an equals sign.
+P084	table N130 en	| 12th term: 1 | 14th term (divisor 24): -11 | Also 12th term: 1 |	| 12th term: 1 | 14th term: -11 | Counterpart 12th term: 1 |	Heads as the text names the columns; 又 is "counterpart"; the double line is an equals sign.
+P084	table N130 en	| 14th term: 1 | 16th term (divisor 24): -2 | ════════ Also 14th term: 1 |	| 14th term: 1 | 16th term: -2 | = Counterpart 14th term: 1 |	Heads as the text names the columns; 又 is "counterpart"; the double line is an equals sign.
+P084	table N130 en	| | -11 | |	| | 16th term: -11 | |	Heads as the text names the columns; 又 is "counterpart"; the double line is an equals sign.
+P084	table N130 en	| 14th term: 1 | 16th term (divisor 24): -13 | ════════ Also 14th term: 1 |	| 14th term: 1 | 16th term: -13 | = Counterpart 14th term: 1 |	Heads as the text names the columns; 又 is "counterpart"; the double line is an equals sign.
+P084	table N130 en	| 3rd term: 1 | | Also 3rd term: 1 |	| 3rd term: 1 | | Counterpart 3rd term: 1 |	Heads as the text names the columns; 又 is "counterpart"; the double line is an equals sign.
+P084	table N130 en	| 14th term: 1 | | Also 14th term: 1 |	| 14th term: 1 | | Counterpart 14th term: 1 |	Heads as the text names the columns; 又 is "counterpart"; the double line is an equals sign.
+P084	table N130 en	| 16th term: 1 | | ════════ Also 16th term: 1 |	| 16th term: 1 | | = Counterpart 16th term: 1 |	Heads as the text names the columns; 又 is "counterpart"; the double line is an equals sign.
+P071	table N090 en	14th term (divisor: 4 × 16 × 16 × 16 × 16 × 16)	1/(4·16⁵) of the 14th term	Same form of the fraction in the heads of the tables.
+P071	table N091 en	16th term (divisor: 4 × 16 × 16 × 16 × 16 × 16 × 16)	1/(4·16⁶) of the 16th term	Same form of the fraction in the heads of the tables.
+P072	table N093 en	6th term (divisor: 4 × 16)	1/(4·16) of the 6th term	Same form of the fraction in the heads of the tables.
+P072	table N093 en	8th term (divisor: 4 × 16 × 16)	1/(4·16²) of the 8th term	Same form of the fraction in the heads of the tables.
+P072	table N094 en	10th term (divisor: 4 × 16 × 16 × 16)	1/(4·16³) of the 10th term	Same form of the fraction in the heads of the tables.
+P073	table N095 en	12th term (divisor: 4 × 16 × 16 × 16 × 16)	1/(4·16⁴) of the 12th term	Same form of the fraction in the heads of the tables.
+P073	table N096 en	14th term (divisor: 4 × 16 × 16 × 16 × 16 × 16)	1/(4·16⁵) of the 14th term	Same form of the fraction in the heads of the tables.
+P073	table N097 en	16th term (divisor: 4 × 16 × 16 × 16 × 16 × 16 × 16)	1/(4·16⁶) of the 16th term	Same form of the fraction in the heads of the tables.
+P097	table Q022 en (2 places)	3rd term (divisor: 2)	1/2 of the 3rd term	Same form of the fraction in the heads of the tables.
+P097	table Q022 en (2 places)	5th term (divisor: 2 × 2)	1/2² of the 5th term	Same form of the fraction in the heads of the tables.
+P097	table Q022 en (2 places)	7th term (divisor: 2 × 2 × 2)	1/2³ of the 7th term	Same form of the fraction in the heads of the tables.
+P097	table Q022 en (2 places)	9th term (divisor: 2 × 2 × 2 × 2)	1/2⁴ of the 9th term	Same form of the fraction in the heads of the tables.
+P097	table Q022 en (2 places)	11th term (divisor: 2 × 2 × 2 × 2 × 2)	1/2⁵ of the 11th term	Same form of the fraction in the heads of the tables.
+P097	table Q022 en (2 places)	13th term (divisor: 2 × 2 × 2 × 2 × 2 × 2)	1/2⁶ of the 13th term	Same form of the fraction in the heads of the tables.
+P097	table Q022 en (2 places)	15th term (divisor: 2 × 2 × 2 × 2 × 2 × 2 × 2)	1/2⁷ of the 15th term	Same form of the fraction in the heads of the tables.
+P097	table Q022 en (2 places)	17th term (divisor: 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2)	1/2⁸ of the 17th term	Same form of the fraction in the heads of the tables.
+P098	table Q025 en	3rd term (divisor: 2)	1/2 of the 3rd term	Same form of the fraction in the heads of the tables.
+P098	table Q025 en	5th term (divisor: 2 × 2)	1/2² of the 5th term	Same form of the fraction in the heads of the tables.
+P098	table Q025 en	7th term (divisor: 2 × 2 × 2)	1/2³ of the 7th term	Same form of the fraction in the heads of the tables.
+P098	table Q025 en	9th term (divisor: 2 × 2 × 2 × 2)	1/2⁴ of the 9th term	Same form of the fraction in the heads of the tables.
+P098	table Q025 en	11th term (divisor: 2 × 2 × 2 × 2 × 2)	1/2⁵ of the 11th term	Same form of the fraction in the heads of the tables.
+P099	table Q026 en	13th term (divisor: 2 × 2 × 2 × 2 × 2 × 2)	1/2⁶ of the 13th term	Same form of the fraction in the heads of the tables.
+P099	table Q026 en	15th term (divisor: 2 × 2 × 2 × 2 × 2 × 2 × 2)	1/2⁷ of the 15th term	Same form of the fraction in the heads of the tables.
+P099	table Q026 en	17th term (divisor: 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2)	1/2⁸ of the 17th term	Same form of the fraction in the heads of the tables.
+P099	table Q027 en	3rd term (divisor: 2)	1/2 of the 3rd term	Same form of the fraction in the heads of the tables.
+P099	table Q027 en	5th term (divisor: 2 × 2)	1/2² of the 5th term	Same form of the fraction in the heads of the tables.
+P099	table Q027 en	7th term (divisor: 2 × 2 × 2)	1/2³ of the 7th term	Same form of the fraction in the heads of the tables.
+P099	table Q027 en	9th term (divisor: 2 × 2 × 2 × 2)	1/2⁴ of the 9th term	Same form of the fraction in the heads of the tables.
+P099	table Q027 en	11th term (divisor: 2 × 2 × 2 × 2 × 2)	1/2⁵ of the 11th term	Same form of the fraction in the heads of the tables.
+P099	table Q028 en	13th term (divisor: 2 × 2 × 2 × 2 × 2 × 2)	1/2⁶ of the 13th term	Same form of the fraction in the heads of the tables.
+P099	table Q028 en	15th term (divisor: 2 × 2 × 2 × 2 × 2 × 2 × 2)	1/2⁷ of the 15th term	Same form of the fraction in the heads of the tables.
+P099	table Q028 en	17th term (divisor: 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2)	1/2⁸ of the 17th term	Same form of the fraction in the heads of the tables.
+P100	table Q029 en	3rd term (divisor: 2)	1/2 of the 3rd term	Same form of the fraction in the heads of the tables.
+P100	table Q029 en	5th term (divisor: 2 × 2)	1/2² of the 5th term	Same form of the fraction in the heads of the tables.
+P100	table Q029 en	7th term (divisor: 2 × 2 × 2)	1/2³ of the 7th term	Same form of the fraction in the heads of the tables.
+P100	table Q029 en	9th term (divisor: 2 × 2 × 2 × 2)	1/2⁴ of the 9th term	Same form of the fraction in the heads of the tables.
+P100	table Q029 en	11th term (divisor: 2 × 2 × 2 × 2 × 2)	1/2⁵ of the 11th term	Same form of the fraction in the heads of the tables.
+P100	table Q030 en	13th term (divisor: 2 × 2 × 2 × 2 × 2 × 2)	1/2⁶ of the 13th term	Same form of the fraction in the heads of the tables.
+P100	table Q030 en	15th term (divisor: 2 × 2 × 2 × 2 × 2 × 2 × 2)	1/2⁷ of the 15th term	Same form of the fraction in the heads of the tables.
+P100	table Q030 en	17th term (divisor: 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2)	1/2⁸ of the 17th term	Same form of the fraction in the heads of the tables.
+P101	table Q032 en	11th term (divisor: 2 × 2 × 2 × 2 × 2)	1/2⁵ of the 11th term	Same form of the fraction in the heads of the tables.
+P101	table Q032 en	13th term (divisor: 2 × 2 × 2 × 2 × 2 × 2)	1/2⁶ of the 13th term	Same form of the fraction in the heads of the tables.
+P101	table Q033 en	15th term (divisor: 2 × 2 × 2 × 2 × 2 × 2 × 2)	1/2⁷ of the 15th term	Same form of the fraction in the heads of the tables.
+P101	table Q033 en	17th term (divisor: 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2)	1/2⁸ of the 17th term	Same form of the fraction in the heads of the tables.
+P102	table Q035 en	(denom. 2^2 = 4) 5th term	1/2² of the 5th term	Same form of the fraction in the heads of the tables.
+P102	table Q035 en	(denom. 2^3 = 8) 7th term	1/2³ of the 7th term	Same form of the fraction in the heads of the tables.
+P102	table Q035 en	(denom. 2) 3rd term	1/2 of the 3rd term	Same form of the fraction in the heads of the tables.
+P102	table Q036 en	(denom. 2^4 = 16) 9th term	1/2⁴ of the 9th term	Same form of the fraction in the heads of the tables.
+P102	table Q036 en	(denom. 2^5 = 32) 11th term	1/2⁵ of the 11th term	Same form of the fraction in the heads of the tables.
+P102	table Q037 en	(denom. 2^6 = 64) 13th term	1/2⁶ of the 13th term	Same form of the fraction in the heads of the tables.
+P103	table Q038 en	(denom. 2^7 = 128) 15th term	1/2⁷ of the 15th term	Same form of the fraction in the heads of the tables.
+P103	table Q039 en	(denom. 2^8 = 256) 17th term	1/2⁸ of the 17th term	Same form of the fraction in the heads of the tables.
+P104	table Q041 en	(denom. 2^2 = 4) 5th term	1/2² of the 5th term	Same form of the fraction in the heads of the tables.
+P104	table Q041 en	(denom. 2^3 = 8) 7th term	1/2³ of the 7th term	Same form of the fraction in the heads of the tables.
+P104	table Q042 en	(denom. 2^4 = 16) 9th term	1/2⁴ of the 9th term	Same form of the fraction in the heads of the tables.
+P104	table Q043 en	(denom. 2^5 = 32) 11th term	1/2⁵ of the 11th term	Same form of the fraction in the heads of the tables.
+P105	table Q044 en	(denom. 2^6 = 64) 13th term	1/2⁶ of the 13th term	Same form of the fraction in the heads of the tables.
+P105	table Q045 en	(denom. 2^7 = 128) 15th term	1/2⁷ of the 15th term	Same form of the fraction in the heads of the tables.
+P105	table Q046 en	(denom. 2^8 = 256) 17th term	1/2⁸ of the 17th term	Same form of the fraction in the heads of the tables.
+P111	table Q064 en	(denom. 1) 5th term	5th term	Same form of the fraction in the heads of the tables.
+P111	table Q064 en	(denom. 12) 5th term	1/12 of the 5th term	Same form of the fraction in the heads of the tables.
+P111	table Q064 en	(denom. 12*30) 7th term	1/(12·30) of the 7th term	Same form of the fraction in the heads of the tables.
+P111	table Q064 en	(denom. 12*30*56) 9th term	1/(12·30·56) of the 9th term	Same form of the fraction in the heads of the tables.
+P111	table Q064 en	(denom. 12*30*56*90) 11th term	1/(12·30·56·90) of the 11th term	Same form of the fraction in the heads of the tables.
+P111	table Q064 en	(denom. 12*30*56*90*132) 13th term	1/(12·30·56·90·132) of the 13th term	Same form of the fraction in the heads of the tables.
+P111	table Q064 en	(denom. 12*30*56*90*132*182) 15th term	1/(12·30·56·90·132·182) of the 15th term	Same form of the fraction in the heads of the tables.
+P111	table Q064 en	(denom. 12) 7th term	1/12 of the 7th term	Same form of the fraction in the heads of the tables.
+P111	table Q064 en	(denom. 12*30) 9th term	1/(12·30) of the 9th term	Same form of the fraction in the heads of the tables.
+P111	table Q064 en	(denom. 12*30*56) 11th term	1/(12·30·56) of the 11th term	Same form of the fraction in the heads of the tables.
+P111	table Q064 en	(denom. 12*30*56*90) 13th term	1/(12·30·56·90) of the 13th term	Same form of the fraction in the heads of the tables.
+P111	table Q064 en	(denom. 12*30*56*90*132) 15th term	1/(12·30·56·90·132) of the 15th term	Same form of the fraction in the heads of the tables.
+P111	table Q064 en	(denom. 12*30*56*90*132*182) 17th term	1/(12·30·56·90·132·182) of the 17th term	Same form of the fraction in the heads of the tables.
+P112	table Q067 en (6 places)	(denom. 12*30) 7th term	1/(12·30) of the 7th term	Same form of the fraction in the heads of the tables.
+P112	table Q067 en (2 places)	(denom. 12*30*56) 9th term	1/(12·30·56) of the 9th term	Same form of the fraction in the heads of the tables.
+P112	table Q067 en (2 places)	(denom. 12*30*56*90) 11th term	1/(12·30·56·90) of the 11th term	Same form of the fraction in the heads of the tables.
+P112	table Q067 en (2 places)	(denom. 12*30*56*90*132) 13th term	1/(12·30·56·90·132) of the 13th term	Same form of the fraction in the heads of the tables.
+P112	table Q067 en (2 places)	(denom. 12*30*56*90*132*182) 15th term	1/(12·30·56·90·132·182) of the 15th term	Same form of the fraction in the heads of the tables.
+P112	table Q067 en (2 places)	(denom. 12*30*56*90*132*182*240) 17th term	1/(12·30·56·90·132·182·240) of the 17th term	Same form of the fraction in the heads of the tables.
+P112	table Q067 en	(denom. 12) 5th term	1/12 of the 5th term	Same form of the fraction in the heads of the tables.
+P112	table Q067 en	(denom. 12*12*30) 9th term	1/(12²·30) of the 9th term	Same form of the fraction in the heads of the tables.
+P112	table Q067 en	(denom. 12*30*12*30) 11th term	1/(12·30·12·30) of the 11th term	Same form of the fraction in the heads of the tables.
+P112	table Q067 en	(denom. 12*30*56*12*30) 13th term	1/(12·30·56·12·30) of the 13th term	Same form of the fraction in the heads of the tables.
+P112	table Q067 en	(denom. 12*30*56*90*12*30) 15th term	1/(12·30·56·90·12·30) of the 15th term	Same form of the fraction in the heads of the tables.
+P112	table Q067 en	(denom. 12*30*56*90*132*12*30) 17th term	1/(12·30·56·90·132·12·30) of the 17th term	Same form of the fraction in the heads of the tables.
+P113	table Q068 en (6 places)	(denom. 12*30*56) 9th term	1/(12·30·56) of the 9th term	Same form of the fraction in the heads of the tables.
+P113	table Q068 en (2 places)	(denom. 12*30*56*90) 11th term	1/(12·30·56·90) of the 11th term	Same form of the fraction in the heads of the tables.
+P113	table Q068 en (2 places)	(denom. 12*30*56*90*132) 13th term	1/(12·30·56·90·132) of the 13th term	Same form of the fraction in the heads of the tables.
+P113	table Q068 en (2 places)	(denom. 12*30*56*90*132*182) 15th term	1/(12·30·56·90·132·182) of the 15th term	Same form of the fraction in the heads of the tables.
+P113	table Q068 en (2 places)	(denom. 12*30*56*90*132*182*240) 17th term	1/(12·30·56·90·132·182·240) of the 17th term	Same form of the fraction in the heads of the tables.
+P113	table Q068 en	(denom. 12) 5th term	1/12 of the 5th term	Same form of the fraction in the heads of the tables.
+P113	table Q068 en	(denom. 12*30) 7th term	1/(12·30) of the 7th term	Same form of the fraction in the heads of the tables.
+P113	table Q068 en	(denom. 12*12*30*56) 11th term	1/(12²·30·56) of the 11th term	Same form of the fraction in the heads of the tables.
+P113	table Q068 en	(denom. 12*30*12*30*56) 13th term	1/(12·30·12·30·56) of the 13th term	Same form of the fraction in the heads of the tables.
+P113	table Q068 en	(denom. 12*30*56*12*30*56) 15th term	1/(12·30·56·12·30·56) of the 15th term	Same form of the fraction in the heads of the tables.
+P113	table Q068 en	(denom. 12*30*56*90*12*30*56) 17th term	1/(12·30·56·90·12·30·56) of the 17th term	Same form of the fraction in the heads of the tables.
+P113	table Q069 en (5 places)	(denom. 12*30*56*90) 11th term	1/(12·30·56·90) of the 11th term	Same form of the fraction in the heads of the tables.
+P113	table Q069 en (2 places)	(denom. 12*30*56*90*132) 13th term	1/(12·30·56·90·132) of the 13th term	Same form of the fraction in the heads of the tables.
+P113	table Q069 en (2 places)	(denom. 12*30*56*90*132*182) 15th term	1/(12·30·56·90·132·182) of the 15th term	Same form of the fraction in the heads of the tables.
+P113	table Q069 en	(denom. 12*12*30*56*90) 13th term	1/(12²·30·56·90) of the 13th term	Same form of the fraction in the heads of the tables.
+P113	table Q069 en	(denom. 12*30*12*30*56*90) 15th term	1/(12·30·12·30·56·90) of the 15th term	Same form of the fraction in the heads of the tables.
+P113	table Q069 en	(denom. 12*30*56*12*30*56*90) 17th term	1/(12·30·56·12·30·56·90) of the 17th term	Same form of the fraction in the heads of the tables.
+P113	table Q069 en	(denom. 12*30*56*90*132*182*240) 17th term	1/(12·30·56·90·132·182·240) of the 17th term	Same form of the fraction in the heads of the tables.
+P113	table Q070 en (2 places)	(denom. 12*30*56*90*132*182*240) 17th term	1/(12·30·56·90·132·182·240) of the 17th term	Same form of the fraction in the heads of the tables.
+P113	table Q070 en	(denom. 12) 5th term	1/12 of the 5th term	Same form of the fraction in the heads of the tables.
+P113	table Q070 en	(denom. 12*30) 7th term	1/(12·30) of the 7th term	Same form of the fraction in the heads of the tables.
+P113	table Q070 en	(denom. 12*30*56) 9th term	1/(12·30·56) of the 9th term	Same form of the fraction in the heads of the tables.
+P113	table Q070 en	(denom. 12*30*56*90) 11th term	1/(12·30·56·90) of the 11th term	Same form of the fraction in the heads of the tables.
+P113	table Q070 en (5 places)	(denom. 12*30*56*90*132) 13th term	1/(12·30·56·90·132) of the 13th term	Same form of the fraction in the heads of the tables.
+P113	table Q070 en	(denom. 12*12*30*56*90*132) 15th term	1/(12²·30·56·90·132) of the 15th term	Same form of the fraction in the heads of the tables.
+P113	table Q070 en	(denom. 12*30*12*30*56*90*132) 17th term	1/(12·30·12·30·56·90·132) of the 17th term	Same form of the fraction in the heads of the tables.
+P113	table Q070 en	(denom. 12*30*56*90*132*182) 15th term	1/(12·30·56·90·132·182) of the 15th term	Same form of the fraction in the heads of the tables.
+P114	table Q071 en (5 places)	(denom. 12*30*56*90*132*182) 15th term	1/(12·30·56·90·132·182) of the 15th term	Same form of the fraction in the heads of the tables.
+P114	table Q071 en (2 places)	(denom. 12*30*56*90*132*182*240) 17th term	1/(12·30·56·90·132·182·240) of the 17th term	Same form of the fraction in the heads of the tables.
+P114	table Q071 en	(denom. 12*12*30*56*90*132*182) 17th term	1/(12²·30·56·90·132·182) of the 17th term	Same form of the fraction in the heads of the tables.
+P114	table Q072 en	(denom. 12) 5th term	1/12 of the 5th term	Same form of the fraction in the heads of the tables.
+P114	table Q072 en	(denom. 12*30) 7th term	1/(12·30) of the 7th term	Same form of the fraction in the heads of the tables.
+P114	table Q072 en	(denom. 12*30*56) 9th term	1/(12·30·56) of the 9th term	Same form of the fraction in the heads of the tables.
+P114	table Q072 en	(denom. 12*30*56*90) 11th term	1/(12·30·56·90) of the 11th term	Same form of the fraction in the heads of the tables.
+P114	table Q072 en	(denom. 12*30*56*90*132) 13th term	1/(12·30·56·90·132) of the 13th term	Same form of the fraction in the heads of the tables.
+P114	table Q072 en	(denom. 12*30*56*90*132*182) 15th term	1/(12·30·56·90·132·182) of the 15th term	Same form of the fraction in the heads of the tables.
+P114	table Q072 en (3 places)	(denom. 12*30*56*90*132*182*240) 17th term	1/(12·30·56·90·132·182·240) of the 17th term	Same form of the fraction in the heads of the tables.
+P072	table N093 summary	, identifying 1 woodblock digit slip in the 8th term column.	.	The print is right there.
+P072	table N094 summary	, identifying 3 woodblock slips.	.	The print is right there.
+P073	table N097 summary	identifying 2 woodblock slips	identifying 1 woodblock slip	The print is right there.
+P004	note, kind	slip	math	Follows the text.
+P004	note, en_span	a circumference of 3 times the diameter plus 10 parts in 70 errs by excess—or as printed here, shortfall—and a circumference of 3 times the diameter plus 10 parts in 71 errs by excess	the circumference falls short of 3 times the diameter plus 10 parts in 70, and exceeds 3 times the diameter plus 10 parts in 71	Follows the text.
+P004	note, text	Cen Jiankong slips by inverting 朒 (shortfall) and 盈 (excess) for Archimedes' bounds 3 + 10/71 < pi < 3 + 10/70, even though his very next sentence notes correctly that 3 + 10/70 = 22/7 > 355/113 and 355/113 - 223/71 = 6 / 8,023.	朒 ("falls short") and 盈 ("exceeds") are said of the circumference: it is less than 3 10/70 and more than 3 10/71 of the diameter, as Archimedes proved. The next sentence uses the two words as names of the two numbers, 22/7, which is greater than the precise rate, and 223/71, which is smaller. 355/113 - 223/71 = 6/8,023.	One form for the notes: what the print has, what is meant, why.
+P011	note, text	M021 col 8 leaves a one-character blank space after 第三 where 條 was omitted on the woodblock.	The print (M021, column 8) leaves one place empty after 第三; 條 ("entry") is missing: 第三條 is meant.	One form for the notes: what the print has, what is meant, why.
+P021	note, en_span	find the arc length as before as the cosine of the given arc	find the arc length as before as the complementary arc of the given arc	Follows the text.
+P021	note, text	M039 col 8 prints 餘弦 (cosine) by scribal/woodblock slip for 餘弧 (complementary arc; cf. M037 col 3 求得弧背爲餘弧). Translated as printed per editorial rule.	The print (M039, column 8) has 餘弦 (cosine); 餘弧 (complementary arc) is meant. An arc length is found here, and the same step on M037 has 求得弧背爲餘弧.	One form for the notes: what the print has, what is meant, why.
+P028	note, en_span	from this difference chord find its sine and versed sine	from this difference arc find its sine and versed sine	Follows the text.
+P028	note, text	The 1839/1840 woodblock prints 較弦 (difference chord) for 較弧 (difference arc, 1 deg 38 min 10 sec).	The print (M052, column 1) has 較弦 (difference chord); 較弧 (difference arc) is meant. The arc 1°38′10″ was found just before, and its sine and versed sine are used in the next step.	One form for the notes: what the print has, what is meant, why.
+P031	note, en_span	17,453 \Com{.3}	1,745 \Com{.33}	Follows the text.
+P031	note, text	Woodblock misprint on M058 col 6: for radius R = 100,000, the arc length of 1 degree is 1,745.33 (four integer digits and two fractional digits), so the first 3 was carved in full-size type instead of small fractional type; the division 48,868.8 / 1,745.33 = 28 degrees uses the correct value 1,745.33.	The print (M058, column 6) has 一七四五三 in large and 三 in small characters, 17,453.3; 1,745.33 is meant, with both figures 3 small. On a circle of radius 100,000 one degree is 1,745.33, and 48,868.8 divided by it gives the 28 degrees of the text.	One form for the notes: what the print has, what is meant, why.
+P031	note, en_span	gives 72 degrees as angle 甲	gives 74 degrees as angle 甲	Follows the text.
+P031	note, text	Woodblock misprint on M058 cols 7-8: angle 乙 = 62 degrees and angle 丙 = 44 degrees sum to 106 degrees, so 180 - 106 = 74 degrees (matching angle 甲 = 74 degrees in the forward problem on M053), with 四 misprinted as 二.	The print (M058, columns 7–8) has 七十二度 (72 degrees); 七十四度 (74 degrees) is meant. 180 - 62 - 44 = 74, and the angle is 74 degrees in the first form of the problem (M053).	One form for the notes: what the print has, what is meant, why.
+P033	note, en_span	58,954,936	5,895,493.6	Follows the text.
+P033	note, text	Woodblock misprint on M062 col 6: sqrt(6,427,876^2 - 2,561,395^2) = 5,895,493.66..., so the final digit 6 is the fractional tenths digit (.6) carved in full-size type instead of small half-column type, as confirmed by the following proportion 5,895,493.6 * 10,000,000 / 9,666,398 = 6,098,955.9.	The print (M062, columns 5–6) has 五八九五四九三六 in large characters, 58,954,936; 5,895,493.6 is meant, with the last figure small. The square root of 6,427,876² - 2,561,395² is 5,895,493.66, and only 5,895,493.6 gives the 6,098,955.9 of the next step.	One form for the notes: what the print has, what is meant, why.
+P034	note, zh_span	九七一一一【小註：九】	九七一一一一【小註：九】	Follows the text.
+P034	note, en_span	97,111 \Com{.9}	972,111 \Com{.9}	Follows the text.
+P034	note, text	Woodblock misprint on M063 col 5: 7,071,067.8 - 6,098,955.9 = 972,111.9 (six integer digits, confirmed by the hypotenuse sqrt(972,111.9^2 + 853,749.9^2) = 1,293,789.3 on M063-M064); the woodblock calculation box at the top of M063 prints 0971111.9 (four 一 strokes) and col 5 main text drops a stroke to print 九七一一一.九 (97,111.9).	The print (M063, column 5) has 九七一一一一 (971,111); 九七二一一一 (972,111) is meant. 7,071,067.8 - 6,098,955.9 = 972,111.9, and only this gives the chord 1,293,789.3 that follows. The calculation at the top of the page has the same slip, and 六〇九九九五五 for 六〇九八九五五 before it.	One form for the notes: what the print has, what is meant, why.
+P034	note, en_span	palace You, 07 degrees 54 minutes 55 seconds	palace You, 07 degrees 34 minutes 55 seconds	Follows the text.
+P034	note, text	Woodblock misprint on M064 col 5: adding 90 degrees (3 palaces) to 37 deg 34 min 55 sec gives 4 palaces (palace You) 07 deg 34 min 55 sec, with 三十四分 (34 minutes) misprinted as 五十四分 (54 minutes); also 距分 in col 4 omits 春 from 距春分 (from the vernal equinox).	The print (M064, column 5) has 五十四分 (54 minutes); 三十四分 (34 minutes) is meant. 37°34′55″ and 90° make 127°34′55″, that is four palaces and 7°34′55″. In column 4 距分 stands for 距春分, "from the spring equinox".	One form for the notes: what the print has, what is meant, why.
+P035	note, en_span	11,751,883 \Com{.3}	1,175,188 \Com{.33}	Follows the text.
+P035	note, text	Woodblock misprint on M066 cols 3-4: for 6 deg 44 min (= 24,240 seconds) at R = 10,000,000, the arc length is 1,175,188.36 (seven integer digits), as confirmed by the calculation box at the top of M066 (first entry 69,053.37 = 1,175,188.36^2 / (2 * 10^7)); the carver cut the tenths digit 3 in full-size type before the small digit.	The print (M066, columns 3–4) has 一一七五一八八三 in large and 三 in small characters, 11,751,883.3; 1,175,188.33 is meant, with both figures 3 small. 6°44′ on a circle of radius 10,000,000 is 1,175,188.36, and the calculation at the top of the page works with that size of number.	One form for the notes: what the print has, what is meant, why.
+P038	note, en_span	palace Wu, 15 degrees 23 minutes 35 and a half seconds	palace Wu, 15 degrees 23 minutes 25 and a half seconds	Follows the text.
+P038	note, text	Woodblock misprint on M072 col 7: 三十五秒半 (35.5 seconds) is carved for 二十五秒半 (25.5 seconds), as shown by 二十三分二十五秒半 in col 6 immediately preceding and by 午宮十五度二十三分二十五秒半 on M076-M077.	The print (M072, columns 7–8) has 三十五秒半 (35½ seconds); 二十五秒半 (25½ seconds) is meant. Column 6 has 23′25½″, and so do M076–M077. (There is an error of calculation before this, on M071: the square root of 10,000,000² - 7,119,440² is 7,022,362, not 7,023,074. Worked out rightly the arc is 23′35.9″. The numbers of M071–M072 are left as the book has them, because the reckoning goes on with them.)	One form for the notes: what the print has, what is meant, why.
+P044	note, en_span	secondary second term ... secondary third term ... secondary fifth term	counterpart second term ... counterpart third term ... counterpart fifth term	Follows the text.
+P044	note, text	Minggatu prefixes 又 ("another / secondary") to the terms T'_2, T'_3, T'_5 of the auxiliary continued proportion generated by double the half-sub-arc chord (乙丑 = 2 乙戊), distinguishing them from the primary continued-proportion terms T_2, T_3, T_5 generated by the one-part sub-arc chord 乙丙.	Minggatu puts 又 before the terms T'_2, T'_3, T'_5 of a second continued proportion, which begins with double the chord of half a part (乙丑 = 2 乙戊), to tell them from the terms T_2, T_3, T_5 of the first, which begins with the chord 乙丙 of one part. The translation calls them the counterpart terms.	One form for the notes: what the print has, what is meant, why.
+P046	note, zh_span	二次十六分...三次十六分	二次十六分九率之一	Follows the text.
+P046	note, en_span	twofold 16ths ... threefold 16ths	1/16² of the ninth term	Follows the text.
+P046	note, text	In Minggatu's written column notation, repeated factors of 16 in a denominator are written stacked above the term rank: k-fold 16ths denotes denominator 16^k, and 4ths of k-fold 16ths (四分又k次十六分) denotes denominator 4 * 16^k = 2^(4k + 2).	The Chinese names a denominator by its factors, one after another. 十六分 is a sixteenth, 二次十六分 "sixteenths twice", that is 1/16², and 四分又二次十六分 "a quarter, and sixteenths twice", that is 1/(4·16²): the raised figure says how often the divisor is used. So 四分又二次十六分八率之二 is 2/(4·16²) of the eighth term, 二次二分五率之十二 (Book 4) is 12/2² of the 5th term, and 二十四分又八十分六率之一 is 1/(24·80) of the 6th term. In the calculations the factors stand one above the other over the name of the term. Before the name of a term 又 means something else: 又四率 is the counterpart fourth term, the fourth term of the other of the two series that are set against each other.	One form for the notes: what the print has, what is meant, why.
+P049	note, en_span	2 second terms minus 1/4 of the fourth term, minus 1 part in 4ths of 16ths of the sixth term...	2 second terms minus 1/4 of the fourth term, minus 1/(4·16) of the sixth term...	Follows the text.
+P050	note, en_span	angle 辛丙戌 being a 辛-angle, angles 庚丙戌 and 辛丙乾 are both 辛-angles	angle 辛丙戌 being the half-angle, angles 庚丙戌 and 辛丙乾 are both half-angles	Follows the text.
+P050	note, text	Woodblock misprint on N027 cols 6-7 of 辛角 twice for 半角 ("half-angle"): because 丙戌 bisects apex angle 庚丙辛 of isosceles triangle 庚丙辛 and angle 戌丙乾 = angle 庚丙辛, angle 辛丙戌 is half that angle, making both angle 庚丙戌 and angle 辛丙乾 (= 戌丙乾 - 辛丙戌) equal to that half-angle.	The print (N027, columns 6–7) has 辛角 ("angle 辛") twice; 半角 ("half-angle") is meant. The line 丙戌 halves the angle 庚丙辛, which equals 戌丙乾; so 辛丙戌, 庚丙戌 and 辛丙乾 are each half of it.	One form for the notes: what the print has, what is meant, why.
+P051	note, en_span	\Com{戌辛} as equal to 1/4 of the primary fourth term ⟨N031⟩ \Com{戌辛}	\Com{戌亥} as equal to 1/4 of the primary fourth term ⟨N031⟩ \Com{戌亥}	Follows the text.
+P051	note, text	Woodblock misprint at the bottom of N030 and top of N031: both occurrences of 戌辛 should read 戌亥 (as correctly printed on N029 and N036), since 戌亥 = 1/4 T_4 = (戌辛 + 辛乾) - 坎艮, whereas 戌辛 = 1/8 T'_4.	The print (N030, column 8, and N031, column 1) has 戌辛 twice; 戌亥 is meant, as on N029 and N036. 庚辛 is the sum of 戌艮 and 亥坎; without 坎艮 it leaves 戌亥, 1/4 of the primary fourth term. 戌辛 is only 1/8 of the counterpart fourth term.	One form for the notes: what the print has, what is meant, why.
+P053	note, en_span	for finding 1/4 of the secondary four-fourth term	for finding 1/4 of the counterpart fourth term	Follows the text.
+P053	note, text	Woodblock ditto slip on N036 col 2: 又四四率 repeats 四 for 又四率 (the secondary fourth term).	The print (N036, column 1) has 又四四率 with 四 once too often; 又四率 (the counterpart fourth term) is meant.	One form for the notes: what the print has, what is meant, why.
+P054	note, en_span	Accordingly, take the square of the base, two third terms, as dividend	Accordingly, take the square of the base, one third term, as dividend	Follows the text.
+P054	note, text	Woodblock misprint on N039 col 1: 二三率 ("two third terms") is carved for 一三率 ("one third term"), since the base 丁震 equals 1 third term (as stated on N037 and N042) and its square divided by 4 second terms gives 1/4 of the fourth term.	The print (N039, column 1) has 二三率 (two third terms); 一三率 (one third term) is meant. The base 丁震 is one third term (N037, N042), and its square divided by 4 second terms gives the 1/4 of the fourth term that follows.	One form for the notes: what the print has, what is meant, why.
+P057	note, text	On N047 col 4 the woodblock prints 加 for 如 ("is like / matches", parallel to 二倍弧之通弦如二分全弧之通弦 immediately following, 加 and 如 differing only in the left radical 力 vs. 女).	The print (N047, column 5) has 加 ("add"); 如 ("is like") is meant, as in the parallel clause that follows, 二倍弧之通弦如二分全弧之通弦. Nothing is added here: the rule for doubling an arc only names which chord takes the place of which.	One form for the notes: what the print has, what is meant, why.
+P059	note, en_span	similar to the continued-proportion triangles 甲乙丙 and 丁丙庚	similar to the continued-proportion triangles 甲乙丙 and 乙丙庚	Follows the text.
+P059	note, text	Woodblock misprint at the end of N055 col 8: 丁丙庚 is carved for 乙丙庚 (compare 甲乙丙乙丙庚爲連比例三角形 in col 6 of the same half-leaf).	The print (N055, column 8) has 丁丙庚; 乙丙庚 is meant. Columns 5 and 6 of the same page name the pair correctly: 甲乙丙乙丙庚爲連比例三角形. In the figure 乙庚 is drawn equal to 乙丙, so 乙丙庚 is the isosceles triangle similar to 甲乙丙.	One form for the notes: what the print has, what is meant, why.
+P060	note, en_span	subtracting minus from minus leaves minus ... subtracting minus from plus adds them together and the result remains minus	subtracting minus from minus leaves the result minus ... subtracting plus from minus adds them together and the result remains minus	Follows the text.
+P060	note, text	Summarizes the column-subtraction sign rule on N057: in the 4th term, (-2) - (+8) = -(2 + 8) = -10 (here subtracting a positive term from a negative upper term adds their magnitudes and keeps the minus sign — printed 多減少 by transposition for 少減多), while in the 6th through 16th terms, (-2) - (-16) = +14, (-4) - (-16) = +12, etc. (subtracting a larger negative lower term from a smaller negative upper term subtracts in reverse and flips the sign to plus).	The rule of signs, column by column, on N057. In the 4th term +8 is taken from -2: -2 - 8 = -10 (多減少, "with plus diminish minus"). In the 6th to 16th terms a larger minus is taken from a smaller one, and the result turns to plus: -2 + 16 = +14, -4 + 16 = +12, and so on.	One form for the notes: what the print has, what is meant, why.
+P060	note, text	Woodblock N058 col 2 leaves a one-character blank space before 半徑 where parallel problem statements print 圜 ("circle").	The print (N058, column 2) leaves one place empty before 半徑; 圜 ("circle") is missing: 命圜半徑, as in the other problems.	One form for the notes: what the print has, what is meant, why.
+P061	note, text	Woodblock misprint in the small note on N059 col 4: 形 is carved for 等 (丁辛二角等, parallel to 戊子二角必等 in the next clause).	The print (N059, column 4, small note) has 丁辛二角形 ("figure"); 丁辛二角等 ("are equal") is meant, as in the next clause, 戊子二角必等. 丁 and 辛 are opposite angles of the quadrilateral 丁戊辛子, and both equal the angle 甲丁戊.	One form for the notes: what the print has, what is meant, why.
+P063	note, en_span	plus 960 parts of the twelfth term, plus 1,920 parts of the twelfth term	plus 960 parts of the twelfth term, plus 1,920 parts of the fourteenth term	Follows the text.
+P063	note, text	Woodblock misprint on N066 col 2: the second 十二率 (twelfth term) is carved for 十四率 (fourteenth term), as confirmed by Cen Jiankong's immediately following note (5 * 384 = 1,920 parts of the fourteenth term) and by the difference 210 + 1,920 = 2,130 parts of the fourteenth term in cols 8-N067.1.	The print (N066, column 3) has 十二率 (twelfth term) a second time; 十四率 (fourteenth term) is meant. Cen Jiankong's note on the same page has 384 parts of the fourteenth term, and 5 × 384 = 1,920; the next subtraction has 210 + 1,920 = 2,130 parts of the fourteenth term (N066–N067).	One form for the notes: what the print has, what is meant, why.
+P065	note (deleted)	slip | 少十四率一一七三三二二二二八〇分 | minus 11,733,222,280 parts of the 14th term | The 1839 woodblock drops one 二 from 一一七三三二二二二二八〇 (117,332,222,280, 12 digits), as confirmed immediately on N072–N073 where multiplying by 4 yields 469,328,889,120 (= 4 × 117,332,222,280).		The print is right; see the corrected reading.
+P066	note, en_span	1/4 of twice-repeated 1/16 of the 8th term	1/(4·16²) of the 8th term	Follows the text.
+P067	note, en_span	obtaining 10,000,000,000,000 of the 16th term, which is the term-expression of the 16th term	obtaining 1,000,000,000,000,000 of the 16th term, which is the term-expression of the 16th term	Follows the text.
+P067	note, text	In the mid-scale (zhongdeng) myriad-step place system of Yuzhi Shuli jingyun (1 yi = 10^8, 1 zhao = 10^12), L_3 (10^2) × L_14 (10 zhao = 10^13) / L_1 = 1,000 zhao (10^15); the woodblock prints 一十兆 (10^13) by dittography from L_14 two lines above.	The print (N079, column 1) has 一十兆 (10,000,000,000,000); 一千兆 (1,000,000,000,000,000) is meant. The third term is 100 and the fourteenth 一十兆; their product is a hundred times 一十兆. The calculation on N080 has the right number, 一 with fifteen zeros. (兆 is 10^12 here.)	One form for the notes: what the print has, what is meant, why.
+P068	note (deleted)	slip | 少十六率二九七一一六分 | minus 297,116 parts of the 16th term | In Cen Jiankong's small-print note on N082, 二九七一一六 (297,116) has an extra 一 for 二九七一六 (29,716), since multiplying by 10 (advancing one decimal place) gives 297,160 on N080 and 29,716,000 for the 10,000-part arc on N097.		The print is right; see the corrected reading.
+P069	note (deleted)	slip | 少八率三三〇〇〇〇〇分多十率四九五六六〇〇〇〇分少十二率四五〇三四四四〇〇〇〇分 | minus 3,300,000 parts of the 8th term, plus 495,660,000 parts of the 10th term, minus 45,034,440,000 parts of the 12th term | In Cen Jiankong's note on N085, these three figures omit one trailing zero each (for 33,000,000; 4,956,600,000; and 450,344,400,000 = 4 × N073–N074), and further down 九九八八四四〇〇〇〇〇 (99,884,400,000) and 一三四五二一四六四〇〇〇〇〇 (13,452,146,400,000) likewise omit one trailing zero each (for 998,844,000,000 and 134,521,464,000,000); Minggatu's main-text sums on N084–N086 use the full uncorrupted magnitudes.		The print is right; see the corrected reading.
+P074	note, en_span	for the 100-part arc taking 100 as the 1st term	for the 100-part arc taking 100 as the 2nd term	Follows the text.
+P074	note, text	Woodblock slip for 以一百爲二率 ('taking 100 as the 2nd term'), as the parallel clause for 1,000 and 10,000 immediately confirms and as the next note explicitly states ('here the 2nd term is 100 while the 1st term remains 1').	The print (N099, column 3) has 一率 (1st term); 二率 (2nd term) is meant. The arcs of 1,000 and 10,000 parts take their number as 2nd term in the same sentence, and the next note says that the 2nd term is 100 and the 1st remains 1.	One form for the notes: what the print has, what is meant, why.
+P076	note, en_span	3,163,502, truncating the last 4 places	31,635,002, truncating the last 4 places	Follows the text.
+P076	note, text	Dropping the last 4 digits of N086's 12-digit 三一六三五〇〇二八五〇〇 (316,350,028,500) gives the 8-digit 三一六三五〇〇二 (31,635,002); the small note omits one internal 〇, though the following quotient 一九七七一八八 (1,977,188 ≈ 31,635,002 / 16) uses the correct 8-digit value.	The print (N104, column 8) has 三一六三五〇二 (3,163,502), with one 〇 too few; 三一六三五〇〇二 (31,635,002) is meant: 316,350,028,500 (N086) without its last four figures. A sixteenth of it is the 1,977,188 that follows.	One form for the notes: what the print has, what is meant, why.
+P086	note, en_span	Then write the target standard denominators at each of the respective terms on the right and convert the numerators so that they share the same common denominators	Then write the target standard denominators beneath the respective terms on the right and convert the numerators so that they share the same common denominators	Follows the text.
+P086	note, text	Woodblock character slip 各率之一 for 各率之下 ('beneath each of the respective terms'), compare the parallel wording verbatim on N132 (又將原分母數書於右各率之下通之使其同母).	The print (N135, column 3) has 各率之一; 各率之下 ("beneath the terms") is meant, as in the same sentence on N132.	One form for the notes: what the print has, what is meant, why.
+P088	note, en_span	18,261,468,215 parts of the 16th term	18,261,468,225 parts of the 16th term	Follows the text.
+P088	note, text	Woodblock slip 二一五 (215) for 二二五 (225) in the final three digits: 108,056,025 × 13^2 = 18,261,468,225, as correctly printed in Cen Jiankong's notes on N138 and N142.	The print (N140, column 2) has 一八二六一四六八二一五 (…215); …二二五 (…225) is meant. 108,056,025 × 13^2 = 18,261,468,225, and so it stands in the calculations at the top of N139 and N140 and in Cen Jiankong's notes on N138 and N142.	One form for the notes: what the print has, what is meant, why.
+P093	note, kind	slip	term	Follows the text.
+P093	note, zh_span	平行作辰己線	平行作辰巳線	Follows the text.
+P093	note, en_span	draw the line 辰己 parallel	draw the line 辰巳 parallel	Follows the text.
+P093	note, text	In the 1839 woodblock, 己 and 巳 are cut nearly identically: the diagram on Q008 labels this point 巳 (distinguishing 辰巳, 庚巳, and 壬巳 from the already assigned point 己 in 丙己); the same 己/巳 graphic merger recurs on Q011–Q012 and Q017–Q019.	己 and 巳 are cut alike in this book. Two points of the figure on Q008 bear the two letters: 己 lies under 丙, 巳 is the foot of the line from 辰, beside 壬. The text means 巳 here; so also on Q011–Q012 (庚巳, 壬巳) and on Q017–Q019.	One form for the notes: what the print has, what is meant, why.
+P094	note, en_span	Doubling the 1-part sub-arc versed-sine term-expression gives 2 of the 3rd term under twice-repeated operation	Doubling the 1-part sub-arc versed-sine term-expression gives 2/2 of the 3rd term	Follows the text.
+P094	note, text	Woodblock slip 二次三率之二 for 二分三率之二 ('2/2 of the 3rd term', compare Q006 and Q015 verbatim), since adding 7/2 of the 3rd term and 2/2 of the 3rd term immediately gives 9/2 of the 3rd term in the fourth entry.	The print (Q011, column 8) has 二次三率之二 ("2 of the third term, twice"); 二分三率之二 (2/2 of the third term) is meant. The versed sine of one part is 1/2 of the third term, and its double 2/2; added to 7/2 it gives the 9/2 of the next line. The same step has 二分三率之二 on Q006 and Q015.	One form for the notes: what the print has, what is meant, why.
+P096	note, en_span	plus 16 parts of the 12th term	plus 16 parts of the 11th term	Follows the text.
+P096	note, text	Woodblock slip 十二率 ('12th term') for 十一率 ('11th term') in the third entry on Q019; both the second entry above it and the fourth entry below it correctly print 多十一率十六分 ('plus 16 parts of the 11th term').	The print (Q019, column 3) has 十二率 (12th term); 十一率 (11th term) is meant, as in the entries before and after it.	One form for the notes: what the print has, what is meant, why.
+P101	note, en_span	Set up the calculation by taking the 10-part arc as the 1-part sub-arc and the 10-part whole arc as the 100-part whole arc	Set up the calculation by taking the 10-part arc as the 1-part sub-arc and the 1,000-part whole arc as the 100-part whole arc	Follows the text.
+P101	note, text	Woodblock dittography 十分全弧 for 千分全弧 ('and the 1,000-part whole arc as the 100-part whole arc'); compare the exact parallel sentence in Book 3 on N088 (以十分全弧爲一分弧以千分全弧爲百分全弧立算也).	The print (Q034, column 4) has 十分全弧 (whole arc of 10 parts) the second time; 千分全弧 (whole arc of 1,000 parts) is meant, as in the same sentence on N088.	One form for the notes: what the print has, what is meant, why.
+P103	note, en_span	the versed sine of a 1-part sub-arc is 1/1 of the 3rd term of the continued proportion	the versed sine of a 1-part sub-arc is 1/2 of the 3rd term of the continued proportion	Follows the text.
+P103	note, text	Woodblock slip 一分之一 ('1/1', missing the upper stroke of 二) for 二分之一 ('1/2'), compare Q002, Q008, Q012, Q016, Q020, Q023, and Q034.	The print (Q040, columns 2–3) has 一分之一 (1/1); 二分之一 (1/2) is meant, as in all the other problems of this book (Q002, Q008, Q034).	One form for the notes: what the print has, what is meant, why.
+P107	note, en_span	1,111,110,559, truncating the last 12 places	11,111,110,555, truncating the last 12 places	Follows the text.
+P107	note, text	Woodblock slip for 一一一一一一一〇五五五 (seven 1s and final digit 5, matching Q050 and the very next note 一一一一一一一〇五五五截去後二十位 on Q051).	The print (Q051, columns 3–4) has 一一一一一一〇五五九 (1,111,110,559); 一一一一一一一〇五五五 (11,111,110,555) is meant. The coefficient is 11,111,110,555,555,560,000,000 (Q041), and the next note has the right figures.	One form for the notes: what the print has, what is meant, why.
+P108	note, en_span	8,971,911,192, truncating 5 places	8,791,911,192, truncating 5 places	Follows the text.
+P108	note, text	Woodblock digit-transposition slip 八九七... for 八七九一九一一一九二 (8,791,911,192, matching Q052 and the immediately following product note 八七九一九一一一九二截去後九位).	The print (Q053, column 6) has 八九七一九一一一九二; 八七九一九一一一九二 (8,791,911,192) is meant. The coefficient is 879,191,119,206,400 (Q032), and the next note has the right figures.	One form for the notes: what the print has, what is meant, why.
+P109	note (deleted)	slip | 一四六八一二一八二九截去後二十二四位 | 1,468,121,829, truncating the last twenty-two-four places | Woodblock dittography 二十二四位 for 二十四位 ('24 places', matching 截去後二十四位 in the dividend immediately preceding it).		The print is right; see the corrected reading.
+P109	note (deleted)	slip | 二歸之得數【小註：六〇一二五三八〇八】 | divide it by 2 to obtain the number 601,253,808 | Woodblock slip 六〇一... for 六〇三二五三八〇八 (603,253,808 = floor(1,206,507,617 / 2), losing two horizontal strokes of 三); Minggatu's quotient 241.1 immediately below (145,493,833,849 / 603,253,808 = 241.18...) confirms that the calculation itself used 603,253,808.		The print is right; see the corrected reading.
+P112	note, en_span	when multiplying the third column by the fifth column, multiply by 1,001 and divide by 5	when multiplying the third column by the fifth column, multiply by 1,001 and divide by 15	Follows the text.
+P112	note, text	Woodblock omission of 十 in 五除 for 十五除 ('multiply by 1,001 and divide by 15', since (132 × 182) / (12 × 30) = 24,024 / 360 = 1,001 / 15, as printed twice on Q074).	The print (Q066, column 5) has 五除 (divide by 5); 十五除 (divide by 15) is meant. (132·182)/(12·30) = 24,024/360 = 1,001/15, and Q074 has 一千一乘十五除.	One form for the notes: what the print has, what is meant, why.
+P114	note, text	Minggatu's series for the square of the arc in powers of the versed sine: the numerators 1, 4, 36, 576, 14,400, 518,400, 25,401,600 are the squares of 1!, 2!, ..., 7!, so that s^2 = 2Rv + sum over k >= 1 of 2 (k!)^2 (2v)^(k+1) / ((2k+2)! R^(k-1)) of v/2R): the numerators over the cumulative factorial denominators (3·4)(5·6)...(2k+1)(2k+2) are (k!)^2 = 1, 4, 36, 576, 14400, 518400, 25401600, so s^2 = 2Rv + sum_{k>=1} (2v)^{k+1} (k!)^2 / ((2k+2)! R^{k-1}), with term-to-term ratio (2v/R) · k^2 / ((2k+1)(2k+2)).	Minggatu's series for the square of the arc s in powers of the versed sine v. The numerators 1, 4, 36, 576, 14,400, 518,400, 25,401,600 are the squares of 1!, 2!, ..., 7!. The denominators that stand over the (2k+3)th term multiply to (3·4)(5·6)...((2k+1)(2k+2)) = (2k+2)!/2. Hence s^2 = 2Rv + sum_{k>=1} 2 (k!)^2 (2v)^(k+1) / ((2k+2)! R^(k-1)), and each term is the one before it times (2v/R) · k^2 / ((2k+1)(2k+2)).	One form for the notes: what the print has, what is meant, why.
+P115	note, en_span	for its 9th term apply 14th-term and divide by 3	for its 9th term multiply by 14 and divide by 3	Follows the text.
+P115	note, text	Woodblock character slip 十四率三除 for 十四乘三除 ('multiply by 14 and divide by 3', compare Q066 以二行乘三行用十四乘三除 and the first entry's 九率用十四乘三除 four columns earlier on Q074).	The print (Q074, column 3) has 十四率三除; 十四乘三除 (multiply by 14 and divide by 3) is meant, as in column 2 of the same page and on Q066.	One form for the notes: what the print has, what is meant, why.
+P118	note, kind	slip	term	Follows the text.
+P118	note, text	Twice on Q079 (cols 2 and 5), the woodblock prints 乙丁象限弧 (shortened from 乙丙丁象限弧 on Q077–Q078, where 乙丁 are the two endpoints of the quadrant arc).	On Q079 (twice) the quadrant 乙丙丁 of Q077–Q078 is named by its two ends, 乙丁.	One form for the notes: what the print has, what is meant, why.
+P071	note, en_span	N090 Entry 6 (row 11) (expected 四六〇九〇二五七八八〇九三三九三六一三九七〇七五〇七八七〇〇〇多)	N090, Entry 6 (right: 四六〇九〇二五七八八〇九三三九三六一三九七〇七五〇七八七〇〇〇多)	Follows the text.
+P071	note, text	Woodblock sign slip 少 (minus) for 多 (plus) at the end of Entry 6; subtracting -4,579,667,166,244,590,420,000,000,000,000 from Entry 5 (+29,358,621,848,803,193,970,750,787,000) gives +4,609,025,788,093,393,613,970,750,787,000, and Entry 7 directly below adds +159,788,556,669,245,987,000,000,000,000,000 to +4,609,025,788,093,393,613,970,750,787,000 to obtain +164,397,582,457,339,380,613,970,750,787,000.	The print has 少 (minus) at the end of Entry 6; 多 (plus) is meant. Entry 5 less the minus number of the row before is +4,609,025,788,093,393,613,970,750,787,000, and Entry 7 is the sum with a plus number.	One form for the notes: what the print has, what is meant, why.
+P072	note (deleted)	slip | [Table N093] 一〇九九九八七〇〇〇〇〇九九〇〇〇〇〇〇〇〇少 | N093 8th term, additive row beneath Entry 2 (row 4) (expected 一〇九九九八九〇〇〇〇〇九九〇〇〇〇〇〇〇〇少) | Woodblock digit slip 七 (7) for 九 (9) in the 7th place from the left; 33,333,000,000,300 multiplied by -33,000,000 equals -1,099,989,000,009,900,000,000, and Entry 3 directly below (-1,099,991,778,607,142,850,000) sums -1,099,989,000,009,900,000,000 with Entry 2 (-2,778,597,242,850,000).		The print is right; see the corrected reading.
+P072	note (deleted)	slip | [Table N094] 一七六三五二〇二八五六六八四〇七五五五九七五〇〇〇〇〇〇〇〇〇〇〇 | N094 additive row beneath Entry 4 (row 8) (expected 一七六三五二〇二八五六六八四〇七五五五五七五〇〇〇〇〇〇〇〇〇〇〇) | Woodblock digit slip 九 (9) for 五 (5) in the 20th place from the left; multiplying the 1,000-part chord 10th term coefficient 176,352,028,566,840,755,557,500 (on N088) by 1,000,000,000 gives 176,352,028,566,840,755,557,500,000,000,000.		The print is right; see the corrected reading.
+P072	note (deleted)	slip | [Table N094] 一七六三六六六九四八八五三九六三六六八四〇七五五五五五七五〇〇〇多 | N094 Entries 5 and 6 (rows 9 and 10) (expected 一七六三六六六九四八八五三九六三六六八四〇七五五五五五五七五〇〇〇多) | Woodblock haplography omitting one 五 from a run of six 五s (printing 32 digits instead of 33); adding 176,352,028,566,840,755,557,500,000,000,000 to Entry 4 (+14,666,318,555,611,283,255,555,575,000) gives +176,366,694,885,396,366,840,755,555,575,000 (33 digits, matching the 33-digit truncation counts 13 + 20 on N107-N108 and 16 + 25 - 8 on N109).		The print is right; see the corrected reading.
+P072	note (deleted)	slip | [Table N094] 一七九三六六九九四八八五三九六三六六八四〇七五五五五五七五〇〇〇多 | N094 Entries 7 and 8 (rows 11 and 12) (expected 一七六三六六六九四八八五三九六三六六八四〇七五五五五五五七五〇〇〇多) | In addition to omitting one 五 from the run of six 五s as in Entries 5 and 6, Entries 7 and 8 carve 九 (9) for 六 (6) in both the 3rd and 7th places from the left; N107-N109 in the main text quotes the initial digits accurately as 一七六三六六六九四八八五三九六三.		The print is right; see the corrected reading.
+P073	note, en_span	N096 additive row beneath Entry 4 (row 8) (expected 二九五六一三二六二二二一六八一〇一九六三六八五九四一〇〇〇〇〇〇〇〇〇〇〇〇多)	N096, row under Entry 4 (right: 二九五六一三二六二二二一六八一〇一九六三六八五九四一〇〇〇〇〇〇〇〇〇〇〇〇多)	Follows the text.
+P073	note, text	Woodblock sign slip 少 (minus) for 多 (plus); multiplying 176,352,028,566,840,755,557,500 by +167,626,800,000,000 gives +29,561,326,222,168,101,963,685,941,000,000,000,000, and Entry 5 directly below sums +29,561,326,222,168,101,963,685,941,000,000,000,000 with Entry 4 (+427,038,245,680,295,255,368,212,307,870,000) to obtain +29,561,753,260,413,782,258,941,309,212,307,870,000.	The print has 少 (minus) at the end of this row; 多 (plus) is meant. 176,352,028,566,840,755,557,500 × 167,626,800,000,000 is plus, and Entry 5 is the sum of this row and Entry 4.	One form for the notes: what the print has, what is meant, why.
+P073	note, en_span	N097 subtractive row beneath Entry 5 (row 10) (expected 一六二〇九八一一八五四四七九七一九三九五五〇二〇七一七六一八四四〇〇〇〇〇〇〇〇〇〇〇〇〇多)	N097, row under Entry 5 (right: 一六二〇九八一一八五四四七九七一九三九五五〇二〇七一七六一八四四〇〇〇〇〇〇〇〇〇〇〇〇〇多)	Follows the text.
+P073	note, text	Woodblock sign slip 少 (minus) for 多 (plus); multiplying 6,412,281,601,910,066,962,047,267,000 by +25,279,320,000,000,000 gives +162,098,118,544,797,193,955,020,717,618,440,000,000,000,000, which when subtracted from Entry 5 (-5,279,135,822,220,594,709,350,786,126,287,999,428,000) yields negative Entry 6 (-162,103,397,680,619,414,549,730,068,404,566,287,999,428,000).	The print has 少 (minus) at the end of this row; 多 (plus) is meant. 6,412,281,601,910,066,962,047,267,000 × 25,279,320,000,000,000 is plus; taken from Entry 5 it gives the minus number of Entry 6.	One form for the notes: what the print has, what is meant, why.
+P073	note (deleted)	slip | [Table N097] 一六二一〇三三九七六八〇六一九四一四九四九七三〇〇六八四〇四五六六二八七九九九四二八〇〇〇少 | N097 Entry 6 (row 11) (expected 一六二一〇三三九七六八〇六一九四一四五四九七三〇〇六八四〇四五六六二八七九九九四二八〇〇〇少) | Woodblock digit slip 九 (9) for 五 (5) in the 19th place from the left; Entry 5 minus +162,098,118,544,797,193,955,020,717,618,440,000,000,000,000 equals -162,103,397,680,619,414,549,730,068,404,566,287,999,428,000, and Entry 7 directly below (-1,410,693,360,881,652,505,082,418,771,820,864,566,287,999,428,000) uses the uncorrupted digit 5 (0 + 5 = 5) in that column.		The print is right; see the corrected reading.
+P099	note, en_span	Q026 bottom band (11th term), 17th term column, partial-product row 3 (expected 三三九二二三五〇〇〇〇〇〇〇〇少)	Q026, bottom block, 17th term, third row (right: 三三九二二三五〇〇〇〇〇〇〇〇少)	Follows the text.
+P099	note, text	Woodblock digit slip 三 (3) for 五 (5) in the 7th place from the left; multiplying -1,650 by +205,590,000,000 gives -339,223,500,000,000, which is what the column sum directly below (-814,852,500,000,000) sums and what the re-cut block on Q028 prints.	The print has 三 as the 7th figure (339,223,300,000,000); 五 (339,223,500,000,000) is meant. 1,650 × 205,590,000,000 gives it, the sum below needs it, and Q028 has it.	One form for the notes: what the print has, what is meant, why.
+P100	note, en_span	Q029 top band (13th term), 7th term column, row 1 (expected 一〇五六〇多)	Q029, top block, 7th term, first row (right: 一〇五六〇多)	Follows the text.
+P100	note, text	Woodblock sign slip 少 (minus) for 多 (plus) in the repeated 10-part arc versed-sine multiplicand; the 7th term coefficient is +10,560 (printed 一〇五六〇多 in the middle and bottom bands of Q029 and used as +10,560 to obtain +105,600,000,000,000 on Q030).	The print has 少 (minus); 多 (plus) is meant, as in the two blocks below.	One form for the notes: what the print has, what is meant, why.
+P100	note, en_span	Q029 middle band (15th term), 5th term column, row 1 (expected 一六五〇少)	Q029, middle block, 5th term, first row (right: 一六五〇少)	Follows the text.
+P100	note, text	Woodblock omission of trailing 〇 in the repeated 10-part arc versed-sine multiplicand (-165 printed for -1,650); the calculation on facing page Q030 uses -1,650 (-1,650 times 1,000,000,000,000 equals -1,650,000,000,000,000).	The print has 一六五少 (-165); 一六五〇少 (-1,650) is meant, as in the top block. Q030 goes on with -1,650.	One form for the notes: what the print has, what is meant, why.
+P100	note, en_span	Q029 bottom band (17th term), 5th term column, row 1 (expected 一六五〇少)	Q029, bottom block, 5th term, first row (right: 一六五〇少)	Follows the text.
+P100	note, text	Woodblock omission of trailing 〇 in the repeated 10-part arc versed-sine multiplicand (-165 printed for -1,650, repeating the omission from the middle band).	The print has 一六五少 (-165) again; 一六五〇少 (-1,650) is meant.	One form for the notes: what the print has, what is meant, why.
+P100	note, en_span	Q030 bottom band (17th term), 15th term column, row 1 (expected 五一二〇〇多)	Q030, bottom block, 15th term, first row (right: 五一二〇〇多)	Follows the text.
+P100	note, text	Woodblock omission of 多 (plus) after 五一二〇〇 in the repeated 10-part arc versed-sine multiplicand (+51,200, compare 五一二〇〇多 in the top and middle bands of Q030).	The print has no sign here; 多 (plus) is missing, as the two blocks above show.	One form for the notes: what the print has, what is meant, why.
+P101	note, en_span	Q032 13th term, Entry 1 (row 1) (expected 七二八〇〇〇〇少)	Q032, 13th term, Entry 1 (right: 七二八〇〇〇〇少)	Follows the text.
+P101	note, text	Woodblock sign slip 多 (plus) for 少 (minus) in Entry 1 of the 13th term; 100 times the 10-part arc versed-sine 13th term coefficient (-72,800 on Q022) is -7,280,000, and subtracting +392,010,960,000 from -7,280,000 gives Entry 2 directly below (-392,018,240,000, 三九二〇一八二四〇〇〇〇少).	The print has 多 (plus); 少 (minus) is meant. The number is 100 × (-72,800) from Q022, and Entry 2 needs -7,280,000.	One form for the notes: what the print has, what is meant, why.
+P101	note, en_span	Q033 15th term, Entry 7 (row 13) (expected 一四五四九三八三三八四九三六九六〇〇〇〇多)	Q033, 15th term, Entry 7 (right: 一四五四九三八三三八四九三六九六〇〇〇〇多)	Follows the text.
+P101	note, text	Woodblock digit slip 二 (2) for 三 (3) in the 13th place from the left; adding 5,120,000,000,000,000,000 to Entry 6 (+9,429,383,384,936,960,000) gives +14,549,383,384,936,960,000, and Entry 8 directly below prints 三 (with faint middle ink) in that position.	The print has 二 as the 13th figure (…926,960,000); 三 (…936,960,000) is meant. The two rows above give it, and Entry 8 has it.	One form for the notes: what the print has, what is meant, why.
+P102	note, en_span	Q035 3rd term column, Entries 1-8 (expected 一〇〇〇〇〇〇)	Q035, 3rd term, all eight entries (right: 一〇〇〇〇〇〇)	Follows the text.
+P102	note, text	All eight entries under the 3rd term print five trailing zeros (100,000) instead of six trailing zeros (1,000,000, confirmed as one million in the text on Q048).	The print has 一〇〇〇〇〇 (100,000) in every entry; 一〇〇〇〇〇〇 (1,000,000) is meant. The number is 1,000 × 1,000, and the text calls it a million (Q047–Q048).	One form for the notes: what the print has, what is meant, why.
+P102	note, en_span	Q036 11th term column, row 2 (Step 2 subtrahend) (expected 六九五一三〇四八〇〇〇〇〇〇〇少)	Q036, 11th term, second row (right: 六九五一三〇四八〇〇〇〇〇〇〇少)	Follows the text.
+P102	note, text	The subtrahend 16,665,000 * (-41,712,000) = -695,130,480,000,000 is printed with six trailing zeros instead of seven, shifting its place value down by a factor of 10.	The print has one 〇 too few (69,513,048,000,000); 695,130,480,000,000 is meant: 16,665,000 × 41,712,000.	One form for the notes: what the print has, what is meant, why.
+P102	note, en_span	Q036 11th term column, Entry 2 (row 3) (expected 六九五一三一一二〇六四〇〇〇〇多)	Q036, 11th term, Entry 2 (right: 六九五一三一一二〇六四〇〇〇〇多)	Follows the text.
+P102	note, text	Propagates the omitted trailing zero from row 2 into Entry 2.	The print goes on with the missing zero of the second row: it has 69,513,688,640,000 for 695,131,120,640,000.	One form for the notes: what the print has, what is meant, why.
+P102	note, en_span	Q036 11th term column, Entry 3 (row 5) (expected 一二五八九三九八一三四九二〇六四〇〇〇〇多)	Q036, 11th term, Entry 3 (right: 一二五八九三九八一三四九二〇六四〇〇〇〇多)	Follows the text.
+P102	note, text	Propagates the omitted trailing zero from row 2 into Entry 3.	The print goes on with the missing zero of the second row: it has 12,588,772,517,488,640,000 for 12,589,398,134,920,640,000.	One form for the notes: what the print has, what is meant, why.
+P102	note, en_span	Q036 11th term column, Entry 4 (row 7) (expected 二六一六六四一一七五四三三四九二〇六四〇〇〇〇多)	Q036, 11th term, Entry 4 (right: 二六一六六四一一七五四三三四九二〇六四〇〇〇〇多)	Follows the text.
+P102	note, text	Propagates the omitted trailing zero from row 2 into Entry 4.	The print goes on with the missing zero of the second row: it has 26,166,411,128,717,488,640,000 for 26,166,411,754,334,920,640,000.	One form for the notes: what the print has, what is meant, why.
+P102	note, en_span	Q036 11th term column, Entries 5-8 (rows 9-12) (expected 八八一八〇七七六〇三八一八三三四九二〇六四〇〇〇〇多)	Q036, 11th term, Entries 5 to 8 (right: 八八一八〇七七六〇三八一八三三四九二〇六四〇〇〇〇多)	Follows the text.
+P102	note, text	Entries 5 through 8 propagate the omitted trailing zero from row 2, yielding 8,818,077,603,192,717,488,640,000 instead of 8,818,077,603,818,334,920,640,000 (this value is then carried into Q043-Q046 and Q052).	The print goes on with the missing zero of the second row: it has 8,818,077,603,192,717,488,640,000 for 8,818,077,603,818,334,920,640,000. The wrong number is used again on Q043–Q046; the limits found on Q052–Q058 do not change, because only the first figures count there.	One form for the notes: what the print has, what is meant, why.
+P103	note, en_span	Q039 17th term column, Entry 6 (row 11) (expected 六二七五四七四七九四五五四五二五五九八六四七四三三一〇八〇〇〇〇〇少)	Q039, 17th term, Entry 6 (right: 六二七五四七四七九四五五四五二五五九八六四七四三三一〇八〇〇〇〇〇少)	Follows the text.
+P103	note, text	Entry 6 is carved with trailing sign 多 (plus) instead of 少 (minus); subtracting +626,830,847,821,642,464,000,000,000,000,000 from -716,631,633,810,095,864,743,310,800,000 gives a negative sum, and Entry 7 below treats Entry 6 as negative.	The print has 多 (plus) at the end of Entry 6; 少 (minus) is meant. A plus number is taken from the minus number of Entry 5, and Entry 7 goes on with minus.	One form for the notes: what the print has, what is meant, why.
+P104	note, en_span	Q041 5th term column, row 2 (Step 2 subtrahend) (expected 一六六六六六五〇〇〇〇〇〇〇〇〇多)	Q041, 5th term, second row (right: 一六六六六六五〇〇〇〇〇〇〇〇〇多)	Follows the text.
+P104	note, text	The Step 2 subtrahend 166,666,500,000 * (+10,000) = +1,666,665,000,000,000 is carved with trailing sign 少 (minus) instead of unsigned or 多 (plus); Entry 2 (-1,666,666,650,000,000) correctly subtracts it as a positive quantity from -1,650,000,000.	The print has 少 (minus); 多 (plus) is meant. 166,666,500,000 × 10,000 is plus, and Entry 2 is Entry 1 less this number.	One form for the notes: what the print has, what is meant, why.
+P104	note, en_span	Q043 11th term column, row 8 (Step 5 addend) and Entries 5-8 (expected 八八一八三三九五〇六一七三〇八〇二四六九〇六三四九二〇六四〇〇〇〇〇〇多)	Q043, 11th term, row under Entry 4, and Entries 5 to 8 (right: 八八一八三三九五〇六一七三〇八〇二四六九〇六三四九二〇六四〇〇〇〇〇〇多)	Follows the text.
+P104	note, text	Row 8 multiplies 10^10 by Q036's printed 1,000-part 11th-proportional value (8,818,077,603,192,717,488,640,000), yielding 88,183,395,055,474,628,149,063,492,064,000,000 in Entries 5-8 instead of exact 88,183,395,061,730,802,469,063,492,064,000,000; all additions on Q043 itself are exact.	The print multiplies the wrong 1,000-part number of Q036 and has 88,183,395,055,474,628,149,063,492,064,000,000 as the result; 88,183,395,061,730,802,469,063,492,064,000,000 is right.	One form for the notes: what the print has, what is meant, why.
+P105	note, en_span	Q044 13th term column, row 10 (Step 6 subtrahend) (expected 一三三六〇三八九六二四〇五七九三八五七九一九二四〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇多)	Q044, 13th term, row under Entry 5 (right: 一三三六〇三八九六二四〇五七九三八五七九一九二四〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇多)	Follows the text.
+P105	note, text	The third digit is carved as 六 instead of 三 (136,603,896,240,... instead of 133,603,896,240,...); Entry 6 immediately below (133,611,171,236,...) was computed from the uncorrupted number 133,603,896,240,...	The print has 六 as the third figure (136,603,…); 三 (133,603,…) is meant. It is the 13th-term number of Q037 times 1,000,000,000,000, and Entry 6 is reckoned with 133,603,….	One form for the notes: what the print has, what is meant, why.
+P105	note, en_span	Q044 13th term column, row 8 (Step 5 addend) and Entries 5-8 (expected 一三三六一一一七一二三六一八四九〇四六〇〇五四九八一〇三〇〇一九二四〇〇〇〇〇〇〇〇少)	Q044, 13th term, row under Entry 4, and Entries 5 to 8 (right: 一三三六一一一七一二三六一八四九〇四六〇〇五四九八一〇三〇〇一九二四〇〇〇〇〇〇〇〇少)	Follows the text.
+P105	note, text	Row 8 (-825,000,000,000 * Q036's printed 11th-proportional value) carries the Q036 shift into Entries 5-8; all multiplications and additions performed on Q044 itself are exact.	The print goes on with the wrong 1,000-part number of Q036 and has 133,611,171,236,184,388,466,… as the result; 133,611,171,236,184,904,600,… is right.	One form for the notes: what the print has, what is meant, why.
+P105	note, en_span	Q045 15th term column, row 10 (Step 6 subtrahend) (expected 一三二二六七八五七二七八一七三五九一九三四〇〇四七六〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇少)	Q045, 15th term, row under Entry 5 (right: 一三二二六七八五七二七八一七三五九一九三四〇〇四七六〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇〇少)	Follows the text.
+P105	note, text	The twentieth digit is carved as 二 instead of 三 (...9192400476... instead of ...9193400476...); Entry 6 immediately below (...565309684...) was computed from the uncorrupted product ...9193400476...	The print has 二 as the 20th figure (…359,192,400,476…; the character is worn, two strokes are left); 三 (…359,193,400,476…) is meant. It is -99,000,000,000,000 × the 13th-term number of Q037, and Entry 6 is reckoned with it.	One form for the notes: what the print has, what is meant, why.
+P105	note, en_span	Q045 15th term column, row 8 (Step 5 addend) and Entries 5-8 (expected 一四六八二五四一〇〇三九七三九八四五六八五六九六八七二六三九八四六九一四二〇九六〇〇〇〇〇〇〇〇多)	Q045, 15th term, row under Entry 4, and Entries 5 to 8 (right: 一四六八二五四一〇〇三九七三九八四五六八五六九六八七二六三九八四六九一四二〇九六〇〇〇〇〇〇〇〇多)	Follows the text.
+P105	note, text	Row 8 (32,505,000,000,000 * Q036's printed 11th-proportional value) carries the Q036 shift into Entries 5-8; all multiplications and additions performed on Q045 itself are exact.	The print goes on with the wrong 1,000-part number of Q036 and has 146,825,410,039,739,845,665,361,… as the result; 146,825,410,039,739,845,685,696,… is right.	One form for the notes: what the print has, what is meant, why.
+P105	note, en_span	Q046 17th term column, row 8 (Step 5 addend) and Entries 5-8 (expected 一二二三五四四四八四一二七四〇七七一八四四三一〇四〇五五四〇三一六一〇〇五七〇五一〇〇三一〇八〇〇〇〇〇〇〇少)	Q046, 17th term, row under Entry 4, and Entries 5 to 8 (right: 一二二三五四四四八四一二七四〇七七一八四四三一〇四〇五五四〇三一六一〇〇五七〇五一〇〇三一〇八〇〇〇〇〇〇〇少)	Follows the text.
+P105	note, text	Row 8 (-814,852,500,000,000 * Q036's printed 11th-proportional value) carries the Q036 shift into Entries 5-8; all 54-digit multiplications and sums on Q046 itself are exact.	The print goes on with the wrong 1,000-part number of Q036 and has 122,354,448,412,740,771,844,309,895,… as the result; 122,354,448,412,740,771,844,310,405,… is right.	One form for the notes: what the print has, what is meant, why.
+P113	note (deleted)	slip | [Table Q068] （一二、五六、一二、三〇、五六、九〇）十七率 | Q068 middle block, 17th term denominator stack (expected （一二、三〇、五六、一二、三〇、五六、九〇）十七率) | The denominator stack above the 17th term omits 三〇 (30) between 一二 (12) and 五六 (56), printing six stacked denominators instead of seven.		The print is right; see the corrected reading.
+P113	note, en_span	Q068 middle block, 17th term coefficient (expected 六八五（二─一）多)	Q068, middle block, 17th term (right: 六八五（二─一）多)	Follows the text.
+P113	note, text	The leading digit is carved as 九 (985 1/2) instead of 六 (685 1/2, derived at the bottom of Q064); the common-denominator value directly below (+196,053 = 685.5 * 286) was computed from 685 1/2.	The print has 九 as the first figure (985 1/2); 六 (685 1/2) is meant, as at the foot of Q064. 685 1/2 × 286 is the 196,053 of the block below.	One form for the notes: what the print has, what is meant, why.
+P113	note, en_span	Q069 top block, Entry 4 under 11th term (expected 五七六少)	Q069, Entry 4, 11th term (right: 五七六少)	Follows the text.
+P113	note, text	Entry 4 copied from Q068 omits the trailing sign 少 (minus) on 576 under the 11th term; adding +576 in the next line produces 0 in Entry 5.	The print has no sign; 少 (minus) is missing. Q068 has 五七六少, and adding 576 gives the 0 of Entry 5.	One form for the notes: what the print has, what is meant, why.
+P113	note (deleted)	slip | [Table Q069] （一二、五六、一二、三〇、五六、九〇）十七率 | Q069 middle block, 17th term denominator stack (expected （一二、三〇、五六、九〇、一二、三〇、五六）十七率) | The denominator stack above the 17th term repeats the corrupted six-number stack (12, 56, 12, 30, 56, 90) from Q068 instead of the seven-number stack (12, 30, 56, 90, 12, 30, 56).		The print is right; see the corrected reading.
+P114	note, en_span	Q072 top block, 11th term column (Entries 6, 7, and 8) (expected 五七六加)	Q072, 11th term, Entries 6 to 8 (right: 五七六加)	Follows the text.
+P114	note, text	All three rows under the 11th term transpose 七六 to 六七, printing 五六七加 (+567) instead of 五七六加 (+576, which is printed correctly on Q070 and Q073).	The print has 五六七 (567) three times; 五七六 (576) is meant, as on Q070 and Q073.	One form for the notes: what the print has, what is meant, why.
+P114	note, en_span	Q072 top block, row 2 (Add row between Entry 6 and Entry 7), 15th term column (expected 五一八四〇〇)	Q072, 15th term, row under Entry 6 (right: 五一八四〇〇)	Follows the text.
+P114	note, text	The addend under the 15th term omits one trailing zero, printing 五一八四〇 (51,840) instead of 五一八四〇〇 (518,400, which appears in Entries 7 and 8 directly below).	The print has one 〇 too few (51,840); 518,400 is meant, as in Entries 7 and 8 below.	One form for the notes: what the print has, what is meant, why.
+P114	note, en_span	Q072 top block, row 2 (Add row between Entry 6 and Entry 7), 3rd term column (expected (blank))	Q072, 3rd term, row under Entry 6 (right: (nothing))	Follows the text.
+P114	note, text	An extraneous 一 (1) is carved under the 3rd term in the Add row between Entry 6 and Entry 7; Entry 7 below keeps 一 (1) unchanged.	The print has 一 here, which belongs to nothing: no 3rd term is added, and Entry 7 still has 1.	One form for the notes: what the print has, what is meant, why.
+P051	note (new)		slip | 得四分又十六分六率之一 | obtaining 4/(4·16) of the sixth term | The print (N031, column 4) has 六率之一 (1 part of the sixth term); 六率之四 (4 parts) is meant. Squaring 1/4 of the fourth term and dividing by the second term gives 1/16 of the sixth term, and 1/16 = 4/(4·16). The calculation above the text has 四 in this place, and the last column of the page divides by "the numerator 4 of the sixth term on the right" (右六率分子四).	Slip of the print that had no note.
+P057	note (new)		slip | 癸丑或子寅併之比而得癸丑子寅併 | is to 癸丑 or 子寅, we obtain 癸丑 or 子寅 | The print (N049, column 8) has 癸丑或子寅併 and 癸丑子寅併, "癸丑 and 子寅 added together"; one of the two equal lines, 癸丑或子寅 ("癸丑 or 子寅"), is meant. The proportion 乙丙 : 己庚 = 乙丁 : 癸丑 gives a single 癸丑, not the sum. The five-part problem has the same step correctly: 辛癸或壬子 (N059).	Slip of the print that had no note.
+P058	note (new)		slip | 減去癸丑子寅併尙多一寅丑 | subtracting 癸丑 or 子寅 still leaves an excess of one 丑子 or 寅癸 | The print (N050, column 1) has 減去癸丑子寅併尙多一寅丑, "subtracting 癸丑 and 子寅 together still leaves one 寅丑"; 減去癸丑或子寅尙多一丑子或寅癸 is meant. In the figure on N048, 癸子 less 癸丑 is 丑子, and 丑子 equals 丙丁 as a side of the parallelogram 丙丁丑子 which the small note names; 寅丑 is shorter than 丙丁. Subtracting both lines would not give the result 3 second terms minus 1 fourth term. The five-part problem has the step correctly: 減去辛癸或壬子尙多一辛子或壬癸與丁戊等 (N059–N060).	Slip of the print that had no note.
+P091	note (new)		slip | 先倍丙戊得丙寅與丙丑等次以甲乙與丙戊之比同於丙寅與子丑之比 | first double 丙戊 to obtain 丙庚, which equals 丙丑; next, putting 甲乙 to 丙戊 in the same ratio as 丙庚 to 子丑 | The print (Q004, columns 7 and 8) has 丙寅 twice; 丙庚 is meant. Column 1 of the same page says that 丙庚 is double 丙戊, and Q005–Q006 has 丙庚與丙丑等. In the figure on Q003, 丙寅 is another line, the sine of the arc 丙丁.	Slip of the print that had no note.
+P108	note (new)		slip | 八八一八三三九五〇五五截去後二十四位 | 88,183,395,061, truncating the last 24 places | The print (Q054, columns 7–8) has 八八一八三三九五〇五五 (88,183,395,055) twice; 八八一八三三九五〇六一 (88,183,395,061) is right. The number is copied from Q043, which goes on with a zero that is missing on Q036. The quotient of the division, 132, does not change.	The number carries on the missing zero of Q036.
+P030	box M055 en, row 31, column 1	1st term	2nd term	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P031	box M057 en, row 22, column 1	2nd term	3rd term	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P033	box M061 en, row 12, column 4	567,101.5 (printed with 十, "ten", for 7)	567,101.5	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P033	box M062 en, row 1, column 2	3,561,394.8 (printed; right is 2,561,394.8)	2,561,394.8	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P034	box M063 en, row 2, column 2	6,099,955.9 (printed; right is 6,098,955.9)	6,098,955.9	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P034	box M063 en, row 4, column 2	971,111.9 (printed; right is 972,111.9)	972,111.9	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P035	box M066 en, row 2, column 4	79.72	79.47	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P035	box M066 en, row 8, column 2	79.72	79.47	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P035	box M066 en, row 10, column 2	68,973.68	68,973.93	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P035	box M066 en, row 13, column 2	9,931,026.32	9,931,026.07	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P039	box M074 en, row 3, column 2	3,177.9	177.9	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P039	box M074 en, row 10, column 2	2,88□,962.8	2,881,962.8	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P045	box N012 summary	The secondary second term, the double chord of half a part, is multiplied by itself and gives the secondary third term, of which 1/4 is 丙寅; that multiplied by itself gives 1/16 of the secondary fifth term. The secondary third term less 1/16 of the secondary fifth is equal to the third term.	The counterpart second term, the double chord of half a part, is multiplied by itself and gives the counterpart third term, of which 1/4 is 丙寅; that multiplied by itself gives 1/16 of the counterpart fifth term. The counterpart third term less 1/16 of the counterpart fifth is equal to the third term.	Same words and fractions as in the text.
+P045	box N012 en (2 places)	secondary 2nd term	counterpart 2nd term	Same form of the fraction, and one word for 又.
+P045	box N012 en (3 places)	secondary 3rd term	counterpart 3rd term	Same form of the fraction, and one word for 又.
+P045	box N012 en (2 places)	secondary 5th term	counterpart 5th term	Same form of the fraction, and one word for 又.
+P045	box N013 en	secondary 3rd term	counterpart 3rd term	Same form of the fraction, and one word for 又.
+P045	box N013 en (2 places)	secondary 5th term	counterpart 5th term	Same form of the fraction, and one word for 又.
+P045	box N013 en (2 places)	secondary 7th term	counterpart 7th term	Same form of the fraction, and one word for 又.
+P045	box N013 en (2 places)	secondary 9th term	counterpart 9th term	Same form of the fraction, and one word for 又.
+P047	box N017 en	secondary 3rd term	counterpart 3rd term	Same form of the fraction, and one word for 又.
+P047	box N017 en	secondary 5th term	counterpart 5th term	Same form of the fraction, and one word for 又.
+P047	box N017 en (2 places)	secondary 7th term	counterpart 7th term	Same form of the fraction, and one word for 又.
+P047	box N017 en (2 places)	secondary 9th term	counterpart 9th term	Same form of the fraction, and one word for 又.
+P047	box N017 en (2 places)	secondary 11th term	counterpart 11th term	Same form of the fraction, and one word for 又.
+P047	box N017 en (2 places)	secondary 13th term	counterpart 13th term	Same form of the fraction, and one word for 又.
+P047	box N018 en	secondary 3rd term	counterpart 3rd term	Same form of the fraction, and one word for 又.
+P047	box N018 en	secondary 5th term	counterpart 5th term	Same form of the fraction, and one word for 又.
+P047	box N018 en	secondary 7th term	counterpart 7th term	Same form of the fraction, and one word for 又.
+P047	box N018 en (2 places)	secondary 9th term	counterpart 9th term	Same form of the fraction, and one word for 又.
+P047	box N018 en (2 places)	secondary 11th term	counterpart 11th term	Same form of the fraction, and one word for 又.
+P047	box N018 en (2 places)	secondary 13th term	counterpart 13th term	Same form of the fraction, and one word for 又.
+P047	box N018 en (2 places)	secondary 15th term	counterpart 15th term	Same form of the fraction, and one word for 又.
+P048	box N020 en	secondary 3rd term	counterpart 3rd term	Same form of the fraction, and one word for 又.
+P048	box N020 en	secondary 5th term	counterpart 5th term	Same form of the fraction, and one word for 又.
+P048	box N020 en	secondary 7th term	counterpart 7th term	Same form of the fraction, and one word for 又.
+P048	box N020 en	secondary 9th term	counterpart 9th term	Same form of the fraction, and one word for 又.
+P048	box N020 en	secondary 11th term	counterpart 11th term	Same form of the fraction, and one word for 又.
+P048	box N020 en	secondary 13th term	counterpart 13th term	Same form of the fraction, and one word for 又.
+P048	box N020 en	secondary 15th term	counterpart 15th term	Same form of the fraction, and one word for 又.
+P048	box N021 en, row 18, column 14	-42	+42	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P048	box N021 summary	The secondary third term is freed from the higher terms: to the equality of the third terms are added, one after the other, 1, 2, 5, 14, 42 and 132 times the equalities of the 5th, 7th, 9th, 11th, 13th and 15th terms, until the right side is the secondary third term alone.	The counterpart third term is freed from the higher terms: to the equality of the third terms are added, one after the other, 1, 2, 5, 14, 42 and 132 times the equalities of the 5th, 7th, 9th, 11th, 13th and 15th terms, until the right side is the counterpart third term alone.	Same words and fractions as in the text.
+P048	box N021 en	secondary 3rd term	counterpart 3rd term	Same form of the fraction, and one word for 又.
+P048	box N021 en	secondary 5th term	counterpart 5th term	Same form of the fraction, and one word for 又.
+P048	box N021 en	secondary 7th term	counterpart 7th term	Same form of the fraction, and one word for 又.
+P048	box N021 en	secondary 9th term	counterpart 9th term	Same form of the fraction, and one word for 又.
+P048	box N021 en	secondary 11th term	counterpart 11th term	Same form of the fraction, and one word for 又.
+P048	box N021 en	secondary 13th term	counterpart 13th term	Same form of the fraction, and one word for 又.
+P048	box N021 en	secondary 15th term	counterpart 15th term	Same form of the fraction, and one word for 又.
+P049	box N024 summary	One quarter of the secondary third term, written in the terms of the first series, is multiplied by the second term and divided by the first. The result is the difference between twice the chord of one part and the chord of the whole arc (庚辛).	One quarter of the counterpart third term, written in the terms of the first series, is multiplied by the second term and divided by the first. The result is the difference between twice the chord of one part and the chord of the whole arc (庚辛).	Same words and fractions as in the text.
+P049	box N024 en (2 places)	1/(4 × 16)	1/(4·16)	Same form of the fraction, and one word for 又.
+P049	box N025 en	1/(4 × 16)	1/(4·16)	Same form of the fraction, and one word for 又.
+P051	box N030 check	checked by calculation: (1/2)² = 1/4, half of it is 1/8, (1/8)² = 1/64 = 1/(4 × 16); the subtraction agrees with the text. Two short slanting strokes beside the last row have no meaning.	checked by calculation: (1/2)² = 1/4, half of it is 1/8, (1/8)² = 1/64 = 1/(4·16); the subtraction agrees with the text. Two short slanting strokes beside the last row have no meaning.	Same words and fractions as in the text.
+P051	box N030 summary	Half of the secondary third term multiplied by itself gives 1/4 of the secondary fourth term; half of that, multiplied by itself, gives 1/(4 × 16) of the secondary sixth term. The first less the second is equal to 1/4 of the fourth term.	Half of the counterpart third term multiplied by itself gives 1/4 of the counterpart fourth term; half of that, multiplied by itself, gives 1/(4·16) of the counterpart sixth term. The first less the second is equal to 1/4 of the fourth term.	Same words and fractions as in the text.
+P051	box N030 en	secondary 3rd term	counterpart 3rd term	Same form of the fraction, and one word for 又.
+P051	box N030 en (4 places)	secondary 4th term	counterpart 4th term	Same form of the fraction, and one word for 又.
+P051	box N030 en (2 places)	1/(2 × 4)	1/(2·4)	Same form of the fraction, and one word for 又.
+P051	box N030 en (2 places)	1/(4 × 16)	1/(4·16)	Same form of the fraction, and one word for 又.
+P051	box N030 en (2 places)	secondary 6th term	counterpart 6th term	Same form of the fraction, and one word for 又.
+P051	box N031 en, row 12, column 5	4th term	6th term	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P051	box N031 en (3 places)	1/(4 × 16)	1/(4·16)	Same form of the fraction, and one word for 又.
+P051	box N031 en	secondary 4th term	counterpart 4th term	Same form of the fraction, and one word for 又.
+P051	box N031 en (2 places)	secondary 6th term	counterpart 6th term	Same form of the fraction, and one word for 又.
+P051	box N031 en (2 places)	secondary 8th term	counterpart 8th term	Same form of the fraction, and one word for 又.
+P051	box N031 en (2 places)	secondary 10th term	counterpart 10th term	Same form of the fraction, and one word for 又.
+P052	box N032 en (2 places)	1/(4 × 16)	1/(4·16)	Same form of the fraction, and one word for 又.
+P052	box N032 en	secondary 4th term	counterpart 4th term	Same form of the fraction, and one word for 又.
+P052	box N032 en	secondary 6th term	counterpart 6th term	Same form of the fraction, and one word for 又.
+P052	box N032 en (2 places)	secondary 8th term	counterpart 8th term	Same form of the fraction, and one word for 又.
+P052	box N032 en (2 places)	secondary 10th term	counterpart 10th term	Same form of the fraction, and one word for 又.
+P052	box N032 en (2 places)	secondary 12th term	counterpart 12th term	Same form of the fraction, and one word for 又.
+P052	box N032 en (2 places)	secondary 14th term	counterpart 14th term	Same form of the fraction, and one word for 又.
+P052	box N033 en (2 places)	1/(4 × 16)	1/(4·16)	Same form of the fraction, and one word for 又.
+P052	box N033 en	secondary 4th term	counterpart 4th term	Same form of the fraction, and one word for 又.
+P052	box N033 en	secondary 6th term	counterpart 6th term	Same form of the fraction, and one word for 又.
+P052	box N033 en	secondary 8th term	counterpart 8th term	Same form of the fraction, and one word for 又.
+P052	box N033 en (2 places)	secondary 10th term	counterpart 10th term	Same form of the fraction, and one word for 又.
+P052	box N033 en (2 places)	secondary 12th term	counterpart 12th term	Same form of the fraction, and one word for 又.
+P052	box N033 en (2 places)	secondary 14th term	counterpart 14th term	Same form of the fraction, and one word for 又.
+P052	box N033 en (2 places)	secondary 16th term	counterpart 16th term	Same form of the fraction, and one word for 又.
+P052	box N034 en, row 19, column 3	□	0	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P052	box N034 slips	row 19, column 3 (secondary 6th term, sum of the second product)	row 19, column 3 (counterpart 6th term, sum of the second product)	Same words and fractions as in the text.
+P052	box N034 en (2 places)	1/(4 × 16)	1/(4·16)	Same form of the fraction, and one word for 又.
+P052	box N034 en	secondary 4th term	counterpart 4th term	Same form of the fraction, and one word for 又.
+P052	box N034 en	secondary 6th term	counterpart 6th term	Same form of the fraction, and one word for 又.
+P052	box N034 en	secondary 8th term	counterpart 8th term	Same form of the fraction, and one word for 又.
+P052	box N034 en	secondary 10th term	counterpart 10th term	Same form of the fraction, and one word for 又.
+P052	box N034 en	secondary 12th term	counterpart 12th term	Same form of the fraction, and one word for 又.
+P052	box N034 en	secondary 14th term	counterpart 14th term	Same form of the fraction, and one word for 又.
+P052	box N034 en	secondary 16th term	counterpart 16th term	Same form of the fraction, and one word for 又.
+P053	box N035 en, row 21, column 15	+1□2	+132	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P053	box N035 summary	The secondary fourth term is freed from the higher terms: to the equality of the fourth terms are added, one after the other, 1, 2, 5, 14, 42 and 132 times the equalities of the 6th, 8th, 10th, 12th, 14th and 16th terms, until the right side is the secondary fourth term alone.	The counterpart fourth term is freed from the higher terms: to the equality of the fourth terms are added, one after the other, 1, 2, 5, 14, 42 and 132 times the equalities of the 6th, 8th, 10th, 12th, 14th and 16th terms, until the right side is the counterpart fourth term alone.	Same words and fractions as in the text.
+P053	box N035 en (2 places)	1/(4 × 16)	1/(4·16)	Same form of the fraction, and one word for 又.
+P053	box N035 en	secondary 4th term	counterpart 4th term	Same form of the fraction, and one word for 又.
+P053	box N035 en	secondary 6th term	counterpart 6th term	Same form of the fraction, and one word for 又.
+P053	box N035 en	secondary 8th term	counterpart 8th term	Same form of the fraction, and one word for 又.
+P053	box N035 en	secondary 10th term	counterpart 10th term	Same form of the fraction, and one word for 又.
+P053	box N035 en	secondary 12th term	counterpart 12th term	Same form of the fraction, and one word for 又.
+P053	box N035 en	secondary 14th term	counterpart 14th term	Same form of the fraction, and one word for 又.
+P053	box N035 en	secondary 16th term	counterpart 16th term	Same form of the fraction, and one word for 又.
+P055	box N043 summary	The first three quotients of the root extraction for the difference between base and hypotenuse: each time a square or product is divided by four times the 2nd term, which gives 1/4 of the 4th term, then 1/4 × 1/16 of the 6th term, then 2 parts of the 8th term and 1 part of the 10th term. The box goes on on N044.	The first three quotients of the root extraction for the difference between base and hypotenuse: each time a square or product is divided by four times the 2nd term, which gives 1/4 of the 4th term, then 1/(4·16) of the 6th term, then 2 parts of the 8th term and 1 part of the 10th term. The box goes on on N044.	Same words and fractions as in the text.
+P055	box N043 en (2 places)	1/4 × 1/16	1/(4·16)	Same form of the fraction, and one word for 又.
+P055	box N043 en	1/4 × 1/16 × 1/16	1/(4·16²)	Same form of the fraction, and one word for 又.
+P055	box N043 en	1/4 × 1/16 × 1/16 × 1/16	1/(4·16³)	Same form of the fraction, and one word for 又.
+P056	box N044 en	1/4 × 1/16	1/(4·16)	Same form of the fraction, and one word for 又.
+P056	box N044 en	1/4 × 1/16 × 1/16	1/(4·16²)	Same form of the fraction, and one word for 又.
+P056	box N044 en	1/4 × 1/16 × 1/16 × 1/16	1/(4·16³)	Same form of the fraction, and one word for 又.
+P056	box N044 en	1/4 × 1/16 × 1/16 × 1/16 × 1/16	1/(4·16⁴)	Same form of the fraction, and one word for 又.
+P056	box N044 en	1/4 × 1/16 × 1/16 × 1/16 × 1/16 × 1/16	1/(4·16⁵)	Same form of the fraction, and one word for 又.
+P056	box N044 en	1/4 × 1/16 × 1/16 × 1/16 × 1/16 × 1/16 × 1/16	1/(4·16⁶)	Same form of the fraction, and one word for 又.
+P056	box N045 en, row 10, column 9	+16	+12	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P056	box N045 en, row 11, column 9	+16	+12	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P056	box N045 en (2 places)	1/4 × 1/16	1/(4·16)	Same form of the fraction, and one word for 又.
+P056	box N045 en (2 places)	1/4 × 1/16 × 1/16	1/(4·16²)	Same form of the fraction, and one word for 又.
+P056	box N045 en (2 places)	1/4 × 1/16 × 1/16 × 1/16	1/(4·16³)	Same form of the fraction, and one word for 又.
+P056	box N045 en (2 places)	1/4 × 1/16 × 1/16 × 1/16 × 1/16	1/(4·16⁴)	Same form of the fraction, and one word for 又.
+P056	box N045 en (2 places)	1/4 × 1/16 × 1/16 × 1/16 × 1/16 × 1/16	1/(4·16⁵)	Same form of the fraction, and one word for 又.
+P056	box N045 en (2 places)	1/4 × 1/16 × 1/16 × 1/16 × 1/16 × 1/16 × 1/16	1/(4·16⁶)	Same form of the fraction, and one word for 又.
+P056	box N046 en, row 19, column 9	□2	32	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P056	box N046 en (2 places)	1/4 × 1/16	1/(4·16)	Same form of the fraction, and one word for 又.
+P056	box N046 en (2 places)	1/4 × 1/16 × 1/16	1/(4·16²)	Same form of the fraction, and one word for 又.
+P056	box N046 en (2 places)	1/4 × 1/16 × 1/16 × 1/16	1/(4·16³)	Same form of the fraction, and one word for 又.
+P056	box N046 en (2 places)	1/4 × 1/16 × 1/16 × 1/16 × 1/16	1/(4·16⁴)	Same form of the fraction, and one word for 又.
+P056	box N046 en (2 places)	1/4 × 1/16 × 1/16 × 1/16 × 1/16 × 1/16	1/(4·16⁵)	Same form of the fraction, and one word for 又.
+P056	box N046 en (2 places)	1/4 × 1/16 × 1/16 × 1/16 × 1/16 × 1/16 × 1/16	1/(4·16⁶)	Same form of the fraction, and one word for 又.
+P058	box N050 en	1/4 × 1/16	1/(4·16)	Same form of the fraction, and one word for 又.
+P058	box N050 en	1/4 × 1/16 × 1/16	1/(4·16²)	Same form of the fraction, and one word for 又.
+P058	box N050 en	1/4 × 1/16 × 1/16 × 1/16	1/(4·16³)	Same form of the fraction, and one word for 又.
+P058	box N050 en	1/4 × 1/16 × 1/16 × 1/16 × 1/16	1/(4·16⁴)	Same form of the fraction, and one word for 又.
+P058	box N050 en	1/4 × 1/16 × 1/16 × 1/16 × 1/16 × 1/16	1/(4·16⁵)	Same form of the fraction, and one word for 又.
+P058	box N050 en	1/4 × 1/16 × 1/16 × 1/16 × 1/16 × 1/16 × 1/16	1/(4·16⁶)	Same form of the fraction, and one word for 又.
+P058	box N051 en	1/4 × 1/16	1/(4·16)	Same form of the fraction, and one word for 又.
+P058	box N051 en	1/4 × 1/16 × 1/16	1/(4·16²)	Same form of the fraction, and one word for 又.
+P058	box N051 en	1/4 × 1/16 × 1/16 × 1/16	1/(4·16³)	Same form of the fraction, and one word for 又.
+P058	box N051 en	1/4 × 1/16 × 1/16 × 1/16 × 1/16	1/(4·16⁴)	Same form of the fraction, and one word for 又.
+P058	box N051 en	1/4 × 1/16 × 1/16 × 1/16 × 1/16 × 1/16	1/(4·16⁵)	Same form of the fraction, and one word for 又.
+P058	box N051 en	1/4 × 1/16 × 1/16 × 1/16 × 1/16 × 1/16 × 1/16	1/(4·16⁶)	Same form of the fraction, and one word for 又.
+P060	box N056 en	1/4 × 1/16	1/(4·16)	Same form of the fraction, and one word for 又.
+P060	box N056 en	1/4 × 1/16 × 1/16	1/(4·16²)	Same form of the fraction, and one word for 又.
+P060	box N056 en	1/4 × 1/16 × 1/16 × 1/16	1/(4·16³)	Same form of the fraction, and one word for 又.
+P060	box N056 en	1/4 × 1/16 × 1/16 × 1/16 × 1/16	1/(4·16⁴)	Same form of the fraction, and one word for 又.
+P060	box N056 en	1/4 × 1/16 × 1/16 × 1/16 × 1/16 × 1/16	1/(4·16⁵)	Same form of the fraction, and one word for 又.
+P060	box N056 en	1/4 × 1/16 × 1/16 × 1/16 × 1/16 × 1/16 × 1/16	1/(4·16⁶)	Same form of the fraction, and one word for 又.
+P062	box N063 en (2 places)	1/4 × 1/16	1/(4·16)	Same form of the fraction, and one word for 又.
+P062	box N063 en (2 places)	1/4 × 1/16 × 1/16	1/(4·16²)	Same form of the fraction, and one word for 又.
+P062	box N063 en (2 places)	1/4 × 1/16 × 1/16 × 1/16	1/(4·16³)	Same form of the fraction, and one word for 又.
+P062	box N063 en (2 places)	1/4 × 1/16 × 1/16 × 1/16 × 1/16	1/(4·16⁴)	Same form of the fraction, and one word for 又.
+P062	box N063 en (2 places)	1/4 × 1/16 × 1/16 × 1/16 × 1/16 × 1/16	1/(4·16⁵)	Same form of the fraction, and one word for 又.
+P062	box N063 en	1/4 × 1/16 × 1/16 × 1/16 × 1/16 × 1/16 × 1/16	1/(4·16⁶)	Same form of the fraction, and one word for 又.
+P062	box N064 en, row 3, column 5	1	−1	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P062	box N064 en, row 7, column 9	−256	+256	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P062	box N064 en, row 9, column 9	−192	+192	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P062	box N064 en	1/4 × 1/16	1/(4·16)	Same form of the fraction, and one word for 又.
+P062	box N064 en	1/4 × 1/16 × 1/16	1/(4·16²)	Same form of the fraction, and one word for 又.
+P062	box N064 en	1/4 × 1/16 × 1/16 × 1/16	1/(4·16³)	Same form of the fraction, and one word for 又.
+P062	box N064 en	1/4 × 1/16 × 1/16 × 1/16 × 1/16	1/(4·16⁴)	Same form of the fraction, and one word for 又.
+P062	box N064 en	1/4 × 1/16 × 1/16 × 1/16 × 1/16 × 1/16	1/(4·16⁵)	Same form of the fraction, and one word for 又.
+P062	box N064 en	1/4 × 1/16 × 1/16 × 1/16 × 1/16 × 1/16 × 1/16	1/(4·16⁶)	Same form of the fraction, and one word for 又.
+P063	box N065 en, row 9, column 7	+1,030	−1,030	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P063	box N065 en	1/4 × 1/16	1/(4·16)	Same form of the fraction, and one word for 又.
+P063	box N065 en	1/4 × 1/16 × 1/16	1/(4·16²)	Same form of the fraction, and one word for 又.
+P063	box N065 en	1/4 × 1/16 × 1/16 × 1/16	1/(4·16³)	Same form of the fraction, and one word for 又.
+P063	box N065 en	1/4 × 1/16 × 1/16 × 1/16 × 1/16	1/(4·16⁴)	Same form of the fraction, and one word for 又.
+P063	box N065 en	1/4 × 1/16 × 1/16 × 1/16 × 1/16 × 1/16	1/(4·16⁵)	Same form of the fraction, and one word for 又.
+P063	box N065 en	1/4 × 1/16 × 1/16 × 1/16 × 1/16 × 1/16 × 1/16	1/(4·16⁶)	Same form of the fraction, and one word for 又.
+P064	box N069 en	1/4 × 1/16	1/(4·16)	Same form of the fraction, and one word for 又.
+P064	box N069 en	1/4 × 1/16 × 1/16	1/(4·16²)	Same form of the fraction, and one word for 又.
+P064	box N070 en, row 8, column 2	+□6,072,0□6	+36,072,036	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P064	box N070 en	1/4 × 1/16 × 1/16 × 1/16	1/(4·16³)	Same form of the fraction, and one word for 又.
+P064	box N070 en	1/4 × 1/16 × 1/16 × 1/16 × 1/16	1/(4·16⁴)	Same form of the fraction, and one word for 又.
+P064	box N070 en	1/4 × 1/16 × 1/16 × 1/16 × 1/16 × 1/16	1/(4·16⁵)	Same form of the fraction, and one word for 又.
+P065	box N071 en, row 9, column 6	+2,899,□53,600	+2,899,353,600	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P065	box N071 en (2 places)	1/4 × 1/16	1/(4·16)	Same form of the fraction, and one word for 又.
+P065	box N071 en (2 places)	1/4 × 1/16 × 1/16	1/(4·16²)	Same form of the fraction, and one word for 又.
+P065	box N071 en (2 places)	1/4 × 1/16 × 1/16 × 1/16	1/(4·16³)	Same form of the fraction, and one word for 又.
+P065	box N071 en	1/4 × 1/16 × 1/16 × 1/16 × 1/16	1/(4·16⁴)	Same form of the fraction, and one word for 又.
+P065	box N072 en, row 26, column 3	−14,950,000	−4,950,000	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P065	box N072 en	1/4 × 1/16 × 1/16 × 1/16 × 1/16	1/(4·16⁴)	Same form of the fraction, and one word for 又.
+P065	box N072 en (2 places)	1/4 × 1/16 × 1/16 × 1/16 × 1/16 × 1/16	1/(4·16⁵)	Same form of the fraction, and one word for 又.
+P065	box N072 en	1/4 × 1/16 × 1/16 × 1/16 × 1/16 × 1/16 × 1/16	1/(4·16⁶)	Same form of the fraction, and one word for 又.
+P065	box N072 en	1/4 × 1/16	1/(4·16)	Same form of the fraction, and one word for 又.
+P065	box N072 en	1/4 × 1/16 × 1/16	1/(4·16²)	Same form of the fraction, and one word for 又.
+P065	box N073 en	1/4 × 1/16	1/(4·16)	Same form of the fraction, and one word for 又.
+P065	box N073 en	1/4 × 1/16 × 1/16	1/(4·16²)	Same form of the fraction, and one word for 又.
+P065	box N073 en (2 places)	1/4 × 1/16 × 1/16 × 1/16	1/(4·16³)	Same form of the fraction, and one word for 又.
+P065	box N073 en	1/4 × 1/16 × 1/16 × 1/16 × 1/16	1/(4·16⁴)	Same form of the fraction, and one word for 又.
+P065	box N073 en	1/4 × 1/16 × 1/16 × 1/16 × 1/16 × 1/16	1/(4·16⁵)	Same form of the fraction, and one word for 又.
+P066	box N074 en	1/4 × 1/16 × 1/16 × 1/16 × 1/16	1/(4·16⁴)	Same form of the fraction, and one word for 又.
+P066	box N074 en	1/4 × 1/16 × 1/16 × 1/16 × 1/16 × 1/16 × 1/16	1/(4·16⁶)	Same form of the fraction, and one word for 又.
+P066	box N074 en	1/4 × 1/16 × 1/16	1/(4·16²)	Same form of the fraction, and one word for 又.
+P066	box N074 en	1/4 × 1/16 × 1/16 × 1/16	1/(4·16³)	Same form of the fraction, and one word for 又.
+P066	box N075 en	1/4 × 1/16	1/(4·16)	Same form of the fraction, and one word for 又.
+P066	box N075 en	1/4 × 1/16 × 1/16	1/(4·16²)	Same form of the fraction, and one word for 又.
+P066	box N075 en	1/4 × 1/16 × 1/16 × 1/16	1/(4·16³)	Same form of the fraction, and one word for 又.
+P066	box N075 en	1/4 × 1/16 × 1/16 × 1/16 × 1/16	1/(4·16⁴)	Same form of the fraction, and one word for 又.
+P066	box N075 en	1/4 × 1/16 × 1/16 × 1/16 × 1/16 × 1/16	1/(4·16⁵)	Same form of the fraction, and one word for 又.
+P066	box N075 en	1/4 × 1/16 × 1/16 × 1/16 × 1/16 × 1/16 × 1/16	1/(4·16⁶)	Same form of the fraction, and one word for 又.
+P066	box N076 en	1/4 × 1/16	1/(4·16)	Same form of the fraction, and one word for 又.
+P066	box N076 en	1/4 × 1/16 × 1/16 × 1/16	1/(4·16³)	Same form of the fraction, and one word for 又.
+P066	box N076 en	1/4 × 1/16 × 1/16 × 1/16 × 1/16	1/(4·16⁴)	Same form of the fraction, and one word for 又.
+P066	box N076 en	1/4 × 1/16 × 1/16 × 1/16 × 1/16 × 1/16	1/(4·16⁵)	Same form of the fraction, and one word for 又.
+P067	box N077 en	1/4 · 1/16 · 1/16	1/(4·16²)	Same form of the fraction, and one word for 又.
+P067	box N077 en	1/4 · 1/16 · 1/16 · 1/16 · 1/16 · 1/16 · 1/16	1/(4·16⁶)	Same form of the fraction, and one word for 又.
+P067	box N077 en	1/4 · 1/16 · 1/16 · 1/16 · 1/16	1/(4·16⁴)	Same form of the fraction, and one word for 又.
+P067	box N078 en, row 11, column 3	+63,198,300,000,000,000	+6,319,830,000,000,000	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P067	box N078 en, row 14, column 3	+252,793,200,000,000,000	+25,279,320,000,000,000	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P067	box N078 en	1/4 · 1/16	1/(4·16)	Same form of the fraction, and one word for 又.
+P067	box N078 en	1/4 · 1/16 · 1/16 · 1/16 · 1/16 · 1/16	1/(4·16⁵)	Same form of the fraction, and one word for 又.
+P067	box N078 en	1/4 · 1/16 · 1/16 · 1/16 · 1/16 · 1/16 · 1/16	1/(4·16⁶)	Same form of the fraction, and one word for 又.
+P067	box N079 en	1/4 · 1/16 · 1/16 · 1/16 · 1/16 · 1/16	1/(4·16⁵)	Same form of the fraction, and one word for 又.
+P067	box N079 en	1/4 · 1/16 · 1/16 · 1/16 · 1/16 · 1/16 · 1/16	1/(4·16⁶)	Same form of the fraction, and one word for 又.
+P068	box N080 en	1/4 · 1/16 · 1/16 · 1/16 · 1/16 · 1/16 · 1/16	1/(4·16⁶)	Same form of the fraction, and one word for 又.
+P068	box N081 en	1/4 · 1/16	1/(4·16)	Same form of the fraction, and one word for 又.
+P068	box N081 en	1/4 · 1/16 · 1/16	1/(4·16²)	Same form of the fraction, and one word for 又.
+P068	box N081 en	1/4 · 1/16 · 1/16 · 1/16	1/(4·16³)	Same form of the fraction, and one word for 又.
+P068	box N082 en	1/4 · 1/16 · 1/16 · 1/16 · 1/16	1/(4·16⁴)	Same form of the fraction, and one word for 又.
+P068	box N082 en	1/4 · 1/16 · 1/16 · 1/16 · 1/16 · 1/16	1/(4·16⁵)	Same form of the fraction, and one word for 又.
+P069	box N083 en, row 16, column 1	-1,061,478,646,800,000,000,000	+1,061,478,646,800,000,000,000	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P069	box N083 en	1/4 · 1/16 · 1/16 · 1/16 · 1/16 · 1/16 · 1/16	1/(4·16⁶)	Same form of the fraction, and one word for 又.
+P070	box N087 en, row 4, column 4	+32,996,700,000	-32,996,700,000	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P070	box N087 en	1/4 · 1/16	1/(4·16)	Same form of the fraction, and one word for 又.
+P070	box N088 en, row 17, column 2	+176,252,028,566,840,755,557,500	+176,352,028,566,840,755,557,500	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P070	box N088 en	1/4 · 1/16 · 1/16	1/(4·16²)	Same form of the fraction, and one word for 又.
+P070	box N088 en	1/4 · 1/16 · 1/16 · 1/16	1/(4·16³)	Same form of the fraction, and one word for 又.
+P071	box N089 en, row 1, column 1	1/4 · 1/16 · 1/16 · 1/16 · 1/16 · 1/16	1/4 · 1/16 · 1/16 · 1/16 · 1/16	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P071	box N089 en	1/4 · 1/16 · 1/16 · 1/16 · 1/16	1/(4·16⁴)	Same form of the fraction, and one word for 又.
+P076	box N104 en	1/24 · 1/80	1/(24·80)	Same form of the fraction, and one word for 又.
+P076	box N106 en	1/24 · 1/80	1/(24·80)	Same form of the fraction, and one word for 又.
+P076	box N106 en	1/24 · 1/80 · 1/168	1/(24·80·168)	Same form of the fraction, and one word for 又.
+P077	box N108 en	1/24 · 1/80	1/(24·80)	Same form of the fraction, and one word for 又.
+P077	box N108 en	1/24 · 1/80 · 1/168	1/(24·80·168)	Same form of the fraction, and one word for 又.
+P077	box N108 en	1/24 · 1/80 · 1/168 · 1/288	1/(24·80·168·288)	Same form of the fraction, and one word for 又.
+P078	box N110 en	1/24 · 1/80	1/(24·80)	Same form of the fraction, and one word for 又.
+P078	box N110 en	1/24 · 1/80 · 1/168	1/(24·80·168)	Same form of the fraction, and one word for 又.
+P078	box N110 en	1/24 · 1/80 · 1/168 · 1/288	1/(24·80·168·288)	Same form of the fraction, and one word for 又.
+P078	box N110 en	1/24 · 1/80 · 1/168 · 1/288 · 1/440	1/(24·80·168·288·440)	Same form of the fraction, and one word for 又.
+P078	box N112 en, row 1, column 4	1/34 · 1/80 · 1/68	1/24 · 1/80 · 1/168	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P078	box N112 en	1/24 · 1/80	1/(24·80)	Same form of the fraction, and one word for 又.
+P078	box N112 en	1/24 · 1/80 · 1/168	1/(24·80·168)	Same form of the fraction, and one word for 又.
+P078	box N112 en	1/24 · 1/80 · 1/168 · 1/288	1/(24·80·168·288)	Same form of the fraction, and one word for 又.
+P078	box N112 en	1/24 · 1/80 · 1/168 · 1/288 · 1/440	1/(24·80·168·288·440)	Same form of the fraction, and one word for 又.
+P078	box N112 en	1/24 · 1/80 · 1/168 · 1/288 · 1/440 · 1/624	1/(24·80·168·288·440·624)	Same form of the fraction, and one word for 又.
+P079	box N114 en	1/24 · 1/80	1/(24·80)	Same form of the fraction, and one word for 又.
+P079	box N114 en	1/24 · 1/80 · 1/168	1/(24·80·168)	Same form of the fraction, and one word for 又.
+P079	box N114 en	1/24 · 1/80 · 1/168 · 1/288	1/(24·80·168·288)	Same form of the fraction, and one word for 又.
+P079	box N114 en	1/24 · 1/80 · 1/168 · 1/288 · 1/440	1/(24·80·168·288·440)	Same form of the fraction, and one word for 又.
+P079	box N114 en	1/24 · 1/80 · 1/168 · 1/288 · 1/440 · 1/624	1/(24·80·168·288·440·624)	Same form of the fraction, and one word for 又.
+P079	box N114 en	1/24 · 1/80 · 1/168 · 1/288 · 1/440 · 1/624 · 1/840	1/(24·80·168·288·440·624·840)	Same form of the fraction, and one word for 又.
+P081	box N120 en, row 1, column 7	1/24 · 1/80 · 1/168 · 1/288 · 1/4□0 · 1/624	1/24 · 1/80 · 1/168 · 1/288 · 1/440 · 1/624	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P081	box N120 en	1/24 · 1/80	1/(24·80)	Same form of the fraction, and one word for 又.
+P081	box N120 en	1/24 · 1/80 · 1/168	1/(24·80·168)	Same form of the fraction, and one word for 又.
+P081	box N120 en	1/24 · 1/80 · 1/168 · 1/288	1/(24·80·168·288)	Same form of the fraction, and one word for 又.
+P081	box N120 en	1/24 · 1/80 · 1/168 · 1/288 · 1/440	1/(24·80·168·288·440)	Same form of the fraction, and one word for 又.
+P081	box N120 en	1/24 · 1/80 · 1/168 · 1/288 · 1/440 · 1/624	1/(24·80·168·288·440·624)	Same form of the fraction, and one word for 又.
+P082	box N123 en, row 8, column 5	-51 1/5	+51 1/5	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P082	box N123 en, row 9, column 6	-938 □/3	-938 2/3	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P082	box N123 en, row 16, column 5	+402 □/5	+402 3/5	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P082	box N123 en	1/24 · 1/80	1/(24·80)	Same form of the fraction, and one word for 又.
+P082	box N123 en	1/24 · 1/80 · 1/168	1/(24·80·168)	Same form of the fraction, and one word for 又.
+P082	box N123 en	1/24 · 1/80 · 1/168 · 1/288	1/(24·80·168·288)	Same form of the fraction, and one word for 又.
+P082	box N123 en	1/24 · 1/80 · 1/168 · 1/288 · 1/440	1/(24·80·168·288·440)	Same form of the fraction, and one word for 又.
+P082	box N124 en	1/24 × 1/80 × 1/168 × 1/288 × 1/440 × 1/624	1/(24·80·168·288·440·624)	Same form of the fraction, and one word for 又.
+P083	box N125 en, row 1, column 5	1/14 × 1/80 × 1/168 × 1/288	1/24 × 1/80 × 1/168 × 1/288	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P083	box N125 en	1/24 × 1/80	1/(24·80)	Same form of the fraction, and one word for 又.
+P083	box N125 en	1/24 × 1/80 × 1/168	1/(24·80·168)	Same form of the fraction, and one word for 又.
+P083	box N125 en	1/24 × 1/80 × 1/168 × 1/288	1/(24·80·168·288)	Same form of the fraction, and one word for 又.
+P083	box N126 en	1/24 × 1/80 × 1/168 × 1/288 × 1/440	1/(24·80·168·288·440)	Same form of the fraction, and one word for 又.
+P083	box N127 en	1/24 × 1/80	1/(24·80)	Same form of the fraction, and one word for 又.
+P083	box N127 en	1/24 × 1/80 × 1/168	1/(24·80·168)	Same form of the fraction, and one word for 又.
+P083	box N127 en	1/24 × 1/80 × 1/168 × 1/288	1/(24·80·168·288)	Same form of the fraction, and one word for 又.
+P084	box N128 en	1/24 × 1/80	1/(24·80)	Same form of the fraction, and one word for 又.
+P084	box N128 en	1/24 × 1/80 × 1/168	1/(24·80·168)	Same form of the fraction, and one word for 又.
+P084	box N129 en, row 4, column 5	counterpart 1st term	counterpart 10th term	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P084	box N129 en	1/24 × 1/80	1/(24·80)	Same form of the fraction, and one word for 又.
+P085	box N131 en (2 places)	1/24 × 1/80	1/(24·80)	Same form of the fraction, and one word for 又.
+P085	box N131 en (2 places)	1/24 × 1/80 × 1/168	1/(24·80·168)	Same form of the fraction, and one word for 又.
+P085	box N131 en (2 places)	1/24 × 1/80 × 1/168 × 1/288	1/(24·80·168·288)	Same form of the fraction, and one word for 又.
+P085	box N131 en (2 places)	1/24 × 1/80 × 1/168 × 1/288 × 1/440	1/(24·80·168·288·440)	Same form of the fraction, and one word for 又.
+P085	box N131 en (2 places)	1/24 × 1/80 × 1/168 × 1/288 × 1/440 × 1/624	1/(24·80·168·288·440·624)	Same form of the fraction, and one word for 又.
+P085	box N131 en	1/24 × 1/24	1/24²	Same form of the fraction, and one word for 又.
+P085	box N131 en	1/24 × 1/24 × 1/80	1/(24²·80)	Same form of the fraction, and one word for 又.
+P085	box N131 en	1/24 × 1/24 × 1/80 × 1/168	1/(24²·80·168)	Same form of the fraction, and one word for 又.
+P085	box N131 en	1/24 × 1/24 × 1/80 × 1/168 × 1/288	1/(24²·80·168·288)	Same form of the fraction, and one word for 又.
+P085	box N131 en	1/24 × 1/24 × 1/80 × 1/168 × 1/288 × 1/440	1/(24²·80·168·288·440)	Same form of the fraction, and one word for 又.
+P085	box N132 en, row 2, column 4	counterpart 4th [term]	counterpart 4th term	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P085	box N132 en (2 places)	1/24 × 1/80 × 1/168 × 1/288 × 1/440 × 1/624 × 1/840	1/(24·80·168·288·440·624·840)	Same form of the fraction, and one word for 又.
+P085	box N132 en	1/24 × 1/24 × 1/80 × 1/168 × 1/288 × 1/440 × 1/624	1/(24²·80·168·288·440·624)	Same form of the fraction, and one word for 又.
+P085	box N133 en, row 10, column 6	1/24 × 1/80 × 1/128 × 1/288	1/24 × 1/80 × 1/168 × 1/288	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P085	box N133 summary	Entry 2 plus 9 times the 6th-term series (with 1/24 × 1/80 in front) gives Entry 3, in which the 6th term is gone; below, that series with its own denominators, then with the standard ones, multiplied by 9. The 16th term stands in the box of N134.	Entry 2 plus 9 times the 6th-term series (with 1/(24·80) in front) gives Entry 3, in which the 6th term is gone; below, that series with its own denominators, then with the standard ones, multiplied by 9. The 16th term stands in the box of N134.	Same words and fractions as in the text.
+P085	box N133 en (3 places)	1/24 × 1/80	1/(24·80)	Same form of the fraction, and one word for 又.
+P085	box N133 en (2 places)	1/24 × 1/80 × 1/168	1/(24·80·168)	Same form of the fraction, and one word for 又.
+P085	box N133 en (2 places)	1/24 × 1/80 × 1/168 × 1/288	1/(24·80·168·288)	Same form of the fraction, and one word for 又.
+P085	box N133 en (2 places)	1/24 × 1/80 × 1/168 × 1/288 × 1/440	1/(24·80·168·288·440)	Same form of the fraction, and one word for 又.
+P085	box N133 en (2 places)	1/24 × 1/80 × 1/168 × 1/288 × 1/440 × 1/624	1/(24·80·168·288·440·624)	Same form of the fraction, and one word for 又.
+P085	box N133 en	1/24 × 1/80 × 1/24	1/(24·80·24)	Same form of the fraction, and one word for 又.
+P085	box N133 en	1/24 × 1/80 × 1/24 × 1/80	1/(24·80·24·80)	Same form of the fraction, and one word for 又.
+P085	box N133 en	1/24 × 1/80 × 1/24 × 1/80 × 1/168	1/(24·80·24·80·168)	Same form of the fraction, and one word for 又.
+P085	box N133 en	1/24 × 1/80 × 1/24 × 1/80 × 1/168 × 1/288	1/(24·80·24·80·168·288)	Same form of the fraction, and one word for 又.
+P086	box N134 en, row 10, column 1	1/24 × 1/80 × 1/168 × 1/288 × 1/440 × 1/624 × 1/640	1/24 × 1/80 × 1/168 × 1/288 × 1/440 × 1/624 × 1/840	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P086	box N134 en, row 6, column 3		1	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P086	box N134 en (2 places)	1/24 × 1/80 × 1/168 × 1/288 × 1/440 × 1/624 × 1/840	1/(24·80·168·288·440·624·840)	Same form of the fraction, and one word for 又.
+P086	box N134 en (3 places)	1/24 × 1/80	1/(24·80)	Same form of the fraction, and one word for 又.
+P086	box N134 en	1/24 × 1/80 × 1/24 × 1/80 × 1/168 × 1/288 × 1/440	1/(24·80·24·80·168·288·440)	Same form of the fraction, and one word for 又.
+P086	box N135 en, row 7, column 5	1/24 × 1/80 × 1/198	1/24 × 1/80 × 1/168	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P086	box N135 en, row 10, column 6	1/24 × 1/80 × 1/168 × 1/188	1/24 × 1/80 × 1/168 × 1/288	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P086	box N135 en (3 places)	1/24 × 1/80 × 1/168	1/(24·80·168)	Same form of the fraction, and one word for 又.
+P086	box N135 en (2 places)	1/24 × 1/80 × 1/168 × 1/288	1/(24·80·168·288)	Same form of the fraction, and one word for 又.
+P086	box N135 en (2 places)	1/24 × 1/80 × 1/168 × 1/288 × 1/440	1/(24·80·168·288·440)	Same form of the fraction, and one word for 又.
+P086	box N135 en (2 places)	1/24 × 1/80 × 1/168 × 1/288 × 1/440 × 1/624	1/(24·80·168·288·440·624)	Same form of the fraction, and one word for 又.
+P086	box N135 en	1/24 × 1/80 × 1/168 × 1/24	1/(24·80·168·24)	Same form of the fraction, and one word for 又.
+P086	box N135 en	1/24 × 1/80 × 1/168 × 1/24 × 1/80	1/(24·80·168·24·80)	Same form of the fraction, and one word for 又.
+P086	box N135 en	1/24 × 1/80 × 1/168 × 1/24 × 1/80 × 1/168	1/(24·80·168·24·80·168)	Same form of the fraction, and one word for 又.
+P086	box N136 en, row 11, column 6	8th term	counterpart 8th term	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P086	box N136 en, row 6, column 3		1	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P086	box N136 en (2 places)	1/24 × 1/80 × 1/168 × 1/288 × 1/440 × 1/624 × 1/840	1/(24·80·168·288·440·624·840)	Same form of the fraction, and one word for 又.
+P086	box N136 en	1/24 × 1/80	1/(24·80)	Same form of the fraction, and one word for 又.
+P086	box N136 en (3 places)	1/24 × 1/80 × 1/168	1/(24·80·168)	Same form of the fraction, and one word for 又.
+P086	box N136 en	1/24 × 1/80 × 1/168 × 1/24 × 1/80 × 1/168 × 1/288	1/(24·80·168·24·80·168·288)	Same form of the fraction, and one word for 又.
+P087	box N137 en, row 1, column 6	1/24 × 1/80 × 1/68 × 1/288	1/24 × 1/80 × 1/168 × 1/288	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P087	box N137 en (5 places)	1/24 × 1/80 × 1/168 × 1/288	1/(24·80·168·288)	Same form of the fraction, and one word for 又.
+P087	box N137 en (2 places)	1/24 × 1/80 × 1/168 × 1/288 × 1/440	1/(24·80·168·288·440)	Same form of the fraction, and one word for 又.
+P087	box N137 en (2 places)	1/24 × 1/80 × 1/168 × 1/288 × 1/440 × 1/624	1/(24·80·168·288·440·624)	Same form of the fraction, and one word for 又.
+P087	box N137 en	1/24 × 1/80 × 1/168 × 1/288 × 1/24	1/(24·80·168·288·24)	Same form of the fraction, and one word for 又.
+P087	box N137 en	1/24 × 1/80 × 1/168 × 1/288 × 1/24 × 1/80	1/(24·80·168·288·24·80)	Same form of the fraction, and one word for 又.
+P087	box N137 en	1/24 × 1/80 × 1/168 × 1/288 × 1/24 × 1/80 × 1/168	1/(24·80·168·288·24·80·168)	Same form of the fraction, and one word for 又.
+P087	box N137 en	1/24 × 1/80 × 1/168 × 1/288 × 1/440 × 1/624 × 1/840	1/(24·80·168·288·440·624·840)	Same form of the fraction, and one word for 又.
+P087	box N138 en, row 4, column 9	111,025	11,025	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P087	box N138 en, row 9, column 3	+30,905,023,150	+30,904,023,150	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P087	box N138 en, row 18, column 2	−255,405,□50	−255,405,150	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P087	box N138 en (2 places)	1/24 × 1/80 × 1/168 × 1/288 × 1/440 × 1/624 × 1/840	1/(24·80·168·288·440·624·840)	Same form of the fraction, and one word for 又.
+P087	box N138 en	1/24 × 1/80	1/(24·80)	Same form of the fraction, and one word for 又.
+P087	box N138 en	1/24 × 1/80 × 1/168	1/(24·80·168)	Same form of the fraction, and one word for 又.
+P087	box N138 en	1/24 × 1/80 × 1/168 × 1/288	1/(24·80·168·288)	Same form of the fraction, and one word for 又.
+P087	box N138 en (5 places)	1/24 × 1/80 × 1/168 × 1/288 × 1/440	1/(24·80·168·288·440)	Same form of the fraction, and one word for 又.
+P087	box N138 en	1/24 × 1/80 × 1/168 × 1/288 × 1/440 × 1/24	1/(24·80·168·288·440·24)	Same form of the fraction, and one word for 又.
+P087	box N138 en	1/24 × 1/80 × 1/168 × 1/288 × 1/440 × 1/24 × 1/80	1/(24·80·168·288·440·24·80)	Same form of the fraction, and one word for 又.
+P087	box N138 en	1/24 × 1/80 × 1/168 × 1/288 × 1/440 × 1/624	1/(24·80·168·288·440·624)	Same form of the fraction, and one word for 又.
+P087	box N139 en (5 places)	1/24 × 1/80 × 1/168 × 1/288 × 1/440 × 1/624	1/(24·80·168·288·440·624)	Same form of the fraction, and one word for 又.
+P087	box N139 en (2 places)	1/24 × 1/80 × 1/168 × 1/288 × 1/440 × 1/624 × 1/840	1/(24·80·168·288·440·624·840)	Same form of the fraction, and one word for 又.
+P087	box N139 en	1/24 × 1/80 × 1/168 × 1/288 × 1/440 × 1/624 × 1/24	1/(24·80·168·288·440·624·24)	Same form of the fraction, and one word for 又.
+P088	box N140 en, row 4, column 9	108,056,015	108,056,025	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P088	box N140 en	1/24 × 1/80	1/(24·80)	Same form of the fraction, and one word for 又.
+P088	box N140 en	1/24 × 1/80 × 1/168	1/(24·80·168)	Same form of the fraction, and one word for 又.
+P088	box N140 en	1/24 × 1/80 × 1/168 × 1/288	1/(24·80·168·288)	Same form of the fraction, and one word for 又.
+P088	box N140 en	1/24 × 1/80 × 1/168 × 1/288 × 1/440	1/(24·80·168·288·440)	Same form of the fraction, and one word for 又.
+P088	box N140 en	1/24 × 1/80 × 1/168 × 1/288 × 1/440 × 1/624	1/(24·80·168·288·440·624)	Same form of the fraction, and one word for 又.
+P088	box N140 en (3 places)	1/24 × 1/80 × 1/168 × 1/288 × 1/440 × 1/624 × 1/840	1/(24·80·168·288·440·624·840)	Same form of the fraction, and one word for 又.
+P088	box N141 en, row 11, column 8	64,832,615(00)	6,483,361,500	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P088	box N141 en	1/24 × 1/80	1/(24·80)	Same form of the fraction, and one word for 又.
+P088	box N141 en	1/24 × 1/80 × 1/168	1/(24·80·168)	Same form of the fraction, and one word for 又.
+P088	box N141 en	1/24 × 1/80 × 1/168 × 1/288	1/(24·80·168·288)	Same form of the fraction, and one word for 又.
+P088	box N141 en	1/24 × 1/80 × 1/168 × 1/288 × 1/440	1/(24·80·168·288·440)	Same form of the fraction, and one word for 又.
+P088	box N141 en	1/24 × 1/80 × 1/168 × 1/288 × 1/440 × 1/624	1/(24·80·168·288·440·624)	Same form of the fraction, and one word for 又.
+P088	box N141 en	1/24 × 1/80 × 1/168 × 1/288 × 1/440 × 1/624 × 1/840	1/(24·80·168·288·440·624·840)	Same form of the fraction, and one word for 又.
+P092	box Q006 en (2 places)	1/2 × 1/2	1/2²	Same form of the fraction, and one word for 又.
+P093	box Q010 en	1/2 × 1/2	1/2²	Same form of the fraction, and one word for 又.
+P094	box Q011 en	1/2 × 1/2	1/2²	Same form of the fraction, and one word for 又.
+P094	box Q011 en	1/2 × 1/2 × 1/2	1/2³	Same form of the fraction, and one word for 又.
+P095	box Q014 en	1/2 × 1/2	1/2²	Same form of the fraction, and one word for 又.
+P095	box Q014 en	1/2 × 1/2 × 1/2	1/2³	Same form of the fraction, and one word for 又.
+P095	box Q014 en	1/2 × 1/2 × 1/2 × 1/2	1/2⁴	Same form of the fraction, and one word for 又.
+P096	box Q018 en, row 12, column 3	−10?	−100	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P096	box Q018 en	1/2 × 1/2	1/2²	Same form of the fraction, and one word for 又.
+P096	box Q018 en	1/2 × 1/2 × 1/2	1/2³	Same form of the fraction, and one word for 又.
+P096	box Q018 en	1/2 × 1/2 × 1/2 × 1/2	1/2⁴	Same form of the fraction, and one word for 又.
+P096	box Q018 en	1/2 × 1/2 × 1/2 × 1/2 × 1/2	1/2⁵	Same form of the fraction, and one word for 又.
+P098	box Q023 en	1/2 × 1/2	1/2²	Same form of the fraction, and one word for 又.
+P098	box Q023 en	1/2 × 1/2 × 1/2	1/2³	Same form of the fraction, and one word for 又.
+P098	box Q024 en, row 8, column 2	−17,424,??0	−17,424,000	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P098	box Q024 en	1/2 × 1/2 × 1/2 × 1/2	1/2⁴	Same form of the fraction, and one word for 又.
+P098	box Q024 en	1/2 × 1/2 × 1/2 × 1/2 × 1/2	1/2⁵	Same form of the fraction, and one word for 又.
+P098	box Q024 en	1/2 × 1/2 × 1/2 × 1/2 × 1/2 × 1/2	1/2⁶	Same form of the fraction, and one word for 又.
+P098	box Q024 en	1/2 × 1/2 × 1/2 × 1/2 × 1/2 × 1/2 × 1/2	1/2⁷	Same form of the fraction, and one word for 又.
+P098	box Q024 en	1/2 × 1/2 × 1/2 × 1/2 × 1/2 × 1/2 × 1/2 × 1/2	1/2⁸	Same form of the fraction, and one word for 又.
+P100	box Q031 en, row 3, column 3	+165,000	−165,000	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P100	box Q031 en, row 18, column 5	−5,962,700,357,000	−3,962,700,357,000	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P100	box Q031 en	1/2 × 1/2	1/2²	Same form of the fraction, and one word for 又.
+P100	box Q031 en	1/2 × 1/2 × 1/2	1/2³	Same form of the fraction, and one word for 又.
+P100	box Q031 en	1/2 × 1/2 × 1/2 × 1/2	1/2⁴	Same form of the fraction, and one word for 又.
+P106	box Q049 en, row 1, column 1	?	1/2	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P106	box Q049 en, row 2, column 1	? term	3rd term	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P106	box Q049 en	1/2 × 1/12	1/(2·12)	Same form of the fraction, and one word for 又.
+P107	box Q050 en	1/2 × 1/12	1/(2·12)	Same form of the fraction, and one word for 又.
+P107	box Q050 en	1/2 × 1/12 × 1/30	1/(2·12·30)	Same form of the fraction, and one word for 又.
+P107	box Q051 en	1/2 × 1/12	1/(2·12)	Same form of the fraction, and one word for 又.
+P107	box Q051 en	1/2 × 1/12 × 1/30	1/(2·12·30)	Same form of the fraction, and one word for 又.
+P107	box Q051 en	1/2 × 1/12 × 1/30 × 1/56	1/(2·12·30·56)	Same form of the fraction, and one word for 又.
+P108	box Q054 en	1/2 × 1/12	1/(2·12)	Same form of the fraction, and one word for 又.
+P108	box Q054 en	1/2 × 1/12 × 1/30	1/(2·12·30)	Same form of the fraction, and one word for 又.
+P108	box Q054 en	1/2 × 1/12 × 1/30 × 1/56	1/(2·12·30·56)	Same form of the fraction, and one word for 又.
+P108	box Q054 en	1/2 × 1/12 × 1/30 × 1/56 × 1/90	1/(2·12·30·56·90)	Same form of the fraction, and one word for 又.
+P108	box Q055 en	1/2 × 1/12	1/(2·12)	Same form of the fraction, and one word for 又.
+P108	box Q055 en	1/2 × 1/12 × 1/30	1/(2·12·30)	Same form of the fraction, and one word for 又.
+P108	box Q055 en	1/2 × 1/12 × 1/30 × 1/56	1/(2·12·30·56)	Same form of the fraction, and one word for 又.
+P108	box Q055 en	1/2 × 1/12 × 1/30 × 1/56 × 1/90	1/(2·12·30·56·90)	Same form of the fraction, and one word for 又.
+P108	box Q055 en	1/2 × 1/12 × 1/30 × 1/56 × 1/90 × 1/132	1/(2·12·30·56·90·132)	Same form of the fraction, and one word for 又.
+P109	box Q057 en, row 1, column 3	1/2 × 1/22 × 1/30	1/2 × 1/12 × 1/30	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P109	box Q057 en, row 1, column 7	1/2 × 1/12 × 1/30 × 1/56 × 1/90 × 1/??? × 1/182	1/2 × 1/12 × 1/30 × 1/56 × 1/90 × 1/132 × 1/182	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P109	box Q057 en	1/2 × 1/12	1/(2·12)	Same form of the fraction, and one word for 又.
+P109	box Q057 en	1/2 × 1/12 × 1/30	1/(2·12·30)	Same form of the fraction, and one word for 又.
+P109	box Q057 en	1/2 × 1/12 × 1/30 × 1/56	1/(2·12·30·56)	Same form of the fraction, and one word for 又.
+P109	box Q057 en	1/2 × 1/12 × 1/30 × 1/56 × 1/90	1/(2·12·30·56·90)	Same form of the fraction, and one word for 又.
+P109	box Q057 en	1/2 × 1/12 × 1/30 × 1/56 × 1/90 × 1/132	1/(2·12·30·56·90·132)	Same form of the fraction, and one word for 又.
+P109	box Q057 en	1/2 × 1/12 × 1/30 × 1/56 × 1/90 × 1/132 × 1/182	1/(2·12·30·56·90·132·182)	Same form of the fraction, and one word for 又.
+P110	box Q059 en	1/2 × 1/12	1/(2·12)	Same form of the fraction, and one word for 又.
+P110	box Q059 en	1/2 × 1/12 × 1/30	1/(2·12·30)	Same form of the fraction, and one word for 又.
+P110	box Q059 en	1/2 × 1/12 × 1/30 × 1/56	1/(2·12·30·56)	Same form of the fraction, and one word for 又.
+P110	box Q059 en	1/2 × 1/12 × 1/30 × 1/56 × 1/90	1/(2·12·30·56·90)	Same form of the fraction, and one word for 又.
+P110	box Q059 en	1/2 × 1/12 × 1/30 × 1/56 × 1/90 × 1/132	1/(2·12·30·56·90·132)	Same form of the fraction, and one word for 又.
+P110	box Q059 en	1/2 × 1/12 × 1/30 × 1/56 × 1/90 × 1/132 × 1/182	1/(2·12·30·56·90·132·182)	Same form of the fraction, and one word for 又.
+P110	box Q059 en	1/2 × 1/12 × 1/30 × 1/56 × 1/90 × 1/132 × 1/182 × 1/240	1/(2·12·30·56·90·132·182·240)	Same form of the fraction, and one word for 又.
+P111	box Q063 en, row 5, column 4	1/12 × 1/?0	1/12 × 1/30	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P111	box Q063 en, row 5, column 6	1/12 × 1/34 × 1/56 × 1/90	1/12 × 1/30 × 1/56 × 1/90	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P111	box Q063 en	1/2 × 1/12	1/(2·12)	Same form of the fraction, and one word for 又.
+P111	box Q063 en	1/2 × 1/12 × 1/30	1/(2·12·30)	Same form of the fraction, and one word for 又.
+P111	box Q063 en	1/2 × 1/12 × 1/30 × 1/56	1/(2·12·30·56)	Same form of the fraction, and one word for 又.
+P111	box Q063 en	1/2 × 1/12 × 1/30 × 1/56 × 1/90	1/(2·12·30·56·90)	Same form of the fraction, and one word for 又.
+P111	box Q063 en	1/2 × 1/12 × 1/30 × 1/56 × 1/90 × 1/132	1/(2·12·30·56·90·132)	Same form of the fraction, and one word for 又.
+P111	box Q063 en	1/2 × 1/12 × 1/30 × 1/56 × 1/90 × 1/132 × 1/182	1/(2·12·30·56·90·132·182)	Same form of the fraction, and one word for 又.
+P111	box Q063 en	1/2 × 1/12 × 1/30 × 1/56 × 1/90 × 1/132 × 1/182 × 1/240	1/(2·12·30·56·90·132·182·240)	Same form of the fraction, and one word for 又.
+P111	box Q063 en	1/12 × 1/30	1/(12·30)	Same form of the fraction, and one word for 又.
+P111	box Q063 en	1/12 × 1/30 × 1/56	1/(12·30·56)	Same form of the fraction, and one word for 又.
+P111	box Q063 en	1/12 × 1/30 × 1/56 × 1/90	1/(12·30·56·90)	Same form of the fraction, and one word for 又.
+P111	box Q063 en	1/12 × 1/30 × 1/56 × 1/90 × 1/132	1/(12·30·56·90·132)	Same form of the fraction, and one word for 又.
+P111	box Q063 en	1/12 × 1/30 × 1/56 × 1/90 × 1/132 × 1/182	1/(12·30·56·90·132·182)	Same form of the fraction, and one word for 又.
+P111	box Q063 en	1/12 × 1/30 × 1/56 × 1/90 × 1/132 × 1/182 × 1/240	1/(12·30·56·90·132·182·240)	Same form of the fraction, and one word for 又.
+P112	box Q065 en, row 13, column 6	7th term: 1	11th term: 1	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P112	box Q065 summary	Continuation of Q064: the 3rd term is multiplied in turn by the 9th, 11th, 13th and 15th terms and divided by the 1st, which gives the 11th, 13th, 15th and 17th terms. In the print each number stands to the left of the name of its term. The denominators stand only at the head and hold for all blocks: the second column has 1/12, the third 1/12 × 1/30, the fourth 1/12 × 1/30 × 1/56 more than the first.	Continuation of Q064: the 3rd term is multiplied in turn by the 9th, 11th, 13th and 15th terms and divided by the 1st, which gives the 11th, 13th, 15th and 17th terms. In the print each number stands to the left of the name of its term. The denominators stand only at the head and hold for all blocks: the second column has 1/12, the third 1/(12·30), the fourth 1/(12·30·56) more than the first.	Same words and fractions as in the text.
+P112	box Q065 en	1/12 × 1/30	1/(12·30)	Same form of the fraction, and one word for 又.
+P112	box Q065 en	1/12 × 1/30 × 1/56	1/(12·30·56)	Same form of the fraction, and one word for 又.
+P112	box Q066 en, row 4, column 5	−21	+21	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P112	box Q066 en, row 6, column 5	−20	+20	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P112	box Q066 en, row 6, column 8	−1,564	−1,364	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P112	box Q066 en (2 places)	1/12 × 1/30	1/(12·30)	Same form of the fraction, and one word for 又.
+P112	box Q066 en (2 places)	1/12 × 1/30 × 1/56	1/(12·30·56)	Same form of the fraction, and one word for 又.
+P112	box Q066 en (2 places)	1/12 × 1/30 × 1/56 × 1/90	1/(12·30·56·90)	Same form of the fraction, and one word for 又.
+P112	box Q066 en (2 places)	1/12 × 1/30 × 1/56 × 1/90 × 1/132	1/(12·30·56·90·132)	Same form of the fraction, and one word for 又.
+P112	box Q066 en (2 places)	1/12 × 1/30 × 1/56 × 1/90 × 1/132 × 1/182	1/(12·30·56·90·132·182)	Same form of the fraction, and one word for 又.
+P112	box Q066 en (2 places)	1/12 × 1/30 × 1/56 × 1/90 × 1/132 × 1/182 × 1/240	1/(12·30·56·90·132·182·240)	Same form of the fraction, and one word for 又.
+P112	box Q066 en	1/12 × 1/12	1/12²	Same form of the fraction, and one word for 又.
+P112	box Q066 en	1/12 × 1/30 × 1/12	1/(12·30·12)	Same form of the fraction, and one word for 又.
+P112	box Q066 en	1/12 × 1/30 × 1/56 × 1/12	1/(12·30·56·12)	Same form of the fraction, and one word for 又.
+P112	box Q066 en	1/12 × 1/30 × 1/56 × 1/90 × 1/12	1/(12·30·56·90·12)	Same form of the fraction, and one word for 又.
+P112	box Q066 en	1/12 × 1/30 × 1/56 × 1/90 × 1/132 × 1/12	1/(12·30·56·90·132·12)	Same form of the fraction, and one word for 又.
+P112	box Q066 en	1/12 × 1/30 × 1/56 × 1/90 × 1/132 × 1/182 × 1/12	1/(12·30·56·90·132·182·12)	Same form of the fraction, and one word for 又.
+P114	box Q073 en, row 9, column 6	?,?52	1,152	The Chinese stays as printed; what the print has and why it is wrong stands in the list "slips" of the box.
+P114	box Q073 en	1/12 × 1/30	1/(12·30)	Same form of the fraction, and one word for 又.
+P114	box Q073 en	1/12 × 1/30 × 1/56	1/(12·30·56)	Same form of the fraction, and one word for 又.
+P114	box Q073 en	1/12 × 1/30 × 1/56 × 1/90	1/(12·30·56·90)	Same form of the fraction, and one word for 又.
+P114	box Q073 en	1/12 × 1/30 × 1/56 × 1/90 × 1/132	1/(12·30·56·90·132)	Same form of the fraction, and one word for 又.
+P114	box Q073 en	1/12 × 1/30 × 1/56 × 1/90 × 1/132 × 1/182	1/(12·30·56·90·132·182)	Same form of the fraction, and one word for 又.
+P114	box Q073 en	1/12 × 1/30 × 1/56 × 1/90 × 1/132 × 1/182 × 1/240	1/(12·30·56·90·132·182·240)	Same form of the fraction, and one word for 又.
+P034	typed page text/M063.txt	弦相減餘九七一一一(九/)	弦相減餘九七一一一一(九/)	The same correction in the typed page.
+P065	typed page text/N071.txt	三二二二二八〇分多十六	三二二二二二八〇分多十六	The same correction in the typed page.
+P068	typed page text/N082.txt	(七一一六分各超	(七一六分各超	The same correction in the typed page.
+P069	typed page text/N085.txt	三三〇〇〇〇〇分	三三〇〇〇〇〇〇分	The same correction in the typed page.
+P069	typed page text/N085.txt	四九五六六〇〇〇〇分	四九五六六〇〇〇〇〇分	The same correction in the typed page.
+P069	typed page text/N085.txt	四五〇三四四四〇〇〇〇分	四五〇三四四四〇〇〇〇〇分	The same correction in the typed page.
+P069	typed page text/N085.txt	八八四四〇〇〇〇〇分	八八四四〇〇〇〇〇〇分	The same correction in the typed page.
+P069	typed page text/N085.txt	四〇〇〇〇〇分多十六率一二六	四〇〇〇〇〇〇分多十六率一二六	The same correction in the typed page.
+P109	typed page text/Q056.txt	(後二十二/四位)二歸	(後二十/四位)二歸	The same correction in the typed page.
+P109	typed page text/Q057.txt	(六〇一二五/三八〇八)	(六〇三二五/三八〇八)	The same correction in the typed page.
+P093	typed page text/Q009.txt	作辰己線	作辰巳線	The same correction in the typed page.
+P094	typed page text/Q011.txt	庚己等)	庚巳等)	The same correction in the typed page.
+P094	typed page text/Q012.txt	/己併)相加	/巳併)相加	The same correction in the typed page.
+P094	typed page text/Q012.txt	戊庚壬己併取	戊庚壬巳併取	The same correction in the typed page.
+P096	typed page text/Q017.txt	線於己丁寅卯	線於巳丁寅卯	The same correction in the typed page.
+P096	typed page text/Q017.txt	寅卯己與丁戊辛	寅卯巳與丁戊辛	The same correction in the typed page.
+P096	typed page text/Q017.txt	則丑申與己	則丑申與巳	The same correction in the typed page.
+P096	typed page text/Q018.txt	(卯/己)	(卯/巳)	The same correction in the typed page.
+P096	typed page text/Q019.txt	(丁/己)	(丁/巳)	The same correction in the typed page.
+P096	typed page text/Q019.txt	/及己午皆等)	/及巳午皆等)	The same correction in the typed page.
