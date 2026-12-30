@@ -33,6 +33,8 @@
 \newcommand{\Figure}[3]{\par\vskip 4pt\needspace{#1mm}\noindent\hbox to\hsize{\hss#2\hss}\par\nobreak\vskip 5pt{\ENset\fontsize{9.2}{12.2}\selectfont\color{Dim}\leftskip=0pt plus 1fil\rightskip=0pt plus 1fil\parfillskip=0pt\noindent#3\par}\vskip 12pt}
 \newcommand{\FE}[1]{{\normalfont\fontsize{9.4}{9.4}\selectfont\itshape #1}}\newcommand{\FZ}[1]{{\fontsize{8.2}{8.2}\selectfont\SA{#1}}}
 % one width of the text for the whole book
+% the short chapters at the end follow one another on the page
+\newcommand{\PtitleRun}[6]{\par\vskip 30pt\needspace{200pt}\ENhead{\Drop{#1}{0}{#2}\Series{#3}}\vskip 5pt\ENhead{\fontsize{19}{23}\selectfont\color{Ink}#4}\vskip 1pt\Rule\vskip 11pt}
 \renewcommand{\WideText}{\clearpage}
 \renewcommand{\ENset}{\normalfont\fontsize{11.8}{16.6}\selectfont\parindent=0pt\parskip=0pt\tolerance=900\emergencystretch=1.8em\relax}
 % a table as one piece: {width}{title}{letters}{columns}{rows}{remark}

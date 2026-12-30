@@ -13,7 +13,7 @@
 \renewcommand{\VerseQ}[2]{\ifSan{\SAset\leftskip=8mm\rightskip=0pt plus 3em\hyphenpenalty=3000\interlinepenalty=300\noindent\strut#2\strut\par}\else{\ENset\leftskip=8mm\rightskip=4mm\interlinepenalty=300\noindent\strut#1\strut\par}\fi\vskip\RowGap}
 \renewcommand{\HeadGap}[2]{\vskip #1pt\needspace{#2\baselineskip}}
 \renewcommand{\HeadB}[6]{\par\clearpage\ifSan\Drop{s-#1}{1}{#2}\SAhead{\fontsize{21}{31}\selectfont\color{Ink}#5}\SAhead{\fontsize{12.6}{19}\selectfont#6}\else\Drop{#1}{0}{#2}\ENhead{\fontsize{21}{26}\selectfont\color{Ink}#3}\vskip 3pt\ENhead{\itshape#4}\fi\vskip 6pt\Rule\vskip 12pt}
-\renewcommand{\HeadC}[6]{\HeadGap{20}{10}\ifSan\SAhead{\Drop{s-#1}{2}{#2}{\fontsize{11}{15}\selectfont\color{Ochre}#5}\\\fontsize{15}{22}\selectfont\color{Ink}#6}\else\ENhead{\Drop{#1}{1}{#2}{\sffamily\fontsize{9.4}{12}\selectfont\color{Ochre}#3}\\[1pt]\fontsize{14}{18}\selectfont\bfseries\color{Ink}#4}\fi\nobreak\vskip\RowGap}
+\renewcommand{\HeadC}[6]{\HeadGap{20}{10}\ifSan\SAhead{\Drop{s-#1}{2}{#2}{\fontsize{11}{15}\selectfont\color{Ochre}#5}\\\fontsize{15}{22}\selectfont\color{Ink}#6}\else\ENhead{\Drop{#1}{1}{#2}{\sffamily\fontsize{9.4}{12}\selectfont\color{Ochre}#3}\\*[1pt]\fontsize{14}{18}\selectfont\bfseries\color{Ink}#4}\fi\nobreak\vskip\RowGap}
 \renewcommand{\HeadD}[1]{\ifSan\else\HeadGap{8}{6}\ENhead{\itshape\color{Sea}#1}\nobreak\vskip\RowGap\fi}
 % what stands beside the lines: at the left the page of the print, at the right the notes and formulas of the paragraph
 \newcommand{\Beside}[1]{\vadjust{\vbox to 0pt{\vss\hbox to\hsize{#1}\kern\dp\strutbox}}}

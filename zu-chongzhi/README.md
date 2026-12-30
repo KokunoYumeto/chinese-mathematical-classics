@@ -2,7 +2,7 @@
 
 > **How the English was checked.** The memorial and the debate were translated by Google Gemini 4 Carbon (effort high) in December 2026. Claude Opus 5.6 (effort high) read all of it beside the Chinese; eight mistakes had been hidden in the copy to measure the reading, and all eight were found. The rules and tables were translated by Claude Opus 5.6 (effort extra high) and rebuilt as a program that gives back their numbers. Claude Opus 5.6 (effort max) read the whole once more, compared it with other copies and with the work of other scholars, and translated the later reports. Corrections are welcome in the [issues](https://github.com/KokunoYumeto/chinese-mathematical-classics/issues).
 
-[PDF, Chinese and English](../zu-chongzhi-zh-en.pdf), 98 pages
+[PDF, Chinese and English](../zu-chongzhi-zh-en.pdf), 86 pages
 
 In 462 an official of thirty-three handed the emperor of China a new astronomical system. He had measured the shadow at the winter solstice himself, had made the year shorter and the cycle of leap months finer, and, as the first to do so, had let the solstice move slowly backward among the stars. The emperor's favorite, Dai Faxing, called it an attack on what the ancients had fixed for all time. Zu Chongzhi answered him point by point. The *Book of Song* has kept the whole debate, and with it every rule and table of the system. This edition has everything of his that stands there, and from three other histories his value of π, his life, and the later fate of the system. 297 notes explain names and words and calculate the numbers again, so that it can be read without any knowledge of Chinese.
 
