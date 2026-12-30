@@ -11,6 +11,10 @@ Claude Opus 5.6 (Anthropic, effort low) and Claude Sonnet 5.6 (Anthropic, effort
 
 The punctuation is ours: Claude Opus 5.6 (effort medium) set it, and a program found the characters of all passages the same before and after.
 
+## Who translated it before
+
+An English translation came before ours: [*Sinp'yŏn Sanhak kyemong*](https://sourcelibrary.org/book/sinp-yon-sanhak-kyemong-zhu), made by AI from a Korean print of about 1660, on the website Source Library since the spring of 2026. The 25 of its pages that are open without a key, from the preface of 1299 to the end of gate 4, were read beside ours and beside the Chinese. [`earlier-translation-compared.tsv`](earlier-translation-compared.tsv) lists the 26 places where the two say something different and what decided: 24 times for ours and twice for the other, and there ours has followed. The rest of it we have not seen. We know of no other English translation of the whole book (searched on 29 December 2026). Takebe Katahiro explained the whole of it in Japanese in 1690.
+
 ## Where the print does not fit
 
 [`places-where-the-print-does-not-fit.tsv`](places-where-the-print-does-not-fit.tsv) names 34 places in 33 passages where a figure or a word is at odds with the calculation or the sense, with what is needed and why; Luo's own list has 22 of the places. The Chinese keeps the print, and the English says so in a note beginning "this edition". All problems, the numbers in the methods and the expressions in counting rods were calculated; the programs are in [`calculation/`](calculation/).

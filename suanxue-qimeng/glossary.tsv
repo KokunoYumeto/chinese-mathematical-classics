@@ -104,7 +104,7 @@ number	Chinese	pinyin	English	remark	passages	works in English	group
 103	梭田	suō tián	shuttle field	A rhombus, like a weaver’s shuttle.	9.14, M.7, L.9		Fields
 104	方五斜七	fāng wǔ xié qī	side 5, slant 7	The diagonal of a square of side 5 is nearly 7. In 9.15 the octagon is reckoned from it.	R.3, 9.15, X.6	Defined in 9.15	Fields
 105	環田	huán tián	ring field		9.16	Mikami 70	Fields
-106	古法 / 徽術 / 宻率	gǔ fǎ, huī shù, mì lǜ	the old method; Liu Hui’s method; the close rate	The circumference for diameter 1: 3, 157/50 and 22/7.	E.2, E.14, 9.16 …	Defined in E.12, E.13, E.14; Mikami 70	Fields
+106	古法 / 徽術 / 宻率	gǔ fǎ, huī shù, mì lǜ	the old method; Liu Hui’s method; the precise rate	The circumference for diameter 1: 3, 157/50 and 22/7.	E.2, E.14, 9.16 …	Defined in E.12, E.13, E.14; Mikami 70	Fields
 107	倉 / 囤	cāng, dùn	granary; bin	The granary has four straight walls, the bin is round.	C.3, 7.6, 10.6, 10.8 …	Defined in 10.1, 10.6	Stores, earthworks, and buildings
 108	斛法	hú fǎ	hu divisor	2.5 cubic chi make 1 hu.	10.1, 10.2, 10.3, 10.4 …	Defined in 10.1	Stores, earthworks, and buildings
 109	平地聚粟 / 倚壁聚粟 / 內角聚粟	píng dì jù sù, yǐ bì jù sù, nèi jiǎo jù sù	millet heaped on level ground; against a wall; in an inner corner	A cone, half a cone, a quarter of a cone.	10.2, 10.4, 10.5		Stores, earthworks, and buildings
@@ -133,10 +133,10 @@ number	Chinese	pinyin	English	remark	passages	works in English	group
 132	行	háng	column		R.2, R.3, R.5, 8.13 …	Mikami 18	Excess and shortfall; measures side by side
 133	正 / 負	zhèng, fù	positive; negative	Red and black rods; in the print a stroke goes through a negative number.	R.3, R.5, Z.2, C.4 …	Defined in E.16; Mikami 89	Excess and shortfall; measures side by side
 134	同名 / 異名	tóng míng, yì míng	the same name; different names	Of the same sign, of opposite signs.	E.15, E.16, E.17	Defined in E.16; Mikami 21	Excess and shortfall; measures side by side
-135	無人 / 毋人	wú rén, wú rén	has nobody across from it	There is an empty place in the other column. Zhu explains it as 無對, having no counterpart, and says that 入, enter, is a wrong reading. So Yang Hui had written in 1261, and Dai Zhen in his edition of the Nine Chapters.	E.16, 19.3, 19.6 …	Defined in E.16; Horng 2–7	Excess and shortfall; measures side by side
+135	無人 / 毋人	wú rén, wú rén	no counterpart	Literally nobody there: the place in the other column is empty. Zhu explains it as 無對, having no counterpart, and says that 入, enter, is a wrong reading. So Yang Hui had written in 1261, and Dai Zhen in his edition of the Nine Chapters.	E.16, 19.3, 19.6 …	Defined in E.16; Horng 2–7	Excess and shortfall; measures side by side
 136	同減異加 / 異減同加	tóng jiǎn yì jiā, yì jiǎn tóng jiā	subtract the same, add the different; subtract the different, add the same		19.1, 19.2, 19.3, 19.6 …	Defined in E.16; Horng 7	Excess and shortfall; measures side by side
 137	遍乘 / 遍因	biàn chéng, biàn yīn	multiply all through	Every number of the column.	19.1, 19.2, 19.5, 19.6 …	Mikami 18	Excess and shortfall; measures side by side
-138	直減	zhí jiǎn	subtract directly; clear directly with	One column from the other.	19.1, 19.2, 19.3, 19.4 …		Excess and shortfall; measures side by side
+138	直減	zhí jiǎn	subtract directly	One column from the other, entry by entry.	19.1, 19.2, 19.3, 19.4 …		Excess and shortfall; measures side by side
 139	空	kōng	empty		E.6, 18.7, 19.1, 19.2 …		Excess and shortfall; measures side by side
 140	開方釋鎖	kāi fāng shì suǒ	extracting roots, opening the lock	釋鎖, undoing a lock, is an old name for finding a root digit by digit.	C.4, M.10, M.11, M.12 …		Roots and the celestial element
 141	羃	mì	square, power	A number multiplied by itself; 立方羃, a cube. In the Nine Chapters the word means area.	R.3, E.17, 19.8, 19.9 …	Defined in E.17	Roots and the celestial element
@@ -147,8 +147,8 @@ number	Chinese	pinyin	English	remark	passages	works in English	group
 146	上商	shàng shāng	set up the quotient	A digit of the root, set above the number.	20.1, 20.2	Defined in 20.1; Mikami 29	Roots and the celestial element
 147	方法 / 廉法 / 隅法	fāng fǎ, lián fǎ, yú fǎ	square divisor; edge divisor; corner divisor		E.18, 10.9, 17.11 …	Defined in 20.1, 20.2; Mikami 30, 31	Roots and the celestial element
 148	退	tuì	move back		E.3, 20.1, 20.2, Y.1 …	Mikami 75	Roots and the celestial element
-149	從方 / 從廉	zòng fāng, zòng lián	appended square; appended edge	The coefficients of the first and of the second power.	17.8, 17.9, 17.11, 17.12 …	Wylie 183	Roots and the celestial element
-150	天元	tiān yuán	celestial element	The unknown. 立天元一爲…: let the celestial element be … One rod is put below the place of the constant.	R.3, Z.2, 19.9, 20.8 …	Wylie 181; Mikami 81	Roots and the celestial element
+149	從方 / 從廉	zòng fāng, zòng lián	appended square; appended edge	The coefficients of the first and of the second power, as in 17.11. The square and the edge are parts of the figure that is taken apart in the extraction of a root.	17.8, 17.9, 17.11, 17.12 …	Defined in 17.11; Wylie 183	Roots and the celestial element
+150	天元	tiān yuán	celestial element	The unknown. 立天元一爲…: set up one celestial element as … One rod is put below the place of the constant, which is the Great Ultimate.	R.3, Z.2, 19.9, 20.8 …	Defined in 20.8; Wylie 181; Mikami 81	Roots and the celestial element
 151	太極	tài jí	the Great Ultimate	The place of the constant term; Mikami calls it the great extreme. Below it follow the unknown, its square, and so on.	20.8	Defined in 20.8; Mikami 91	Roots and the celestial element
 152	段	duàn	piece	四段直積: four pieces of the rectangle, four times its area.	R.3, C.3, E.17, 9.1 …		Roots and the celestial element
 153	寄左	jì zuǒ	set it aside on the left	The first of two expressions for the same quantity.	19.6, 20.8, 20.9, 20.10 …	Wylie 183	Roots and the celestial element
@@ -176,10 +176,11 @@ number	Chinese	pinyin	English	remark	passages	works in English	group
 175	麥 / 麵 / 荳 / 粉	mài, miàn, dòu, fěn	wheat; flour; beans; starch	菉荳: mung beans.	3.10, 3.11, 5.18, 5.20 …		Goods
 176	香油 / 菜油 / 芝麻	xiāng yóu, cài yóu, zhī má	sesame oil; rapeseed oil; sesame		3.9, 5.17, 8.1 …		Goods
 177	木香 / 沈香 / 降眞 / 白檀 / 檀香 / 乳香	mù xiāng, chén xiāng, jiàng zhēn, bái tán, tán xiāng, rǔ xiāng	costus root; aloeswood; lakawood; white sandalwood; sandalwood; frankincense		2.5, 3.3, 3.13, 3.16, 15.1 …		Goods
-178	片腦	piàn nǎo	borneol	Flakes of a resin like camphor.	3.6, 5.14, 5.27		Goods
-179	胡椒 / 丁香 / 茴香 / 官桂 / 桂花	hú jiāo, dīng xiāng, huí xiāng, guān guì, guì huā	pepper; cloves; fennel; cassia bark; osmanthus flowers		3.2, 3.5, 3.7, 5.12, 15.6 …		Goods
-180	甘草 / 陳皮 / 人叄 / 梔子	gān cǎo, chén pí, rén shēn, zhī zǐ	licorice; dried tangerine peel; ginseng; gardenia fruit		3.12, 4.5, 5.13, 5.26 …		Goods
-181	銀朱 / 水銀 / 漆	yín zhū, shuǐ yín, qī	vermilion; mercury; lacquer		5.11, 5.15, 15.3		Goods
-182	蜜 / 蠟	mì, là	honey; wax		2.6, 3.17, 5.10, 12.2 …		Goods
-183	裹 / 褁	guǒ	parcel	Of 2 jin 4 liang.	3.7, 5.15	Defined in 3.7	Goods
-184	腿裙 / 胖襖	tuǐ qún, pàng ǎo	leg skirts; padded jackets	The leg skirts of a horseman’s armor hang down over his thighs; the jackets are for foot soldiers.	8.14		Goods
+178	醮燈	jiào dēng	lamps for a jiao offering	A Daoist rite: by night, under the stars, with wine, food, and gifts, and a petition is read. So the History of the Sui (juan 35) explains the word 醮.	12.8	Defined in 12.8	Goods
+179	片腦	piàn nǎo	borneol	Flakes of a resin like camphor.	3.6, 5.14, 5.27		Goods
+180	胡椒 / 丁香 / 茴香 / 官桂 / 桂花	hú jiāo, dīng xiāng, huí xiāng, guān guì, guì huā	pepper; cloves; fennel; cassia bark; osmanthus flowers		3.2, 3.5, 3.7, 5.12, 15.6 …		Goods
+181	甘草 / 陳皮 / 人叄 / 梔子	gān cǎo, chén pí, rén shēn, zhī zǐ	licorice; dried tangerine peel; ginseng; gardenia fruit		3.12, 4.5, 5.13, 5.26 …		Goods
+182	銀朱 / 水銀 / 漆	yín zhū, shuǐ yín, qī	vermilion; mercury; lacquer		5.11, 5.15, 15.3		Goods
+183	蜜 / 蠟	mì, là	honey; wax		2.6, 3.17, 5.10, 12.2 …		Goods
+184	裹 / 褁	guǒ	parcel	Of 2 jin 4 liang.	3.7, 5.15	Defined in 3.7	Goods
+185	腿裙 / 胖襖	tuǐ qún, pàng ǎo	leg skirts; padded jackets	The leg skirts of a horseman’s armor hang down over his thighs; the jackets are for foot soldiers.	8.14		Goods
