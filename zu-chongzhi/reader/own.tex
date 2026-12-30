@@ -18,17 +18,20 @@
 % the glossary: the explanation gets the most room
 \renewcommand{\GRow}[4]{\par{\color{Hairline}\hrule height .25pt}\nobreak\vskip 1.5pt\noindent\hbox to\textwidth{\vtop{\hsize=\GwA\textwidth\SAset\fontsize{10.2}{14.4}\selectfont\raggedright\hyphenpenalty=5000\noindent\strut#1\strut\par}\hfil\vtop{\hsize=\GwB\textwidth\ENset\fontsize{8.8}{11.4}\selectfont\raggedright\hyphenpenalty=5000\noindent\strut\emph{#2}\strut\par}\hfil\vtop{\hsize=\GwC\textwidth\ENset\fontsize{9.4}{11.7}\selectfont\raggedright\hyphenpenalty=10000\noindent\strut#3\strut\par}\hfil\vtop{\hsize=\GwD\textwidth\ENset\fontsize{8.8}{11.4}\selectfont\raggedright\noindent\strut#4\strut\par}}\par\nobreak\vskip 1.5pt}
 \newcommand{\GwA}{.17}\newcommand{\GwB}{.17}\newcommand{\GwC}{.23}\newcommand{\GwD}{.38}
+% tables: \TabWide is what a table in the English part may take of the right margin
+\newdimen\TabW\newdimen\TabWide\TabWide=9mm
+\newcommand{\TabHead}[1]{{\fontsize{8.6}{10.8}\selectfont\color{Ochre}#1}}
+\newcommand{\TabTitle}[1]{\par\vskip 8pt\needspace{8\baselineskip}{\ENset\noindent\bfseries\color{Ink}#1\par}\nobreak}
+\newcommand{\TabNote}[1]{\par\nobreak\vskip -4pt{\ENset\fontsize{9.2}{12.2}\selectfont\itshape\color{Dim}\noindent#1\par}\vskip\RowGap}
+\newcommand{\TabSmall}{\fontsize{7.4}{9.4}\selectfont\tabcolsep=.55mm}
+\newenvironment{TabSetEn}{\par\begingroup\ENset\fontsize{9.8}{12.6}\selectfont\tabcolsep=1.4mm\LTleft=0pt\LTright=-\TabWide\LTpre=5pt\LTpost=7pt}{\endgroup}
+\newenvironment{TabSetOr}{\par\begingroup\SAset\fontsize{9.4}{14}\selectfont\tabcolsep=1mm\LTleft=0pt\LTright=\fill\LTpre=5pt\LTpost=7pt}{\endgroup}
 % an empty square for a character that is missing in the old copies
 \newcommand{\ZhBox}{\leavevmode\kern.06em\hbox{\vrule\vbox to .82em{\hrule width .82em\vfill\hrule}\vrule}\kern.06em}
 \def\UrlBreaks{\do\/\do\-\do\.\do\_}\def\UrlBigBreaks{\do\/}\def\UrlNoBreaks{\do\:\do\/}
 \makeatother
 \renewcommand{\GwA}{.15}\renewcommand{\GwB}{.16}\renewcommand{\GwC}{.24}\renewcommand{\GwD}{.41}
 \makeatletter
-\newdimen\TabW
 \renewcommand{\SAset}{\normalfont\fontsize{11.8}{20}\selectfont\parindent=0pt\parskip=0pt\tolerance=3000\emergencystretch=1.6em\relax}\renewcommand{\SA}[1]{{\ScaleText{.94}#1}}
-\newcommand{\TabHead}[1]{{\fontsize{8.6}{10.8}\selectfont\color{Ochre}#1}}
-\newcommand{\TabTitle}[1]{\par\vskip 8pt\needspace{8\baselineskip}{\ENset\noindent\bfseries\color{Ink}#1\par}\nobreak}
-\newcommand{\TabNote}[1]{\par\nobreak\vskip -4pt{\ENset\fontsize{9.2}{12.2}\selectfont\itshape\color{Dim}\noindent#1\par}\vskip\RowGap}
-\newenvironment{TabSetEn}{\par\begingroup\ENset\fontsize{9.8}{12.6}\selectfont\tabcolsep=1.4mm\LTleft=0pt\LTright=-9mm\LTpre=5pt\LTpost=7pt}{\endgroup}
 \newenvironment{TabSetZh}{\par\begingroup\SAset\fontsize{9.4}{14}\selectfont\tabcolsep=1mm\LTleft=0pt\LTright=\fill\LTpre=5pt\LTpost=7pt}{\endgroup}
 \makeatother

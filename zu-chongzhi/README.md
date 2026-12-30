@@ -1,6 +1,6 @@
 # 祖沖之 · Zu Chongzhi, *A New Reckoning of the Heavens* (462)
 
-> **How the English was checked.** The memorial and the debate were translated by Google Gemini 4 Carbon (effort high) in December 2026. Claude Opus 5.6 (effort high) read all of it beside the Chinese; eight mistakes had been hidden in the copy to measure the reading, and all eight were found. The rules and tables were translated by Claude Opus 5.6 (effort extra high) and rebuilt as a program that gives back their numbers. Claude Opus 5.6 (effort max) read the whole once more, compared it with other copies and with the work of other scholars, and translated the later reports. The translation has not yet been fully reviewed by a human. Corrections are welcome in the [issues](https://github.com/KokunoYumeto/chinese-mathematical-classics/issues).
+> **How the English was checked.** The memorial and the debate were translated by Google Gemini 4 Carbon (effort high) in December 2026. Claude Opus 5.6 (effort high) read all of it beside the Chinese; eight mistakes had been hidden in the copy to measure the reading, and all eight were found. The rules and tables were translated by Claude Opus 5.6 (effort extra high) and rebuilt as a program that gives back their numbers. Claude Opus 5.6 (effort max) read the whole once more, compared it with other copies and with the work of other scholars, and translated the later reports. Corrections are welcome in the [issues](https://github.com/KokunoYumeto/chinese-mathematical-classics/issues).
 
 [PDF, Chinese and English](../zu-chongzhi-zh-en.pdf), 98 pages
 
