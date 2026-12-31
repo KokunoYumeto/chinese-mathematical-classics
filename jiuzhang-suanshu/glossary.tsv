@@ -17,77 +17,84 @@ number	Chinese	pinyin	English	remark	passages	works in English	group	witness in 
 16	分	fēn	part	三分之二: 2/3. Also a tenth of a cun.	1.3, 2.5, 3.10, 3.11 …	Cullen 27	Fractions and proportions	
 17	母 / 子	mǔ, zǐ	denominator; numerator	Literally mother and child.	1.4, 1.8, 3.12, 3.16 …	Cullen 27, 28	Fractions and proportions	
 18	合分 / 減分 / 課分	hé fēn, jiǎn fēn, kè fēn	combining, subtracting, comparing fractions		3.16, 3.19, 3.23 …	Mikami 11	Fractions and proportions	defined in 3.16, 3.19, 3.23; Li Ji
-19	平分 / 經分 / 乘分	píng fēn, jīng fēn, chéng fēn	equalizing, dividing, multiplying fractions		4.3, 4.7, 4.12 …	Mikami 11	Fractions and proportions	defined in 4.3, 4.7, 4.12; Li Ji
+19	平分 / 經分 / 乘分	píng fēn, jīng fēn, chéng fēn	equalizing fractions; sharing by fractions; multiplying fractions	經分 shares so many coins among so many people, where both numbers have parts.	4.3, 4.7, 4.12 …	Mikami 11	Fractions and proportions	defined in 4.3, 4.7, 4.12; Li Ji
 20	互乘 / 維乘	hù chéng, wéi chéng	cross-multiply		3.16, 3.19, 29.7, 29.8 …	Cullen 83; Mikami 16	Fractions and proportions	
-21	通 / 通分	tōng, tōng fēn	let pass into one another; convert into parts	The numbers are open to one another. 通分內子: convert into parts and add in the numerator.	1.2, 1.3, 7.4, 10.5 …	Chemla 35	Fractions and proportions	
+21	通 / 通分	tōng, tōng fēn	let pass into one another; convert into parts	The numbers are open to one another. 通分內子: convert into parts and add in the numerator. 通率: rates that pass into one another.	1.2, 1.3, 7.4, 10.5 …	Chemla 35	Fractions and proportions	
 22	齊 / 同	qí, tóng	bring into step; make the same	To add fractions, the denominators are made the same, and each numerator keeps in step with its own. 同 is also simply the same.	1.3, 1.7, 3.16, 3.19 …	Chemla 27, 28; Cullen 42	Fractions and proportions	
 23	率	lǜ	rate	A number that stands in proportion to others.	1.6, 1.7, 3.16, 4.8 …	Cullen 64	Fractions and proportions	defined in 4.8; Li Ji
 24	所有數 / 所有率	suǒ yǒu shù, suǒ yǒu lǜ	given number; given rate	Literally the number, the rate of what one has.	8.5, 8.6, 8.10, 9.12 …	Mikami 11	Fractions and proportions	defined in 8.6
 25	所求率	suǒ qiú lǜ	sought rate		8.5, 8.6, 8.10, 9.12 …	Mikami 11	Fractions and proportions	defined in 8.6
 26	衰分	cuī fēn	sharing by grades		2.5, 11.5, 11.6, 12.4 …	Cullen 45; Mikami 12	Fractions and proportions	defined in 11.6; Li Ji
 27	衰 / 列衰	cuī, liè cuī	grade; the row of grades	The weights in a division into unequal shares.	2.5, 11.5, 11.6, 11.8 …	Cullen 50; Mikami 12	Fractions and proportions	defined in 11.6
-28	返衰	fǎn cuī	inverse proportions		12.3, 12.4, 12.7, 12.9	Mikami 12	Fractions and proportions	defined in 12.4
+28	返衰 / 反衰	fǎn cuī	reversed grades	Whoever stands higher pays less: the grades are turned over.	12.3, 12.4, 23.13, 24.5 …	Mikami 12	Fractions and proportions	defined in 12.4
 29	均輸	jūn shū	fair transport	The sharing of deliveries and labor among counties.	2.8, 23.2, 23.3, 23.4 …	Mikami 16	Fractions and proportions	Li Ji
 30	太半 / 少半	tài bàn, shǎo bàn	2/3; 1/3	Literally greater half and lesser half.	8.16, 8.17, 8.18, 9.15 …	Cullen 28	Fractions and proportions	
 31	盈 / 不足	yíng, bù zú	excess; shortfall	Also 有餘, and 朒, lag. 盈不足: too much and not enough.	2.9, 4.21, 15.13, 17.9 …	Cullen 81; Mikami 16; Chemla 16	Too much and not enough, measures side by side	defined in 29.7; Li Ji
 32	假令	jiǎ lìng	suppose, assume	In chapter 7 the assumed numbers.	5.9, 5.15, 6.7, 7.9 …	Chemla 20	Too much and not enough, measures side by side	
-33	適足	shì zú	exactly sufficient		11.6, 29.16, 29.17, 29.18 …	Mikami 17	Too much and not enough, measures side by side	Li Ji
+33	適足	shì zú	exactly enough		11.6, 29.16, 29.17, 29.18 …	Mikami 17	Too much and not enough, measures side by side	Li Ji
 34	方程	fāng chéng	measures side by side	Linear equations, set out in columns of rods.	2.10, 33.2, 33.4, 33.8 …	Cullen 7; Mikami 18	Too much and not enough, measures side by side	defined in 33.4; Li Ji
-35	行	háng	column	One column holds one condition.	3.1, 3.6, 8.1, 11.4 …	Mikami 18	Too much and not enough, measures side by side	Li Ji
-36	正 / 負	zhèng, fù	positive; negative	正負術: the method of positive and negative.	1.7, 3.6, 20.13, 25.1 …	Mikami 18, 20	Too much and not enough, measures side by side	defined in 33.11; Li Ji
-37	同名 / 異名	tóng míng, yì míng	the same name; different names	Of the same sign; of opposite signs.	3.23, 33.12, 33.13, 35.6 …	Mikami 21	Too much and not enough, measures side by side	defined in 33.12
-38	徧乘	biàn chéng	multiply throughout		14.4, 26.14, 33.5, 34.10 …	Mikami 18	Too much and not enough, measures side by side	defined in 33.5
-39	直除	zhí chú	take away directly	除 is also the word for dividing: one column is taken from another again and again, as a divisor from a dividend, until its head is gone. For Dai Zhen it is as much as subtracting one opposite the other.	33.5, 34.10, 35.21, 36.1 …	Mikami 18, 19	Too much and not enough, measures side by side	defined in 33.5, 35.21
-40	開方	kāi fāng	extract the square root	開方除之: divide by extracting the square root. The old classic of Xiahou Yang (Tang dynasty) counts the square root and the cube root among the five kinds of 除, division.	5.10, 5.11, 5.12, 15.11 …	Mikami 13	Roots	defined in 15.11
-41	開立方	kāi lì fāng	extract the cube root		16.10, 16.15, 17.4, 17.5 …	Mikami 14	Roots	defined in 16.15
-42	借一算	jiè yī suàn	borrow one counting rod		15.12, 15.15, 16.11, 16.12 …	Mikami 13	Roots	defined in 15.15
-43	議	yì	estimate	Find the next digit of the root by trial.	3.1, 8.1, 11.4, 14.1 …	Mikami 13	Roots	defined in 15.15
-44	定法	dìng fǎ	fixed divisor		15.12, 15.13, 15.15, 16.11 …	Mikami 13	Roots	defined in 15.12
-45	從法	zòng fǎ	appended divisor	The coefficient of the first power: in 40.11 the root is taken of \(x^2+34x=71{,}000\).	39.4, 40.11, 41.17	Mikami 24	Roots	defined in 40.11
-46	方 / 廉 / 隅	fāng, lián, yú	square; edge, side strip; corner	The parts of the figure that the digits of the root cut off; an edge of a cube, a side strip of a square.	1.4, 8.4, 17.15 …	Mikami 30, 31	Roots	defined in 16.13
-47	方田	fāng tián	rectangular fields		2.3, 3.2, 3.5, 42.8	Cullen 4; Mikami 10	Fields	Li Ji
-48	廣 / 從	guǎng, zòng	breadth; length	In Master Sun’s classic 廣 is width.	1.7, 1.8, 2.6, 3.3 …	Cullen 111; Mikami 12	Fields	Li Ji
-49	圭田 / 邪田 / 箕田	guī tián, xié tián, jī tián	jade-tablet field; slanted field; dustpan field	A triangle and two kinds of trapezoid.	4.19, 5.1, 5.4 …	Mikami 10	Fields	Li Ji
-50	圓田	yuán tián	circular field		5.7, 5.8, 6.4, 6.7 …	Mikami 10	Fields	Li Ji
-51	周 / 徑	zhōu, jìng	circumference; diameter	In a ring 徑 is its breadth.	1.2, 1.3, 1.7, 5.7 …	Mikami 11	Fields	Li Ji
-52	宛田	wǎn tián	domed field	Reckoned as a quarter of the product of its circumference and its diameter.	6.5, 6.6, 6.7	Mikami 11	Fields	Li Ji
-53	弧田 / 矢	hú tián, shǐ	arc field; arrow	A segment of a circle and its height. 弦 is the chord.	5.13, 6.8, 6.9, 6.10 …	Mikami 11	Fields	Li Ji
-54	環田	huán tián	annular field		7.1, 7.2, 20.9	Mikami 11	Fields	Li Ji
-55	觚	gū	side or corner of a polygon	六觚: 6-gon.	5.9, 5.10, 5.11, 5.12 …	Mikami 48; Giles 6221	Fields	
-56	羃 / 幂	mì	area		3.5, 5.9, 7.11, 7.12 …	Mikami 24	Fields	defined in 3.5; Li Ji
-57	密率	mì lǜ	precise rate	22/7 for the circumference. 徽術, Hui’s method, takes 157/50.	5.7, 5.8, 5.9, 6.2 …	Wagner 1978 6	Fields	Li Ji
-58	袤	mào	length		15.12, 15.15, 16.12, 16.16 …	Cullen 92	Solids and earthworks	
-59	高 / 深	gāo, shēn	height; depth		1.6, 1.7, 1.8, 5.14 …	Mikami 15	Solids and earthworks	
-60	積	jī	volume; area	Literally what is piled up.	3.5, 3.6, 3.9, 4.8 …	Wagner 1978 6	Solids and earthworks	Li Ji
-61	城 / 垣 / 隄	chéng, yuán, dī	city wall; wall; dike		1.7, 18.6, 18.10 …	Mikami 15	Solids and earthworks	Li Ji
-62	溝 / 壍 / 渠	gōu, qiàn, qú	ditch; moat; canal		18.6, 18.17, 18.21 …	Mikami 15	Solids and earthworks	Li Ji
-63	堢壔	bǎo dǎo	fort-mound	方: a square prism. 圓: a cylinder.	18.25, 18.27, 19.3, 22.7	Mikami 15	Solids and earthworks	Li Ji
-64	方亭 / 圓亭	fāng tíng, yuán tíng	square pavilion; round pavilion	A truncated pyramid and a truncated cone.	18.30, 18.32, 19.1, 19.2 …	Wagner 1979 3; Cullen 101	Solids and earthworks	Li Ji
-65	方錐 / 圓錐	fāng zhuī, yuán zhuī	square pyramid; circular cone		6.7, 19.4, 19.6, 19.7 …	Wagner 1979 3; Cullen 100	Solids and earthworks	
-66	壍堵	qiàn dǔ	moat bank	Half of a box, cut along a diagonal plane: a right prism on a right triangle.	18.32, 19.8, 19.9, 19.11 …	Wagner 1979 3	Solids and earthworks	Li Ji
-67	陽馬	yáng mǎ	corner pyramid	A pyramid on a rectangle, one edge upright; the corner of a roof.	17.6, 17.12, 18.32, 19.5 …	Wagner 1979 3	Solids and earthworks	Li Ji
-68	鼈臑	biē nào	turtle’s forearm	A pyramid on a right triangle, one edge upright.	19.11, 19.12, 19.13, 20.1 …	Wagner 1979 3	Solids and earthworks	Li Ji
-69	羨除	xiàn chú	sloping tunnel	A wedge on a trapezoid.	20.3, 20.4	Wagner 1979 3; Mikami 15	Solids and earthworks	Li Ji
-70	芻甍 / 芻童	chú méng, chú tóng	ridged haystack; haystack	A wedge on a rectangle; a truncated pyramid on a rectangle.	20.6, 20.7, 20.8, 20.10	Wagner 1979 3; Cullen 92	Solids and earthworks	Li Ji
-71	曲池 / 盤池	qū chí, pán chí	curved pool; basin pool	Reckoned like the haystack.	20.8, 20.9, 20.12 …	Wagner 1979 3	Solids and earthworks	
-72	棊	qí	block	Models with edges of 1 chi, with which Liu Hui takes solids apart.	16.13, 17.6, 17.11, 17.12 …	Wagner 1979 4	Solids and earthworks	
-73	立圓 / 丸	lì yuán, wán	sphere; ball		6.7, 17.1, 17.4, 17.5 …	Wagner 1978 6	Solids and earthworks	
-74	牟合方蓋 / 合蓋	móu hé fāng gài, hé gài	two square umbrellas fitted together; the joined umbrellas	The common part of two cylinders in a cube.	17.6, 17.12	Wagner 1978 1 (box-lid)	Solids and earthworks	
-75	穿地 / 壤 / 堅 / 墟	chuān dì, rǎng, jiān, xū	excavated ground; loose earth; compacted earth; pit	4 of ground dug make 5 of loose and 3 of compacted earth.	18.3, 18.4, 18.5, 18.7 …	Giles 5567, 1622	Solids and earthworks	defined in 18.4; Li Ji
-76	程 / 人功	chéng, rén gōng	norm; a person’s labor		2.10, 18.2, 18.11, 18.14 …	Cullen 61	Solids and earthworks	Li Ji
-77	句 / 股 / 弦	gōu, gǔ, xián	base; altitude; hypotenuse	The shorter leg, the longer leg and the long side.	1.6, 1.7, 5.9 …	Mikami 21	Right triangles	defined in 38.6; Li Ji
-78	矩	jǔ	gnomon; set-square	In the proofs the L-shaped area that is left when one square is taken from another.	1.4, 1.8, 38.13, 38.15 …	Mikami 5; Giles 3009	Right triangles	
-79	朱 / 靑 / 黃	zhū, qīng, huáng	vermilion; blue-green; yellow	The colors of the parts of a figure.	1.2, 6.10, 7.13 …	Giles 2184, 5124	Right triangles	
-80	表	biǎo	gnomon; pole	An upright rod, for shadows and for sighting.	1.5, 1.7, 1.8, 5.9 …	Mikami 7	Right triangles	
-81	邑	yì	town		40.4, 40.5, 40.6, 40.8 …	Mikami 24	Right triangles	
-82	粟 / 米	sù, mǐ	millet; hulled grain	Millet is in the hull.	2.4, 8.2, 8.3, 8.5 …	Cullen 30	Grain, goods and tax	
-83	糲米 / 粺米 / 糳米 / 御米	lì mǐ, bài mǐ, zuò mǐ, yù mǐ	coarse, fine, polished and imperial hulled grain	Four degrees of milling.	8.3, 8.7, 8.8, 8.9 …	Cullen 31	Grain, goods and tax	
-84	糲飯	lì fàn	cooked coarse grain		8.3, 8.12, 9.23, 9.24 …	Cullen 75	Grain, goods and tax	
-85	禾 / 秉	hé, bǐng	grain; bundle	In the ear. 上禾, 中禾, 下禾: top-grade, middle-grade, low-grade grain.	33.3, 33.4, 33.5, 33.6 …	Cullen 30; Mikami 18	Grain, goods and tax	
-86	菽 / 荅 / 麻 / 麥	shū, dá, má, mài	soybeans; small beans; hemp seed; wheat	荅 also stands in 荅曰, answer.	3.3, 8.3, 8.18, 8.19 …	Cullen 30	Grain, goods and tax	
-87	錢	qián	cash	The copper coin, and the unit of money.	4.5, 4.6, 4.8, 9.35 …	Cullen 29	Grain, goods and tax	
-88	絲 / 縑 / 素	sī, jiān, sù	silk; double-thread silk; plain silk		10.2, 10.4, 12.18 …	Cullen 52; Giles 10259, 1634, 10348	Grain, goods and tax	
-89	傭 / 僦	yōng, jiù	hired labor; hire of carts		23.10, 23.11, 24.1, 24.3 …	Giles 13463, 2284	Grain, goods and tax	Li Ji
-90	稅	shuì	tax		11.5, 11.11, 26.9, 26.10 …	Cullen 46; Giles 10134	Grain, goods and tax	
-91	息	xī	interest		5.14, 7.12, 13.5, 13.6 …	Cullen 58	Grain, goods and tax	
-92	耗	hào	loss		12.22, 12.23, 12.24, 12.25 …	Cullen 52	Grain, goods and tax	Li Ji
+35	位	wèi	place	Where a number stands on the board. 頭位: the head place of a column. 下位: the lower place.	3.16, 4.4, 33.5, 35.15 …		Too much and not enough, measures side by side	
+36	行	háng	column	One column holds one condition.	3.1, 3.6, 8.1, 11.4 …	Mikami 18	Too much and not enough, measures side by side	Li Ji
+37	正 / 負	zhèng, fù	positive; negative	正負術: the method of positive and negative.	1.7, 3.6, 20.13, 25.1 …	Mikami 18, 20	Too much and not enough, measures side by side	defined in 33.11; Li Ji
+38	無入	wú rù	with nothing to enter	A number with an empty place opposite. Liu Hui: it has no counterpart, 無對.	33.11, 33.12, 33.13, 35.6 …		Too much and not enough, measures side by side	defined in 33.12, 36.5
+39	相當之率	xiāngdāng zhī lǜ	matching rates	5 of soybeans match 3 of small beans. The numbers changed over are the rates of the prices.	35.13, 35.17, 37.10 …		Too much and not enough, measures side by side	defined in 35.13, 35.17
+40	同名 / 異名	tóng míng, yì míng	the same name; different names	Of the same sign; of opposite signs.	3.23, 33.12, 33.13, 35.6 …	Mikami 21	Too much and not enough, measures side by side	defined in 33.12
+41	徧乘	biàn chéng	multiply throughout		14.4, 26.14, 33.5, 34.10 …	Mikami 18	Too much and not enough, measures side by side	defined in 33.5
+42	直除	zhí chú	take away directly	除 is also the word for dividing: one column is taken from another again and again, as a divisor from a dividend, until its head is gone. For Dai Zhen it is as much as subtracting one opposite the other.	33.5, 34.10, 35.21, 36.1 …	Mikami 18, 19	Too much and not enough, measures side by side	defined in 33.5, 35.21
+43	開方	kāi fāng	extract the square root	開方除之: divide by extracting the square root. The old classic of Xiahou Yang (Tang dynasty) counts the square root and the cube root among the five kinds of 除, division.	5.10, 5.11, 5.12, 15.11 …	Mikami 13	Roots	defined in 15.11
+44	開立方	kāi lì fāng	extract the cube root		16.10, 16.15, 17.4, 17.5 …	Mikami 14	Roots	defined in 16.15
+45	借一算	jiè yī suàn	borrow one counting rod		15.12, 15.15, 16.11, 16.12 …	Mikami 13	Roots	defined in 15.15
+46	議	yì	estimate	Find the next digit of the root by trial.	3.1, 8.1, 11.4, 14.1 …	Mikami 13	Roots	defined in 15.15
+47	定法	dìng fǎ	fixed divisor		15.12, 15.13, 15.15, 16.11 …	Mikami 13	Roots	defined in 15.12
+48	從法	zòng fǎ	appended divisor	The coefficient of the first power: in 40.11 the root is taken of $x^2+34x=71,000$.	39.4, 40.11, 41.17	Mikami 24	Roots	defined in 40.11
+49	方 / 廉 / 隅	fāng, lián, yú	square; edge, side strip; corner	The parts of the figure that the digits of the root cut off; an edge of a cube, a side strip of a square.	1.4, 8.4, 17.15 …	Mikami 30, 31	Roots	defined in 16.13
+50	方田	fāng tián	rectangular fields		2.3, 3.2, 3.5, 42.8	Cullen 4; Mikami 10	Fields	Li Ji
+51	廣 / 從	guǎng, zòng	breadth; length	In Master Sun’s classic 廣 is width.	1.7, 1.8, 2.6, 3.3 …	Cullen 111; Mikami 12	Fields	Li Ji
+52	圭田 / 邪田 / 箕田	guī tián, xié tián, jī tián	jade-tablet field; slanted field; dustpan field	A triangle and two kinds of trapezoid.	4.19, 5.1, 5.4 …	Mikami 10	Fields	Li Ji
+53	圓田	yuán tián	round field		5.7, 5.8, 6.4, 6.7 …	Mikami 10	Fields	Li Ji
+54	周 / 徑	zhōu, jìng	circumference; diameter	In a ring 徑 is its breadth.	1.2, 1.3, 1.7, 5.7 …	Mikami 11	Fields	Li Ji
+55	宛田	wǎn tián	domed field	Reckoned as a quarter of the product of its circumference and its diameter.	6.5, 6.6, 6.7	Mikami 11	Fields	Li Ji
+56	弧田 / 矢	hú tián, shǐ	bow field; arrow	A segment of a circle and its height. 弧 is the bow, and the arc; 弦 is its string, the chord.	5.13, 6.8, 6.9, 6.10 …	Mikami 11	Fields	Li Ji
+57	環田	huán tián	ring field		7.1, 7.2, 20.9	Mikami 11	Fields	Li Ji
+58	觚	gū	side or corner of a polygon	六觚: hexagon. 十二觚: 12-gon.	5.9, 5.10, 5.11, 5.12 …	Mikami 48; Giles 6221	Fields	
+59	羃 / 幂	mì	area	句幂, 股幂, 弦幂: the area on the base, on the altitude, on the hypotenuse, that is, of the square on it.	3.5, 5.9, 7.11, 7.12 …	Mikami 24	Fields	defined in 3.5; Li Ji
+60	密率	mì lǜ	close rate	22/7 for the circumference. 徽術, Hui’s method, takes 157/50. The opposite of 密, close, is 疎, rough.	5.7, 5.8, 5.9, 6.2 …	Wagner 1978 6	Fields	Li Ji
+61	袤	mào	length		15.12, 15.15, 16.12, 16.16 …	Cullen 92	Solids and earthworks	
+62	高 / 深	gāo, shēn	height; depth		1.6, 1.7, 1.8, 5.14 …	Mikami 15	Solids and earthworks	
+63	積	jī	volume; area	Literally what is piled up.	3.5, 3.6, 3.9, 4.8 …	Wagner 1978 6	Solids and earthworks	Li Ji
+64	城 / 垣 / 隄	chéng, yuán, dī	city wall; wall; dike		1.7, 18.6, 18.10 …	Mikami 15	Solids and earthworks	Li Ji
+65	溝 / 壍 / 渠	gōu, qiàn, qú	ditch; moat; canal		18.6, 18.17, 18.21 …	Mikami 15	Solids and earthworks	Li Ji
+66	堢壔	bǎo dǎo	fort-mound	方: a square prism. 圓: a cylinder.	18.25, 18.27, 19.3, 22.7	Mikami 15	Solids and earthworks	Li Ji
+67	方亭 / 圓亭	fāng tíng, yuán tíng	square pavilion; round pavilion	A truncated pyramid and a truncated cone.	18.30, 18.32, 19.1, 19.2 …	Wagner 1979 3; Cullen 101	Solids and earthworks	Li Ji
+68	方錐 / 圓錐	fāng zhuī, yuán zhuī	square pyramid; circular cone		6.7, 19.4, 19.6, 19.7 …	Wagner 1979 3; Cullen 100	Solids and earthworks	
+69	壍堵	qiàn dǔ	moat bank	Half of a box, cut along a diagonal plane: a right prism on a right triangle.	18.32, 19.8, 19.9, 19.11 …	Wagner 1979 3	Solids and earthworks	Li Ji
+70	陽馬	yáng mǎ	corner pyramid	A pyramid on a rectangle, one edge upright; the corner of a roof.	17.6, 17.12, 18.32, 19.5 …	Wagner 1979 3	Solids and earthworks	Li Ji
+71	鼈臑	biē nào	turtle’s forearm	A pyramid on a right triangle, one edge upright.	19.11, 19.12, 19.13, 20.1 …	Wagner 1979 3	Solids and earthworks	Li Ji
+72	羨除	xiàn chú	sloping tunnel	A wedge on a trapezoid.	20.3, 20.4	Wagner 1979 3; Mikami 15	Solids and earthworks	Li Ji
+73	芻甍 / 芻童	chú méng, chú tóng	ridged haystack; haystack	A wedge on a rectangle; a truncated pyramid on a rectangle.	20.6, 20.7, 20.8, 20.10	Wagner 1979 3; Cullen 92	Solids and earthworks	Li Ji
+74	曲池 / 盤池	qū chí, pán chí	curved pool; basin pool	Reckoned like the haystack.	20.8, 20.9, 20.12 …	Wagner 1979 3	Solids and earthworks	
+75	棊	qí	block	Models with edges of 1 chi, with which Liu Hui takes solids apart.	16.13, 17.6, 17.11, 17.12 …	Wagner 1979 4	Solids and earthworks	
+76	立圓 / 丸	lì yuán, wán	sphere; ball		6.7, 17.1, 17.4, 17.5 …	Wagner 1978 6	Solids and earthworks	
+77	牟合方蓋 / 合蓋	móu hé fāng gài, hé gài	two square umbrellas fitted together; the joined umbrellas	The common part of two cylinders in a cube.	17.6, 17.12	Wagner 1978 1 (box-lid)	Solids and earthworks	
+78	穿地 / 壤 / 堅 / 墟	chuān dì, rǎng, jiān, xū	dug ground; loose earth; packed earth; pit	4 of dug ground make 5 of loose and 3 of packed earth.	18.3, 18.4, 18.5, 18.7 …	Giles 5567, 1622	Solids and earthworks	defined in 18.4; Li Ji
+79	程 / 人功	chéng, rén gōng	norm; a person’s labor		2.10, 18.2, 18.11, 18.14 …	Cullen 61	Solids and earthworks	Li Ji
+80	句 / 股 / 弦	gōu, gǔ, xián	base; altitude; hypotenuse	The shorter leg, the longer leg and the long side.	1.6, 1.7, 5.9 …	Mikami 21	Right triangles	defined in 38.6; Li Ji
+81	矩	jǔ	gnomon; set-square	In the proofs the L-shaped area that is left when one square is taken from another.	1.4, 1.8, 38.13, 38.15 …	Mikami 5; Giles 3009	Right triangles	
+82	朱 / 靑 / 黃	zhū, qīng, huáng	vermilion; blue-green; yellow	The colors of the parts of a figure.	1.2, 6.10, 7.13 …	Giles 2184, 5124	Right triangles	
+83	表	biǎo	gnomon; pole	An upright rod, for shadows and for sighting.	1.5, 1.7, 1.8, 5.9 …	Mikami 7	Right triangles	
+84	邑	yì	town		40.4, 40.5, 40.6, 40.8 …	Mikami 24	Right triangles	
+85	粟 / 米	sù, mǐ	millet; hulled grain	Millet is in the hull.	2.4, 8.2, 8.3, 8.5 …	Cullen 30	Grain, goods and tax	
+86	糲米 / 粺米 / 糳米 / 御米	lì mǐ, bài mǐ, zuò mǐ, yù mǐ	coarse, fine, polished and imperial hulled grain	Four degrees of milling.	8.3, 8.7, 8.8, 8.9 …	Cullen 31	Grain, goods and tax	
+87	糲飯	lì fàn	cooked coarse grain		8.3, 8.12, 9.23, 9.24 …	Cullen 75	Grain, goods and tax	
+88	禾 / 秉	hé, bǐng	grain; bundle	In the ear. 上禾, 中禾, 下禾: top-grade, middle-grade, low-grade grain.	33.3, 33.4, 33.5, 33.6 …	Cullen 30; Mikami 18	Grain, goods and tax	
+89	菽 / 荅 / 麻 / 麥	shū, dá, má, mài	soybeans; small beans; hemp seed; wheat	荅 also stands in 荅曰, answer.	3.3, 8.3, 8.18, 8.19 …	Cullen 30	Grain, goods and tax	
+90	錢	qián	cash	The copper coin, and the unit of money.	4.5, 4.6, 4.8, 9.35 …	Cullen 29	Grain, goods and tax	
+91	絲 / 縑 / 素	sī, jiān, sù	silk; double-thread silk; plain silk		10.2, 10.4, 12.18 …	Cullen 52; Giles 10259, 1634, 10348	Grain, goods and tax	
+92	傭 / 僦	yōng, jiù	hired labor; hire of carts		23.10, 23.11, 24.1, 24.3 …	Giles 13463, 2284	Grain, goods and tax	Li Ji
+93	稅	shuì	tax		11.5, 11.11, 26.9, 26.10 …	Cullen 46; Giles 10134	Grain, goods and tax	
+94	息	xī	interest		5.14, 7.12, 13.5, 13.6 …	Cullen 58	Grain, goods and tax	
+95	耗	hào	loss		12.22, 12.23, 12.24, 12.25 …	Cullen 52	Grain, goods and tax	Li Ji
+96	義	yì	meaning	今有之義: the meaning of “Suppose there is.”	3.5, 9.37, 12.11, 19.2, 40.17 …		Words of the commentaries	
+97	意	yì	idea; intent	爲術之意: the idea of the method. 注意: the intent of the commentary.	3.5, 5.7, 25.5, 27.7, 33.5 …		Words of the commentaries	
+98	理	lǐ	principle	The word also means the grain by which a thing comes apart. In 35.12 the blade of Cook Ding goes through it: the seams.	3.5, 3.16, 5.15, 33.12, 35.12 …		Words of the commentaries	
+99	類	lèi	kind		3.16, 33.12, 38.7, 39.12 …		Words of the commentaries	
