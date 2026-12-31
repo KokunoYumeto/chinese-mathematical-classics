@@ -162,7 +162,7 @@ pdfauthor={Qin Jiushao (about 1202–1261)},pdfdisplaydoctitle=true,pdfstartview
 \newcommand{\SlipPages}{\par\splittopskip=7pt\splitmaxdepth=3pt\vbadness=10000
 \loop\ifdim\ht\SlipBox>1pt
   \SlipHeight=\pagegoal\advance\SlipHeight by-\pagetotal\ifdim\pagegoal=\maxdimen\SlipHeight=\textheight\fi\advance\SlipHeight by-6pt
-  \dimen0=.5\ht\SlipBox\advance\dimen0 by12pt\ifdim\dimen0<\SlipHeight\SlipHeight=\dimen0\fi
+  \dimen0=.5\ht\SlipBox\advance\dimen0 by20pt\ifdim\dimen0<\SlipHeight\SlipHeight=\dimen0\fi
   \setbox2=\vsplit\SlipBox to\SlipHeight\setbox4=\vsplit\SlipBox to\SlipHeight
   \noindent\hbox to\linewidth{\vtop to\SlipHeight{\hrule height0pt\kern0pt\unvbox2\vfil}\hfil\vtop to\SlipHeight{\hrule height0pt\kern0pt\unvbox4\vfil}}\par
   \ifdim\ht\SlipBox>1pt\clearpage\fi
