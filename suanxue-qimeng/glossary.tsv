@@ -51,7 +51,7 @@ number	Chinese	pinyin	English	remark	passages	works in English	group
 50	互乘	hù chéng	cross-multiply		8.13, 8.14, 8.15, 12.8 …	Cullen 83	Fractions
 51	通分內子	tōng fēn nà zǐ	convert into parts and add in the numerator	Also for units: 通兩內子, convert into liang and add the liang.	8.15, 9.16, 11.6, 13.8 …	Chemla 35	Fractions
 52	等數 / 約法	děng shù, yuē fǎ	common measure; the divisor that reduces		13.9, 16.1, 18.1, 18.2 …	Defined in 16.1; Cullen 39	Fractions
-53	課分 / 平分 / 經分 / 重有分 / 乘分 / 約分	kè fēn, píng fēn, jīng fēn, chóng yǒu fēn, chéng fēn, yuē fēn	comparing, equalizing, sharing, doubled, multiplying, reducing fractions	The rules of the first chapter of the Nine Chapters.	16.1, L.2	Defined in 16.1; Mikami 11	Fractions
+53	課分 / 平分 / 經分 / 重有分 / 乘分 / 約分	kè fēn, píng fēn, jīng fēn, chóng yǒu fēn, chéng fēn, yuē fēn	comparing fractions, equalizing fractions, sharing by fractions, doubled fractions, multiplying fractions, reducing fractions	The rules of the first chapter of the Nine Chapters.	16.1, L.2	Defined in 16.1; Mikami 11	Fractions
 54	平實	píng shí	equalized dividend		16.1, 16.5		Fractions
 55	中半 / 少半 / 太半 / 弱半 / 强半	zhōng bàn, shǎo bàn, tài bàn, ruò bàn, qiáng bàn	half; the lesser half, 1/3; the greater half, 2/3; the weak half, 1/4; the strong half, 3/4	In 19.3 多半 and 少半 mean more by half and less by half.	E.15, 8.15, 14.9, 19.5, 20.16 …	Defined in E.15	Fractions
 56	貫 / 文	guàn, wén	guan; wen	A string of 1,000 coins; one coin.	R.2, R.3, Z.2, 1.2 …		Money, trade and taxes
@@ -111,7 +111,7 @@ number	Chinese	pinyin	English	remark	passages	works in English	group
 110	商功	shāng gōng	assessing labor	The title of the fifth of the Nine Chapters.	R.3, C.3	Wylie 171–173	Stores, earthworks, and buildings
 111	穿地 / 堅 / 壤	chuān dì, jiān, rǎng	dug ground; packed earth; loose earth	4 of ground give 3 packed and 5 loose.	E.5, 14.1, L.3	Defined in 14.1	Stores, earthworks, and buildings
 112	袤	mào	length	Of a wall or a canal.	14.2, 14.3, 14.4, 14.5 …		Stores, earthworks, and buildings
-113	程 / 人功 / 定功 / 徒	chéng, rén gōng, dìng gōng, tú	norm; a man’s labor; the labor that counts; laborers	The norm depends on the season; a part is taken off for carrying away the earth.	R.3, 14.5, 14.6 …	Defined in 14.5; Cullen 61	Stores, earthworks, and buildings
+113	程 / 人功 / 定功 / 徒	chéng, rén gōng, dìng gōng, tú	norm; a person’s labor; the labor that counts; laborers	The norm depends on the season; a part is taken off for carrying away the earth.	R.3, 14.5, 14.6 …	Defined in 14.5; Cullen 61	Stores, earthworks, and buildings
 114	方堡壔 / 圓堡壔	fāng bǎo dǎo, yuán bǎo dǎo	square fort; round fort	A square prism and a cylinder.	14.7, 14.8		Stores, earthworks, and buildings
 115	方亭臺 / 圓亭臺 / 方臺 / 圓臺	fāng tíng tái, yuán tíng tái, fāng tái, yuán tái	square pavilion terrace; round pavilion terrace; square terrace; round terrace	A truncated pyramid and a truncated cone.	14.9, 14.10, 20.28, 20.29	Wagner 1979 3; Cullen 101	Stores, earthworks, and buildings
 116	方錐 / 圓錐	fāng zhuī, yuán zhuī	square pyramid; circular cone		14.11, 14.12, 20.30, 20.31	Wagner 1979 3; Cullen 100	Stores, earthworks, and buildings
@@ -154,7 +154,7 @@ number	Chinese	pinyin	English	remark	passages	works in English	group
 153	寄左	jì zuǒ	set it aside on the left	The first of two expressions for the same quantity.	19.6, 20.8, 20.9, 20.10 …	Wylie 183	Roots and the celestial element
 154	再寄	zài jì	set it aside again		20.12, 20.13, 20.17, 20.18 …		Roots and the celestial element
 155	相消	xiāng xiāo	cancel against each other	Take one expression from the other; what is left is the equation.	19.9, 20.8, 20.9, 20.10 …	Wylie 183	Roots and the celestial element
-156	開方式 / 開方數式	kāi fāng shì, kāi fāng shù shì	the expression whose root is to be extracted	The equation, all on one side.	19.9, 20.8, 20.18, 20.24 …		Roots and the celestial element
+156	開方式 / 開方數式	kāi fāng shì, kāi fāng shù shì	the expression for root extraction	The equation, all on one side.	19.9, 20.8, 20.18, 20.24 …		Roots and the celestial element
 157	飜法 / 翻法	fān fǎ	reversal method	While the root is found, the constant term changes its sign.	20.13, 20.15, 20.27 …		Roots and the celestial element
 158	長 / 平 / 闊	cháng, píng, kuò	length; breadth; width	長 and 平 are the two sides of a rectangle.	R.3, E.11, E.17 …	Defined in E.17	Roots and the celestial element
 159	和 / 較 / 差	hé, jiào, chā	sum; difference; difference		R.3, R.6, K.1 …	Defined in E.17; Wylie 174	Roots and the celestial element

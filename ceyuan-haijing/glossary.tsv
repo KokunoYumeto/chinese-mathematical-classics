@@ -14,7 +14,7 @@ number	Chinese	pinyin	English	remark	passages	works in English	group
 13	勾圓差 / 股圓差	gōu yuán chā, gǔ yuán chā	base–circle difference; altitude–circle difference	Base and altitude less the diameter of the circle in the triangle. They equal the small and the great difference.	2.21, 2.25, 2.27, 3.2 …	Defined in 2.25	Right triangles
 14	黄方	huáng fāng	yellow square	Its side is $a+b-c$, the diameter of the circle in the triangle.	3.5, 3.6, 3.7, 3.8 …	Defined in 3.5	Right triangles
 15	三事和	sān shì hé	perimeter	Literally the sum of the three things, base, altitude and hypotenuse.	2.25, 2.26, 2.27, 2.28 …	Ho	Right triangles
-16	直積	zhí jī	rectangular product	Base times altitude.	7.14, 17.22, 20.13, 20.20 …	Ho	Right triangles
+16	直積	zhí jī	area of the rectangle	Base times altitude.	7.14, 17.22, 20.13, 20.20 …	Ho	Right triangles
 17	冪	mì	square	Of a number or of a line. In the Nine Chapters an area.	2.23, 6.7, 6.8, 6.10 …	Mikami 24	Right triangles
 18	率	lǜ	rate	Numbers in the proportion of the lines: 勾率 the base rate, 股率 the altitude rate.	1.9, 2.1, 2.19, 5.4 …	Cullen 64	Right triangles
 19	容圓	róng yuán	contained circle	The circle in or on a triangle. Ten cases are treated at the beginning of volume 2; see the next appendix.	1.3, 6.7, 6.10, 6.13 …	Ho	Right triangles
@@ -36,7 +36,7 @@ number	Chinese	pinyin	English	remark	passages	works in English	group
 35	立天元一	lì tiān yuán yī	set up the celestial element	One rod is put for the unknown, and named for the line that is sought.	1.3, 1.4, 1.5, 7.13 …	Wylie 181; Mikami 81	The celestial element
 36	元 / 太	yuán, tài	yuan; tai	Beside a number in rods: 元 marks the row of the unknown, 太 the row of the constant term.	1.3, 1.4, 2.2, 2.14 …	Wylie 182; Mikami 81, 82; Ho	The celestial element
 37	下式	xià shì	the following expression	A polynomial in rods, one coefficient below the other.	7.13, 7.14, 8.22, 8.24 …	Wylie 182; Chemla 1985, 23	The celestial element
-38	寄左	jì zuǒ	set aside on the left	Said of the first of two expressions for the same quantity.	7.13, 7.14, 8.10, 8.12 …	Wylie 183	The celestial element
+38	寄左	jì zuǒ	set it aside on the left	Said of the first of two expressions for the same quantity.	7.13, 7.14, 8.10, 8.12 …	Wylie 183	The celestial element
 39	同數	tóng shù	equal quantity	The second expression for that quantity.	7.14, 8.12, 8.18, 8.22 …	Wylie 183; Chemla 1985, 23, 24	The celestial element
 40	如積	rú jī	expression equal to the stored product		9.9, 9.12	Wylie 183	The celestial element
 41	相消	xiāng xiāo	cancel	Take the two equal expressions from each other; what is left is the equation.	7.13, 7.14, 8.10, 8.12 …	Wylie 183; Chemla 1985, 24	The celestial element
@@ -60,7 +60,7 @@ number	Chinese	pinyin	English	remark	passages	works in English	group
 59	倒積	dào jī	reversal of the dividend		24.7, 28.28		Equations and their roots
 60	置	zhì	set out	Put a number down in rods.	4.12, 4.14, 6.8, 6.11 …	Cullen 39	Words of calculation
 61	副置	fù zhì	set out in duplicate		4.12, 4.14, 8.24, 8.27 …	Cullen 50	Words of calculation
-62	上位 / 下位	shàng wèi, xià wèi	upper position; lower position	Two places on the counting surface, where numbers wait.	8.22, 8.24, 9.9, 9.12 …		Words of calculation
+62	上位 / 下位	shàng wèi, xià wèi	the upper place; the lower place	Two places on the counting surface, where numbers wait.	8.22, 8.24, 9.9, 9.12 …		Words of calculation
 63	併 / 共	bìng, gòng	add together; together		2.21, 2.22, 2.23, 2.25 …	Cullen 25	Words of calculation
 64	相乘 / 自之	xiāng chéng, zì zhī	multiply together; multiply by itself		2.23, 6.8, 6.10, 6.11 …	Cullen 26	Words of calculation
 65	除	chú	divide		6.14, 6.17, 6.20, 6.38 …	Cullen 26	Words of calculation

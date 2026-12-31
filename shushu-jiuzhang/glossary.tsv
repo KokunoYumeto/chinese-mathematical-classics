@@ -39,17 +39,17 @@ number	Chinese	pinyin	English	remark	passages	works in English	group
 38	從方 / 益方	zòng fāng, yì fāng	appended linear coefficient; augmenting linear coefficient	The coefficient of $x$. 從 marks a coefficient as positive, 益 as negative.	17.9, 17.12, 20.7, 20.8 …	Wylie 183, 184; Mikami 74	Equations and their roots
 39	上亷 / 下亷	shàng lián, xià lián	upper edge coefficient; lower edge coefficient	Coefficients between those of $x$ and of the highest power. If there are more, they are counted: 二亷, 三亷. The print writes 亷 for 廉.	17.9, 17.12, 20.19, 20.20 …	Wylie 183, 184; Mikami 74	Equations and their roots
 40	從隅 / 益隅	zòng yú, yì yú	appended corner coefficient; augmenting corner coefficient	The coefficient of the highest power.	20.7, 20.8, 20.17, 20.19 …	Wylie 183, 184; Mikami 74	Equations and their roots
-41	商 / 續商	shāng, xù shāng	quotient; continued quotient	The root, digit by digit.	1.8, 1.15, 20.11, 20.21 …	Wylie 184	Equations and their roots
+41	商 / 續商	shāng, xù shāng	quotient; the next digit	The root, digit by digit.	1.8, 1.15, 20.11, 20.21 …	Wylie 184	Equations and their roots
 42	開平方 / 開立方	kāi píng fāng, kāi lì fāng	extract the square root; extract the cube root	Also said of equations of the second and third degree.	16.9, 16.11, 62.15 …	Mikami 73, 74	Equations and their roots
 43	三乗方 / 九乗方	sān chéng fāng, jiǔ chéng fāng	third-multiplication power; ninth-multiplication power	$x^4$ and $x^{10}$, after the number of multiplications.	17.8, 17.9, 27.17, 27.24 …	Mikami 72, 74; Ho	Equations and their roots
-44	超 / 進 / 退	chāo, jìn, tuì	skip; advance; move back	The coefficients move on the board by as many places as their power asks when the next digit of the root is sought.	1.10, 13.11, 17.9 …	Mikami 75, 76	Equations and their roots
+44	超 / 進 / 退	chāo, jìn, tuì	skip; move up; move back	The coefficients move on the board by as many places as their power asks when the next digit of the root is sought.	1.10, 13.11, 17.9 …	Mikami 75, 76	Equations and their roots
 45	生	shēng	multiply	以商生隅: multiply the corner coefficient by the quotient; the product goes into the coefficient above it.	1.8, 1.12, 1.18, 2.22 …	Mikami 75	Equations and their roots
 46	消	xiāo	cancel	Take a positive and a negative number from each other.	10.11, 11.17, 20.10, 20.13 …		Equations and their roots
 47	連枝 / 同休	lián zhī, tóng tǐ	linked-branch; same-body	Root extraction when the corner coefficient is not 1. 休 is printed for 体. The dividend is multiplied by the corner coefficient, and the root divided by it.	17.8, 19.2, 25.21, 26.3 …	Defined in 22.9, 25.21, 26.18	Equations and their roots
 48	玲瓏	líng lóng	openwork	Root extraction when only the even powers stand on the board and the places between are empty.	20.19, 23.11, 27.17, 27.20 …	Defined in 27.20; Wylie 184; Ho	Equations and their roots
 49	翻法	fān fǎ	reversal method	The dividend changes its sign after the first digit of the root.	20.17, 20.19, 20.27	Defined in 20.19	Equations and their roots
 50	投胎	tóu tāi	entering the womb	The dividend grows after the first digit, because the linear coefficient is negative.	20.7	Defined in 20.7	Equations and their roots
-51	不盡	bù jìn	remainder	What is left when the root or the quotient does not come out. 命之: name it as a fraction.	2.4, 2.21, 11.5, 11.9 …	Cullen 27	Equations and their roots
+51	不盡	bù jìn	what is left over	What is left when the root or the quotient does not come out. 命之: name it as a fraction.	2.4, 2.21, 11.5, 11.9 …	Cullen 27	Equations and their roots
 52	列 / 置	liè, zhì	set out	Put numbers down in rods.	1.4, 1.8, 2.7, 2.20 …	Cullen 39	Words of calculation
 53	上 / 副 / 次 / 下	shàng, fù, cì, xià	top; side; next; bottom	Four places of a column.	1.5, 1.9, 2.5, 3.18 …		Words of calculation
 54	約	yuē	reduce	Divide by a common measure.	2.4, 2.9, 2.10, 2.13 …	Cullen 38	Words of calculation
@@ -69,7 +69,7 @@ number	Chinese	pinyin	English	remark	passages	works in English	group
 68	大斜 / 中斜 / 小斜	dà xié, zhōng xié, xiǎo xié	longest, middle, shortest oblique side	Of a triangle. In a field with two points the longer and the shorter side.	20.16, 20.17, 21.1 …	Mikami 70	Figures, heights and distances
 69	積	jī	area; volume	Literally what is piled up.	1.3, 1.4, 1.10, 1.12 …	Cullen 92	Figures, heights and distances
 70	尖田 / 蕉葉 / 環田 / 漂田	jiān tián, jiāo yè, huán tián, piāo tián	pointed field; banana-leaf field; ring field; washed-away field	Two triangles on one base; two segments of a circle on one chord; a ring; a triangle of which water has taken a corner.	20.15, 22.1, 22.5, 23.4 …	Defined in 20.16, 22.1, 23.5, 22.6; Mikami 70, 71	Figures, heights and distances
-71	圓率 / 宻率 / 周三徑一	yuán lǜ, mì lǜ, zhōu sān jìng yī	circle rate; precise rate; circumference 3, diameter 1	The precise rate is 22/7. In the ring of 23.6 the square of the circumference is ten times that of the diameter.	18.1, 27.20, 56.16 …	Mikami 70; Ho	Figures, heights and distances
+71	圓率 / 宻率 / 周三徑一	yuán lǜ, mì lǜ, zhōu sān jìng yī	circle rate; the close rate; circumference 3, diameter 1	The close rate is 22/7. In the ring of 23.6 the square of the circumference is ten times that of the diameter.	18.1, 27.20, 56.16 …	Mikami 70; Ho	Figures, heights and distances
 72	表 / 人目	biǎo, rén mù	sighting pole; the eye		1.14, 8.4, 25.6, 25.9 …	Mikami 7	Figures, heights and distances
 73	重差	chóng chā	double differences	Heights and distances from two sightings, as in Liu Hui’s Sea Island.	1.14, 25.4, 25.9, 27.2 …	Defined in 25.4	Figures, heights and distances
 74	工 / 功程	gōng, gōng chéng	workday; work quota	The work of one person in a day, and how much of it is set.	8.5, 44.5, 44.6, 57.3 …	Cullen 61	Works, trade and tax
