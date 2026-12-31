@@ -3,27 +3,27 @@ number	Chinese	pinyin	English	remark	passages	works in English	group	witness in 
 2	今有	jīn yǒu	suppose there is	Opens a problem.	3.1, 3.3, 5.3 …	Conway II §22; Cullen 44	Calculation	
 3	答曰	dá yuē	answer		1.20, 1.22, 3.1 …	Cullen 33	Calculation	
 4	術曰	shù yuē	method	又術曰: another method.	1.21, 1.23, 2.13, 3.2 …	Cullen 33	Calculation	
-5	位	wèi	place	頭位, 上位, 中位, 下位: leading, upper, middle and lower place.	1.15, 1.16, 1.21, 4.4 …	Mikami 27	Calculation	
-6	置	zhì	set out	Put down a number in rods. 重置: set out in two layers.	1.16, 1.17, 1.21, 1.23 …	Cullen 39; Conway I §8	Calculation	
+5	位	wèi	place	頭位, 上位, 中位, 下位: leading, upper, middle and lower place. A place without rods, 空絕, is our zero (1.17).	1.15, 1.16, 1.21, 4.4 …	Ōkawa 1, n. 59; Mikami 27	Calculation	
+6	置	zhì	set out	Put down a number in rods. 重置: set out in two layers, the multiplier above, the number to be multiplied below.	1.16, 1.17, 1.21, 1.23 …	Ōkawa 1, n. 43; Cullen 39; Conway I §8	Calculation	
 7	乘	chéng	multiply	自相乘: multiply by itself. 相乘: multiply together. The same character counts carts in problem 5.18.	1.16, 1.19, 3.2, 5.18 …	Cullen 26	Calculation	Li Ji
 8	除	chú	divide; remove	Take away once, or as often as possible.	1.17, 1.19, 7.4, 7.15 …	Cullen 26	Calculation	Li Ji
 9	實	shí	dividend	Literally what is full.	1.17, 1.23, 3.2, 4.4 …	Cullen 27; Mikami 12	Calculation	
 10	法	fǎ	divisor; rule		1.15, 1.17, 3.2, 5.4 …	Cullen 27	Calculation	
 11	實如法	shí rú fǎ	divide the dividend by the divisor	In full 實如法而一: one for each time the dividend holds the divisor.	5.4, 5.11, 5.19, 5.21 …	Cullen 27	Calculation	
-12	命	mìng	call out; name	Call out a product from the table; name a remainder as a fraction of the divisor.	1.16, 1.17, 3.2, 3.10 …	Cullen 27; Conway I §9	Calculation	
+12	命	mìng	call out; name	Each digit above calls in the digits below, one after another, with the product from the table; 1.21 has 呼, to call. Also: name a remainder as a fraction of the divisor.	1.16, 1.17, 3.2, 3.10 …	Ōkawa 1, n. 45, 71; Cullen 27; Conway I §9	Calculation	
 13	并	bìng	add	副并: make a duplicate and add. 未并者: those not yet added.	3.2, 3.5, 3.6, 3.33 …	Cullen 25, 50	Calculation	
 14	減	jiǎn	subtract	以少減多: subtract the lesser from the greater.	1.19, 2.13, 3.3, 3.4 …	Cullen 26	Calculation	
 15	半 / 倍	bàn, bèi	halve; double		1.14, 3.24, 3.28, 4.4 …	Cullen 28; Mikami 30	Calculation	
-16	因	yīn	multiply	By a single digit.	3.31 …	Conway II §16	Calculation	
+16	因	yīn	multiply	By a single digit. Japanese arithmetic later defined the word in the same way.	3.31 …	Ōkawa 2, n. 42; Conway II §16	Calculation	
 17	進 / 退	jìn, tuì	move up; move back	Move a row of rods to the left or to the right.	1.17, 1.21, 4.4, 6.18 …	Mikami 28, 30	Calculation	
 18	上十之	shàng shí zhī	raise tenfold	Move the number up one place.	6.20, 6.26, 7.7	Conway III §9	Calculation	defined in 6.20
 19	不盡	bù jìn	what is left over	What a division leaves.	3.10, 3.12, 4.4, 4.6 …	Conway II §6	Calculation	
-20	奇	jī	over; remainder	In 7.15 the odd number, beside 耦, even.	3.23, 5.18, 7.15 …	Conway II §13	Calculation	Li Ji
+20	奇	jī	over; remainder	In 7.15 the odd number, beside 耦, even.	3.23, 5.18, 7.15 …	Ōkawa 2, n. 33; Conway II §13	Calculation	Li Ji
 21	分	fēn	part; tenth	九分之八: 8/9. Also the tenth of a cun, and a share of money.	1.9, 1.19, 3.1, 4.13 …	Cullen 27	Fractions and proportions	
 22	母 / 子	mǔ, zǐ	denominator; numerator	Literally mother and child.	1.17, 3.2, 3.4 …	Cullen 27, 28; Mikami 29	Fractions and proportions	
-23	互乘 / 維乘	hù chéng, wéi chéng	cross-multiply		3.2, 3.4, 5.6, 6.34 …	Mikami 29, 33; Cullen 83	Fractions and proportions	
+23	互乘 / 維乘	hù chéng, wéi chéng	cross-multiply		3.2, 3.4, 5.6, 6.34 …	Ōkawa 2, n. 5; Mikami 29, 33; Cullen 83	Fractions and proportions	
 24	約	yuē	reduce	Divide both members of a fraction by their common measure.	2.13, 3.6, 3.12, 6.4 …	Cullen 38; Mikami 29	Fractions and proportions	Li Ji
-25	等數	děng shù	common measure	Literally the equal number: what is left when two numbers are taken from each other in turn.	2.13, 3.6, 3.12	Cullen 39; Mikami 29	Fractions and proportions	
+25	等數	děng shù	common measure	Literally the equal number: what is left when two numbers are taken from each other in turn, the greatest common measure.	2.13, 3.6, 3.12	Ōkawa 2, n. 2; Cullen 39; Mikami 29	Fractions and proportions	
 26	命分	mìng fēn	name the parts	Give a remainder as a fraction.	3.10, 3.12	Conway II §6	Fractions and proportions	
 27	平實	píng shí	equalized dividend		3.6	Conway II §4	Fractions and proportions	
 28	列數	liè shù	number of listed items		3.6	Conway II §4	Fractions and proportions	
@@ -32,23 +32,23 @@ number	Chinese	pinyin	English	remark	passages	works in English	group	witness in 
 31	盈 / 不足	yíng, bù zú	excess; shortfall	盈不足: too much and not enough, the rule of false position.	5.5, 5.6, 6.34 …	Cullen 81; Mikami 16	Fractions and proportions	Li Ji
 32	方程	fāng chéng	measures side by side	Linear equations set out in columns of rods.	6.32	Cullen 7; Mikami 18	Fractions and proportions	Li Ji
 33	大半 / 中半	dà bàn, zhōng bàn	two thirds; half	In the words of the book the greater half and the middle half.	6.31	Cullen 28	Fractions and proportions	
-34	借一算	jiè yī suàn	borrow one counting rod	It stands for the unit of area and becomes the lower divisor.	4.4, 4.6	Mikami 29	The square root	
+34	借一算	jiè yī suàn	borrow one counting rod	It marks the place on the board, stands for the unit of area, and becomes the lower divisor.	4.4, 4.6	Ōkawa 2, n. 49; Mikami 29	The square root	
 35	下法	xià fǎ	lower divisor		4.4, 4.6	Mikami 29	The square root	defined in 4.4
 36	超一位	chāo yī wèi	skipping one place	The rod moves two places at a time.	4.4, 4.6	Mikami 29; Conway II §19	The square root	defined in 4.4
-37	上商	shàng shāng	upper quotient	A digit of the root.	4.4, 4.6	Conway II §19; Mikami 29	The square root	defined in 4.4
-38	方法	fāng fǎ	square divisor		4.4, 4.6	Mikami 30	The square root	defined in 4.4
+37	上商	shàng shāng	upper quotient	A digit of the root; what the Nine Chapters call the estimate.	4.4, 4.6	Ōkawa 2, n. 50; Conway II §19; Mikami 29	The square root	defined in 4.4
+38	方法	fāng fǎ	square divisor	In the Nine Chapters this one and the two that follow are all called the fixed divisor, 定法.	4.4, 4.6	Ōkawa 2, n. 51; Mikami 30	The square root	defined in 4.4
 39	廉法	lián fǎ	edge divisor		4.4, 4.6	Mikami 30	The square root	defined in 4.4
 40	隅法	yú fǎ	corner divisor		4.4, 4.6	Mikami 31	The square root	defined in 4.4
-41	方	fāng	square; side of a square	In 3.32 and 4.1 a block of 1,000 cubic chi.	1.13, 3.29, 3.32, 4.3 …	Mikami 27; Conway II §17	Figures and measurement	
-42	邪	xié	diagonal		1.13	Mikami 27	Figures and measurement	
+41	方	fāng	square; side of a square	In 3.32 and 4.1 a block of 1,000 cubic chi.	1.13, 3.29, 3.32, 4.3 …	Ōkawa 2, n. 45; Mikami 27; Conway II §17	Figures and measurement	
+42	邪	xié	diagonal		1.13	Ōkawa 1, n. 35; Mikami 27	Figures and measurement	
 43	周 / 徑	zhōu, jìng	circumference; diameter		1.13, 3.17, 3.23, 4.7 …	Mikami 29	Figures and measurement	Li Ji
 44	積	jī	area; volume; product	Literally what is piled up.	3.15, 4.3, 4.10, 5.2 …	Conway III §24	Figures and measurement	Li Ji
 45	廣 / 長	guǎng, cháng	breadth; length		3.19, 3.32, 4.1, 4.9 …	Conway II §11	Figures and measurement	Li Ji
 46	高 / 深	gāo, shēn	height; depth		3.17, 3.29, 4.1, 4.9 …	Conway II §10, II §17	Figures and measurement	
-47	圓田 / 方田 / 邱田	yuán tián, fāng tián, qiū tián	round field; square field; hill field	The area of the hill field is half its circumference times half its diameter.	1.4, 3.23, 4.7 …	Conway II §13, II §14, II §21	Figures and measurement	Li Ji
-48	窖	jiào	cellar	For grain. 圓窖, 方窖: round, rectangular.	3.17, 3.19, 3.21	Conway II §10, II §11	Figures and measurement	
-49	畝法	mǔ fǎ	mu divisor	240 square bu, the size of 1 mu.	3.24, 3.25, 3.26, 4.8	Conway II §13; Cullen 28	Figures and measurement	
-50	斛法	hú fǎ	hu divisor	1.62 cubic chi, the volume of 1 hu.	3.18, 3.20, 3.22, 5.13	Conway II §10	Figures and measurement	
+47	圓田 / 方田 / 邱田	yuán tián, fāng tián, qiū tián	round field; square field; hill field	The area of the hill field is half its circumference times half its diameter. It is the domed field, 宛田, of the Nine Chapters.	1.4, 3.23, 4.7 …	Ōkawa 2, n. 55; Conway II §13, II §14, II §21	Figures and measurement	Li Ji
+48	窖	jiào	cellar	A store for grain, dug into the ground. 圓窖, 方窖: round, rectangular.	3.17, 3.19, 3.21	Ōkawa 2, n. 24; Conway II §10, II §11	Figures and measurement	
+49	畝法	mǔ fǎ	mu divisor	240 square bu, the size of 1 mu.	3.24, 3.25, 3.26, 4.8	Ōkawa 2, n. 34; Conway II §13; Cullen 28	Figures and measurement	
+50	斛法	hú fǎ	hu divisor	1.62 cubic chi, the volume of 1 hu; in the Nine Chapters that of hulled grain, while 1 hu of millet has 2.7.	3.18, 3.20, 3.22, 5.13	Ōkawa 2, n. 27; Conway II §10	Figures and measurement	
 51	堤 / 溝 / 渠	dī, gōu, qú	embankment; ditch; canal		3.32, 4.1, 4.11, 7.10 …	Conway II §17, II §18, II §23	Figures and measurement	Li Ji
 52	表 / 影	biǎo, yǐng	gnomon; shadow		6.25, 6.26 …	Mikami 7	Figures and measurement	
 53	帀	zā	circuit; revolution		6.23, 7.8	Conway III §24	Figures and measurement	
@@ -56,8 +56,8 @@ number	Chinese	pinyin	English	remark	passages	works in English	group	witness in 
 55	米	mǐ	hulled grain		1.18, 3.7, 6.13 …	Cullen 30	Grain, goods and labor	
 56	糲米 / 粺米 / 糳米 / 御米	lì mǐ, bài mǐ, zuò mǐ, yù mǐ	coarse, fine, polished and imperial hulled grain	Four degrees of milling.	1.18, 3.9, 3.11, 3.13 …	Cullen 31	Grain, goods and labor	Li Ji
 57	飯	fàn	cooked grain	糲飯: cooked coarse grain.	1.18, 6.9	Cullen 75	Grain, goods and labor	
-58	功	gōng	labor	秋程人功: the norm of a person’s labor in autumn, 300 cubic chi of earth.	4.9, 4.10, 4.11 …	Cullen 61; Conway II §22	Grain, goods and labor	
-59	丁	dīng	adult man		5.10, 5.20 …	Conway III §2	Grain, goods and labor	
+58	功	gōng	labor	秋程人功: the norm of a person’s labor in autumn, 300 cubic chi of earth.	4.9, 4.10, 4.11 …	Ōkawa 2, n. 57; Cullen 61; Conway II §22	Grain, goods and labor	
+59	丁	dīng	adult man	In the law of the Tang dynasty a man of 21 to 59 years.	5.10, 5.20 …	Ōkawa 3, n. 4; Conway III §2	Grain, goods and labor	
 60	租	zū	tax	Paid in grain.	5.8, 5.18, 5.19	Conway III §1	Grain, goods and labor	
 61	僦運	jiù yùn	hired transport		5.8	Conway III §1	Grain, goods and labor	Li Ji
 62	息	xī	interest		6.3, 6.4	Conway III §14	Grain, goods and labor	
