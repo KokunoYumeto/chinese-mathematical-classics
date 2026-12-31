@@ -4,6 +4,8 @@
 
 [PDF, Chinese and English](../zu-chongzhi-zh-en.pdf), 86 pages
 
+**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Zu_Chongzhi_A_New_Reckoning_of_the_Heavens_Chinese_and_English.epub) (EPUB, 0.3 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Zu_Chongzhi_A_New_Reckoning_of_the_Heavens_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 In 462 an official of thirty-three handed the emperor of China a new astronomical system. He had measured the shadow at the winter solstice himself, had made the year shorter and the cycle of leap months finer, and, as the first to do so, had let the solstice move slowly backward among the stars. The emperor's favorite, Dai Faxing, called it an attack on what the ancients had fixed for all time. Zu Chongzhi answered him point by point. The *Book of Song* has kept the whole debate, and with it every rule and table of the system. This edition has everything of his that stands there, and from three other histories his value of π, his life, and the later fate of the system. 297 notes explain names and words and calculate the numbers again, so that it can be read without any knowledge of Chinese.
 
 Some places to begin with:

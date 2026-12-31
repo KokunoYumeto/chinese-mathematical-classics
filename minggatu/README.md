@@ -4,6 +4,8 @@
 
 [PDF, Chinese and English](../minggatu-zh-en.pdf), 284 pages
 
+**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Minggatu_Swift_Methods_for_Circle_Division_Chinese_and_English.epub) (EPUB, 0.8 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Minggatu_Swift_Methods_for_Circle_Division_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 How long is an arc when only its chord is known, and how long is the chord when only the arc is known? Around 1701 the French Jesuit Pierre Jartoux brought to Beijing three rules that answer such questions with multiplying, dividing, and adding alone, as closely as one likes. Nobody there was told why they are true. Minggatu, a Mongol at the office of the court astronomers, thought about it for more than thirty years. He divided an arc into two, three, four, and five parts, then into ten, a hundred, a thousand, and ten thousand, and each time he wrote the chord of the whole by means of the chord of one part. In the numbers he saw what is left when the parts become smaller and smaller without end. So he came to the three rules on a way of his own, and to six more. His pupils finished the book in 1774; it was printed in Yangzhou in 1839. Here it is complete, with the prefaces, the postscript, 28 figures, and all calculations as 208 tables. 251 notes explain it and give every rule in today's notation.
 
 Some places to begin with:
