@@ -6,7 +6,7 @@ number	Chinese	pinyin	English	remark	passages	works in English	group
 5	圖	tú	diagram	A counting board as well as a drawing.	1.8, 1.10, 1.13, 1.17 …		The parts of a problem
 6	少廣 / 衰分 / 均輸 / 商功 / 方程 / 勾股	shǎo guǎng, cuī fēn, jūn shū, shāng gōng, fāng chéng, gōu gǔ	Small Width; Sharing by Grades; Fair Transport; Assessing Labor; Measures Side by Side; Base and Altitude	Chapters of the Nine Chapters. Qin names them for their methods: roots, unequal shares, transport, volumes, linear equations, right triangles.	1.4, 1.5, 2.5, 10.4, 32.3 …	Wylie 171–173	The parts of a problem
 7	大衍	dà yǎn	the Great Extension	Qin’s method for finding a number from its remainders, after the Great Extension number 50 of the Book of Changes.	1.3, 1.4, 1.5, 1.8 …	Wylie 175, 177; Ho	The Great Extension
-8	大衍求一	dà yǎn qiú yī	the Great Extension method of finding unity	The part of it that finds the multiplier \(k\) with \(kg\equiv1\) for a residue \(g\) and its modulus.	2.4, 2.20, 2.22, 3.11 …	Wylie 176; Mikami 66, 68; Ho	The Great Extension
+8	大衍求一	dà yǎn qiú yī	the Great Extension method of finding unity	The part of it that finds the multiplier $k$ with $kg≡1$ for a residue $g$ and its modulus.	2.4, 2.20, 2.22, 3.11 …	Wylie 176; Mikami 66, 68; Ho	The Great Extension
 9	元數	yuán shù	original number	A given divisor in whole numbers.	2.4, 2.7, 2.9, 2.10 …	Defined in 2.7; Wylie 177; Mikami 65; Ho	The Great Extension
 10	收數 / 通數 / 復數	shōu shù, tōng shù, fù shù	collected number; converted number; repeated number	Divisors with decimals, with fractions, and ending in zeros.	2.7, 2.11, 2.15 …	Defined in 2.7	The Great Extension
 11	求等 / 等數	qiú děng, děng shù	seek the common measure; common measure	By taking the smaller number from the larger in turn.	2.4, 2.9, 2.10, 2.15 …	Cullen 39	The Great Extension
@@ -15,8 +15,8 @@ number	Chinese	pinyin	English	remark	passages	works in English	group
 14	約竒弗約偶	yuē jī fú yuē ǒu	reduce the odd, not the even	One number of the two is divided by the common measure, so that the two become prime to each other.	2.9, 2.10, 2.16, 3.11 …	Defined in 2.10; Wylie 177	The Great Extension
 15	復乘	fù chéng	multiply back	What is taken out of one number is multiplied into the other.	2.10, 2.16, 4.4, 6.6 …	Defined in 2.10	The Great Extension
 16	定數 / 定母	dìng shù, dìng mǔ	definite number; definite modulus	The divisors when every two of them are prime to each other.	2.4, 2.5, 2.20, 3.11 …	Wylie 176, 177; Mikami 66; Ho	The Great Extension
-17	衍母	yǎn mǔ	extension modulus	The product \(M\) of the definite numbers.	2.4, 2.20, 2.21, 2.24 …	Wylie 176; Mikami 67; Ho	The Great Extension
-18	衍數	yǎn shù	extension number	\(M\) divided by one definite number.	2.4, 2.6, 2.20, 2.21 …	Wylie 176; Mikami 65; Ho	The Great Extension
+17	衍母	yǎn mǔ	extension modulus	The product $M$ of the definite numbers.	2.4, 2.20, 2.21, 2.24 …	Wylie 176; Mikami 67; Ho	The Great Extension
+18	衍數	yǎn shù	extension number	$M$ divided by one definite number.	2.4, 2.6, 2.20, 2.21 …	Wylie 176; Mikami 65; Ho	The Great Extension
 19	竒數	jī shù	residue	What an extension number leaves when its definite number is taken away as often as it fits.	2.4, 2.5, 2.21, 2.22 …	Wylie 176; Mikami 66; Ho	The Great Extension
 20	乘率 / 乘數	chéng lǜ, chéng shù	multiplier	Times it, the residue leaves 1. In the calendar 因率, 因數.	2.4, 2.5, 2.20, 2.22 …	Wylie 176; Mikami 66, 67; Ho	The Great Extension
 21	歸數	guī shù	returned number	The number at the lower left of the board for finding unity.	3.30	Mikami 66; Ho	The Great Extension
@@ -36,12 +36,12 @@ number	Chinese	pinyin	English	remark	passages	works in English	group
 35	入閏 / 元閏 / 閏縮	rù rùn, yuán rùn, rùn suō	entering intercalation; epoch intercalation; intercalary contraction	The time by which the solstice stands after a new moon, whole months taken away: for the years of the present epoch; for one epoch of 19,500 years; and what is still missing.	11.14, 11.15, 11.17 …	Defined in 11.16, 11.17	The calendar
 36	實	shí	dividend	The constant term. The editors print it as negative.	1.3, 1.4, 1.5, 1.8 …	Wylie 183, 184; Mikami 74; Ho	Equations and their roots
 37	法	fǎ	divisor		1.2, 1.3, 1.4, 1.5 …	Wylie 183; Cullen 27	Equations and their roots
-38	從方 / 益方	zòng fāng, yì fāng	appended linear coefficient; augmenting linear coefficient	The coefficient of \(x\). 從 marks a coefficient as positive, 益 as negative.	17.9, 17.12, 20.7, 20.8 …	Wylie 183, 184; Mikami 74	Equations and their roots
-39	上亷 / 下亷	shàng lián, xià lián	upper edge coefficient; lower edge coefficient	Coefficients between those of \(x\) and of the highest power. If there are more, they are counted: 二亷, 三亷. The print writes 亷 for 廉.	17.9, 17.12, 20.19, 20.20 …	Wylie 183, 184; Mikami 74	Equations and their roots
+38	從方 / 益方	zòng fāng, yì fāng	appended linear coefficient; augmenting linear coefficient	The coefficient of $x$. 從 marks a coefficient as positive, 益 as negative.	17.9, 17.12, 20.7, 20.8 …	Wylie 183, 184; Mikami 74	Equations and their roots
+39	上亷 / 下亷	shàng lián, xià lián	upper edge coefficient; lower edge coefficient	Coefficients between those of $x$ and of the highest power. If there are more, they are counted: 二亷, 三亷. The print writes 亷 for 廉.	17.9, 17.12, 20.19, 20.20 …	Wylie 183, 184; Mikami 74	Equations and their roots
 40	從隅 / 益隅	zòng yú, yì yú	appended corner coefficient; augmenting corner coefficient	The coefficient of the highest power.	20.7, 20.8, 20.17, 20.19 …	Wylie 183, 184; Mikami 74	Equations and their roots
 41	商 / 續商	shāng, xù shāng	quotient; continued quotient	The root, digit by digit.	1.8, 1.15, 20.11, 20.21 …	Wylie 184	Equations and their roots
 42	開平方 / 開立方	kāi píng fāng, kāi lì fāng	extract the square root; extract the cube root	Also said of equations of the second and third degree.	16.9, 16.11, 62.15 …	Mikami 73, 74	Equations and their roots
-43	三乗方 / 九乗方	sān chéng fāng, jiǔ chéng fāng	third-multiplication power; ninth-multiplication power	\(x^4\) and \(x^{10}\), after the number of multiplications.	17.8, 17.9, 27.17, 27.24 …	Mikami 72, 74; Ho	Equations and their roots
+43	三乗方 / 九乗方	sān chéng fāng, jiǔ chéng fāng	third-multiplication power; ninth-multiplication power	$x^4$ and $x^{10}$, after the number of multiplications.	17.8, 17.9, 27.17, 27.24 …	Mikami 72, 74; Ho	Equations and their roots
 44	超 / 進 / 退	chāo, jìn, tuì	skip; advance; move back	The coefficients move on the board by as many places as their power asks when the next digit of the root is sought.	1.10, 13.11, 17.9 …	Mikami 75, 76	Equations and their roots
 45	生	shēng	multiply	以商生隅: multiply the corner coefficient by the quotient; the product goes into the coefficient above it.	1.8, 1.12, 1.18, 2.22 …	Mikami 75	Equations and their roots
 46	消	xiāo	cancel	Take a positive and a negative number from each other.	10.11, 11.17, 20.10, 20.13 …		Equations and their roots

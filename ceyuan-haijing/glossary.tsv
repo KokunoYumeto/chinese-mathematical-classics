@@ -8,11 +8,11 @@ number	Chinese	pinyin	English	remark	passages	works in English	group
 7	步	bù	bu	The pace, the only unit of the work. English walk is 行, the length somebody has gone.	6.6, 6.8, 6.9, 6.11 …	Ho	The parts of a problem
 8	勾 / 股 / 弦	gōu, gǔ, xián	base; altitude; hypotenuse	Here the base always runs east and west, the altitude north and south.	1.3, 1.4, 2.2 …	Wylie 174; Mikami 21; Ho	Right triangles
 9	和 / 較	hé, jiào	sum; difference	Alone: of base and altitude, the leg sum and the leg difference. 差 is used for a difference as well.	2.4, 2.5, 2.6, 2.7 …	Wylie 174	Right triangles
-10	弦和和 / 弦和較	xián hé hé, xián hé jiào	sum, difference of hypotenuse and leg sum	\(c+(a+b)\) and \((a+b)-c\) for the base \(a\), the altitude \(b\) and the hypotenuse \(c\).	2.4, 2.5, 3.5, 6.30 …	Defined in 2.4	Right triangles
-11	弦較和 / 弦較較	xián jiào hé, xián jiào jiào	sum, difference of hypotenuse and leg difference	\(c+(b-a)\) and \(c-(b-a)\).	2.4, 2.5, 2.27, 2.29 …	Defined in 2.4	Right triangles
-12	大差 / 小差	dà chā, xiǎo chā	great difference; small difference	\(c-a\) and \(c-b\). Also the names of two of the fifteen triangles.	2.2, 2.11, 2.12, 2.18 …	Defined in 2.18	Right triangles
+10	弦和和 / 弦和較	xián hé hé, xián hé jiào	sum, difference of hypotenuse and leg sum	$c+(a+b)$ and $(a+b)-c$ for the base $a$, the altitude $b$ and the hypotenuse $c$.	2.4, 2.5, 3.5, 6.30 …	Defined in 2.4	Right triangles
+11	弦較和 / 弦較較	xián jiào hé, xián jiào jiào	sum, difference of hypotenuse and leg difference	$c+(b-a)$ and $c-(b-a)$.	2.4, 2.5, 2.27, 2.29 …	Defined in 2.4	Right triangles
+12	大差 / 小差	dà chā, xiǎo chā	great difference; small difference	$c-a$ and $c-b$. Also the names of two of the fifteen triangles.	2.2, 2.11, 2.12, 2.18 …	Defined in 2.18	Right triangles
 13	勾圓差 / 股圓差	gōu yuán chā, gǔ yuán chā	base–circle difference; altitude–circle difference	Base and altitude less the diameter of the circle in the triangle. They equal the small and the great difference.	2.21, 2.25, 2.27, 3.2 …	Defined in 2.25	Right triangles
-14	黄方	huáng fāng	yellow square	Its side is \(a+b-c\), the diameter of the circle in the triangle.	3.5, 3.6, 3.7, 3.8 …	Defined in 3.5	Right triangles
+14	黄方	huáng fāng	yellow square	Its side is $a+b-c$, the diameter of the circle in the triangle.	3.5, 3.6, 3.7, 3.8 …	Defined in 3.5	Right triangles
 15	三事和	sān shì hé	perimeter	Literally the sum of the three things, base, altitude and hypotenuse.	2.25, 2.26, 2.27, 2.28 …	Ho	Right triangles
 16	直積	zhí jī	rectangular product	Base times altitude.	7.14, 17.22, 20.13, 20.20 …	Ho	Right triangles
 17	冪	mì	square	Of a number or of a line. In the Nine Chapters an area.	2.23, 6.7, 6.8, 6.10 …	Mikami 24	Right triangles
@@ -46,17 +46,17 @@ number	Chinese	pinyin	English	remark	passages	works in English	group
 45	齊同	qí tóng	bring to the common denominator		18.14, 19.7	Chemla 2020, 27, 28	The celestial element
 46	借根方	jiè gēn fāng	borrowed-root method	The algebra brought to China by the Jesuits, in which the Siku editors recognized the celestial element.	1.5, 7.16	Ho	The celestial element
 47	實	shí	dividend	The constant term.	6.7, 6.8, 6.10, 6.11 …	Wylie 183; Mikami 74; Ho	Equations and their roots
-48	法	fǎ	divisor	The coefficient of \(x\) in an equation of the first degree. 上法下實: the upper number is the divisor, the lower the dividend.	1.2, 1.3, 1.4, 1.5 …	Wylie 183; Cullen 27	Equations and their roots
-49	從 / 從方	zòng, zòng fāng	appended coefficient	The coefficient of \(x\).	1.9, 7.12, 8.9, 8.14 …	Wylie 183; Ho	Equations and their roots
-50	亷	lián	edge coefficient	A coefficient between those of \(x\) and of the highest power. 第一亷, 第二亷: first, second edge coefficient. The print writes 亷 for 廉.	8.17, 8.21, 9.18, 9.20 …	Wylie 183; Mikami 74; Ho	Equations and their roots
+48	法	fǎ	divisor	The coefficient of $x$ in an equation of the first degree. 上法下實: the upper number is the divisor, the lower the dividend.	1.2, 1.3, 1.4, 1.5 …	Wylie 183; Cullen 27	Equations and their roots
+49	從 / 從方	zòng, zòng fāng	appended coefficient	The coefficient of $x$.	1.9, 7.12, 8.9, 8.14 …	Wylie 183; Ho	Equations and their roots
+50	亷	lián	edge coefficient	A coefficient between those of $x$ and of the highest power. 第一亷, 第二亷: first, second edge coefficient. The print writes 亷 for 廉.	8.17, 8.21, 9.18, 9.20 …	Wylie 183; Mikami 74; Ho	Equations and their roots
 51	隅 / 隅法	yú, yú fǎ	corner coefficient	The coefficient of the highest power.	8.8, 8.13, 8.17, 8.29 …	Wylie 183; Ho	Equations and their roots
 52	常法	cháng fǎ	constant divisor	The same coefficient.	7.12, 8.9, 8.11, 8.21 …	Ho	Equations and their roots
 53	益從 / 益隅	yì zòng, yì yú	augmenting appended coefficient; augmenting corner coefficient	益 marks a coefficient as negative.	9.4, 9.26, 11.19, 14.6 …	Ho	Equations and their roots
-54	虚隅 / 虚法	xū yú, xū fǎ	empty corner coefficient; empty divisor	虚 also marks a coefficient as negative.	8.23, 9.26, 17.9, 18.10 …	Ho	Equations and their roots
+54	虚隅 / 虚法	xū yú, xū fǎ	hollow corner coefficient; hollow divisor	虚, hollow, also marks a coefficient as negative; 空, empty, says that there is none.	8.23, 9.26, 17.9, 18.10 …	Ho	Equations and their roots
 55	平方 / 立方	píng fāng, lì fāng	square; cube	開平方, 開立方: extract the square root, the cube root; also the root of an equation of the second or third degree.	6.8, 6.11, 8.18, 8.22 …	Wylie 186; Ho	Equations and their roots
-56	三乘方 / 五乘方	sān chéng fāng, wǔ chéng fāng	third-multiplication power; fifth-multiplication power	\(x^4\) and \(x^6\), after the number of multiplications.	9.6, 9.18, 21.1, 21.3 …	Ho	Equations and their roots
+56	三乘方 / 五乘方	sān chéng fāng, wǔ chéng fāng	third-multiplication power; fifth-multiplication power	$x^4$ and $x^6$, after the number of multiplications.	9.6, 9.18, 21.1, 21.3 …	Ho	Equations and their roots
 57	翻法	fān fǎ	reversal method	While the root is extracted the constant term changes its sign.	11.25, 11.27, 14.34, 15.6 …		Equations and their roots
-58	益積	yì jī	augmented dividend	The constant term grows in the first step of the extraction, because the coefficient of \(x\) is negative.	20.7, 20.9, 20.11, 20.23 …		Equations and their roots
+58	益積	yì jī	augmented dividend	The constant term grows in the first step of the extraction, because the coefficient of $x$ is negative.	20.7, 20.9, 20.11, 20.23 …		Equations and their roots
 59	倒積	dào jī	reversal of the dividend		24.7, 28.28		Equations and their roots
 60	置	zhì	set out	Put a number down in rods.	4.12, 4.14, 6.8, 6.11 …	Cullen 39	Words of calculation
 61	副置	fù zhì	set out in duplicate		4.12, 4.14, 8.24, 8.27 …	Cullen 50	Words of calculation
@@ -67,5 +67,5 @@ number	Chinese	pinyin	English	remark	passages	works in English	group
 66	約	yuē	reduce	Divide by a common measure.	5.18, 7.15, 25.2, 25.3 …	Cullen 38	Words of calculation
 67	泛率	fàn lǜ	provisional rate	A number formed for use in a rule.	10.1, 12.33, 21.1, 23.6 …		Words of calculation
 68	矮梯	ǎi tī	low trapezoid	With its top 梯頭 and its bottom 梯底. Half of it has the square of the radius as its area.	6.40, 7.3, 9.9, 12.10	Defined in 6.40	Words of calculation
-69	方五斜七	fāng wǔ xié qī	square side 5, diagonal 7	The old approximation of \(\sqrt2\).	7.8, 7.10	Defined in 7.10	Words of calculation
+69	方五斜七	fāng wǔ xié qī	square side 5, diagonal 7	The old approximation of $√2$.	7.8, 7.10	Defined in 7.10	Words of calculation
 70	洞淵	Dòng yuān	Dongyuan	Li Ye learned the theory of the nine contained circles, 九容, from what he calls so; who or what it was is not known.	1.9, 31.3, 31.5	Wylie 182; Mikami 80	Words of calculation
