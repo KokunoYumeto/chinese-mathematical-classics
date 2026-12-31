@@ -2,7 +2,7 @@
 
 > **How the English was checked.** Two AI models typed the 314 pages of the print of 1839 independently of each other. Google Gemini 4 Carbon (effort high) settled their differences and made the first translation in December 2026. Claude Opus 5.6 (effort high) read all of it beside the Chinese; eighteen mistakes had been hidden in the copy to measure the reading, and seventeen were found. Claude Opus 5.6 (effort extra high) typed all calculations as tables and calculated their 4,399 numbers again. Claude Opus 5.6 (effort max) drew the figures, gave the same thing the same name throughout, and set the book. Corrections are welcome in the [issues](https://github.com/KokunoYumeto/chinese-mathematical-classics/issues).
 
-[PDF, Chinese and English](../minggatu-zh-en.pdf), 284 pages
+[PDF, Chinese and English](../minggatu-zh-en.pdf), 284 pages · on Hexagon: [2612.12774](https://hexagonmath.org/abs/2612.12774)
 
 **For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Minggatu_Swift_Methods_for_Circle_Division_Chinese_and_English.epub) (EPUB, 0.8 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Minggatu_Swift_Methods_for_Circle_Division_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
 
